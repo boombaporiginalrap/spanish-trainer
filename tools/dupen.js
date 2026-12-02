@@ -1,0 +1,10 @@
+const fs=require('fs'),vm=require('vm');const dir='/home/user/spanish-trainer';
+const ctx={window:{}};vm.createContext(ctx);const run=f=>vm.runInContext(fs.readFileSync(f,'utf8'),ctx,{filename:f});
+run(dir+'/content.js');fs.readdirSync(dir+'/lessons').sort().forEach(f=>run(dir+'/lessons/'+f));
+run(dir+'/places/p-meta.js');fs.readdirSync(dir+'/places').sort().filter(f=>f!=='p-meta.js').forEach(f=>run(dir+'/places/'+f));
+fs.readdirSync(dir+'/stretch').sort().forEach(f=>run(dir+'/stretch/'+f));
+const C=ctx.window.CONTENT,all=[];Object.values(C.lessons).forEach(L=>all.push(...L.expressions));Object.values(C.places).forEach(P=>all.push(...P.expressions));Object.values(C.stretch).forEach(l=>all.push(...l));
+const fx={};fs.readFileSync(process.argv[2],'utf8').split('\n').filter(Boolean).forEach(l=>{const [id,en]=l.split('\t');if(en)fx[id]=en;});
+const n=s=>s.toLowerCase().replace(/\(.*?\)/g,'').split('/').map(x=>x.replace(/[^a-z' ]/g,'').trim()).filter(Boolean);
+const m={};all.forEach(e=>{const en=fx[e.id]||e.en;n(en).forEach(k=>{(m[k]=m[k]||new Set()).add(e.id+' '+e.es);});});
+Object.entries(m).filter(([k,v])=>v.size>1).forEach(([k,v])=>console.log(k+' => '+[...v].join(' | ')));

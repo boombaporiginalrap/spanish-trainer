@@ -1,0 +1,1145 @@
+
+## 51 v2
+@51-01 = I work in...
+p = trabajo = I work · en = in
++ Estoy en... = I am in...
+e0 = I work in a company of technology.
+e1 = I work in the sector health.
+@51-02 = I'm responsible of...
+p = soy = I am · responsable de = responsible of
++ Me encargo de... = I take charge of...
+e0 = I'm responsible of the accounts of Latin America.
+e1 = I'm responsible of hiring to the new staff.
+@51-03 = My day to day consists in...
+p = mi día a día = my day to day · consiste en = consists in
++ Lo que hago todos los días es... = What I make all the days is...
+e0 = My day to day consists in meetings with clients.
+e1 = My day to day consists in reviewing contracts.
+@51-04 = I work for my account. (= I'm self-employed.)
+p = trabajo = I work · por mi cuenta = for my account (= on my own)
++ Soy independiente. = I'm independent. (= freelance)
+e0 = I'm designer and I work for my account.
+e1 = Since it makes three years I work for my account. (= For three years now)
+@51-05 = I work from house. (= I work from home.)
+p = trabajo = I work · desde casa = from house
++ Trabajo en remoto. = I work in remote.
+e0 = I work from house almost all the days.
+e1 = I work from house, so I don't have to drive.
+@51-06 = I carry... years in the company. (= I've been at the company... years.)
+p = llevo = I carry · ... años = ... years · en la empresa = in the company
++ Trabajo ahí desde hace... = I work there since it makes... (= I've worked there for...)
+e0 = I carry eight years in the company.
+e1 = I carry two years in the company and already they promoted me.
+@51-07 = I'm to charge of a team of...
+p = estoy a cargo de = I'm to charge of · un equipo de = a team of
++ Tengo un equipo de... = I have a team of...
+e0 = I'm to charge of a team of twelve people.
+e1 = I'm to charge of a team of engineers.
+@51-08 = What most pleases me of my job is... (= What I like most...)
+p = lo que más me gusta = what most pleases me · de mi trabajo = of my job · es = is
+e0 = What most pleases me of my job is the people.
+e1 = What most pleases me of my job is that never is it equal.
+@51-09 = It's a job very demanding.
+p = es = it's · un trabajo = a job · muy demandante = very demanding
++ Es un trabajo muy exigente. = It's a job very demanding.
+e0 = It pleases me, but it's a job very demanding.
+e1 = Being nurse is a job very demanding.
+@51-10 = I have a schedule flexible.
+p = tengo = I have · un horario = a schedule · flexible = flexible
++ Mis horarios son flexibles. = My schedules are flexible.
+e0 = I have a schedule flexible, so I can pick up to my children.
+e1 = For luck I have a schedule flexible. (= Luckily)
+@51-11 = I work half time. (= I work part-time.)
+p = trabajo = I work · medio tiempo = half time
++ Trabajo media jornada. = I work half workday.
+e0 = I work half time and I study for the afternoons.
+e1 = Now I work half time to look after to my mom.
+cpr = I work part-time. (the English word, used in PR)
+@51-12 = I'm in the area of... (= the ... department)
+p = estoy en = I'm in · el área de = the area of
++ Trabajo en el departamento de... = I work in the department of...
+e0 = I'm in the area of human resources.
+e1 = I'm in the area of finance.
+@51-13 = They pay me well, but...
+p = me pagan = they pay me · bien = well · pero = but
++ El sueldo es bueno, pero... = The salary is good, but...
+e0 = They pay me well, but almost I don't have life.
+e1 = They pay me well, but the atmosphere is heavy.
+@51-14 = It falls to me to travel a lot. (= I have to travel a lot.)
+p = me toca = it falls to me · viajar = to travel · mucho = a lot
++ Viajo mucho por trabajo. = I travel a lot for work.
++ Tengo que viajar mucho. = I have to travel a lot.
+e0 = It falls to me to travel a lot, almost one time by week.
+e1 = In this position it falls to me to travel a lot.
+@51-15 = And you, in what do you work? (= what do you do?)
+p = y tú = and you · en qué = in what · trabajas = do you work
++ ¿Y tú a qué te dedicas? = And you, to what do you dedicate yourself? (= what do you do?)
+e0 = I am accountant. And you, in what do you work?
+e1 = And you, in what do you work now?
+c = And in what do you work? (PR/DR keep "tú" before the verb)
+@51-16 = I perform myself as... (= I serve as..., formal)
+p = me desempeño = I perform (myself) · como = as
++ Mi cargo es... = My position is...
+e0 = Currently I perform myself as manager of sales.
+e1 = I perform myself as analyst in a bank.
+@51-17 = My strong is... (= My strength is...)
+p = mi fuerte = my strong (point) · es = is
++ Lo que mejor se me da es... = What best gives itself to me is... (= What I'm best at is...)
+e0 = My strong is to negotiate with clients.
+e1 = The numbers are not the mine; my strong is the communication.
+@51-18 = I live from... (= I make a living from...)
+p = vivo = I live · de = from (of)
++ Me gano la vida con... = I earn myself the life with... (= I earn my living with...)
+e0 = I live from the photography since it makes ten years. (= for ten years)
+e1 = I live from giving private classes.
+@51-19 = What I make fills me a lot. (= is very fulfilling)
+p = lo que hago = what I make · me llena = fills me · mucho = a lot
++ Mi trabajo me hace sentir realizado. = My work makes me feel fulfilled. | A woman says "realizada".
+e0 = I don't earn much, but what I make fills me a lot.
+e1 = What I make fills me a lot; I help people all the days.
+@51-20 = I pass it in meetings. (= I spend all my time in meetings.)
+x Vivo de junta en junta.
+p = me la paso = I pass it (= I spend my time) · en reuniones = in meetings
+e0 = I'm manager, so I pass it in meetings.
+e1 = Lately I pass it in meetings and I don't advance.
+D0 = And you, in what do you work?
+D1 = I work in an NGO of education. I'm in the area of projects.
+D2 = And what do you make exactly?
+D3 = I am responsible for the programs in the Caribbean. My day to day consists in coordinating with the schools.
+D4 = It sounds interesting. Do you travel?
+D5 = Yes, it falls to me to travel a lot. I carry four years in the company and I go to Santo Domingo each month.
+D6 = And does it please you?
+D7 = What most pleases me of my job is to see the impact. But it's a job very demanding.
+D8 = Are you to charge of a lot of people?
+D9 = I'm to charge of a team of six. And you?
+D10 = I work for my account, I'm translator. I work from house and I have a schedule flexible.
+D11 = What envy! (= I'm so jealous!)
+D12 = Good, they pay me well, but at times I work the Sundays.
+
+## 52 v2
+@52-01 = We're working in...
+p = estamos trabajando = we're working · en = in
++ Estamos con... = We're with...
+e0 = We're working in a new application.
+e1 = We're working in the redesign of the page.
+@52-02 = The project goes well.
+p = el proyecto = the project · va = goes · bien = well
++ Vamos bien. = We go well.
++ El proyecto está yendo bien. = The project is going well.
+e0 = The project goes well, although a lot lacks.
+e1 = For now the project goes well.
+@52-03 = We go behind. (= We're behind schedule.)
+p = vamos = we go · atrasados = behind (delayed)
++ Vamos retrasados. = We go delayed.
++ Estamos atrasados. = We are behind.
+e0 = We go behind two weeks.
+e1 = We go behind for fault of the supplier.
+@52-04 = The date of delivery is... (= The deadline is...)
+p = la fecha = the date · de entrega = of delivery · es = is
++ Hay que entregar el... = One must deliver the... (day)
+e0 = The date of delivery is the fifteen of March.
+e1 = The date of delivery is in two weeks.
+@52-05 = Already we almost finish. (= We're almost done.)
+p = ya = already · casi = almost · terminamos = we... finish
++ Ya nos falta poco. = Already little lacks to us.
+e0 = Already we almost finish the first phase.
+e1 = Hold on a little, already we almost finish.
+@52-06 = It lacks to us... (= We still need...)
+p = nos falta = it lacks to us
++ Todavía falta... = Still it lacks...
+e0 = It lacks to us to review the texts.
+e1 = It lacks to us the approval of the client.
+@52-07 = We're in the stage of...
+p = estamos en = we're in · la etapa de = the stage of
++ Vamos en la fase de... = We go in the phase of...
+e0 = We're in the stage of tests.
+e1 = We're in the stage of design.
+@52-08 = The objective is...
+p = el objetivo = the objective · es = is
++ La meta es... = The goal is...
+e0 = The objective is to reduce the times of wait.
+e1 = The objective is to launch before of end of year.
+@52-09 = There was a change of plans.
+p = hubo = there was · un cambio = a change · de planes = of plans
++ Cambiaron los planes. = The plans changed.
+e0 = There was a change of plans: the client wants another thing.
+e1 = There was a change of plans and now we start in April.
+@52-10 = Everything goes according to the foreseen. (= Everything is going as planned.)
+p = todo va = everything goes · según = according to · lo previsto = the foreseen (what was planned)
++ Todo va como lo planeamos. = Everything goes as we planned it.
+e0 = Calm, everything goes according to the foreseen.
+e1 = Up to now everything goes according to the foreseen.
+@52-11 = We have a problem with the budget.
+p = tenemos = we have · un problema = a problem · con el presupuesto = with the budget
++ Nos falta presupuesto. = It lacks to us budget.
+e0 = We have a problem with the budget; we passed ourselves. (= went over)
+e1 = We have a problem with the budget of the second semester.
+@52-12 = How goes the project? (= How's the project going?)
+p = cómo va = how goes · el proyecto = the project
++ ¿Cómo van con...? = How do you all go with...?
+e0 = Hear, how goes the project of the school?
+e1 = How goes the project? Do you all arrive to the date? (= make the deadline)
+@52-13 = They entrusted me the part of...
+p = me encargaron = they entrusted me (assigned me) · la parte de = the part of
++ Me tocó la parte de... = It fell to me the part of...
+e0 = They entrusted me the part of the research.
+e1 = They entrusted me the part of communication.
+@52-14 = We're going to deliver at time.
+p = vamos a = we're going to · entregar = deliver · a tiempo = at time
++ Llegamos a la fecha. = We arrive to the date. (= We'll make the deadline.)
+e0 = Although we go tight, we're going to deliver at time.
+e1 = Don't worry yourself, we're going to deliver at time.
+@52-15 = We launch in...
+p = lanzamos = we launch · en = in
++ Sale en... = It goes out in...
+e0 = We launch in June.
+e1 = If everything comes out well, we launch in two months.
+@52-16 = We go wind in stern. (= Full steam ahead.)
+p = vamos = we go · viento en popa = wind in stern (the back of the boat)
++ Va de maravilla. = It goes of marvel.
+e0 = With the launch we go wind in stern.
+e1 = With the new team we go wind in stern.
+@52-17 = We have it on the road. (= We have it on track.)
+p = lo tenemos = we have it · encaminado = on the road
++ Va por buen camino. = It goes by good road. (= It's on the right track.)
+e0 = Still it lacks, but we have it on the road.
+e1 = The report we have it on the road for the Friday.
+@52-18 = It came itself on top of us the date. (= The deadline crept up on us.)
+p = se nos vino = it came itself · encima = on top of us · la fecha = the date
++ Se nos echó el tiempo encima. = It threw itself on top of us the time.
+e0 = We thought that there was time, but it came itself on top of us the date.
+e1 = It came itself on top of us the date of delivery.
+@52-19 = Some loose ends remain.
+p = quedan = remain · algunos = some · cabos sueltos = loose ends (loose rope ends)
++ Faltan algunos detalles. = Some details are missing.
+e0 = Already it's almost; some loose ends remain.
+e1 = Before of delivering, some loose ends remain to close.
+@52-20 = One must prioritize.
+p = hay que = one must · priorizar = prioritize
+- Vamos primero con lo urgente. = Let's go first with the urgent. | Already decides what comes first.
+e0 = It doesn't give time for everything; one must prioritize.
+e1 = One must prioritize what the client asks for.
+D0 = How goes the project?
+D1 = In general, the project goes well. We're working in the application of reservations.
+D2 = In what part are you all?
+D3 = We're in the stage of tests. They entrusted me the part of design.
+D4 = And the date?
+D5 = The date of delivery is the thirty. But we go behind one week.
+D6 = Why?
+D7 = There was a change of plans: the client asked for payments in line. And we have a problem with the budget.
+D8 = What lacks to you all?
+D9 = It lacks to us to connect the system of payments. But already we almost finish the rest.
+D10 = The objective is to launch before of the high season, no?
+D11 = Yes. We launch in November. We're going to deliver at time, I promise it to you.
+
+## 53 v2
+@53-01 = And if we try...?
+p = y si = and if · probamos = we try
++ ¿Y si intentamos...? = And if we attempt...?
+e0 = And if we try another supplier?
+e1 = And if we try to make it to the reverse?
+@53-02 = It occurs to me that...
+p = se me ocurre = it occurs to me · que = that
++ Tengo una idea:... = I have an idea:...
+e0 = It occurs to me that we could make a survey.
+e1 = It occurs to me that the problem is the schedule.
+@53-03 = We could...
+p = podríamos = we could
++ Se podría... = One could...
+e0 = We could meet ourselves the Monday.
+e1 = We could ask to it help to another team.
+@53-04 = Why not...? (= Why don't you / we...?)
+p = por qué = why · no = not
++ ¿Y si...? = And if...?
+e0 = Why don't you ask him directly?
+e1 = Why don't we leave it for tomorrow?
+@53-05 = I suggest that...
+p = sugiero = I suggest · que = that
++ Mi sugerencia es... = My suggestion is...
+e0 = I suggest that we review the budget first.
+e1 = I suggest that we make a pause. (= take a break)
+@53-06 = One idea would be...
+p = una idea = one idea · sería = would be
++ Una opción sería... = One option would be...
+e0 = One idea would be to hire to someone half time.
+e1 = One idea would be to make the party in the park.
+@53-07 = I propose...
+p = propongo = I propose
++ Mi propuesta es... = My proposal is...
+e0 = I propose to divide the work in three parts.
+e1 = I propose to vote now.
+@53-08 = At the best it would suit... (= Maybe it would be best to...)
+p = a lo mejor = at the best (= maybe) · convendría = it would suit (would be advisable)
++ Quizás sería mejor... = Perhaps it would be better...
+e0 = At the best it would suit to wait a week.
+e1 = At the best it would suit to talk with the client.
+@53-09 = What such if...? (= How about if...?)
+p = qué tal = what such (= how about) · si = if
++ ¿Y si...? = And if...?
+e0 = What such if we ask for pizza?
+e1 = What such if we start for the most easy?
+@53-10 = The ideal would be...
+p = lo ideal = the ideal (thing) · sería = would be
++ Lo mejor sería... = The best would be...
+e0 = The ideal would be to finish before of the Friday.
+e1 = The ideal would be to have two more people.
+@53-11 = I don't know if already you thought it, but... (to a group)
+p = no sé si = I don't know if · ya lo pensaron = already you (all) thought it · pero = but
+e0 = I don't know if already you all thought it, but we could rent instead of buying.
+e1 = I don't know if already you all thought it, but the Monday is holiday.
+@53-12 = One would have to... (= We ought to...)
+p = habría que = one would have to
++ Hay que... = One must...
+e0 = One would have to let know to the clients.
+e1 = One would have to fix that door.
+@53-13 = It's only a suggestion.
+p = es = it's · solo = only · una sugerencia = a suggestion
+- Lo digo por decir. = I say it for saying. | Means you don't really mean it.
+e0 = It's only a suggestion; you all decide.
+e1 = Don't take it to yourself to bad, it's only a suggestion.
+@53-14 = Does it seem to you all if...?
+p = les parece = does it seem (good) to you all · si = if
++ ¿Qué les parece si...? = What does it seem to you all if...?
+e0 = Does it seem to you all if we start at the ten?
+e1 = Does it seem to you all if we vote it?
+@53-15 = It would be worth the pain... (= It would be worth...)
+p = valdría la pena = it would be worth the pain (= worth it)
++ Convendría... = It would suit...
+e0 = It would be worth the pain to ask for another quote.
+e1 = It would be worth the pain to ask to a lawyer.
+@53-16 = It wouldn't be of extra... (= It wouldn't hurt to...)
+p = no estaría = it wouldn't be · de más = extra (too much)
++ No sería mala idea... = It wouldn't be bad idea...
+e0 = It wouldn't be of extra to review the contract another time.
+e1 = It wouldn't be of extra to carry an umbrella.
+@53-17 = I put on the table...
+p = pongo = I put · sobre la mesa = on the table
++ Quiero proponer... = I want to propose...
+e0 = I put on the table an option more cheap.
+e1 = I only put on the table the possibility of waiting.
+@53-18 = And if we give it a turn? (= rethink it)
+p = y si = and if · le damos = we give it · una vuelta = a turn
++ ¿Lo replanteamos? = Do we re-pose it? (= Shall we rethink it?)
+e0 = The idea is good, but and if we give it a turn?
+e1 = And if we give it a turn to the design?
+@53-19 = I dare to suggest that...
+p = me atrevo = I dare (myself) · a sugerir = to suggest · que = that
++ Si me lo permiten, sugeriría que... = If you all permit it to me, I would suggest that...
+e0 = I dare to suggest that we change of supplier.
+e1 = If you all permit me, I dare to suggest that we wait a month.
+@53-20 = Do we try for another side? (= Shall we try another way?)
+p = probamos = do we try · por otro lado = for another side
++ ¿Intentamos otra cosa? = Do we try another thing?
+e0 = This isn't working. Do we try for another side?
+e1 = Do we try for another side? Maybe talking with the manager.
+D0 = The sales went down another time. I don't know what more to do.
+D1 = It occurs to me that the problem is the web page.
+D2 = You believe? (= You think so?)
+D3 = Yes. And if we try a version more simple?
+D4 = We could make a survey to the clients first.
+D5 = Good idea. Why don't you prepare it you?
+D6 = Clear. One idea would be to offer a discount to who answers it.
+D7 = I don't know if already you all thought it, but one would have to review the prices also.
+D8 = At the best it would suit to hire to a consultant.
+D9 = It would be worth the pain, but it's expensive. The ideal would be to make it ourselves.
+D10 = Good. I propose to start for the survey. Does it seem to you all if we see each other the Monday to review it?
+D11 = Perfect. What such if we make it at the ten? It's only a suggestion.
+
+## 54 v2
+@54-01 = It pleased me a lot how... (= I really liked how...)
+p = me gustó = it pleased me (= I liked) · mucho = a lot · cómo = how
++ Me encantó cómo... = It enchanted me how... (= I loved how...)
+e0 = It pleased me a lot how you explained the data.
+e1 = It pleased me a lot how you handled to the client.
+@54-02 = You made a great job.
+p = hiciste = you made · un gran trabajo = a great job
++ Te quedó muy bien. = It stayed very well on you. (= It turned out very well.)
+e0 = You made a great job with the presentation.
+e1 = Of truth, you made a great job.
+@54-03 = There are some things that one can improve.
+p = hay = there are · algunas cosas = some things · que se pueden = that one can · mejorar = improve
++ Hay detalles que pulir. = There are details to polish.
+e0 = It's fine, but there are some things that one can improve.
+e1 = There are some things that one can improve in the design.
+@54-04 = I would suggest to you...
+p = te sugeriría = I would suggest to you
++ Yo probaría... = I would try...
+e0 = I would suggest to you to shorten the introduction.
+e1 = I would suggest to you to practice a little more before of presenting it.
+@54-05 = What worked very well was...
+p = lo que = what · funcionó = worked · muy bien = very well · fue = was
++ Lo más logrado fue... = The most achieved was...
+e0 = What worked very well was the final example.
+e1 = What worked very well was the organization of the team.
+@54-06 = A point to improve is...
+p = un punto = a point · a mejorar = to improve · es = is
++ Algo que podrías trabajar es... = Something that you could work is...
+e0 = A point to improve is the punctuality.
+e1 = A point to improve is the clarity of the charts.
+@54-07 = In general, it's very good.
+p = en general = in general · está = it is · muy bien = very good (well)
++ En términos generales, muy bien. = In terms general, very good.
+e0 = In general, it's very good; only I would change the title.
+e1 = In general, it's very good for being the first version.
+@54-08 = For the next...
+p = para = for · la próxima = the next (time)
++ La próxima vez... = The next time...
+e0 = For the next, send it to me a day before.
+e1 = For the next, include the sources.
+@54-09 = Can I give you a comment?
+p = puedo = can I · darte = give you · un comentario = a comment
++ ¿Te puedo decir algo? = Can I tell you something?
+e0 = Can I give you a comment over the meeting?
+e1 = Hear, can I give you a comment? It's something small.
+@54-10 = One notices that you dedicated time to it. (= You can tell you put time into it.)
+p = se nota = one notices · que = that · le dedicaste = you dedicated... to it · tiempo = time
++ Se ve el esfuerzo. = One sees the effort.
+e0 = One notices that you dedicated time to the report.
+e1 = It's spotless; one notices that you dedicated time to it.
+@54-11 = To it lacks a little of...
+p = le falta = to it lacks · un poco de = a little of
++ Necesita un poco más de... = It needs a little more of...
+e0 = To the proposal to it lacks a little of detail.
+e1 = To it lacks a little of rhythm to the presentation.
+@54-12 = It's fine, but it could be better.
+p = está bien = it's fine · pero = but · podría estar = it could be · mejor = better
+e0 = The text is fine, but it could be better.
+e1 = It's fine, but it could be better if you review it another time.
+@54-13 = I tell it to you with affection.
+p = te lo digo = I tell it to you · con cariño = with affection
++ Te lo estoy diciendo con cariño. = I'm telling it to you with affection.
+- No te lo tomes a mal. = Don't take it to yourself to bad. | Asks them not to be offended.
+e0 = I tell it to you with affection: that shirt doesn't go with the suit.
+e1 = I tell it to you with affection, you talk very fast when you present.
+@54-14 = Continue like this. (= Keep it up.)
+p = sigue = continue · así = like this
+- Vas por buen camino. = You go by good road. (= You're on the right track.) | Says they're heading the right way.
+e0 = You go very well. Continue like this.
+e1 = Continue like this, one notices the progress!
+@54-15 = The best was...
+p = lo mejor = the best (thing) · fue = was
++ Lo que más me gustó fue... = What most pleased me was...
+e0 = The best was when you told your experience.
+e1 = For me, the best was the end.
+@54-16 = You gave it in the nail. (= You nailed it.)
+p = le diste = you gave it (you hit it) · en el clavo = in the nail
++ Lo hiciste perfecto. = You made it perfect.
+e0 = With the presentation you gave it in the nail.
+e1 = You gave it in the nail with the gift.
+@54-17 = One can polish it a little.
+p = se puede = one can · pulir = polish · un poco = a little
++ Le falta un último toque. = To it lacks a last touch.
+e0 = The idea is very good; only one can polish it a little.
+e1 = The text is fine, but one can polish it a little.
+@54-18 = It stayed very good on you. (= It turned out really great.)
+p = te quedó = it stayed... on you · buenísimo = very good
++ Te quedó increíble. = It stayed incredible on you.
+e0 = The cake stayed very good on you!
+e1 = It stayed very good on you the report.
+cpr = It stayed brutal on you. (= awesome)
+cdr = It stayed hard on you. (= awesome)
+@54-19 = The only that I would change is...
+p = lo único = the only · que cambiaría = that I would change · es = is
++ Solo le haría un ajuste: = Only I would make it an adjustment:
+e0 = It enchants me. The only that I would change is the color.
+e1 = The only that I would change is the title.
+@54-20 = You go by good road. (= You're on the right track.)
+p = vas = you go · por buen camino = by good road
++ Vas bien. = You go well.
+e0 = Still it lacks, but you go by good road.
+e1 = Don't discourage yourself, you go by good road. (= you're on the right track)
+D0 = Can I give you a comment over your presentation?
+D1 = Clear, tell me.
+D2 = First, you made a great job. One notices that you dedicated time to it.
+D3 = Thanks. I was nervous.
+D4 = One didn't notice. It pleased me a lot how you started with a question.
+D5 = And what would you change?
+D6 = In general, it's very good. But there are some things that one can improve.
+D7 = A point to improve is the time: you passed yourself ten minutes. And to the charts to them lacks a little of clarity.
+D8 = You have reason. (= You're right.) What would you make?
+D9 = I would suggest to you to remove two slides. For the next, practice with stopwatch.
+D10 = What worked very well was the case of the client. The best was the end.
+D11 = I tell it to you with affection, eh? Continue like this.
+
+## 55 v2
+@55-01 = Thanks for telling it to me.
+p = gracias = thanks · por decírmelo = for telling it to me
++ Gracias por avisarme. = Thanks for letting me know.
+e0 = I hadn't realized. Thanks for telling it to me.
+e1 = Thanks for telling it to me of front. (= to my face)
+@55-02 = I'm going to have it in account. (= I'll keep it in mind.)
+p = lo voy a tener = I'm going to have it · en cuenta = in account
++ Lo tomo en cuenta. = I take it in account.
+e0 = Good point, I'm going to have it in account.
+e1 = I'm going to have it in account for the next report.
+@55-03 = You have reason, I hadn't thought it. (= You're right, I hadn't thought of that.)
+p = tienes razón = you have reason (= you're right) · no lo había pensado = I hadn't thought it
+e0 = You have reason, I hadn't thought it from the point of view of the client.
+e1 = You have reason, I hadn't thought it like that.
+@55-04 = What do you recommend me to change?
+p = qué = what · me recomiendas = do you recommend me · cambiar = to change
+- ¿Qué harías tú? = What would you make? | Asks what they'd do, not what to change.
+e0 = I understand. What do you recommend me to change first?
+e1 = What do you recommend me to change for the next?
+@55-05 = I understand, I'm going to work in that.
+p = entiendo = I understand · voy a trabajar = I'm going to work · en eso = in that
++ Voy a mejorar en eso. = I'm going to improve in that.
+e0 = I understand, I'm going to work in that this week.
+e1 = Yes, it costs me. I understand, I'm going to work in that.
+@55-06 = It costs me to hear it, but... (= It's hard for me to hear, but...)
+p = me cuesta = it costs me (= it's hard for me) · escucharlo = to hear it · pero = but
++ Duele, pero... = It hurts, but...
+e0 = It costs me to hear it, but I know that you have reason.
+e1 = It costs me to hear it, but I thank it to you.
+@55-07 = I can explain why I made it like this.
+p = puedo explicar = I can explain · por qué = why · lo hice así = I made it like this
+- Te cuento mi razonamiento. = I tell you my reasoning. | Offers it directly, without asking.
+e0 = I can explain why I made it like this, if you want.
+e1 = I understand the doubt. I can explain why I made it like this.
+@55-08 = I take it as learning.
+p = lo tomo = I take it · como aprendizaje = as learning
++ Me quedo con la lección. = I stay with the lesson. (= I'll keep the lesson.)
+e0 = It came out bad, but I take it as learning.
+e1 = I take it as learning for the next project.
+@55-09 = I appreciate the criticism.
+p = agradezco = I appreciate · la crítica = the criticism
++ Valoro tu comentario. = I value your comment.
+e0 = I appreciate the criticism; it helps me to grow.
+e1 = It's not easy to say it, so I appreciate the criticism.
+@55-10 = I don't take it to myself personal. (= I don't take it personally.)
+p = no me lo tomo = I don't take it to myself · personal = personal
++ No me lo tomo a mal. = I don't take it to myself to bad.
+e0 = Calm, I don't take it to myself personal.
+e1 = I don't take it to myself personal, I know that it's for the project.
+@55-11 = I correct it right away.
+p = lo corrijo = I correct it · enseguida = right away
++ Ya mismo lo arreglo. = Already itself I fix it. (= I'll fix it right now.)
+e0 = You have reason, there's an error in the table. I correct it right away.
+e1 = I correct it right away and I send it to you.
+@55-12 = In what can I improve?
+p = en qué = in what · puedo mejorar = can I improve
++ ¿Qué debería mejorar? = What should I improve?
+e0 = I want to grow in this position. In what can I improve?
+e1 = Be sincere: in what can I improve?
+@55-13 = It serves me a lot. (= It's very useful to me.)
+p = me sirve = it serves me (= it's useful to me) · mucho = a lot
++ Me ayuda mucho. = It helps me a lot.
+e0 = Thanks, it serves me a lot what you tell me.
+e1 = That comment serves me a lot.
+@55-14 = I take note.
+p = tomo = I take · nota = note
++ Anotado. = Noted.
+e0 = I take note. It doesn't return to happen.
+e1 = Perfect, I take note.
+@55-15 = I assume the error. (= I own the mistake.)
+p = asumo = I assume (I take on) · el error = the error
++ Fue error mío. = It was error of mine.
+e0 = I didn't review well. I assume the error.
+e1 = I assume the error and I fix it today.
+@55-16 = It's just what I needed to hear.
+p = es justo = it's just (exactly) · lo que = what · necesitaba = I needed · escuchar = to hear
++ Me hacía falta oír eso. = It made lack to me to hear that. (= I needed to hear that.)
+e0 = It hurts a little, but it's just what I needed to hear.
+e1 = Thanks. It's just what I needed to hear.
+@55-17 = I hadn't given myself account. (= I hadn't realized.)
+p = no me había dado cuenta = I hadn't given myself account
++ No lo había notado. = I hadn't noticed it.
+e0 = Of truth do I interrupt so much? I hadn't given myself account.
+e1 = You have reason, I hadn't given myself account.
+@55-18 = I made it the best that I could, but...
+p = lo hice = I made it · lo mejor = the best · que pude = that I could · pero = but
++ Hice lo que pude, pero... = I made what I could, but...
+e0 = I made it the best that I could, but I didn't have all the information.
+e1 = I made it the best that I could, but I know that one can improve it.
+@55-19 = I will have it present. (= I'll keep it in mind.)
+p = lo tendré = I'll have it · presente = present
++ Lo voy a tener en cuenta. = I'm going to have it in account.
+e0 = Thanks for the comment; I will have it present.
+e1 = I will have it present for the next project.
+@55-20 = It stays clear to me. (= It's clear to me.)
+p = me queda = it stays... to me · claro = clear
++ Entendido. = Understood.
+e0 = It stays clear to me what I have to change.
+e1 = Perfect, it stays clear to me.
+D0 = Patricia, the report had several errors in the figures.
+D1 = Thanks for telling it to me. I assume the error.
+D2 = And the client complained himself of the delay.
+D3 = It costs me to hear it, but you have reason, I hadn't thought it like that.
+D4 = It's not for that you feel yourself bad.
+D5 = I don't take it to myself personal. The of the figures, I correct it right away.
+D6 = Good.
+D7 = The of the delay, I can explain why I made it like this: I waited the data of sales.
+D8 = I understand, but one had to let know.
+D9 = I understand, I'm going to work in that. In what can I improve besides?
+D10 = To ask for help before. You don't have to make it all alone.
+D11 = It serves me a lot. I'm going to have it in account. I appreciate the criticism.
+
+## 56 v2
+@56-01 = Is there margin for...? (= Is there room to...?)
+p = hay = is there · margen = margin (room) · para = for
++ ¿Se puede negociar...? = Can one negotiate...?
+e0 = Is there margin for negotiating the price?
+e1 = Is there margin for changing the date?
+@56-02 = Can you make me a discount? (= give me a discount)
+p = me puedes hacer = can you make me · un descuento = a discount
++ ¿Me lo deja más barato? = Do you leave it to me more cheap?
+e0 = I take three. Can you make me a discount?
+e1 = Can you make me a discount if I pay in cash?
+c = Do you make me a little lowering? (= a little discount; "rebajita")
+@56-03 = It's the maximum that I can offer.
+p = es = it's · lo máximo = the maximum · que puedo ofrecer = that I can offer
++ No puedo ofrecer más. = I can't offer more.
+e0 = A thousand dollars is the maximum that I can offer.
+e1 = I feel it, it's the maximum that I can offer.
+@56-04 = Do we leave it in...?
+p = lo dejamos = do we leave it · en = in
++ ¿Quedamos en...? = Do we stay in...? (= Do we agree on...?)
+e0 = You say a hundred, I eighty. Do we leave it in ninety?
+e1 = Do we leave it in five hundred and we close?
+@56-05 = That is outside of my budget.
+p = eso está = that is · fuera de = outside of · mi presupuesto = my budget
++ No me alcanza. = It doesn't reach for me. (= I can't afford it.)
+e0 = It enchants me, but that is outside of my budget.
+e1 = I feel it, that is outside of my budget.
+@56-06 = I need to think it.
+p = necesito = I need · pensarlo = to think it
+- Déjeme consultarlo. = Let me consult it. | You need to ask someone else.
+e0 = The offer is interesting, but I need to think it.
+e1 = I need to think it with my partner.
+@56-07 = My last offer is...
+p = mi última = my last · oferta = offer · es = is
++ Mi precio final es... = My final price is...
+e0 = My last offer is two hundred.
+e1 = My last offer is this; if not, we leave it.
+@56-08 = We can arrive to an agreement.
+p = podemos = we can · llegar a = arrive to · un acuerdo = an agreement
++ Seguro nos arreglamos. = Surely we arrange ourselves. (= we'll work it out)
+e0 = I'm sure of that we can arrive to an agreement.
+e1 = If the two we yield a little, we can arrive to an agreement.
+@56-09 = It's a good price.
+p = es = it's · un buen precio = a good price
++ Está bien de precio. = It's well of price.
+e0 = Believe me, it's a good price for this area.
+e1 = Yes, it's a good price. I carry it with me.
+@56-10 = I can't go down more.
+p = no puedo = I can't · bajar = go down (lower it) · más = more
++ Ese es mi mínimo. = That is my minimum.
+e0 = I feel it, I can't go down more.
+e1 = Already I made you discount; I can't go down more.
+@56-11 = Deal done.
+p = trato = deal · hecho = done
++ ¡Hecho! = Done!
+e0 = Ninety? Deal done.
+e1 = Deal done. When do we start?
+@56-12 = And if it includes...?
+p = y si = and if · incluye = it includes
++ ¿Me agrega...? = Do you add me...?
+e0 = I pay that price, and if it includes the installation?
+e1 = And if it includes the breakfast?
+@56-13 = It interests me, but...
+p = me interesa = it interests me · pero = but
++ Me gusta, pero... = It pleases me, but... (= I like it, but...)
+e0 = It interests me, but the term is very short.
+e1 = It interests me, but not to that price.
+@56-14 = We can negotiate it.
+p = lo podemos = we can (it) · negociar = negotiate
++ Eso se puede hablar. = That one can talk. (= We can talk about that.)
+e0 = The salary we can negotiate it.
+e1 = If it's for the date of start, we can negotiate it.
+@56-15 = I take it.
+p = lo tomo = I take it
++ Me lo llevo. = I carry it with me. (= I'll take it.)
+e0 = To that price, I take it.
+e1 = Perfect, I take it.
+@56-16 = Let's stay to half of road. (= Let's meet halfway.)
+p = quedemos = let's stay · a mitad de camino = to half of road
+- Ni usted ni yo: ... = Neither you nor I: ... | Leads into a number; doesn't say "halfway" by itself.
+e0 = You ask 500 and I offer 300. Let's stay to half of road.
+e1 = Let's stay to half of road: 400 and we close.
+@56-17 = If I pay in cash, how much does it come out to me?
+p = si pago = if I pay · en efectivo = in cash · cuánto = how much · me sale = does it come out to me
+- ¿Hay descuento en efectivo? = Is there discount in cash? | A yes-or-no question.
+e0 = It pleases me. If I pay in cash, how much does it come out to me?
+e1 = If I pay in cash, how much does it come out to me with the discount?
+@56-18 = That already is another thing. (= Now we're talking.)
+p = eso = that · ya es = already is · otra cosa = another thing
++ Así sí. = Like this yes.
+e0 = With the installation included? That already is another thing.
+e1 = Ah, to that price, that already is another thing.
+@56-19 = Let one not say more. (= Say no more.)
+p = no se diga = let one not say · más = more
++ Cerrado. = Closed. (= Deal.)
+e0 = 350 with free shipping? Let one not say more.
+e1 = Let one not say more, I carry it with me.
+@56-20 = Let me consult it with the pillow. (= Let me sleep on it.)
+p = déjame = let me · consultarlo = consult it · con la almohada = with the pillow
++ Lo pienso y te aviso mañana. = I think it and I let you know tomorrow.
+e0 = It's a lot of money. Let me consult it with the pillow.
+e1 = It interests me, but let me consult it with the pillow.
+D0 = This rug is woven to hand. They're three thousand pesos.
+D1 = It's precious. It interests me, but that is outside of my budget.
+D2 = How much do you have thought to spend? (= How much were you planning to spend?)
+D3 = Is there margin for lowering the price? Two thousand is the maximum that I can offer.
+D4 = Oof, no. Two thousand five hundred. I can't go down more.
+D5 = Do we leave it in two thousand two hundred?
+D6 = It's a good price the one that I give you, miss.
+D7 = I know it. And if it includes the shipping to my hotel?
+D8 = The shipping, we can negotiate it.
+D9 = Then, my last offer is two thousand three hundred with shipping.
+D10 = Mmm... we can arrive to an agreement. Deal done.
+D11 = Perfect, I take it!
+
+## 57 v2
+@57-01 = We have to find a solution.
+p = tenemos que = we have to · encontrar = find · una solución = a solution
++ Hay que buscarle solución. = One must look for it solution.
+e0 = This can't continue like this; we have to find a solution.
+e1 = We have to find a solution before of the Monday.
+@57-02 = What can we make?
+p = qué = what · podemos hacer = can we make
++ ¿Qué opciones tenemos? = What options do we have?
+e0 = It fell itself the system. (= went down) What can we make?
+e1 = What can we make to not lose to the client?
+@57-03 = Let's go for parts. (= One thing at a time.)
+p = vamos = let's go · por partes = for parts
++ Paso a paso. = Step by step.
+e0 = Calm, let's go for parts. What happened first?
+e1 = They're many problems. Let's go for parts.
+@57-04 = The problem of bottom is... (= The underlying problem is...)
+p = el problema = the problem · de fondo = of bottom (= underlying) · es = is
++ En el fondo, el problema es... = In the bottom, the problem is...
+e0 = The problem of bottom is the lack of communication.
+e1 = The problem of bottom is that nobody makes himself responsible.
+@57-05 = One must put oneself of agreement. (= We have to agree.)
+p = hay que = one must · ponerse de acuerdo = put oneself of agreement
++ Hay que coordinarnos. = One must coordinate ourselves.
+e0 = Before of continuing, one must put oneself of agreement in the priorities.
+e1 = One must put oneself of agreement over who decides.
+@57-06 = The most urgent is...
+p = lo más urgente = the most urgent (thing) · es = is
++ La prioridad es... = The priority is...
+e0 = The most urgent is to let know to the clients.
+e1 = The most urgent is to fix the server.
+@57-07 = Meanwhile...
+p = mientras tanto = meanwhile (while so much)
++ Por lo pronto... = For the soon... (= For now...)
+e0 = Meanwhile, we can use the spreadsheet.
+e1 = Meanwhile, I attend the calls.
+@57-08 = This one can't repeat. (= This can't happen again.)
+p = esto = this · no se puede = one can't · repetir = repeat
++ Que no vuelva a pasar. = That it not return to happen.
+e0 = We solved it, but this one can't repeat.
+e1 = This one can't repeat; one must change the process.
+@57-09 = One must talk with...
+p = hay que = one must · hablar con = talk with
++ Habría que consultar con... = One would have to consult with...
+e0 = One must talk with the supplier today same.
+e1 = One must talk with human resources.
+@57-10 = Who can take charge?
+p = quién = who · puede = can · encargarse = take charge (of it)
++ ¿Quién se ocupa? = Who occupies himself? (= Who handles it?)
+e0 = One must call to the client. Who can take charge?
+e1 = Who can take charge of reviewing the contracts?
+@57-11 = Let's look for an alternative.
+p = busquemos = let's look for · una alternativa = an alternative
++ Pensemos en un plan B. = Let's think in a plan B.
+e0 = That supplier can't. Let's look for an alternative.
+e1 = Let's look for an alternative more cheap.
+@57-12 = It's not fault of nobody. (= It's nobody's fault.)
+p = no es = it's not · culpa = fault · de nadie = of nobody
++ Nadie tiene la culpa. = Nobody has the fault.
+e0 = It's not fault of nobody; it was an error of the system.
+e1 = Calm (you all), it's not fault of nobody. Let's solve it.
+@57-13 = Already we solved it.
+p = ya = already · lo resolvimos = we solved it
++ Ya está resuelto. = Already it's solved.
+e0 = Already we solved it, the system works again.
+e1 = Don't worry yourself, already we solved it.
+@57-14 = We're going to give it follow-up. (= We'll follow up on it.)
+p = vamos a = we're going to · darle = give it · seguimiento = follow-up
++ Lo vamos a monitorear. = We're going to monitor it.
+e0 = We're going to give it follow-up the next week.
+e1 = Already we talked with them and we're going to give it follow-up.
+@57-15 = Hands to the work. (= Let's get to work.)
+p = manos = hands · a la obra = to the work
++ ¡A trabajar! = To work!
+e0 = Already we know what to do. Hands to the work!
+e1 = Good, hands to the work.
+@57-16 = One must attack the problem of root.
+p = hay que = one must · atacar = attack · el problema = the problem · de raíz = of root
++ Hay que ir al fondo del asunto. = One must go to the bottom of the matter.
+e0 = The patches don't serve; one must attack the problem of root.
+e1 = One must attack the problem of root, not only the symptoms.
+@57-17 = Let's put out this fire first.
+p = apaguemos = let's put out · este incendio = this fire · primero = first
++ Primero resolvamos lo urgente. = First let's resolve the urgent.
+e0 = After we see the rest; let's put out this fire first.
+e1 = The client is furious. Let's put out this fire first.
+@57-18 = Here it doesn't treat itself of looking for guilty ones. (= This isn't about blame.)
+p = aquí = here · no se trata de = it doesn't treat itself of · buscar = looking for · culpables = guilty ones
++ No estamos buscando culpables. = We're not looking for guilty ones.
+e0 = Calm (you all). Here it doesn't treat itself of looking for guilty ones, but solutions.
+e1 = Here it doesn't treat itself of looking for guilty ones; all we can improve.
+@57-19 = Let's take out a lesson of this.
+p = saquemos = let's take out · una lección = a lesson · de esto = of this
++ Que nos sirva de aprendizaje. = That it serve us of learning.
+e0 = Already it passed. Let's take out a lesson of this for the next.
+e1 = Let's take out a lesson of this and let's continue.
+@57-20 = Let's put a plan B.
+p = pongamos = let's put · un plan B = a plan B
++ Tengamos una alternativa lista. = Let's have an alternative ready.
+e0 = For if the supplier doesn't fulfill, let's put a plan B.
+e1 = Let's put a plan B, for if by chance.
+D0 = The supplier didn't deliver the material and the fair is the Friday.
+D1 = Calm. Let's go for parts. What can we make?
+D2 = We have to find a solution today.
+D3 = The most urgent is to obtain the brochures. One must talk with the print shop.
+D4 = And the stand?
+D5 = Let's look for an alternative. Meanwhile, we use the one of the year past.
+D6 = This happened because nobody confirmed the order.
+D7 = It's not fault of nobody. The problem of bottom is that we don't have a clear process.
+D8 = One must put oneself of agreement in that after.
+D9 = Yes, this one can't repeat. We're going to give it follow-up. Who can take charge of the print shop?
+D10 = I. And already we solved it with the transport, for luck.
+D11 = Perfect. Hands to the work!
+
+## 58 v2
+@58-01 = I took the decision of... (= I made the decision to...)
+p = tomé = I took · la decisión = the decision · de = of (to)
++ Decidí... = I decided...
+e0 = I took the decision of leaving the job.
+e1 = I took the decision of moving myself more close to my family.
+@58-02 = I decided it because...
+p = lo decidí = I decided it · porque = because
++ Lo hice porque... = I made it because...
+e0 = I decided it because I needed a change.
+e1 = I decided it because the numbers didn't give. (= didn't add up)
+@58-03 = After of thinking it a lot...
+p = después de = after of · pensarlo = thinking it · mucho = a lot
++ Tras mucho pensarlo... = After much thinking it...
+e0 = After of thinking it a lot, I'm going to accept the offer.
+e1 = After of thinking it a lot, we decided not to buy the house.
+@58-04 = It wasn't an easy decision.
+p = no fue = it wasn't · una decisión = an... decision · fácil = easy
++ Me costó decidirlo. = It cost me to decide it. (= It was hard for me.)
+e0 = It wasn't an easy decision, but it was necessary.
+e1 = Closing the store wasn't an easy decision.
+@58-05 = For several reasons.
+p = por = for · varias razones = several reasons
++ Por muchos motivos. = For many motives.
+e0 = I made it for several reasons: the salary, the schedule and the people.
+e1 = I went myself for several reasons.
+@58-06 = I had in account... (= I took into account...)
+p = tuve = I had · en cuenta = in account
++ Consideré... = I considered...
+e0 = I had in account the opinion of the team.
+e1 = I had in account the cost and the time.
+@58-07 = The reason main is...
+p = la razón = the reason · principal = main · es = is
++ Sobre todo, es por... = Over all, it's for... (= Above all, it's because of...)
+e0 = The reason main is the health of my mom.
+e1 = The reason main is that there's no budget.
+@58-08 = It was the most sensible.
+p = era = it was · lo más sensato = the most sensible (thing)
++ Era lo más razonable. = It was the most reasonable.
+e0 = It didn't please me the idea, but it was the most sensible.
+e1 = With the storm, canceling was the most sensible.
+@58-09 = It didn't stay to me another. (= I had no other choice.)
+p = no me quedó = it didn't stay to me · otra = another (option)
++ No tuve opción. = I didn't have option.
+e0 = I didn't want to sell the car, but it didn't stay to me another.
+e1 = It didn't stay to me another than to resign.
+@58-10 = I made it thinking in...
+p = lo hice = I made it · pensando en = thinking in
++ Pensé sobre todo en... = I thought over all in...
+e0 = I made it thinking in my children.
+e1 = I made it thinking in the future of the company.
+@58-11 = I know that not to all is it going to please them. (= not everyone is going to like it.)
+p = sé que = I know that · no a todos = not to all · les va a gustar = is it going to please them
+e0 = I know that not to all is it going to please them, but it's the best.
+e1 = I know that not to all is it going to please them the new schedule.
+@58-12 = I assume the responsibility. (= I take responsibility.)
+p = asumo = I assume (I take on) · la responsabilidad = the responsibility
++ Me hago cargo de las consecuencias. = I make myself charge of the consequences.
+e0 = It was my decision and I assume the responsibility.
+e1 = If it comes out bad, I assume the responsibility.
+@58-13 = It was the best for all.
+p = fue = it was · lo mejor = the best · para todos = for all
++ Fue lo mejor. = It was the best.
+e0 = It was difficult to separate ourselves, but it was the best for all.
+e1 = I believe that changing of supplier was the best for all.
+@58-14 = I'm convinced of that... (a woman says "convencida")
+p = estoy = I am · convencido = convinced · de que = of that
++ Estoy seguro de que... = I'm sure of that...
+e0 = I'm convinced of that it was the correct decision.
+e1 = I'm convinced of that in a year we're going to thank it.
+@58-15 = Already it's decided.
+p = ya = already · está decidido = it's decided
++ La decisión está tomada. = The decision is taken.
+e0 = I feel it, already it's decided.
+e1 = Already it's decided: we move ourselves in June.
+@58-16 = It was a very thought decision. (= a well-thought-out decision)
+p = fue = it was · una decisión = a... decision · muy pensada = very thought
++ Lo pensé muchísimo. = I thought it very, very much.
+e0 = It wasn't an impulse; it was a very thought decision.
+e1 = It was a very thought decision, of months.
+@58-17 = I guided myself by... (= I was guided by...)
+p = me guié = I guided myself · por = by
++ Me basé en... = I based myself in...
+e0 = I guided myself by what told me the experts.
+e1 = To the end I guided myself by my intuition.
+@58-18 = It wasn't to the light. (= It wasn't done lightly.)
+p = no fue = it wasn't · a la ligera = to the light (= lightly)
++ No lo tomé a la ligera. = I didn't take it to the light.
+e0 = Leaving my country wasn't to the light.
+e1 = Believe me, it wasn't to the light.
+@58-19 = I'm in peace with my decision.
+p = estoy = I am · en paz = in peace · con mi decisión = with my decision
++ Estoy tranquilo con lo que decidí. = I'm calm with what I decided. | A woman says "tranquila".
+e0 = Say they what they say, I'm in peace with my decision. (= Whatever they say)
+e1 = It was difficult, but I'm in peace with my decision.
+@58-20 = It was now or never.
+p = era = it was · ahora o nunca = now or never
+- No podía esperar más. = I couldn't wait more. | About impatience, not a one-time chance.
+e0 = I had forty years (= I was forty) and I thought: it was now or never.
+e1 = The opportunity was unique. It was now or never.
+D0 = Team, I have to tell you all something. I took the decision of closing the office of the center.
+D1 = Why?
+D2 = For several reasons. The reason main is the rent, which went up the double.
+D3 = And wasn't there another option?
+D4 = After of thinking it a lot, no. I had in account all the options.
+D5 = And the people that work there?
+D6 = I made it thinking in you all. Nobody loses his job; we pass ourselves to the north office. (= we move to)
+D7 = It stays very far for some.
+D8 = I know it. It wasn't an easy decision and I know that not to all is it going to please them.
+D9 = But it was the most sensible. It didn't stay to me another. I assume the responsibility.
+D10 = And can't one reconsider it?
+D11 = Already it's decided. I'm convinced of that it was the best for all.
+
+## 59 v2
+@59-01 = I would like to add something.
+p = quisiera = I would like · agregar = to add · algo = something
++ Si me permiten, agrego algo. = If you all permit me, I add something.
+e0 = Pardon, I would like to add something over the costs.
+e1 = I would like to add something before of closing.
+@59-02 = I'm of agreement with what said... (= I agree with what... said.)
+p = estoy de acuerdo = I'm of agreement · con lo que = with what · dijo = (he/she) said
++ Me sumo a lo que dijo... = I add myself to what said...
+e0 = I'm of agreement with what said Ana over the deadline.
+e1 = I'm of agreement with what said Martín, and I would add something.
+@59-03 = Can we return to the previous point?
+p = podemos = can we · volver = return · al punto anterior = to the previous point
+- Retomando lo anterior... = Taking up again the previous... | You go back yourself instead of asking.
+e0 = Pardon, can we return to the previous point a moment?
+e1 = Can we return to the previous point? It stayed to me a doubt.
+@59-04 = To summarize...
+p = para = to (for) · resumir = summarize
++ En resumen... = In summary...
+e0 = To summarize: we launch in May with less budget.
+e1 = To summarize, there are three pending tasks.
+@59-05 = Does someone have some question?
+p = alguien = someone · tiene = have · alguna pregunta = some question
++ ¿Dudas? = Doubts? (= Questions?)
+e0 = That's all. Does someone have some question?
+e1 = Before of continuing, does someone have some question?
+@59-06 = Let's pass to the following point. (= Let's move on to the next point.)
+p = pasemos = let's pass · al siguiente punto = to the following point
++ Sigamos con... = Let's continue with...
+e0 = Good, let's pass to the following point: the budget.
+e1 = If there aren't more doubts, let's pass to the following point.
+@59-07 = Which are the next steps?
+p = cuáles son = which are · los próximos pasos = the next steps
++ ¿Qué sigue? = What follows?
+e0 = Very good. Which are the next steps?
+e1 = Before of finishing, which are the next steps?
+@59-08 = It would please me to know what you all opine. (= I'd like to know what you think.)
+p = me gustaría = it would please me · saber = to know · qué opinan = what you all opine
++ ¿Qué les parece? = What does it seem to you all?
+e0 = That is my proposal. It would please me to know what you all opine.
+e1 = It would please me to know what opine the ones of the team of sales.
+@59-09 = It stays pending...
+p = queda = it stays · pendiente = pending
++ Falta definir... = It lacks to define...
+e0 = It stays pending the approval of the director.
+e1 = It stays pending to define the date.
+@59-10 = We see it in the next meeting.
+p = lo vemos = we see it · en la próxima reunión = in the next meeting
++ Lo dejamos para la próxima. = We leave it for the next.
+e0 = It finished itself on us the time; we see it in the next meeting.
+e1 = That subject we see it in the next meeting.
+@59-11 = From the point of view...
+p = desde = from · el punto de vista = the point of view
+- En cuanto a... = In how much to... (= As for...) | Changes topic; doesn't take a viewpoint.
+e0 = From the point of view of the client, it's confusing.
+e1 = From the point of view legal, there's no problem.
+@59-12 = It cut itself on me. (= You cut out / I lost the connection.)
+p = se me cortó = it cut itself on me
++ Se me fue la conexión. = It went itself on me the connection.
+e0 = Pardon, it cut itself on me. What were you saying?
+e1 = It cut itself on me the last part.
+@59-13 = Do you all hear me well?
+p = me escuchan = do you all hear me · bien = well
++ ¿Se oye bien? = Does one hear well?
+e0 = Hello to all, do you all hear me well?
+e1 = Do you all hear me well? I have problems with the microphone.
+@59-14 = You have the microphone turned off.
+p = tienes = you have · el micrófono = the microphone · apagado = turned off
++ No te escuchamos. = We don't hear you.
+e0 = Laura, you have the microphone turned off.
+e1 = I believe that you have the microphone turned off.
+@59-15 = Thanks to all for your time.
+p = gracias = thanks · a todos = to all · por su tiempo = for your time
++ Gracias por participar. = Thanks for participating.
+e0 = That's all. Thanks to all for your time.
+e1 = Thanks to all for your time, we see each other the Thursday.
+@59-16 = To not lengthen ourselves... (= So we don't drag it out...)
+p = para no = to not · alargarnos = lengthen ourselves
++ Para no extenderme... = To not extend myself...
+e0 = To not lengthen ourselves, I send you all the details by email.
+e1 = To not lengthen ourselves, I go to the point.
+@59-17 = I add myself to what said... (= I'd echo what... said.)
+p = me sumo = I add myself (I join) · a lo que = to what · dijo = (he/she) said
++ Apoyo lo que dijo... = I support what said...
+e0 = I add myself to what said Ana over the deadlines.
+e1 = I add myself to what said Pedro; it's a priority.
+@59-18 = Are we all of agreement?
+p = estamos = are we · todos = all · de acuerdo = of agreement
+- ¿Todos en la misma página? = All on the same page? | A calque of English; less common.
+e0 = Then we launch in March. Are we all of agreement?
+e1 = Are we all of agreement with the budget?
+@59-19 = I share to you all my screen.
+p = les comparto = I share to you all · mi pantalla = my screen
++ Voy a compartir pantalla. = I'm going to share screen.
+e0 = One moment, I share to you all my screen.
+e1 = I share to you all my screen so that you see the numbers.
+@59-20 = I put it in the chat.
+p = lo pongo = I put it · en el chat = in the chat
++ Te lo mando por el chat. = I send it to you by the chat.
+e0 = The link I put it in the chat.
+e1 = I put it in the chat so that it doesn't lose itself.
+D0 = Hello to all, do you all hear me well?
+D1 = Yes, perfect. Let's start. The first subject is the campaign of summer.
+D2 = From the point of view of marketing, we go well.
+D3 = Pedro, you have the microphone turned off.
+D4 = Pardon! I'm of agreement with what said Ana. I would like to add something over the budget.
+D5 = It would please me to know what you all opine of increasing the investment in networks.
+D6 = Pardon, it cut itself on me. Can we return to the previous point?
+D7 = Clear. To summarize: more budget for networks. It stays pending the approval of the director.
+D8 = Does someone have some question? If not, let's pass to the following point.
+D9 = Which are the next steps?
+D10 = We see it in the next meeting. Thanks to all for your time.
+
+## 60 v2
+@60-01 = It would please me to grow in...
+p = me gustaría = it would please me · crecer = to grow · en = in
++ Me gustaría desarrollarme en... = It would please me to develop myself in...
+e0 = It would please me to grow in the area of strategy.
+e1 = It would please me to grow in this company.
+@60-02 = I look for a position with more responsibility.
+p = busco = I look for · un puesto = a position · con más = with more · responsabilidad = responsibility
++ Quiero asumir más responsabilidades. = I want to assume more responsibilities.
++ Estoy buscando un puesto con más responsabilidad. = I'm looking for a position with more responsibility.
+e0 = It pleases me my job, but I look for a position with more responsibility.
+e1 = I look for a position with more responsibility and a team to charge.
+@60-03 = I want to specialize myself in...
+p = quiero = I want · especializarme = to specialize myself · en = in
++ Me quiero enfocar en... = I want to focus myself in...
+e0 = I want to specialize myself in law environmental.
+e1 = I want to specialize myself in analysis of data.
+@60-04 = It interests me to develop myself in...
+p = me interesa = it interests me · desarrollarme = to develop myself · en = in
+e0 = It interests me to develop myself in management of projects.
+e1 = It interests me to develop myself in the international area.
+@60-05 = To medium term... (= In the medium term...)
+p = a mediano plazo = to medium term
+- En unos años... = In some years... | Just a time, not a planning horizon.
+e0 = To medium term, I want to be a manager.
+e1 = To medium term it would please me to work in the foreign. (= abroad)
+@60-06 = I'm thinking in changing of area.
+p = estoy pensando = I'm thinking · en cambiar = in changing · de área = of area
++ Quiero dedicarme a otra cosa. = I want to dedicate myself to another thing.
+e0 = I carry ten years in sales and I'm thinking in changing of area.
+e1 = I'm thinking in changing of area, maybe to human resources.
+@60-07 = My objective professional is...
+p = mi objetivo = my objective · profesional = professional · es = is
++ Profesionalmente, quiero... = Professionally, I want...
+e0 = My objective professional is to lead projects international.
+e1 = My objective professional is to open my own firm.
+@60-08 = I want to learn to lead teams.
+p = quiero aprender = I want to learn · a liderar = to lead · equipos = teams
++ Quiero desarrollar habilidades de liderazgo. = I want to develop skills of leadership.
+e0 = I want to learn to lead teams; never have I made it.
+e1 = This year I want to learn to lead teams.
+@60-09 = I aspire to...
+p = aspiro = I aspire · a = to
++ Mi aspiración es... = My aspiration is...
+e0 = I aspire to be director of the area in five years.
+e1 = I aspire to a position of management.
+@60-10 = I'm making a master's in...
+p = estoy haciendo = I'm making · una maestría = a master's · en = in
++ Estoy estudiando un posgrado en... = I'm studying a postgraduate in...
+e0 = I'm making a master's in finance the ends of week.
+e1 = I'm making a master's in education in line.
+@60-11 = I want to have more stability.
+p = quiero tener = I want to have · más estabilidad = more stability
++ Busco algo más estable. = I look for something more stable.
++ Quiero más estabilidad. = I want more stability.
+e0 = After of years as freelance, I want to have more stability.
+e1 = With the children, I want to have more stability.
+@60-12 = It would please me to undertake. (= to start my own business)
+p = me gustaría = it would please me · emprender = to undertake (start a business)
++ Quiero tener mi propio negocio. = I want to have my own business.
+e0 = Some day it would please me to undertake.
+e1 = It would please me to undertake in the sector of the food.
+@60-13 = What opportunities of growth are there?
+p = qué = what · oportunidades = opportunities · de crecimiento = of growth · hay = are there
+- ¿Hay posibilidades de ascenso? = Are there possibilities of promotion? | A yes-or-no question about promotion only.
+e0 = It interests me the position. What opportunities of growth are there?
+e1 = What opportunities of growth are there in the team?
+@60-14 = I want to make something with more sense. (= more meaning)
+p = quiero hacer = I want to make · algo = something · con más sentido = with more sense (meaning)
++ Quiero que mi trabajo tenga propósito. = I want that my work have purpose.
+e0 = I earn well, but I want to make something with more sense.
+e1 = I want to make something with more sense, that it help to the people.
+@60-15 = I'm open to new opportunities. (a woman says "abierta")
+p = estoy = I am · abierto = open · a nuevas oportunidades = to new opportunities
+e0 = I'm not looking actively, but I'm open to new opportunities.
+e1 = I'm open to new opportunities in the foreign. (= abroad)
+@60-16 = I want to give the next step. (= take the next step)
+p = quiero dar = I want to give (take) · el siguiente paso = the next step
++ Quiero avanzar en mi carrera. = I want to advance in my career.
+e0 = I carry five years here and I want to give the next step.
+e1 = I want to give the next step and lead a team.
+@60-17 = I feel that already I completed a cycle.
+p = siento que = I feel that · ya = already · cumplí = I completed · un ciclo = a cycle
+- Ya no tengo nada más que aprender aquí. = Already I don't have anything more to learn here. | Stronger and more negative.
+e0 = I learned a lot, but I feel that already I completed a cycle.
+e1 = I feel that already I completed a cycle in this company.
+@60-18 = I want to go out of my zone of comfort.
+p = quiero salir = I want to go out · de mi zona = of my zone · de confort = of comfort
++ Quiero retarme. = I want to challenge myself.
+e0 = It goes well for me, but I want to go out of my zone of comfort.
+e1 = For that I moved myself: I want to go out of my zone of comfort.
+@60-19 = I look for a new challenge.
+p = busco = I look for · un nuevo reto = a new challenge
++ Busco un nuevo desafío. = I look for a new challenge.
++ Estoy buscando un nuevo reto. = I'm looking for a new challenge.
+e0 = I'm happy, but I look for a new challenge.
+e1 = I look for a new challenge where I can contribute more.
+@60-20 = It would please me that they took me in account for... (= I'd like to be considered for...)
+p = me gustaría que = it would please me that · me tomaran = they took me · en cuenta = in account · para = for
+- Me interesa postularme para... = It interests me to apply myself for... | You apply yourself, rather than asking to be considered.
+e0 = It would please me that they took me in account for the management.
+e1 = If the position opens itself, it would please me that they took me in account for that.
+D0 = Good, Sara, in this evaluation I wanted to talk of your future. What would please you?
+D1 = It would please me to grow in the company. I look for a position with more responsibility.
+D2 = In what area?
+D3 = I want to specialize myself in analysis of data. It interests me to develop myself in that.
+D4 = And to medium term?
+D5 = To medium term, I aspire to direct the team. I want to learn to lead teams.
+D6 = Very good. Are you studying something?
+D7 = Yes, I'm making a master's in statistics.
+D8 = Perfect. Is there something more?
+D9 = Yes. What opportunities of growth are there here? To be honest, I'm open to new opportunities.
+D10 = I understand. We're going to assemble a plan.
+D11 = Thanks. My objective professional is to stay myself, but I want to have more stability and make something with more sense.

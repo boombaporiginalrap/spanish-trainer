@@ -1,0 +1,1157 @@
+
+## 61 v2
+@61-01 = I would like to reserve a room.
+p = quisiera = I would like · reservar = to reserve · una habitación = a room
++ Quiero hacer una reserva. = I want to make a reservation.
+e0 = Good afternoons, I would like to reserve a room for the Friday.
+e1 = I would like to reserve a room for three nights.
+@61-02 = Do you have availability for...?
+p = tienen = do you (all) have · disponibilidad = availability · para = for
++ ¿Les queda algo libre para...? = Does something free stay to you all for...?
+e0 = Do you have availability for the end of week?
+e1 = Do you have availability for the 12 of March?
+@61-03 = How much does the night cost?
+p = cuánto = how much · cuesta = does... cost · la noche = the night
++ ¿Cuál es la tarifa por noche? = Which is the rate for night?
+e0 = How much does the night cost in a double room?
+e1 = How much does the night cost with breakfast?
+@61-04 = Is the breakfast included?
+p = el desayuno = the breakfast · está incluido = is... included
++ ¿Incluye desayuno? = Does it include breakfast?
+e0 = Is the breakfast included in the price?
+e1 = Perfect. And is the breakfast included?
+@61-05 = For two people.
+p = para = for · dos personas = two people
++ Somos dos. = We are two.
+e0 = A room for two people, please.
+e1 = —How many are you? —For two people.
+@61-06 = At what hour is the check-in?
+p = a qué hora = at what hour · es = is · el check-in = the check-in
++ ¿A qué hora puedo entrar a la habitación? = At what hour can I enter to the room?
+e0 = We arrive early. At what hour is the check-in?
+e1 = At what hour is the check-in and the check-out?
+@61-07 = A room double, please.
+p = una habitación = a room · doble = double · por favor = please
+- Una habitación sencilla. = A room simple. (= a single) | A different room type.
+e0 = A room double, please, with view to the sea if it's possible.
+e1 = A room double, please, with two beds.
+@61-08 = Can one cancel without cost?
+p = se puede = can one · cancelar = cancel · sin costo = without cost
++ ¿Puedo cancelar sin costo? = Can I cancel without cost?
+- ¿Cuál es la política de cancelación? = Which is the policy of cancellation? | Asks for the rules, not yes or no.
+e0 = Can one cancel without cost until the day before?
+e1 = Before of paying, can one cancel without cost?
+@61-09 = I have a reservation to name of...
+p = tengo = I have · una reserva = a reservation · a nombre de = to name of
++ Reservé a nombre de... = I reserved to name of...
+e0 = Good nights, I have a reservation to name of Ellen Park.
+e1 = I have a reservation to name of my company.
+@61-10 = Do you have parking?
+p = tienen = do you (all) have · estacionamiento = parking
++ ¿Hay dónde dejar el carro? = Is there where to leave the car?
+e0 = We go in car. Do you have parking?
+e1 = Do you have parking free?
+cpr = Do you have parking? ("parking", from English)
+cdr = Do you have parking? ("parqueo")
+@61-11 = Does the room have air conditioning?
+p = la habitación = the room · tiene = have · aire acondicionado = air conditioning (literally: conditioned air)
++ ¿Hay aire acondicionado? = Is there air conditioning?
+e0 = In August it makes a lot of heat. (= it's very hot) Does the room have air conditioning?
+e1 = Does the room have air conditioning or fan?
+@61-12 = I stay myself... nights.
+p = me quedo = I stay · ... noches = ... nights
++ Son... noches. = They are... nights.
++ Me voy a quedar... noches. = I'm going to stay myself... nights.
+e0 = I stay myself three nights.
+e1 = I stay myself two nights, maybe one more.
+@61-13 = Is there some room more calm?
+p = hay = is there · alguna habitación = some room · más tranquila = more calm
+- ¿Me puede cambiar de habitación? = Can you change me of room? | Doesn't say why or what you want.
+e0 = Mine gives to the street. (= faces the street) Is there some room more calm?
+e1 = Is there some room more calm, far of the elevator?
+@61-14 = Can I leave the suitcases here?
+p = puedo dejar = can I leave · las maletas = the suitcases · aquí = here
++ ¿Me guardan el equipaje? = Do you keep me the luggage?
+e0 = My flight is at the eight. Can I leave the suitcases here?
+e1 = Can I leave the suitcases here until the afternoon?
+@61-15 = Do you accept card?
+p = aceptan = do you (all) accept · tarjeta = card
++ ¿Puedo pagar con tarjeta? = Can I pay with card?
+e0 = Do you accept card or only cash?
+e1 = Do you accept card of credit?
+@61-16 = Could you give me a room with view?
+p = me podría dar = could you give me · una habitación = a room · con vista = with view
++ ¿Tiene algo con vista? = Do you have something with view?
+e0 = If it's possible, could you give me a room with view?
+e1 = Could you give me a room with view to the sea?
+@61-17 = Can I make the check-out more late?
+p = puedo hacer = can I make · el check-out = the check-out · más tarde = more late
++ ¿Me puedo quedar un rato más en la habitación? = Can I stay myself a while more in the room?
+e0 = My flight is at the eight. Can I make the check-out more late?
+e1 = Can I make the check-out more late, at the two?
+@61-18 = Is there some charge additional?
+p = hay = is there · algún cargo = some charge · adicional = additional
++ ¿El precio ya incluye todo? = Does the price already include everything?
+e0 = Before of reserving, is there some charge additional?
+e1 = Is there some charge additional for the parking?
+@61-19 = The room isn't the one that I reserved.
+p = la habitación = the room · no es = isn't · la que reservé = the one that I reserved
++ Me dieron otra habitación. = They gave me another room.
+e0 = Excuse me, the room isn't the one that I reserved; I asked for a double.
+e1 = The room isn't the one that I reserved. Can you change it for me?
+@61-20 = Can you ask for a taxi for me?
+p = me pueden = can you · pedir = ask for (order) · un taxi = a taxi
++ ¿Me llaman un taxi? = Do you call me a taxi?
++ ¿Me pueden llamar un taxi? = Can you call me a taxi?
+e0 = I go myself to the airport. Can you all ask for a taxi for me?
+e1 = Can you all ask for a taxi for me for the six?
+D0 = Hotel Las Palmas, good afternoons.
+D1 = Good afternoons. I would like to reserve a room. Do you have availability for the 15 of June?
+D2 = Yes. For how many people?
+D3 = For two people. A room double, please. I stay myself three nights.
+D4 = How much does the night cost?
+D5 = Eighty dollars.
+D6 = Is the breakfast included?
+D7 = Yes, and the parking also.
+D8 = Perfect. Does the room have air conditioning?
+D9 = All have air.
+D10 = Can one cancel without cost? And do you accept card?
+D11 = Yes to the two things. To name of whom?
+D12 = Of Ellen Park. Ah, and at what hour is the check-in?
+D13 = At the three. And if you arrive before, you can leave the suitcases here.
+
+## 62 v2
+@62-01 = Do you bring me the menu, please?
+p = me trae = do you bring me · la carta = the menu (the card) · por favor = please
++ ¿Me puede traer el menú? = Can you bring me the menu?
+e0 = Excuse me, do you bring me the menu, please?
+e1 = Good nights. Do you bring me the menu, please?
+@62-02 = What do you recommend me?
+p = qué = what · me recomienda = do you recommend me
+- ¿Cuál es la especialidad de la casa? = Which is the specialty of the house? | Asks what the place is known for.
+e0 = It's my first time here. What do you recommend me?
+e1 = What do you recommend me of dessert?
+@62-03 = For me...
+p = para mí = for me
++ Yo quiero... = I want...
+e0 = For me, the fish to the griddle. (= grilled fish)
+e1 = For me, a salad and a water.
+@62-04 = I would like...
+p = quisiera = I would like
++ Me gustaría... = It would please me...
+e0 = I would like the menu of the day, please.
+e1 = I would like to try the ceviche.
+@62-05 = What does... carry? (= What's in...?)
+p = qué = what · lleva = does... carry
++ ¿Con qué viene...? = With what does... come?
+e0 = What does the pastel de choclo carry?
+e1 = What does the sauce carry? Is it spicy?
+@62-06 = Without..., please.
+p = sin = without · por favor = please
++ ¿Me lo puede preparar sin...? = Can you prepare it for me without...?
+e0 = Without onion, please.
+e1 = A coffee without sugar, please.
+@62-07 = Do you bring me the bill, please?
+p = me trae = do you bring me · la cuenta = the bill (the account) · por favor = please
++ La cuenta, por favor. = The bill, please.
+e0 = All very tasty. Do you bring me the bill, please?
+e1 = Excuse me, do you bring me the bill, please?
+@62-08 = It's very, very tasty. (= It's delicious.)
+p = está = it is · riquísimo = very, very tasty (rich)
++ Está delicioso. = It's delicious.
+e0 = It's very, very tasty this mole!
+e1 = Everything is very, very tasty, congratulations to the chef.
+@62-09 = Do you have options vegetarian?
+p = tienen = do you (all) have · opciones = options · vegetarianas = vegetarian
++ ¿Hay algo sin carne? = Is there something without meat?
+e0 = Excuse me, do you have options vegetarian?
+e1 = Do you have options vegetarian or vegan?
+@62-10 = I'm allergic to... (a woman says "alérgica")
+p = soy = I am · alérgico = allergic · a = to
++ Tengo alergia a... = I have allergy to...
+e0 = I'm allergic to the shellfish.
+e1 = I'm allergic to the nuts. Does this plate carry them?
+@62-11 = A table for..., please.
+p = una mesa = a table · para = for · por favor = please
++ Somos... = We are...
+e0 = A table for four, please.
+e1 = A table for two, please, in the terrace.
+@62-12 = Can you bring me another...?
+p = me puede traer = can you bring me · otro = another
++ ¿Me trae otro...? = Do you bring me another...?
+e0 = Can you bring me another fork? It fell itself on me. (= I dropped it.)
+e1 = Can you bring me another juice, please?
+@62-13 = Is included the tip?
+p = está incluida = is included · la propina = the tip
++ ¿Incluye el servicio? = Does it include the service?
+e0 = Excuse me, is included the tip?
+e1 = Is included the tip or does one leave it apart? (= separately)
+@62-14 = Of drinking... (= To drink...)
+p = de tomar = of drinking (to drink)
++ Para beber... = For drinking...
+e0 = Of drinking, a lemonade, please.
+e1 = —And of drinking? —Of drinking, water mineral.
+@62-15 = Already we're ready to order.
+p = ya = already · estamos listos = we're ready · para pedir = to order
++ Ya sabemos qué queremos. = Already we know what we want.
+e0 = Excuse me, already we're ready to order.
+e1 = I believe that already we're ready to order.
+@62-16 = Which is the specialty of the house?
+p = cuál es = which is · la especialidad = the specialty · de la casa = of the house
++ ¿Qué es lo más famoso aquí? = What is the most famous here?
+e0 = It's our first time. Which is the specialty of the house?
+e1 = Which is the specialty of the house? We want to try it.
+@62-17 = The same for me.
+p = lo mismo = the same · para mí = for me
++ Para mí igual. = For me equal.
+e0 = —A lemonade. —The same for me.
+e1 = The same for me, but without onion.
+@62-18 = Good benefit! (= Enjoy your meal!)
+p = buen = good · provecho = benefit
++ ¡Provecho! = Benefit!
+e0 = Already arrived the food! Good benefit!
+e1 = With permission, good benefit!
+@62-19 = My congratulations to the cook.
+p = mis felicitaciones = my congratulations · al cocinero = to the cook
++ Felicite a la cocina de mi parte. = Congratulate to the kitchen of my part.
+e0 = Everything was delicious. My congratulations to the cook.
+e1 = My congratulations to the cook, of truth.
+@62-20 = Term middle, please. (= Medium, please.)
+p = término medio = term middle (= medium) · por favor = please
++ Ni muy cocida ni muy cruda. = Neither very cooked nor very raw.
+e0 = The meat, term middle, please.
+e1 = —How do you want it? —Term middle, please.
+D0 = Good nights. How many are you?
+D1 = A table for two, please.
+D2 = Do you bring me the menu, please?
+D3 = Here you have. And of drinking?
+D4 = Of drinking, two lemonades. What does the pastel de choclo carry?
+D5 = Corn, meat, chicken, egg and olives.
+D6 = Do you have vegetarian options? And I'm allergic to the nuts.
+D7 = We have lasagna of vegetables, without nuts.
+D8 = Already we're ready to order. What do you recommend to me?
+D9 = The pastel de choclo is the specialty.
+D10 = Then, for me, the pastel de choclo, without olives, please. I would like also a salad.
+D11 = It's very, very tasty! Can you bring me another bread?
+D12 = And do you bring me the bill, please? Is included the tip?
+
+## 63 v2
+@63-01 = How do I arrive to...? (= How do I get to...?)
+p = cómo = how · llego = do I arrive · a = to
++ ¿Por dónde se va a...? = For where does one go to...?
+e0 = Excuse me, how do I arrive to the cathedral?
+e1 = How do I arrive to the airport from here?
+@63-02 = Is it far from here?
+p = está = is it · lejos de = far from · aquí = here
++ ¿Queda lejos? = Does it stay far?
+e0 = Is the museum far from here?
+e1 = Is it far from here or can I go to foot?
+@63-03 = Can you indicate to me where... stays? (= where... is)
+p = me puede indicar = can you indicate to me · dónde = where · queda = stays
++ ¿Sabe dónde está...? = Do you know where... is?
+e0 = Pardon, can you indicate to me where the station stays?
+e1 = Can you indicate to me where the bank most close stays?
+@63-04 = Continue straight.
+p = siga = continue (follow) · derecho = straight
++ Siga todo derecho. = Continue all straight.
+e0 = Continue straight two blocks.
+e1 = Continue straight until the traffic light.
+@63-05 = Turn to the right.
+p = doble = turn (bend) · a la derecha = to the right
+- Doble a la izquierda. = Turn to the left. | The opposite direction.
+e0 = In the second street, turn to the right.
+e1 = Turn to the right in the park.
+@63-06 = In the corner...
+p = en la esquina = in the corner
++ Al llegar a la esquina... = To the arriving to the corner...
+e0 = In the corner there's a pharmacy.
+e1 = It's in the corner, together to the bank.
+@63-07 = It stays to two blocks. (= It's two blocks away.)
+p = queda = it stays · a dos cuadras = to two blocks
++ Está a dos calles. = It's to two streets.
+e0 = The market stays to two blocks.
+e1 = It stays to two blocks of the square.
+@63-08 = Is there a pharmacy for here? (= around here)
+p = hay = is there · una farmacia = a pharmacy · por aquí = for here
++ ¿Sabe si hay una farmacia cerca? = Do you know if there's a pharmacy close?
+e0 = Excuse me, is there a pharmacy for here?
+e1 = Is there a pharmacy for here close open at this hour?
+@63-09 = I'm lost. (a woman says "perdida")
+p = estoy = I am · perdido = lost
++ Me perdí. = I lost myself. (= I got lost.)
+e0 = Pardon, I'm lost. Where are we?
+e1 = I believe that I'm lost; I don't find the hotel.
+@63-10 = Can one go walking?
+p = se puede = can one · ir = go · caminando = walking
++ ¿Se llega a pie? = Does one arrive to foot?
+e0 = Can one go walking or is it better to take a taxi?
+e1 = Can one go walking until the center?
+@63-11 = To the side of... (= Next to...)
+p = al lado de = to the side of
++ Junto a... = Together to... (= Beside...)
+e0 = The café is to the side of the church.
+e1 = To the side of the pharmacy there's an ATM.
+@63-12 = In front of... (= Across from...)
+p = enfrente de = in front of (across from)
++ Frente a... = Front to... (= Facing...)
+e0 = The hotel is in front of the square.
+e1 = There's a stop of bus in front of the bank.
+@63-13 = What bus leaves me in...? (= drops me off at)
+p = qué autobús = what bus · me deja = leaves me · en = in
++ ¿Qué línea me lleva a...? = What line takes me to...?
+e0 = What bus leaves me in the center?
+e1 = Excuse me, what bus leaves me in the university?
+c = What bus leaves me in...? ("guagua" = bus in PR/DR)
+@63-14 = It doesn't have loss. (= You can't miss it.)
+p = no tiene = it doesn't have · pérdida = loss
++ Se ve enseguida. = One sees it right away.
+e0 = It's a building red enormous. It doesn't have loss.
+e1 = Continue straight and you see it. It doesn't have loss.
+@63-15 = Do I go well for...? (= Am I going the right way to...?)
+p = voy = do I go · bien = well · para = for (toward)
++ ¿Es por aquí para...? = Is it for here for...?
+e0 = Pardon, do I go well for the museum?
+e1 = Do I go well for the station of train?
+@63-16 = Like how much does one make walking? (= About how long on foot?)
+p = como cuánto = like how much (= about how long) · se hace = does one make · caminando = walking
++ ¿Cuánto tiempo es a pie? = How much time is it to foot?
+e0 = Like how much does one make walking to the square? (= About how long is it on foot?)
+e1 = Like how much does one make walking? Ten minutes?
+@63-17 = Could you mark it to me in the map?
+p = me lo podría = could you... it to me · marcar = mark · en el mapa = in the map
++ ¿Me lo enseña en el mapa? = Do you show it to me in the map?
+e0 = Pardon, could you mark it to me in the map?
+e1 = Could you mark it to me in the map of the cellphone?
+@63-18 = They told me that it was for here.
+p = me dijeron = they told me · que estaba = that it was · por aquí = for here
++ Se supone que está por aquí. = One supposes that it's for here.
+e0 = I look for the museum; they told me that it was for here.
+e1 = They told me that it was for here, but I don't see it.
+@63-19 = I believe that I passed myself.
+p = creo que = I believe that · me pasé = I passed myself
++ Me pasé de largo. = I passed myself of long. (= I went right past it.)
+e0 = The number 40? I believe that I passed myself.
+e1 = I believe that I passed myself of the stop.
+@63-20 = Is it safe to walk for here?
+p = es seguro = is it safe · caminar = to walk · por aquí = for here
+- ¿Es una zona tranquila? = Is it a zone calm? | Asks about the area in general.
+e0 = Already it's of night. Is it safe to walk for here?
+e1 = Is it safe to walk for here or better I take a taxi?
+D0 = Pardon, ma'am. I believe that I'm lost. Do I go well for the Museum of Gold?
+D1 = No, my daughter (= dear), you go to the reverse.
+D2 = How do I arrive to the museum? Is it far from here?
+D3 = Like to ten minutes.
+D4 = Can one go walking?
+D5 = Yes, clear. Continue straight for this street until the traffic light. There turn to the right.
+D6 = Straight and to the right. And after?
+D7 = After it stays to two blocks, in front of a park.
+D8 = And how do I recognize it?
+D9 = It's a building big, to the side of a church. It doesn't have loss.
+D10 = Perfect. Ah, is there a pharmacy for here?
+D11 = In the corner there's one.
+D12 = Many thanks. Can you indicate to me where the stop stays? What bus leaves me in the hotel after?
+
+## 64 v2
+@64-01 = I lost my flight. (= I missed my flight.)
+p = perdí = I lost (I missed) · mi vuelo = my flight
++ Se me fue el avión. = It went itself on me the plane.
+e0 = I lost my flight for the traffic. What do I do?
+e1 = I lost my flight of connection in San Juan.
+@64-02 = My suitcase didn't arrive.
+p = mi maleta = my suitcase · no llegó = didn't arrive
++ Se perdió mi equipaje. = It lost itself my luggage. (= My luggage got lost.)
+e0 = Excuse me, my suitcase didn't arrive.
+e1 = My suitcase didn't arrive and I have a wedding tomorrow.
+@64-03 = They canceled the flight.
+p = cancelaron = they canceled · el vuelo = the flight
++ Se canceló el vuelo. = It canceled itself the flight. (= The flight was canceled.)
+e0 = They canceled the flight for the storm.
+e1 = They canceled the flight and they didn't let us know.
+@64-04 = The flight comes delayed.
+p = el vuelo = the flight · viene = comes · retrasado = delayed
++ El vuelo está atrasado. = The flight is behind.
+e0 = The flight comes delayed two hours.
+e1 = I arrive late, the flight comes delayed.
+@64-05 = What options do I have?
+p = qué = what · opciones = options · tengo = do I have
++ ¿Qué puedo hacer? = What can I make?
+e0 = I lost the connection. What options do I have?
+e1 = If there aren't more trains today, what options do I have?
+@64-06 = I need to talk with someone of the airline.
+p = necesito hablar = I need to talk · con alguien = with someone · de la aerolínea = of the airline
+- ¿Dónde está el mostrador de la aerolínea? = Where is the counter of the airline? | Asks for a place.
+e0 = I need to talk with someone of the airline, please.
+e1 = Nobody helps me; I need to talk with someone of the airline.
+@64-07 = They robbed me... (= They stole my...)
+p = me robaron = they robbed me (they stole from me)
++ Me quitaron... = They took from me...
+e0 = They robbed me the wallet in the metro. (= They stole my wallet.)
+e1 = They robbed me the cellphone in the beach.
+@64-08 = Where is the embassy?
+p = dónde está = where is · la embajada = the embassy
+- ¿Dónde queda el consulado? = Where does the consulate stay? (= Where is it?) | A different office.
+e0 = I lost the passport. Where is the embassy?
+e1 = Where is the embassy of my country?
+@64-09 = I need a doctor.
+p = necesito = I need · un médico = a doctor
+- ¿Hay un médico cerca? = Is there a doctor close? | A question, less urgent.
+e0 = Please, I need a doctor; I feel myself very bad.
+e1 = I need a doctor that speak English.
+@64-10 = I have a reservation, but it doesn't appear.
+p = tengo = I have · una reserva = a reservation · pero = but · no aparece = it doesn't appear
++ Reservé, pero no me encuentran. = I reserved, but they don't find me.
+e0 = I have a reservation, but it doesn't appear in the system.
+e1 = Here is the email. I have a reservation, but it doesn't appear.
+@64-11 = Can you change me to another flight?
+p = me pueden cambiar = can you (all) change me · a otro vuelo = to another flight
++ ¿Hay forma de cambiar el vuelo? = Is there form of changing the flight?
+e0 = Can you change me to another flight today same?
+e1 = Can you change me to another flight without cost?
+@64-12 = Are you going to reimburse me?
+p = me van a = are you (all) going to · reembolsar = reimburse (me)
++ ¿Me devuelven el dinero? = Do you return me the money?
+e0 = If they canceled the tour, are you going to reimburse me?
+e1 = Are you going to reimburse me the hotel also?
+@64-13 = It's urgent.
+p = es = it's · urgente = urgent
+- Es una emergencia. = It's an emergency. | More serious.
+e0 = Please, it's urgent.
+e1 = I need a taxi to the hospital, it's urgent.
+@64-14 = Is there some flight more late?
+p = hay = is there · algún vuelo = some flight · más tarde = more late
+- ¿Cuál es el próximo vuelo? = Which is the next flight? | Just the next one, not a later one.
+e0 = Is there some flight more late to Santo Domingo?
+e1 = I lost mine. Is there some flight more late?
+@64-15 = I stayed myself without battery. (= My battery died.)
+p = me quedé = I stayed myself · sin batería = without battery
++ Se me murió el celular. = It died itself on me the cellphone.
+e0 = I stayed myself without battery and I don't know the address of the hotel.
+e1 = Pardon for not answering, I stayed myself without battery.
+@64-16 = I'm stranded here. (a woman says "varada")
+p = estoy = I am · varado = stranded (beached) · aquí = here
++ Me quedé atrapado aquí. = I stayed myself trapped here. | A woman says "atrapada".
+e0 = There are no flights until tomorrow; I'm stranded here.
+e1 = I'm stranded here without hotel.
+@64-17 = Can you give me a voucher for food?
+p = me pueden dar = can you (all) give me · un vale = a voucher · para comida = for food
++ ¿Me dan algo para comer? = Do you give me something to eat?
+e0 = I carry six hours here. (= I've been here six hours) Can you give me a voucher for food?
+e1 = Can you give me a voucher for food while I wait?
+@64-18 = Do you cover me the hotel? (= Will you cover my hotel?)
+p = me cubren = do you cover me · el hotel = the hotel
++ ¿Se hacen cargo del hospedaje? = Do you all make yourselves charge of the lodging?
+e0 = It was fault of the airline. Do you cover me the hotel?
+e1 = If the flight is tomorrow, do you cover me the hotel?
+@64-19 = I stayed myself without cash. (= I ran out of cash.)
+p = me quedé = I stayed myself · sin efectivo = without cash
+- No traigo nada de dinero. = I don't bring nothing of money. | You may never have had any.
+e0 = My card doesn't pass and I stayed myself without cash.
+e1 = I stayed myself without cash. Is there an ATM close?
+cpr = I stayed myself without "chavos". (= money)
+cdr = I stayed myself without "cuartos". (= money)
+@64-20 = I need that you give me a solution today.
+p = necesito que = I need that · me den = you (all) give me · una solución = a solution · hoy = today
++ Esto se tiene que resolver hoy. = This one has to resolve today. (= This has to be resolved today.)
+e0 = I understand, but I need that you give me a solution today.
+e1 = Tomorrow I have a wedding; I need that you give me a solution today.
+D0 = Good nights, in what can I help you?
+D1 = They canceled the flight to Santiago and I lost my flight of connection.
+D2 = I feel it a lot. (= I'm very sorry.) Let me see.
+D3 = What options do I have? It's urgent, I have a meeting tomorrow.
+D4 = Mmm, I don't find it in the system.
+D5 = I have a reservation, but it doesn't appear. Here is the code.
+D6 = Ah, already. Ready. (= Got it. Done.)
+D7 = Can you change me to another flight? Is there some flight more late?
+D8 = There's one at the eleven, but the flight comes delayed.
+D9 = It doesn't matter. And are you going to reimburse me the hotel of today?
+D10 = That you have to see it with attention to the client. (= customer service)
+D11 = Ah, and another thing: my suitcase didn't arrive. And I stayed myself without battery. Is there where to charge the cellphone?
+
+## 65 v2
+@65-01 = In my country...
+p = en = in · mi país = my country
++ De donde yo vengo... = From where I come...
+e0 = In my country we dine at the six.
+e1 = In my country one doesn't greet with kiss.
+@65-02 = Here one is accustomed... (= Here it's customary to...)
+p = aquí = here · se acostumbra = one is accustomed
++ Aquí es costumbre... = Here it's custom...
+e0 = Here one is accustomed to greet with a kiss.
+e1 = Here one is accustomed to eat late.
+@65-03 = It called me the attention that... (= It caught my attention that...)
+p = me llamó = it called (to me) · la atención = the attention · que = that
++ Me sorprendió que... = It surprised me that...
+e0 = It called me the attention that all greet each other in the elevator.
+e1 = It called me the attention that the stores close at midday.
+@65-04 = It's very different to...
+p = es = it's · muy distinto = very different · a = to (from)
++ No tiene nada que ver con... = It doesn't have nothing to see with...
+e0 = The rhythm of life here is very distinct to that of my city. (= The pace of life here is very different from my city.)
+e1 = It's very different to what I am accustomed.
+@65-05 = It cost me to accustom myself to... (= It was hard for me to get used to...)
+p = me costó = it cost me (= it was hard for me) · acostumbrarme = to accustom myself · a = to
++ Tardé en acostumbrarme a... = I took in accustoming myself to... (= It took me a while to get used to...)
+e0 = It cost me to accustom myself to dining at the ten.
+e1 = It cost me to accustom myself to the unpunctuality.
+@65-06 = There it's to the reverse. (= Over there it's the other way around.)
+p = allá = there · es = it's · al revés = to the reverse
++ En mi país es lo contrario. = In my country it's the contrary.
+e0 = Here the lunch is the strong meal; there it's to the reverse.
+e1 = Here one talks a lot of politics. There it's to the reverse.
+@65-07 = Here is it normal...?
+p = aquí = here · es normal = is it normal
++ ¿Aquí se suele...? = Here does one usually...?
+e0 = Here is it normal to arrive late to a party?
+e1 = Here is it normal to leave tip in the taxis?
+@65-08 = I don't want to offend nobody.
+p = no quiero = I don't want · ofender = to offend · a nadie = (to) nobody
+- No quiero quedar mal. = I don't want to stay bad. (= to look bad) | About your image, not about offending.
+e0 = I don't want to offend nobody, but can I ask something?
+e1 = I don't know if to bring wine; I don't want to offend nobody.
+@65-09 = It's question of custom.
+p = es = it's · cuestión = (a) question (matter) · de costumbre = of custom
++ Es cosa de acostumbrarse. = It's thing of accustoming oneself. (= You just have to get used to it.)
+e0 = Neither better nor worse; it's question of custom.
+e1 = Eating spicy is question of custom.
+@65-10 = Each culture has the its. (= its own)
+p = cada cultura = each culture · tiene = has · lo suyo = the its (= its own)
++ Cada país es un mundo. = Each country is a world.
+e0 = Each culture has the its; there isn't a form correct.
+e1 = Each culture has the its, and that is the pretty.
+@65-11 = To the beginning it shocked me.
+p = al principio = to the beginning · me chocó = it shocked me (it crashed into me)
++ Al principio me sorprendió. = To the beginning it surprised me.
+e0 = To the beginning it shocked me that they touched me so much to the talk.
+e1 = To the beginning it shocked me, but now it enchants me.
+@65-12 = What most I miss of my country is...
+p = lo que = what · más extraño = most I miss · de mi país = of my country · es = is
+e0 = What most I miss of my country is the food.
+e1 = What most I miss of my country is the silence.
+@65-13 = Here the people is more...
+p = aquí = here · la gente = the people · es más = is more
++ La gente de aquí es... = The people of here is...
+e0 = Here the people is more warm.
+e1 = Here the people is more direct than in my country.
+@65-14 = Is it of bad education...? (= Is it rude to...?)
+p = es = is it · de mala educación = of bad education (= bad manners)
++ ¿Está mal visto...? = Is it badly seen...?
+e0 = Is it of bad education not to finish the food?
+e1 = Is it of bad education to arrive without gift?
+@65-15 = Already I adapted myself quite. (= I've adapted quite a bit.)
+p = ya = already · me adapté = I adapted myself · bastante = quite
++ Ya me he adaptado bastante. = Already I have adapted myself quite.
+- Ya me siento parte de aquí. = Already I feel myself part of here. | Belonging, not just adapting.
+e0 = I carry two years here and already I adapted myself quite.
+e1 = Already I adapted myself quite, even I dine late.
+@65-16 = Where you go, make what you see. (= When in Rome, do as the Romans do.)
+p = donde fueres = where you go (old form) · haz = make · lo que vieres = what you see (old form)
++ Hay que adaptarse. = One must adapt oneself.
+e0 = Here one dines late, and where you go, make what you see.
+e1 = It doesn't please me the spicy, but where you go, make what you see.
+@65-17 = Here that one sees badly. (= Here that's frowned upon.)
+p = aquí = here · eso = that · se ve mal = one sees badly
++ Aquí eso no está bien visto. = Here that isn't well seen.
+e0 = Don't arrive with the hands empty; here that one sees badly.
+e1 = Eye (= careful), here that one sees badly.
+@65-18 = It took me a time to grab to it the rhythm. (= to get into the rhythm)
+p = me tomó = it took me · un tiempo = a time (a while) · agarrarle = to grab to it · el ritmo = the rhythm
++ Me costó adaptarme al ritmo. = It cost me to adapt myself to the rhythm.
+e0 = The life here is more slow; it took me a time to grab to it the rhythm.
+e1 = It took me a time to grab to it the rhythm to the city.
+@65-19 = For us that is normal.
+p = para nosotros = for us · eso es = that is · normal = normal
+- Allá es lo más común. = Over there it's the most common. | About the place, not "us".
+e0 = Dining at the six? For us that is normal.
+e1 = For us that is normal, although here it seem strange.
+@65-20 = There are things that still I don't understand.
+p = hay cosas = there are things · que todavía = that still · no entiendo = I don't understand
++ Todavía me falta entender algunas cosas. = Still it lacks to me to understand some things.
+e0 = I carry two years here and there are things that still I don't understand.
+e1 = There are things that still I don't understand, like the greetings.
+D0 = And what is the most difficult of living in Puerto Rico?
+D1 = It cost me to accustom myself to the schedules. In my country we eat at the twelve on point.
+D2 = And here?
+D3 = Here one is accustomed to eat at the three. There it's to the reverse: the dinner is the big meal.
+D4 = And what more surprised you?
+D5 = It called me the attention that the people greet each other with kiss. To the beginning it shocked me.
+D6 = It's question of custom.
+D7 = Yes. Here the people is more warm. It's very distinct to my country. (= It's very different from my country.)
+D8 = And what do you miss?
+D9 = What most I miss of my country is the punctuality. Here is it normal to arrive an hour late to a party?
+D10 = Totally! Arriving to the hour is almost strange.
+D11 = Good, each culture has the its. Already I adapted myself quite, but I don't want to offend nobody arriving early.
+
+## 66 v2
+@66-01 = It's a place precious. (= a gorgeous place)
+p = es = it's · un lugar = a place · precioso = precious (gorgeous)
++ Es un lugar bellísimo. = It's a place very, very beautiful.
+e0 = Salento is a place precious, full of mountains.
+e1 = If you can, go. It's a place precious.
+@66-02 = The best of... is...
+p = lo mejor = the best (thing) · de = of · es = is
+- Lo que más me gustó de... fue... = What most pleased me of... was... | Your personal past experience.
+e0 = The best of Santiago is the food.
+e1 = The best of Valparaíso is to walk for the hills.
+@66-03 = There's a lot to do.
+p = hay = there is · mucho = a lot · que hacer = to do
++ Hay de todo. = There's of everything.
+e0 = Stay yourself a week; there's a lot to do.
+e1 = In San Juan there's a lot to do of night.
+@66-04 = It's very touristy.
+p = es = it's · muy turístico = very touristy
+- Está lleno de turistas. = It's full of tourists. | Says it's crowded right now.
+e0 = Punta Cana is pretty, but it's very touristy.
+e1 = The center is very touristy; better go to the neighborhoods.
+@66-05 = If you go..., don't leave off... (= don't miss...)
+p = si vas = if you go · no dejes de = don't leave off
++ Si vas, tienes que... = If you go, you have to...
+e0 = If you go to Puerto Rico, don't leave off of trying the mofongo. (= don't miss the mofongo)
+e1 = If you go, don't leave off seeing the sunset from the lookout.
+@66-06 = The best era for going is... (= The best time to go is...)
+p = la mejor época = the best era · para ir = for going · es = is
++ Conviene ir en... = It suits to go in...
+e0 = The best era for going is from December to March.
+e1 = The best era for going is in spring.
+@66-07 = It's ideal for...
+p = es = it's · ideal = ideal · para = for
++ Es perfecto para... = It's perfect for...
+e0 = It's ideal for going with children.
+e1 = It's ideal for resting some days.
+@66-08 = Have you been in...?
+p = has estado = have you been · en = in
++ ¿Conoces...? = Do you know...? (= Have you been there?)
+e0 = Have you been in Vieques?
+e1 = Have you been in the south of Puerto Rico? It's incredible.
+@66-09 = It would enchant me to return. (= I'd love to go back.)
+p = me encantaría = it would enchant me (= I'd love) · volver = to return
++ Quiero volver. = I want to return.
+e0 = I went to Samaná, it makes years, and it would enchant me to return. (= years ago)
+e1 = It would enchant me to return with more time.
+@66-10 = It's full of tourists.
+p = está = it is · lleno de = full of · turistas = tourists
++ Hay demasiada gente. = There's too much people.
+e0 = In summer it's full of tourists.
+e1 = The market is full of tourists at midday.
+@66-11 = It stays to... hours of... (= It's... hours from...)
+p = queda = it stays · a ... horas = to ... hours · de = of
++ Está a... horas de... = It's to... hours of...
+e0 = It stays to three hours of the capital.
+e1 = The beach stays to two hours of here in bus.
+@66-12 = It's a paradise.
+p = es = it's · un paraíso = a paradise
++ Es un sueño. = It's a dream.
+e0 = That island is a paradise.
+e1 = There's no internet, but it's a paradise.
+@66-13 = It's not for all the world. (= It's not for everyone.)
+p = no es = it's not · para = for · todo el mundo = all the world (= everyone)
++ No le gusta a cualquiera. = It doesn't please to whomever.
+e0 = It's very rustic; it's not for all the world.
+e1 = The altitude of La Paz isn't for all the world.
+@66-14 = It's a jewel hidden. (= a hidden gem)
+p = es = it's · una joya = a jewel · escondida = hidden
++ Es un secreto bien guardado. = It's a secret well kept.
+e0 = That town is a jewel hidden.
+e1 = The restaurant is a jewel hidden; almost nobody knows it.
+@66-15 = One eats very well.
+p = se come = one eats · muy bien = very well
++ La comida es buenísima. = The food is very, very good.
+e0 = In the Dominican Republic one eats very well.
+e1 = It's cheap and one eats very well.
+@66-16 = It's a visit obligatory. (= It's a must-see.)
+p = es = it's · una visita = a visit · obligada = obligatory
++ No te lo puedes perder. = You can't lose it on yourself. (= You can't miss it.)
+e0 = If you go to Santo Domingo, the Zona Colonial is a visit obligatory. (= a must-see)
+e1 = That market is a visit obligatory.
+@66-17 = It's worth each peso.
+p = vale = it's worth · cada peso = each peso
++ Vale cada centavo. = It's worth each cent.
+e0 = The tour is expensive, but it's worth each peso.
+e1 = It's worth each peso, believe me.
+cpr = It's worth each "chavo". (= penny)
+@66-18 = One must go with calm. (= You need to take your time there.)
+p = hay que = one must · ir = go · con calma = with calm
++ Hay que darle tiempo. = One must give it time.
+e0 = Samaná isn't for one day; one must go with calm.
+e1 = One must go with calm to enjoy it.
+@66-19 = It's a place with a lot of history.
+p = es = it's · un lugar = a place · con mucha historia = with a lot of history
++ Está lleno de historia. = It's full of history.
+e0 = Cuzco is a place with a lot of history.
+e1 = It enchants me; it's a place with a lot of history.
+@66-20 = It fills itself very, very much in season high.
+p = se llena = it fills itself (it fills up) · muchísimo = very, very much · en temporada alta = in season high
++ En vacaciones hay muchísima gente. = In vacations there's very, very much people.
+e0 = Go in May; it fills itself very, very much in season high.
+e1 = The beach fills itself very, very much in season high.
+D0 = Have you been in the Dominican Republic?
+D1 = No, but I want to go in December. What do you recommend me?
+D2 = Punta Cana is precious, but it's very touristy. In December it's full of tourists.
+D3 = And something more calm?
+D4 = Jarabacoa. It's a place precious, in the mountains. It stays at some two hours and half from Santo Domingo. (= It's about two and a half hours from Santo Domingo.)
+D5 = And what can one do?
+D6 = There's much to do. The best of Jarabacoa are the rivers and the waterfalls. It's a paradise.
+D7 = And the best era?
+D8 = The best era for going is from December to March. It's ideal for walking.
+D9 = Perfect!
+D10 = If you go, don't leave off visiting a farm of coffee. And one eats very well. There's a little town close, Constanza, that is a jewel hidden.
+D11 = Thanks!
+D12 = Oh, it would enchant me to return. Although the trip in bus isn't for all the world.
+
+## 67 v2
+@67-01 = It was impressive.
+p = fue = it was · impresionante = impressive
++ Fue increíble. = It was incredible.
+e0 = Seeing the falls of Iguazú was impressive.
+e1 = The concert was impressive.
+@67-02 = What most impacted me was... (= What struck me most was...)
+p = lo que = what · más me impactó = most impacted me · fue = was
++ Lo que más me marcó fue... = What most marked me was...
+e0 = What most impacted me was the kindness of the people.
+e1 = What most impacted me was the silence of the desert.
+@67-03 = Never had I seen something like this.
+p = nunca = never · había visto = had I seen · algo así = something like this
++ Era la primera vez que veía algo así. = It was the first time that I saw something like this.
+e0 = The stars in Atacama... never had I seen something like this.
+e1 = Never had I seen something like this in my life.
+@67-04 = It put itself on me the skin of hen. (= I got goosebumps.)
+p = se me puso = it put itself on me · la piel = the skin · de gallina = of hen
++ Se me erizó la piel. = It bristled itself on me the skin.
+e0 = When the choir sang, it put itself on me the skin of hen.
+e1 = It put itself on me the skin of hen to the see the flag.
+@67-05 = I felt myself like in house. (= I felt at home.)
+p = me sentí = I felt (myself) · como en casa = like in house
+- Me sentí muy bien recibido. = I felt myself very well received. | About the welcome, not feeling at home.
+e0 = The family received me and I felt myself like in house.
+e1 = From the first day I felt myself like in house.
+@67-06 = It was magical.
+p = fue = it was · mágico = magical
++ Fue un sueño. = It was a dream.
+e0 = Seeing the sunrise in the mountain was magical.
+e1 = Everything was magical that night.
+@67-07 = There are no words to describe it.
+p = no hay = there are no · palabras = words · para describirlo = to describe it
++ Es indescriptible. = It's indescribable.
+e0 = The place is so pretty that there are no words to describe it.
+e1 = There are no words to describe it; you have to see it.
+@67-08 = It left me without breath.
+p = me dejó = it left me · sin aliento = without breath
++ Me dejó con la boca abierta. = It left me with the mouth open.
+e0 = The view from above left me without breath.
+e1 = Her performance left me without breath.
+@67-09 = It was more than what I expected.
+p = fue = it was · más de = more than · lo que esperaba = what I expected
++ Superó mis expectativas. = It surpassed my expectations.
+e0 = The trip was more than what I expected.
+e1 = I didn't know what to expect, but it was more than what I expected.
+@67-10 = I passed it incredible. (= I had an amazing time.)
+p = me la pasé = I passed it (= I had a time) · increíble = incredible
++ Me divertí muchísimo. = I amused myself very much.
+e0 = I passed it incredible in the party.
+e1 = I passed it incredible with your friends.
+@67-11 = It was a little chaotic, but...
+p = fue = it was · un poco = a little · caótico = chaotic · pero = but
++ Fue un desorden, pero... = It was a disorder, but...
+e0 = It was a little chaotic, but we amused ourselves a lot.
+e1 = The festival was a little chaotic, but it was worth the pain.
+@67-12 = I lived it with a lot of intensity.
+p = lo viví = I lived it · con mucha = with a lot of · intensidad = intensity
+e0 = It was my first marathon and I lived it with a lot of intensity.
+e1 = I lived it with a lot of intensity, I'm not going to forget it.
+@67-13 = I moved myself a lot. (= I got very emotional.)
+p = me emocioné = I moved myself (got emotional) · mucho = a lot
+- Se me salieron las lágrimas. = They came out themselves on me the tears. | Says you cried.
+e0 = When I saw to my grandmother, I moved myself a lot.
+e1 = I moved myself a lot in the graduation.
+@67-14 = One must live it. (= You have to experience it.)
+p = hay que = one must · vivirlo = live it
+- Tienes que ir. = You have to go. | Just tells them to go.
+e0 = I can't explain it to you; one must live it.
+e1 = The carnival one must live it to the less (= at least) one time.
+@67-15 = Of the best that I have lived. (= One of the best things I've experienced.)
+p = de lo mejor = of the best · que he vivido = that I have lived
++ Una de las mejores experiencias de mi vida. = One of the best experiences of my life.
+e0 = That trip was of the best that I have lived.
+e1 = Seeing to my daughter be born was of the best that I have lived.
+@67-16 = It was a madness, in the good sense.
+p = fue = it was · una locura = a madness · en el buen sentido = in the good sense
++ Fue increíble y caótico a la vez. = It was incredible and chaotic to the time. (= at the same time)
+e0 = The carnival was a madness, in the good sense.
+e1 = It was a madness, in the good sense: we danced all the night.
+@67-17 = It changed me the form of seeing the things.
+p = me cambió = it changed me · la forma = the form · de ver = of seeing · las cosas = the things
++ Me abrió la mente. = It opened me the mind.
+e0 = That volunteering changed me the form of seeing the things.
+e1 = Living there changed me the form of seeing the things.
+@67-18 = It was surreal.
+p = fue = it was · surrealista = surreal
++ Parecía un sueño. = It seemed a dream.
+e0 = Seeing the city from the balloon was surreal.
+e1 = Meeting to my actor favorite was surreal.
+@67-19 = It surpassed all my expectations.
+p = superó = it surpassed · todas = all · mis expectativas = my expectations
++ Fue mucho mejor de lo que pensaba. = It was much better than what I thought.
+e0 = The trip surpassed all my expectations.
+e1 = The food surpassed all my expectations.
+@67-20 = It was like being in a movie.
+p = fue = it was · como = like · estar = being · en una película = in a movie
++ Parecía de película. = It seemed of movie.
+e0 = The sunset in the desert was like being in a movie.
+e1 = It was like being in a movie, I couldn't believe it.
+D0 = And how about the trip to Samaná?
+D1 = It was more than that which I expected. Seeing the whales was impressive.
+D2 = Tell me!
+D3 = Never I had seen something like that. They jumped at few meters from the boat. It left me without breath. (= It took my breath away.)
+D4 = And of night?
+D5 = The stars... there are no words to describe it. It was magical.
+D6 = And the that most pleased you?
+D7 = What most impacted me was the people. A family invited us to dine and I felt myself like in house.
+D8 = How pretty!
+D9 = And when the grandmother sang a merengue of the ones of before, to me it put itself the skin of hen. (= when the grandmother sang an old merengue, I got goosebumps.) I got very emotional.
+D10 = And the tour?
+D11 = It was a little chaotic, but I passed it incredible. One must live it. Of the best that I have lived.
+
+## 68 v2
+@68-01 = How much does it cost?
+p = cuánto = how much · cuesta = does it cost
++ ¿Cuánto vale? = How much is it worth?
+e0 = Excuse me, how much does this jacket cost?
+e1 = How much does the kilo of mangoes cost?
+@68-02 = Only I'm seeing, thanks. (= I'm just looking.)
+p = solo = only · estoy viendo = I'm seeing (looking) · gracias = thanks
++ Solo estoy mirando. = Only I'm looking.
+e0 = —Can I help you? —Only I'm seeing, thanks.
+e1 = No, only I'm seeing, thanks.
+@68-03 = Do you have it in another size?
+p = lo tiene = do you have it · en otra talla = in another size
+- ¿Hay en talla mediana? = Is there in size medium? | Asks for one specific size.
+e0 = It stays small on me. (= It's too small.) Do you have it in another size?
+e1 = Do you have it in another size, one more big?
+@68-04 = Can I try it on myself?
+p = me lo puedo = can I (it, on myself) · probar = try
++ ¿Puedo probármelo? = Can I try it on myself?
+e0 = Can I try it on myself?
+e1 = It pleases me this dress. Can I try it on myself?
+@68-05 = Where are the fitting rooms?
+p = dónde están = where are · los probadores = the fitting rooms (the "try-ers")
++ ¿Dónde me lo puedo probar? = Where can I try it on myself?
+e0 = Excuse me, where are the fitting rooms?
+e1 = Where are the fitting rooms of men?
+@68-06 = It stays big on me. (= It's too big.)
+p = me queda = it stays... on me · grande = big
+- Me queda chico. = It stays small on me. | The opposite.
+e0 = The pants stay big on me.
+e1 = It stays big on me of the shoulders.
+@68-07 = It stays perfect on me. (= It fits me perfectly.)
+p = me queda = it stays... on me · perfecto = perfect
++ Me queda como anillo al dedo. = It stays on me like ring to the finger.
+e0 = It stays perfect on me! I carry it with me.
+e1 = This one stays perfect on me.
+@68-08 = Do you have something more cheap?
+p = tiene = do you have · algo = something · más barato = more cheap
++ ¿Hay algo más económico? = Is there something more economical?
+e0 = It's very pretty, but do you have something more cheap?
+e1 = Do you have something more cheap in the same style?
+@68-09 = I carry it with me. (= I'll take it.)
+p = me lo llevo = I carry it with me
++ Lo compro. = I buy it.
+e0 = It's perfect, I carry it with me.
+e1 = I carry it with me in blue.
+@68-10 = Is it on offer? (= Is it on sale?)
+p = está = is it · en oferta = on offer
++ ¿Tiene descuento? = Does it have discount?
+e0 = Is it on offer this coat?
+e1 = Is it on offer or is it the normal price?
+@68-11 = Can one change it if it doesn't stay on me? (= if it doesn't fit me)
+p = se puede = can one · cambiar = change · si no me queda = if it doesn't stay on me
++ ¿Aceptan cambios? = Do you accept changes?
+e0 = It's for a gift. Can one change it if it doesn't stay on me?
+e1 = Can one change it if it doesn't stay on me well?
+@68-12 = Do you give me a bag?
+x ¿Me regala una bolsa?
+p = me da = do you give me · una bolsa = a bag
+e0 = Do you give me a bag, please?
+e1 = Do you give me a bag? It forgot itself on me mine. (= I forgot mine.)
+cdr = Do you give me a "funda"? ("funda" = bag in DR)
+@68-13 = Do you have it in another color?
+p = lo tiene = do you have it · en otro color = in another color
++ ¿Viene en otros colores? = Does it come in other colors?
+e0 = Do you have it in another color, in black?
+e1 = It pleases me, but do you have it in another color?
+@68-14 = Thanks, I'm going to give a turn. (= take a look around)
+p = gracias = thanks · voy a dar = I'm going to give · una vuelta = a turn
+- Voy a ver otras tiendas. = I'm going to see other stores. | Says you're leaving to compare.
+e0 = I'm going to think it. Thanks, I'm going to give a turn.
+e1 = Thanks, I'm going to give a turn and I return.
+@68-15 = Do you give me the receipt?
+p = me da = do you give me · el recibo = the receipt
++ ¿Me da la factura? = Do you give me the invoice?
+e0 = Do you give me the receipt, please? It's for if I change it.
+e1 = Do you give me the receipt with my name?
+@68-16 = Do you wrap it for me for gift?
+p = me lo envuelve = do you wrap it for me · para regalo = for gift
++ ¿Me lo pone en papel de regalo? = Do you put it for me in paper of gift?
+e0 = It's for my mom. Do you wrap it for me for gift?
+e1 = Do you wrap it for me for gift, please?
+@68-17 = It goes out on me of the budget. (= It's over my budget.)
+p = se me sale = it goes out on me · del presupuesto = of the budget
++ Está fuera de mi alcance. = It's outside of my reach.
+e0 = It's precious, but it goes out on me of the budget.
+e1 = That brand goes out on me of the budget.
+@68-18 = It's just what I was looking for.
+p = es justo = it's just (exactly) · lo que = what · buscaba = I was looking for
++ Es exactamente lo que quería. = It's exactly what I wanted.
++ Es justo lo que estaba buscando. = It's just what I was looking for.
+e0 = This one! It's just what I was looking for.
+e1 = It's just what I was looking for, and in my size.
+@68-19 = When does it return to arrive to you all? (= When will you get it in again?)
+p = cuándo = when · les vuelve a llegar = does it return to arrive to you all
++ ¿Van a tener más? = Are you going to have more?
+e0 = There isn't in my size. When does it return to arrive to you all?
+e1 = When does that model return to arrive to you all?
+@68-20 = Do you set it apart for me?
+p = me lo aparta = do you set it apart for me
++ ¿Me lo guarda? = Do you keep it for me?
+e0 = I don't bring money. Do you set it apart for me until tomorrow?
+e1 = Do you set it apart for me? I return in an hour.
+D0 = Good afternoons, can I help you?
+D1 = Only I'm seeing, thanks. Good... how much does this jacket cost?
+D2 = One thousand two hundred pesos.
+D3 = Is it on offer?
+D4 = It has twenty percent of discount.
+D5 = Can I try it on myself? Where are the fitting rooms?
+D6 = To the bottom to the right. (= At the back, on the right.)
+D7 = It stays big on me. Do you have it in another size?
+D8 = Yes, here is the small one.
+D9 = It stays perfect on me. Do you have it in another color?
+D10 = In green and in black.
+D11 = I carry it with me in green. Can one change it if it doesn't stay on me? Do you give me the receipt and a bag, please?
+
+## 69 v2
+@69-01 = I would like to put a complaint. (= to file a complaint)
+p = quisiera = I would like · poner = to put · una queja = a complaint
++ Quiero presentar un reclamo. = I want to present a claim.
+e0 = Good afternoons, I would like to put a complaint over the service.
+e1 = I would like to put a complaint for written. (= in writing)
+@69-02 = This isn't what I asked for. (= what I ordered)
+p = esto = this · no es = isn't · lo que pedí = what I asked for
++ Creo que hay un error con mi pedido. = I believe that there's an error with my order.
+e0 = Excuse me, this isn't what I asked for.
+e1 = This isn't what I asked for; I wanted the size medium.
+@69-03 = I'm not satisfied with... (a woman says "satisfecha")
+p = no estoy = I'm not · satisfecho = satisfied · con = with
++ No quedé contento con... = I didn't stay happy with... | A woman says "contenta".
+e0 = I'm not satisfied with the repair.
+e1 = I'm not satisfied with the answer that they gave me.
+@69-04 = I carry... waiting. (= I've been waiting for...)
+p = llevo = I carry · ... esperando = ... waiting
++ Hace... que espero. = It makes... that I wait.
+e0 = I carry forty minutes waiting the food.
+e1 = I carry a week waiting that they call me.
+@69-05 = Can I talk with the one in charge?
+p = puedo hablar = can I talk · con el encargado = with the one in charge
++ ¿Está el gerente? = Is the manager?
+e0 = I understand, but can I talk with the one in charge?
+e1 = Can I talk with the one in charge, please?
+@69-06 = This is unacceptable.
+p = esto es = this is · inaceptable = unacceptable
++ Esto no puede ser. = This can't be.
+e0 = Three hours of delay without information. This is unacceptable.
+e1 = This is unacceptable for a hotel of this price.
+@69-07 = They charged me of more. (= They overcharged me.)
+p = me cobraron = they charged me · de más = of more (= too much)
+- Hay un error en la cuenta. = There's an error in the bill. | Any mistake, not necessarily too much.
+e0 = I reviewed the bill and they charged me of more.
+e1 = They charged me of more in the card.
+@69-08 = It doesn't work as it should.
+p = no funciona = it doesn't work · como debería = as it should
+- Tiene un defecto. = It has a defect. | Names a fault.
+e0 = The washing machine is new and it doesn't work as it should.
+e1 = The air doesn't work as it should.
+@69-09 = I want that they return me the money. (= I want my money back.)
+p = quiero que = I want that · me devuelvan = they return me · el dinero = the money
++ Quiero un reembolso. = I want a refund.
+e0 = The product arrived broken. I want that they return me the money.
+e1 = If they can't fix it, I want that they return me the money.
+@69-10 = It seems to me a lack of respect.
+p = me parece = it seems to me · una falta = a lack · de respeto = of respect
++ No es manera de tratar a un cliente. = It's not way of treating to a client.
+e0 = That nobody has let me know seems to me a lack of respect.
+e1 = It seems to me a lack of respect to make us wait like this.
+@69-11 = I demand a solution.
+p = exijo = I demand · una solución = a solution
++ Necesito que lo resuelvan ya. = I need that you all resolve it already. (= right now)
+e0 = Already I called five times. I demand a solution.
+e1 = I demand a solution today same.
+@69-12 = The room is dirty.
+p = la habitación = the room · está sucia = is dirty
++ La habitación no está limpia. = The room isn't clean.
+e0 = Excuse me, the room is dirty.
+e1 = The room is dirty and the towels also.
+@69-13 = How are you going to resolve it?
+p = cómo = how · lo van a = are you (all) going to (it) · resolver = resolve
++ ¿Qué van a hacer al respecto? = What are you all going to make to the respect? (= about it)
+e0 = Thanks for the apology, but how are you going to resolve it?
+e1 = How are you going to resolve it and when?
+@69-14 = Already I complained myself before.
+p = ya = already · me quejé = I complained myself · antes = before
++ No es mi primera queja. = It's not my first complaint.
+e0 = Already I complained myself before and they didn't make nothing.
+e1 = Already I complained myself before for the same motive.
+@69-15 = I hope an answer soon.
+p = espero = I hope · una respuesta = an answer · pronto = soon
++ Quedo atento a su respuesta. = I stay attentive to your answer. | Formal; a woman says "atenta".
+e0 = I attach to you all the photos. I hope an answer soon.
+e1 = I hope an answer soon, thanks.
+@69-16 = It leaves a lot to desire. (= It leaves a lot to be desired.)
+p = deja = it leaves · mucho = a lot · que desear = to desire
+- La calidad es muy mala. = The quality is very bad. | Blunter.
+e0 = Sincerely, the cleaning leaves a lot to desire.
+e1 = For this price, this leaves a lot to desire.
+@69-17 = I want to leave record of...
+p = quiero dejar = I want to leave · constancia = record (proof) · de = of
++ Que quede registrado que... = That it stay registered that...
+e0 = I want to leave record of that I called three times.
+e1 = I want to leave record of what happened.
+@69-18 = They have given me many turns. (= They've given me the runaround.)
+p = me han dado = they have given me · muchas vueltas = many turns
++ Me tienen de aquí para allá. = They have me from here to there.
+e0 = I carry a week with this and they have given me many turns.
+e1 = They have given me many turns; I want an answer clear.
+@69-19 = I hope that you take it in account.
+p = espero que = I hope that · lo tomen = you (all) take it · en cuenta = in account
++ Ojalá lo consideren. = Hopefully you consider it.
+e0 = I'm client since it makes years. I hope that you take it in account.
+e1 = I hope that you take it in account to improve.
+@69-20 = It's not what they promised me.
+p = no es = it's not · lo que = what · me prometieron = they promised me
++ Me ofrecieron otra cosa. = They offered me another thing.
+e0 = The package doesn't include the tour; it's not what they promised me.
+e1 = It's not what they promised me by phone.
+D0 = Good nights. I would like to put a complaint.
+D1 = Clear, tell me.
+D2 = The room is dirty and the air doesn't work as it should.
+D3 = I feel it a lot. (= I'm very sorry.) I send someone.
+D4 = Already I complained myself before, in the morning. And I carry two hours waiting.
+D5 = I ask you apologies.
+D6 = Besides, I reviewed the bill and they charged me of more.
+D7 = Let me review...
+D8 = This is unacceptable. It seems to me a lack of respect. Can I talk with the one in charge?
+D9 = Right now I call him.
+D10 = I'm not satisfied with the service. How are you going to resolve it?
+D11 = If there isn't another room, I want that they return me the money.
+
+## 70 v2
+@70-01 = Could you help me?
+p = me podrías = could you (me) · ayudar = help
++ ¿Me ayudas? = Do you help me?
+e0 = Forgive me, could you help me with this machine?
+e1 = Could you help me to lower the suitcase?
+@70-02 = Excuse me, do you know if...?
+p = disculpa = excuse (me) · sabes si = do you know if
++ Perdón, ¿sabes si...? = Pardon, do you know if...?
+e0 = Excuse me, do you know if this train goes to the center?
+e1 = Excuse me, do you know if there's a bathroom for here?
+@70-03 = I need help with...
+p = necesito = I need · ayuda = help · con = with
++ ¿Me ayudan con...? = Do you all help me with...?
+e0 = I need help with the form.
+e1 = I need help with the machine of tickets.
+@70-04 = I don't know how works this.
+p = no sé = I don't know · cómo = how · funciona esto = works this
++ No entiendo cómo se usa. = I don't understand how one uses it.
+e0 = Pardon, I don't know how works this.
+e1 = I don't know how works this of the parking.
+@70-05 = Would it matter to you...? (= Would you mind...?)
+p = te importaría = would it matter to you
+- ¿Podrías...? = Could you...? | Less polite than "would you mind".
+e0 = Would it matter to you to watch me the backpack a moment?
+e1 = Would it matter to you to change me of seat?
+@70-06 = Do you make me a favor?
+p = me haces = do you make me · un favor = a favor
++ Te pido un favor. = I ask you a favor.
+e0 = Do you make me a favor? Pass me the salt.
+e1 = Do you make me a favor? Let me know if the bus arrives.
+@70-07 = Where can I find...?
+p = dónde = where · puedo encontrar = can I find
++ ¿Dónde hay...? = Where is there...?
+e0 = Where can I find the oil of olive?
+e1 = Where can I find a cashier automatic? (= ATM)
+@70-08 = To whom can I ask him?
+p = a quién = to whom · le puedo preguntar = can I ask (him/her)
++ ¿Con quién puedo hablar? = With whom can I talk?
+e0 = I understand. To whom can I ask him?
+e1 = To whom can I ask him for my package?
+@70-09 = Can you take out for me a photo?
+p = me puedes = can you (for me) · sacar = take · una foto = a photo
++ ¿Nos tomas una foto? = Do you take us a photo?
+e0 = Forgive me, can you take out for me a photo with the cathedral?
+e1 = Can you take out for me a photo? Only one must press here.
+c = Can you throw me a photo? (= take a photo of me; "tirar" in PR/DR)
+@70-10 = Forgive the bother, but...
+p = perdona = forgive · la molestia = the bother · pero = but
++ Disculpa que te moleste... = Excuse that I bother you...
+e0 = Forgive the bother, but do you have change?
+e1 = Forgive the bother, but I believe that you're in my seat.
+@70-11 = Can you explain to me how...?
+p = me puedes explicar = can you explain to me · cómo = how
++ ¿Cómo se hace para...? = How does one make for...?
+e0 = Can you explain to me how one recharges the card?
+e1 = Can you explain to me how I arrive to the platform?
+@70-12 = I don't speak very well Spanish.
+p = no hablo = I don't speak · muy bien = very well · español = Spanish
++ Mi español no es muy bueno. = My Spanish isn't very good.
+e0 = Pardon, I don't speak very well Spanish. Can you repeat?
+e1 = I don't speak very well Spanish, but I try it.
+@70-13 = Is there someone that speak English?
+p = hay = is there · alguien = someone · que hable = that speak · inglés = English
++ ¿Alguien habla inglés? = Does someone speak English?
+e0 = Excuse me, is there someone that speak English?
+e1 = It's important. Is there someone that speak English?
+@70-14 = Very kind.
+p = muy = very · amable = kind
++ Qué amable. = How kind.
+e0 = Thanks, very kind.
+e1 = Very kind, of truth.
+@70-15 = Do you lend me...?
+p = me prestas = do you lend me
++ ¿Me puedes prestar...? = Can you lend me...?
+e0 = Do you lend me a pen?
+e1 = Do you lend me your charger a while?
+@70-16 = Would you make me the favor of...?
+p = me harías = would you make me · el favor de = the favor of
++ ¿Podrías hacerme el favor de...? = Could you make me the favor of...?
+e0 = Would you make me the favor of looking after to my dog the Saturday?
+e1 = Would you make me the favor of reviewing this?
+@70-17 = Would you be so kind of...? (= so kind as to...)
+p = sería = would you be · tan amable = so kind · de = of
++ ¿Tendría la amabilidad de...? = Would you have the kindness of...?
+e0 = Excuse me, would you be so kind of helping me with the suitcase?
+e1 = Would you be so kind of telling me what hour it is?
+@70-18 = If it's not much bother...
+p = si no es = if it's not · mucha molestia = much bother
++ Si no le molesta... = If it doesn't bother you...
+e0 = If it's not much bother, do you change me this bill?
+e1 = If it's not much bother, it would please me another pillow.
+@70-19 = Excuse me, I'm not from here.
+p = disculpe = excuse (me) · no soy = I'm not · de aquí = from here
+- Soy nuevo por aquí. = I'm new for here. | You live here now but just arrived.
+e0 = Excuse me, I'm not from here. How does the metro work?
+e1 = Excuse me, I'm not from here and I'm a little lost.
+@70-20 = I would thank it to you very, very much. (= I'd really appreciate it.)
+p = te lo agradecería = I would thank it to you · muchísimo = very, very much
++ Me harías un gran favor. = You would make me a great favor.
+e0 = If you can help me with the move, I would thank it to you very, very much.
+e1 = I would thank it to you very, very much, of truth.
+D0 = Forgive the bother, but could you help me?
+D1 = Clear, what do you need?
+D2 = I need help with the machine of tickets. I don't know how works this.
+D3 = Look, first choose the destination.
+D4 = Pardon, I don't speak very well Spanish. Can you explain to me how I pay?
+D5 = Here, with card or with coins.
+D6 = Oh, I don't have coins. Do you lend me one of ten? I pay you with a bill.
+D7 = Don't worry yourself, here you have.
+D8 = Very kind. Excuse me, do you know if this train goes to the airport?
+D9 = I'm not sure. Ask in the window.
+D10 = To whom can I ask him if it's closed? Where can I find a map?
+D11 = There, together to the stair.
+D12 = Thanks. Do you make me a favor? Can you take out for me a photo with the map?

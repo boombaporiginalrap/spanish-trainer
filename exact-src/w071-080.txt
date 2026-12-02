@@ -1,0 +1,1147 @@
+
+## 71 v2
+@71-01 = It was very, very good. (= It was really great.)
+p = estuvo = it was · buenísimo = very, very good
++ Estuvo genial. = It was great.
+e0 = Everything was very, very good: the food, the music, the people.
+e1 = The concert was very, very good.
+cpr = It was brutal. (= awesome)
+cdr = It was hard. (= awesome)
+@71-02 = There was very, very much people. (= There were so many people.)
+p = había = there was · muchísima = very, very much · gente = people
++ Estaba lleno de gente. = It was full of people.
+e0 = There was very, very much people in the march.
+e1 = There was very, very much people; one couldn't even walk.
+@71-03 = The atmosphere was incredible.
+p = el ambiente = the atmosphere · estaba = was · increíble = incredible
++ Había muy buen ambiente. = There was very good atmosphere.
+e0 = I didn't know to nobody, but the atmosphere was incredible.
+e1 = The atmosphere was incredible in the stadium.
+@71-04 = It started late.
+p = empezó = it started · tarde = late
++ Arrancó tarde. = It started up late.
+e0 = The wedding started late, like always.
+e1 = It started late, but it was worth the pain.
+@71-05 = It lasted like three hours. (= about three hours)
+p = duró = it lasted · como = like (about) · tres horas = three hours
++ Fueron como tres horas. = They were like three hours.
+e0 = The ceremony lasted like three hours.
+e1 = It lasted like three hours, but it passed itself flying.
+@71-06 = The best of the night was...
+p = lo mejor = the best · de la noche = of the night · fue = was
++ El mejor momento fue... = The best moment was...
+e0 = The best of the night was the speech of the grandmother.
+e1 = The best of the night was when danced all.
+@71-07 = To close...
+p = para cerrar = to close
++ Al final... = To the end...
+e0 = To close, there were fireworks.
+e1 = To close, we sang all together.
+@71-08 = It was full.
+p = estaba = it was · lleno = full
++ Estaba a reventar. = It was to bursting.
+e0 = The bar was full, there wasn't even where to sit oneself.
+e1 = It was full of children.
+@71-09 = It was all a success. (= a total success)
+p = fue = it was · todo un éxito = all a success
++ Salió perfecto. = It came out perfect.
+e0 = The opening was all a success.
+e1 = It was all a success; we sold everything.
+@71-10 = There was a moment in which...
+p = hubo = there was · un momento = a moment · en que = in which
++ En un momento... = In a moment...
+e0 = There was a moment in which it went itself the light. (= the power went out)
+e1 = There was a moment in which all stayed themselves quiet.
+@71-11 = It was very well organized.
+p = estuvo = it was · muy bien = very well · organizado = organized
++ Todo salió muy ordenado. = Everything came out very orderly.
+e0 = The conference was very well organized.
+e1 = It was very well organized, everything at time.
+@71-12 = The music was...
+p = la música = the music · estuvo = was
+- Pusieron muy buena música. = They put very good music. | Already gives the opinion.
+e0 = The music was very, very good all the night.
+e1 = The music was a little strong. (= loud)
+@71-13 = It assembled itself a party. (= A party broke out.)
+p = se armó = it assembled itself (broke out) · una fiesta = a party
++ Se prendió la fiesta. = It lit itself the party. (= The party took off.)
+e0 = It was a calm dinner, but it assembled itself a party.
+e1 = The cousins arrived and it assembled itself a party.
+c = {"all":"It formed itself tremendous party. (= A huge party broke out.)"}
+@71-14 = It was a disaster.
+p = fue = it was · un desastre = a disaster
++ Salió todo mal. = It came out all bad.
+e0 = It rained, it went itself the light... it was a disaster.
+e1 = The organization was a disaster.
+cpr = It was a mess. ("revolú")
+@71-15 = You lost yourself of something good. (= You missed out on something good.)
+p = te perdiste = you lost yourself (= you missed) · de algo bueno = of something good
++ Te lo perdiste. = You lost it for yourself. (= You missed it.)
+e0 = You didn't go? You lost yourself of something good.
+e1 = You lost yourself of something good, in serious.
+@71-16 = It was of luxury. (= It was top-notch.)
+p = estuvo = it was · de lujo = of luxury
++ Estuvo espectacular. = It was spectacular.
+e0 = The wedding was of luxury.
+e1 = The food, the music... everything was of luxury.
+@71-17 = It didn't fit not even a pin. (= It was packed.)
+p = no cabía = it didn't fit · ni = not even · un alfiler = a pin
++ Estaba a reventar. = It was to bursting.
+e0 = The concert was full; it didn't fit not even a pin.
+e1 = In the square it didn't fit not even a pin.
+@71-18 = It lengthened itself more than the account. (= It went on longer than it should have.)
+p = se alargó = it lengthened (itself) · más de la cuenta = more than the account (= too much)
++ Duró demasiado. = It lasted too much.
+e0 = The ceremony lengthened itself more than the account.
+e1 = The meeting lengthened itself more than the account and I arrived late.
+@71-19 = It was fine, without more. (= nothing special)
+p = estuvo bien = it was fine · sin más = without more
++ Estuvo normal. = It was normal.
+e0 = The party? It was fine, without more.
+e1 = The play was fine, without more; I expected more.
+@71-20 = It's going to stay for the history. (= go down in history)
+p = va a quedar = it's going to stay · para la historia = for the history
++ Nadie lo va a olvidar. = Nobody is going to forget it.
+e0 = That final is going to stay for the history.
+e1 = The party of last night is going to stay for the history.
+D0 = And how about the wedding of your cousin?
+D1 = It was very, very good everything! You lost yourself of something good.
+D2 = Tell me.
+D3 = It started late, like an hour. But it was very well organized.
+D4 = A lot of people?
+D5 = There was very, very much people. The hall was full.
+D6 = And the music?
+D7 = The music was incredible, and the atmosphere was incredible also.
+D8 = There was a moment in which it went itself the light. I thought that it was going to be a disaster.
+D9 = And what happened?
+D10 = They took out guitars and it assembled itself a party. The best of the night was that.
+D11 = It lasted like three hours more. To close, there were fireworks. It was all a success.
+
+## 72 v2
+@72-01 = Everything started when...
+p = todo = everything · empezó = started · cuando = when
+- Resulta que un día... = It results that one day... | Starts a story but doesn't say "it began".
+e0 = Everything started when I lost the last bus.
+e1 = Everything started when my boss called me a Sunday.
+@72-02 = It results that... (= It turns out that...)
+p = resulta que = it results that
++ Pues resulta que... = Well it results that...
+e0 = It results that the hotel was closed.
+e1 = It results that the lady was the mom of my boss.
+@72-03 = Of sudden... (= Suddenly...)
+p = de repente = of sudden
++ De pronto... = Of soon... (= All of a sudden...)
+e0 = We were dining and of sudden it went itself the light.
+e1 = Of sudden it started to rain to pitchers. (= to pour)
+@72-04 = In that moment...
+p = en ese momento = in that moment
++ Justo en ese momento... = Just in that moment...
+e0 = In that moment I gave myself account of that I didn't have the wallet.
+e1 = In that moment entered my mom.
+@72-05 = Total, that... (= So anyway...)
+p = total = total (= in the end) · que = that
++ En fin, que... = In end, that... (= Anyway...)
+e0 = Total, that we arrived at the three of the morning.
+e1 = Total, that to the end we didn't go.
+@72-06 = And there was when...
+p = y ahí = and there · fue cuando = was when
++ Y en ese momento... = And in that moment...
+e0 = And there was when I gave myself account of that it was him.
+e1 = And there was when the problem started.
+@72-07 = You don't imagine yourself... (= You can't imagine...)
+p = no te imaginas = you don't imagine (to yourself)
++ No te puedes imaginar... = You can't imagine yourself...
+e0 = You don't imagine yourself the heat that it made.
+e1 = You don't imagine yourself the face that he put.
+@72-08 = For height... (= To top it all off...)
+p = para colmo = for height (= to top it off)
++ Y encima... = And on top...
+e0 = I lost the flight and, for height, it rained on me.
+e1 = For height, it finished itself on me the battery.
+@72-09 = To the while... (= A little later...)
+p = al rato = to the while
++ Poco después... = Little after...
+e0 = To the while arrived the police.
+e1 = I went myself to sleep and to the while sounded the phone.
+@72-10 = Not even I tell you. (= Don't even ask.)
+p = ni = not even · te cuento = I tell you
++ Ni te imaginas. = Not even do you imagine yourself.
+e0 = The trip? Not even I tell you.
+e1 = Not even I tell you what happened in the meeting.
+@72-11 = I stayed myself frozen. (a woman says "helada")
+p = me quedé = I stayed myself · helado = frozen
++ Me quedé de piedra. = I stayed myself of stone.
+e0 = When I saw him enter, I stayed myself frozen.
+e1 = I stayed myself frozen; I didn't know what to say.
+@72-12 = The worst was that...
+p = lo peor = the worst · fue que = was that
++ Lo más grave fue que... = The most serious was that...
+e0 = The worst was that nobody let us know.
+e1 = The worst was that I had to give a speech to the day following.
+@72-13 = For luck... (= Luckily...)
+p = por suerte = for luck
++ Menos mal que... = Less bad that... (= Good thing that...)
+e0 = For luck, a man helped us.
+e1 = For luck, I had a copy of the keys.
+@72-14 = To the end everything came out well.
+p = al final = to the end · todo = everything · salió bien = came out well
++ Al final se arregló todo. = To the end it fixed itself everything.
+e0 = It was a chaos, but to the end everything came out well.
+e1 = To the end everything came out well and we laughed a lot.
+@72-15 = And so it was. (= And that's how it went.)
+p = y así = and so · fue = it was
++ Esa es la historia. = That is the story.
+e0 = And like that was how I knew to your dad. (= met)
+e1 = And so it was. Never more do I return to that hotel.
+@72-16 = To not make you the story long...
+p = para no = to not · hacerte = make you · el cuento largo = the story long
++ En resumen... = In summary...
+e0 = To not make you the story long, we lost the train.
+e1 = To not make you the story long, to the end we married ourselves.
+@72-17 = And as if it were little...
+p = y como si = and as if · fuera poco = it were little
++ Y encima... = And on top...
+e0 = It finished itself on us the gasoline, and as if it were little, it started to rain.
+e1 = I arrived late, and as if it were little, I forgot the gift.
+@72-18 = In that... (= Just then...)
+p = en eso = in that
++ En ese instante... = In that instant...
+e0 = We were dining and in that it went itself the light.
+e1 = I was going to go out, and in that sounded the phone.
+@72-19 = When less I expected it...
+p = cuando = when · menos = less · lo esperaba = I expected it
++ De la nada... = From the nothing... (= Out of nowhere...)
+e0 = When less I expected it, they called me for the job.
+e1 = When less I expected it, appeared my brother.
+@72-20 = And I, as if nothing.
+p = y yo = and I · como si nada = as if nothing
++ Y yo, muy tranquilo. = And I, very calm. | A woman says "tranquila".
+e0 = All were looking at me, and I, as if nothing.
+e1 = It fell itself on me the coffee in the meeting, and I, as if nothing.
+D0 = And how did it go for you in Punta Cana?
+D1 = Not even I tell you. Everything started when we arrived to the airport.
+D2 = What happened?
+D3 = It results that the airline had changed the flight and didn't let us know.
+D4 = No!
+D5 = And for height, it lost itself on me the suitcase. You don't imagine yourself the scare. The worst was that I had all the medications there.
+D6 = Oh, no. And what did you do?
+D7 = To the while, of sudden, a boy approached himself with my suitcase.
+D8 = How? (= What?)
+D9 = I stayed myself frozen. And there was when I gave myself account: he had carried it for himself by error!
+D10 = What luck!
+D11 = In that moment I hugged him. Total, that for luck to the end everything came out well. And so it was.
+
+## 73 v2
+@73-01 = He/She is a person very... (= a very... person)
+p = es = he/she is · una persona = a person · muy = very
++ Es muy... = He/She is very...
+e0 = She's a person very generous.
+e1 = My boss is a person very demanding, but fair.
+@73-02 = He/She has a character strong.
+p = tiene = he/she has · un carácter = a character · fuerte = strong
++ Tiene mucho carácter. = He/She has a lot of character.
+e0 = My grandmother has a character strong.
+e1 = She has a character strong, but she's good people. (= a good person)
+@73-03 = He/She is very good people. (= really nice)
+p = es = he/she is · muy = very · buena gente = good people (= nice)
++ Es muy amable. = He/She is very kind.
+e0 = Your friend Pablo is very good people.
+e1 = The new neighbor is very good people.
+c = He/She is really cool. ("bien chévere")
+@73-04 = He/She resembles himself/herself to...
+p = se parece = he/she resembles (looks like) · a = (to)
++ Es parecido a... = He's similar to... | For a woman: "parecida".
+e0 = She resembles herself to her mom.
+e1 = He resembles himself to an actor of the nineties.
+@73-05 = He/She has the hair...
+p = tiene = he/she has · el pelo = the hair
++ Es de pelo... = He/She is of hair...
+e0 = She has the hair long and curly.
+e1 = He has the hair gray and he uses glasses.
+@73-06 = He/She is of those people that...
+p = es de = he/she is of · esas personas = those people · que = that (who)
++ Es de los que... = He's of the ones who...
+e0 = He's of those people that always arrive late.
+e1 = She's of those people that brighten you the day.
+@73-07 = He's very reserved. (a woman: "reservada")
+p = es = he is · muy = very · reservado = reserved
++ Es muy callado. = He's very quiet.
+e0 = He's very reserved; almost he doesn't talk of his life.
+e1 = My brother is very reserved, but very affectionate.
+@73-08 = He/She falls very well to me. (= I like him/her a lot.)
+p = me cae = falls... to me · muy bien = very well
++ Me agrada mucho. = He/She pleases me a lot.
+e0 = Your girlfriend falls very well to me.
+e1 = The teacher new falls very well to me.
+@73-09 = He's a little heavy. (= a bit annoying)
+p = es = he is · un poco = a little · pesado = heavy (= annoying)
++ Es medio insoportable. = He's half unbearable.
+e0 = He's good person, but he's a little heavy.
+e1 = His friend is a little heavy with his jokes.
+@73-10 = He/She has very good heart.
+p = tiene = he/she has · muy buen = very good · corazón = heart
++ Es un pan de Dios. = He/She is a bread of God. (= a sweetheart)
+e0 = He's grumpy, but he has very good heart.
+e1 = My aunt has very good heart; she helps all.
+@73-11 = Always he/she is of good humor. (= always in a good mood)
+p = siempre está = always he/she is · de buen humor = of good humor
+- Siempre está sonriendo. = Always he/she is smiling. | Describes a face, not a mood.
+e0 = The doorman always is of good humor.
+e1 = I don't know how he makes it, always he is of good humor.
+@73-12 = He's very hardworking.
+p = es = he is · muy = very · trabajador = hardworking (worker)
++ Es muy dedicado. = He's very dedicated.
+e0 = My dad is very hardworking.
+e1 = He's very hardworking; never he misses.
+@73-13 = He/She is not bad person, but...
+p = no es = he/she is not · mala persona = bad person · pero = but
+- Es buena gente, pero... = He/She is good people, but... | Starts with praise.
+e0 = He's not bad person, but he's very disorganized.
+e1 = She's not bad person, but I don't stand her.
+@73-14 = He's the same to his dad. (= just like his dad)
+p = es = he is · igualito = the same (literally: little-equal) · a su papá = to his dad
++ Es idéntico a su papá. = He's identical to his dad.
+e0 = Look to the baby! He's the same to his dad.
+e1 = He's the same to his dad, even in how he walks.
+@73-15 = He/She has some... years. (= is about... years old)
+p = tiene = he/she has · unos = some (about) · ... años = ... years
++ Andará por los... = He/She will walk for the... (= must be around...)
+e0 = He has some forty years.
+e1 = He's tall and has some thirty years.
+@73-16 = He's a bread of God. (= He's a sweetheart.)
+p = es = he is · un pan = a bread · de Dios = of God
++ Es un amor. = He/She is a love.
+e0 = My neighbor is a bread of God; he always helps.
+e1 = Don't worry yourself for her, she's a bread of God.
+@73-17 = He's all a character. (= quite a character)
+p = es = he is · todo = all (quite) · un personaje = a character
++ Es único. = He's unique.
+e0 = My grandfather is all a character.
+e1 = Already you're going to know to Lucho; he's all a character.
+@73-18 = She doesn't have hairs in the tongue. (= She doesn't mince words.)
+p = no tiene = she doesn't have · pelos = hairs · en la lengua = in the tongue
++ Dice las cosas como son. = She says the things as they are.
+e0 = My boss doesn't have hairs in the tongue.
+e1 = She's going to tell you the truth; she doesn't have hairs in the tongue.
+@73-19 = He's of few words.
+p = es = he is · de pocas = of few · palabras = words
++ Habla poco. = He talks little.
+e0 = My dad is of few words, but very affectionate.
+e1 = He's of few words; don't take it to yourself personal.
+@73-20 = She's very detail-ist. (= very thoughtful; she remembers the little things)
+p = es = she is · muy = very · detallista = detail-ist (thoughtful with little gestures)
++ Siempre tiene un detalle. = She always has a detail. (= a little gesture)
+e0 = My girlfriend is very detail-ist; never she forgets a date.
+e1 = He's very detail-ist with his friends.
+D0 = How is your new companion of apartment? (= What's your new roommate like?)
+D1 = He's a person very calm. He falls very well to me.
+D2 = How is he physically?
+D3 = He has some thirty years, he has the hair long and he resembles himself to a surfer.
+D4 = Haha. And does he talk a lot?
+D5 = No, he's very reserved. But he has very good heart.
+D6 = And his girlfriend?
+D7 = She is very good people. Always she is of good humor.
+D8 = And the other, the one that lived before?
+D9 = He's not bad person, but he's a little heavy. He has a character strong.
+D10 = And the brother that came of visit?
+D11 = He's the same to his dad. He's of those people that don't stop working; he's very hardworking.
+
+## 74 v2
+@74-01 = What happened was that...
+p = lo que pasó = what happened · fue que = was that
++ Lo que sucedió fue que... = What occurred was that...
+e0 = What happened was that it cut itself the light. (= the power went out)
+e1 = What happened was that nobody reviewed the order.
+@74-02 = I explain to you what happened.
+p = te explico = I explain to you · lo que pasó = what happened
++ Te cuento qué pasó. = I tell you what happened.
+e0 = Calm, I explain to you what happened.
+e1 = Sit yourself, I explain to you what happened.
+@74-03 = It was a misunderstanding.
+p = fue = it was · un malentendido = a misunderstanding (a bad-understood)
++ Hubo un malentendido. = There was a misunderstanding.
+e0 = Don't anger yourself, it was a misunderstanding. (= Don't get angry)
+e1 = Everything was a misunderstanding with the dates.
+@74-04 = It forgot itself on me to let you know. (= I forgot to tell you.)
+p = se me olvidó = it forgot itself on me · avisarte = to let you know
++ No te avisé, perdón. = I didn't let you know, pardon.
+e0 = Pardon, it forgot itself on me to let you know that changed the hour.
+e1 = It forgot itself on me to let you know that I wasn't coming.
+@74-05 = Happened everything very fast.
+p = pasó = happened · todo = everything · muy rápido = very fast
++ Fue en un segundo. = It was in a second.
+e0 = I didn't see who it was; happened everything very fast.
+e1 = Happened everything very fast, it didn't give me time of nothing.
+@74-06 = I didn't give myself account. (= I didn't realize.)
+p = no me di cuenta = I didn't give myself account
++ No lo noté. = I didn't notice it.
+e0 = Pardon, I didn't give myself account of that it was your place.
+e1 = I didn't give myself account of the hour.
+@74-07 = According to they told me... (= From what they told me...)
+p = según = according to · me contaron = they told me
++ Por lo que me dijeron... = For what they told me...
+e0 = According to they told me, the fight started for a parking.
+e1 = According to they told me, already it fixed itself.
+@74-08 = The version short is that...
+p = la versión = the version · corta = short · es que = is that
++ En resumen... = In summary...
+e0 = The version short is that we lost the flight.
+e1 = The version short is that already I don't work there.
+@74-09 = There was a confusion with...
+p = hubo = there was · una confusión = a confusion · con = with
++ Se confundieron con... = They confused themselves with... (= They mixed it up with...)
+e0 = There was a confusion with the reservations.
+e1 = There was a confusion with the names.
+@74-10 = I don't know well how it happened.
+p = no sé = I don't know · bien = well · cómo pasó = how it happened
++ No me explico cómo pasó. = I don't explain to myself how it happened.
+e0 = I don't know well how it happened, but it broke itself.
+e1 = I don't know well how it happened; when I arrived already it was like this.
+@74-11 = For the seen... (= Apparently...)
+p = por lo visto = for the seen (= apparently)
++ Al parecer... = To the seem... (= Apparently...)
+e0 = For the seen, the boss already knew it.
+e1 = For the seen, they went themselves without paying.
+@74-12 = When I gave myself account, already it was late.
+p = cuando = when · me di cuenta = I gave myself account · ya era tarde = already it was late
+e0 = I left the stove turned on; when I gave myself account, already it was late.
+e1 = When I gave myself account, already it was late for canceling.
+@74-13 = It was for fault of...
+p = fue = it was · por culpa de = for fault of
++ La culpa fue de... = The fault was of...
+e0 = It was for fault of the rain that we arrived late.
+e1 = It was for fault of an error in the system.
+@74-14 = I didn't have nothing to see. (= I had nothing to do with it.)
+p = yo = I · no tuve = didn't have · nada = nothing · que ver = to see (= to do with it)
++ Yo no fui. = I wasn't (the one).
+e0 = Don't look at me to me, I didn't have nothing to see.
+e1 = I didn't have nothing to see with that decision.
+@74-15 = So that... (= So...)
+p = así que = so that (= so)
+- Por eso... = For that... (= That's why...) | Explains the reason, rather than the result.
+e0 = There weren't taxis, so that we walked.
+e1 = It fell itself the system, so that we couldn't pay.
+@74-16 = It joined itself everything. (= Everything happened at once.)
+p = se juntó = it joined itself · todo = everything
++ Pasó todo al mismo tiempo. = Happened everything to the same time.
+e0 = The traffic, the rain, the cellphone without battery... it joined itself everything.
+e1 = That day it joined itself everything, of truth.
+@74-17 = One thing carried to the other. (= One thing led to another.)
+p = una cosa = one thing · llevó = carried · a la otra = to the other
++ Se fue dando. = It went giving itself. (= It just kept happening.)
+e0 = We started talking of the work and one thing carried to the other.
+e1 = I didn't plan it; one thing carried to the other.
+@74-18 = There was a crossing of cables. (= We got our wires crossed.)
+p = hubo = there was · un cruce = a crossing · de cables = of cables
++ Nos confundimos. = We confused ourselves.
+e0 = There was a crossing of cables and the two we bought the cake.
+e1 = Pardon, there was a crossing of cables with the dates.
+@74-19 = It took me by surprise.
+p = me tomó = it took me · por sorpresa = by surprise
++ Me agarró desprevenido. = It grabbed me unprepared. | A woman says "desprevenida".
+e0 = The news took me by surprise.
+e1 = It took me by surprise and I didn't know to react.
+@74-20 = Nobody knows to certain science... (= for certain)
+p = nadie sabe = nobody knows · a ciencia cierta = to certain science (= for certain)
++ No se sabe bien... = One doesn't know well...
+e0 = Nobody knows to certain science what happened.
+e1 = Nobody knows to certain science who started it.
+D0 = Why didn't you arrive to the dinner last night?
+D1 = Oh, pardon. I explain to you what happened.
+D2 = We waited you an hour.
+D3 = What happened was that there was a confusion with the address. I went to the other restaurant.
+D4 = And why didn't you call?
+D5 = It died itself on me the cellphone. When I gave myself account, already it was late.
+D6 = For the seen, Lucas neither knew where it was.
+D7 = According to they told me, he sent the address mistaken. It was for fault of that.
+D8 = Good, it was a misunderstanding.
+D9 = Yes. And I didn't give myself account of that there was another with the same name. I didn't have nothing to see with the address, eh?
+D10 = Haha, it's fine. And after?
+D11 = The version short is that I dined alone, so that you owe me a dinner. Pardon, it forgot itself on me to let you know.
+
+## 75 v2
+@75-01 = Do I tell you something funny?
+p = te cuento = do I tell you · algo = something · chistoso = funny
++ ¿Te cuento algo gracioso? = Do I tell you something amusing?
+e0 = Do I tell you something funny that happened to me today?
+e1 = Hear, do I tell you something funny?
+@75-02 = I died myself of the laughter. (= I died laughing.)
+p = me morí = I died myself · de la risa = of the laughter
++ Me reí muchísimo. = I laughed myself very, very much.
+e0 = When he fell himself of the armchair, I died myself of the laughter.
+e1 = I died myself of the laughter with his imitation.
+cpr = I broke myself of the laughter. (= I cracked up; "escacharrarse")
+@75-03 = You're not going to believe what happened to me.
+p = no te vas a creer = you're not going to believe · lo que = what · me pasó = happened to me
++ No sabes lo que me pasó. = You don't know what happened to me.
+e0 = You're not going to believe what happened to me in the metro.
+e1 = You're not going to believe what happened to me!
+@75-04 = It was of the most ridiculous. (= It was totally ridiculous.)
+p = fue = it was · de lo más = of the most · ridículo = ridiculous
++ Fue absurdo. = It was absurd.
+e0 = I stayed myself locked in the bathroom. It was of the most ridiculous.
+e1 = It was of the most ridiculous: we argued for a spoon.
+@75-05 = Still it gives me laughter. (= It still makes me laugh.)
+p = todavía = still · me da = it gives me · risa = laughter
++ Me sigo riendo. = I continue laughing myself.
+e0 = It happened, it makes years, and still it gives me laughter.
+e1 = Still it gives me laughter to remember myself.
+@75-06 = Almost I die myself of the embarrassment.
+p = casi = almost · me muero = I die myself · de la vergüenza = of the embarrassment
++ Me quería morir. = I wanted to die myself.
+e0 = I said "mom" to the teacher. Almost I die myself of the embarrassment.
+e1 = Almost I die myself of the embarrassment when it broke itself on me the pants.
+@75-07 = Imagine yourself the scene.
+p = imagínate = imagine (to yourself) · la escena = the scene
++ Imagínate. = Imagine yourself.
+e0 = Imagine yourself the scene: I in pajamas in half of the street.
+e1 = Imagine yourself the scene, all looking at me.
+@75-08 = I had to hold in on myself the laughter.
+p = me tuve que = I had to (myself) · aguantar = hold in · la risa = the laughter
++ No me podía reír. = I couldn't laugh myself.
+e0 = In full meeting, I had to hold in on myself the laughter.
+e1 = I had to hold in on myself the laughter in the church.
+@75-09 = It was a moment very uncomfortable.
+p = fue = it was · un momento = a moment · muy incómodo = very uncomfortable
++ Fue muy incómodo. = It was very uncomfortable.
+e0 = Nobody said nothing. It was a moment very uncomfortable.
+e1 = It was a moment very uncomfortable when arrived her ex.
+@75-10 = It gave us an attack of laughter. (= We got a fit of laughter.)
+p = nos dio = it gave us · un ataque = an attack · de risa = of laughter
++ Nos entró la risa. = It entered us the laughter. (= We got the giggles.)
+e0 = In middle of the class it gave us an attack of laughter. (= we got the giggles)
+e1 = It gave us an attack of laughter and we couldn't stop.
+@75-11 = Swallow me, earth! (= I wanted the ground to swallow me!)
+p = trágame = swallow me · tierra = earth
++ ¡Qué vergüenza! = What shame! (= How embarrassing!)
+e0 = You fell yourself in front of all? Swallow me, earth!
+e1 = Swallow me, earth! I talked to him to the man mistaken. (= I spoke to the wrong man!)
+@75-12 = The best comes now.
+p = lo mejor = the best · viene = comes · ahora = now
++ Y espérate, que hay más. = And wait yourself, because there's more.
+e0 = Wait, because the best comes now.
+e1 = And the best comes now: it was his boss.
+@75-13 = Now I laugh myself, but in that moment...
+p = ahora = now · me río = I laugh myself · pero = but · en ese momento = in that moment
+e0 = Now I laugh myself, but in that moment I wanted to cry.
+e1 = Now I laugh myself, but in that moment I scared myself a lot.
+@75-14 = Earth, swallow me.
+p = tierra = earth · trágame = swallow me
++ Quería desaparecer. = I wanted to disappear.
+e0 = I mistook myself of name in the wedding. Earth, swallow me.
+e1 = When sounded my cellphone in the theater... earth, swallow me.
+@75-15 = What shame! (= How embarrassing!)
+p = qué = what · vergüenza = shame (embarrassment)
++ ¡Qué bochorno! = What mortification!
+e0 = It fell itself on you the food on top? What shame!
+e1 = What shame! All saw me.
+@75-16 = I didn't stop of laughing myself.
+p = no paraba = I didn't stop · de reírme = of laughing myself
++ Me reí hasta llorar. = I laughed myself until crying.
++ No podía parar de reírme. = I couldn't stop of laughing myself.
+e0 = With his imitations, I didn't stop of laughing myself.
+e1 = I didn't stop of laughing myself and all were looking at me.
+@75-17 = I stayed in ridiculous. (= I ended up looking ridiculous.)
+p = quedé = I stayed · en ridículo = in ridiculous
++ Hice el ridículo. = I made the ridiculous. (= I made a fool of myself.)
+e0 = I mistook myself of name and I stayed in ridiculous.
+e1 = I stayed in ridiculous in front of all.
+@75-18 = Already you will imagine yourself. (= You can imagine.)
+p = ya = already · te imaginarás = you will imagine yourself
++ Imagínate. = Imagine yourself.
+e0 = The dog entered to the wedding... already you will imagine yourself.
+e1 = I with my Spanish of beginner... already you will imagine yourself.
+@75-19 = If you had seen me...
+p = si = if · me hubieras visto = you had seen me
++ Tenías que verme... = You had to see me...
+e0 = If you had seen me, soaked and with flowers in the hand...
+e1 = If you had seen me dancing, you die yourself of the laughter.
+@75-20 = It was for recording it. (= It should have been on video.)
+p = era = it was · para grabarlo = for recording it
++ Era de video. = It was of video.
+e0 = My uncle trying to dance reggaeton... it was for recording it.
+e1 = The face that he put was for recording it.
+D0 = Do I tell you something funny? You're not going to believe what happened to me.
+D1 = Tell!
+D2 = I went to an interview of work and, in the elevator, I told to a man that it saw itself on him the label of the shirt. (= his shirt label was showing)
+D3 = And?
+D4 = Wait, because the best comes now. It was the director that was going to interview me!
+D5 = Swallow me, earth!
+D6 = Imagine yourself the scene: I enter to the office and there is he. Earth, swallow me.
+D7 = What shame!
+D8 = Almost I die myself of the embarrassment. It was a moment very uncomfortable.
+D9 = And he, what did he say?
+D10 = He laughed himself and told me "thanks for the help". I had to hold in on myself the laughter. After it gave an attack of laughter to us to the two.
+D11 = Now I laugh myself, but in that moment I wanted to go out running. Still it gives me laughter. And they gave me the job, it was of the most ridiculous!
+
+## 76 v2
+@76-01 = I told him/her that...
+p = le dije = I told him/her · que = that
++ Le comenté que... = I commented to him/her that...
+e0 = I told him that I wasn't of agreement.
+e1 = I told him that already I wasn't going to lend him money.
+@76-02 = And he/she answered me that...
+p = y = and · me contestó = he/she answered me · que = that
++ Y me dijo que... = And he/she told me that...
+e0 = And he answered me that it wasn't matter of mine.
+e1 = I asked him why, and he answered me that he didn't have time.
+@76-03 = He put himself like crazy. (= He went crazy.)
+p = se puso = he put himself · como loco = like crazy
++ Se enojó muchísimo. = He angered himself very, very much. (= He got really angry.)
+e0 = When I told him the price, he put himself like crazy.
+e1 = He put himself like crazy because I arrived late.
+cpr = He enfogoned himself. (= He got furious; "enfogonarse")
+cdr = He put himself very, very angry. (= He got really angry; "bravísimo")
+@76-04 = We started to argue for...
+p = empezamos = we started · a discutir = to argue · por = for
++ Nos pusimos a discutir por... = We put ourselves to argue for...
+e0 = We started to argue for the remote control.
+e1 = We started to argue for politics.
+@76-05 = He/She didn't let me talk.
+p = no me dejó = he/she didn't let me · hablar = talk
++ No me dejó terminar. = He/She didn't let me finish.
+e0 = I wanted to explain to him, but he didn't let me talk.
+e1 = He didn't let me talk in all the meeting.
+@76-06 = I told him/her what I thought.
+p = le dije = I told him/her · lo que = what · pensaba = I thought
++ Le hablé claro. = I talked to him/her clear.
+e0 = For end I told him what I thought.
+e1 = I told him what I thought, with respect.
+@76-07 = He/She offended himself/herself. (= got offended)
+p = se ofendió = he/she offended himself/herself
++ Se lo tomó a mal. = He/She took it to himself/herself to bad.
+e0 = Only I made a joke and he offended himself.
+e1 = She offended herself because I didn't invite her.
+@76-08 = We ended fought. (= We ended up on bad terms.)
+p = terminamos = we ended · peleados = fought (on bad terms)
++ Acabamos enojados. = We finished angry.
+e0 = We went of trip together and we ended fought.
+e1 = We ended fought for a silliness.
+@76-09 = According to him...
+p = según = according to · él = him
++ Él dice que... = He says that...
+e0 = According to him, I never help in the house.
+e1 = According to him, it was my fault.
+@76-10 = I explained to him/her that...
+p = yo = I · le expliqué = explained to him/her · que = that
++ Le traté de explicar que... = I tried to explain to him/her that...
+e0 = I explained to him that it wasn't my intention.
+e1 = I explained to him that the deadline was impossible.
+@76-11 = He/She raised me the voice.
+p = me levantó = raised me · la voz = the voice
++ Me gritó. = He/She shouted at me.
+e0 = In middle of the office, he raised me the voice.
+e1 = He raised me the voice in front of all.
+@76-12 = He/She didn't give his/her arm to twist. (= didn't give in)
+p = no dio = he/she didn't give · su brazo = his/her arm · a torcer = to twist
++ No cedió. = He/She didn't yield.
+e0 = I showed him the proofs and he didn't give his arm to twist.
+e1 = We argued an hour and he didn't give his arm to twist.
+@76-13 = To the end we reconciled ourselves.
+p = al final = to the end · nos reconciliamos = we reconciled (ourselves)
++ Al final hicimos las paces. = To the end we made the peaces.
+e0 = It was a difficult week, but to the end we reconciled ourselves.
+e1 = To the end we reconciled ourselves with a hug.
+@76-14 = Since then we don't talk to each other.
+p = desde entonces = since then · no nos hablamos = we don't talk to each other
++ Desde entonces no hay contacto. = Since then there's no contact.
+e0 = We argued for the inheritance and since then we don't talk to each other.
+e1 = Since then we don't talk to each other, and already passed two years.
+@76-15 = It was a silliness. (= It was something silly.)
+p = fue = it was · una tontería = a silliness
++ Fue por nada. = It was for nothing.
+e0 = We fought for the place of parking. It was a silliness.
+e1 = Now I see it and it was a silliness.
+@76-16 = He left me with the word in the mouth. (= He cut me off and left.)
+p = me dejó = he left me · con la palabra = with the word · en la boca = in the mouth
++ Se fue sin dejarme terminar. = He went himself without letting me finish.
+e0 = I was explaining to him and he left me with the word in the mouth.
+e1 = He hung up and left me with the word in the mouth.
+@76-17 = It assembled itself an argument tremendous. (= broke out)
+p = se armó = it assembled itself (broke out) · una discusión = an argument · tremenda = tremendous
++ Se armó un lío. = It assembled itself a mess. (= A mess broke out.)
+e0 = Someone talked of politics and it assembled itself an argument tremendous.
+e1 = It assembled itself an argument tremendous for the inheritance.
+c = {"all":"It formed itself tremendous argument. (= broke out)"}
+@76-18 = I told him his truths. (= I gave him a piece of my mind.)
+p = le dije = I told him · sus verdades = his truths
++ Le dije todo lo que pensaba. = I told him all that I thought.
+e0 = Already I didn't endure and I told him his truths.
+e1 = I told him his truths, with respect but clear.
+@76-19 = He ended giving me the reason. (= He ended up admitting I was right.)
+p = terminó = he ended · dándome = giving me · la razón = the reason (= that I was right)
++ Al final reconoció que yo tenía razón. = To the end he recognized that I had reason.
+e0 = We argued an hour, but he ended giving me the reason.
+e1 = To the day following he ended giving me the reason.
+@76-20 = Each one went himself for his side. (= Each went their own way.)
+p = cada uno = each one · se fue = went himself · por su lado = for his side
+- Cada quien se fue a su casa. = Each who went himself to his house. | Literal; doesn't suggest a split.
+e0 = We didn't arrive to nothing and each one went himself for his side.
+e1 = After of the fight, each one went himself for his side.
+D0 = What happened with your neighbor?
+D1 = We started to argue for the noise. He puts music until the three.
+D2 = And what did you tell him?
+D3 = I told him that he didn't let me sleep. And he answered me that he was in his house.
+D4 = How rude!
+D5 = I explained to him that there were rules in the building, but he didn't let me talk.
+D6 = And after?
+D7 = He put himself like crazy. He raised me the voice. According to him, I am a bitter one.
+D8 = And you?
+D9 = I told him what I thought, and he offended himself. He didn't give his arm to twist. (= He didn't back down.)
+D10 = Did you all end fought?
+D11 = Yes, we ended fought. But to the end we reconciled ourselves: he brought me a cake. Now I see that it was a silliness.
+
+## 77 v2
+@77-01 = I remember it as if it were yesterday.
+p = lo recuerdo = I remember it · como si = as if · fuera ayer = it were yesterday
++ Me acuerdo perfecto. = I remember myself perfect.
+e0 = My first day of classes, I remember it as if it were yesterday.
+e1 = I remember it as if it were yesterday: it was raining and he arrived running.
+@77-02 = It was one of the days most happy of my life.
+p = fue = it was · uno de = one of · los días = the days · más felices = most happy · de mi vida = of my life
+e0 = The day of my wedding was one of the days most happy of my life.
+e1 = When was born my niece was one of the days most happy of my life.
+@77-03 = It made itself on me a knot in the throat. (= I got a lump in my throat.)
+p = se me hizo = it made itself on me · un nudo = a knot · en la garganta = in the throat
+- Casi lloro. = Almost I cry. | Says it directly.
+e0 = When talked my dad, it made itself on me a knot in the throat.
+e1 = It made itself on me a knot in the throat to the say goodbye myself.
+@77-04 = They were trembling on me the legs. (= My legs were shaking.)
+p = me temblaban = they were trembling on me · las piernas = the legs
++ Me estaban temblando las piernas. = They were trembling on me the legs.
+- Estaba muerto de nervios. = I was dead of nerves. | Names the nerves, not the legs.
+e0 = Before of going out to the stage, they were trembling on me the legs.
+e1 = They were trembling on me the legs when I asked her marriage.
+@77-05 = I remember perfectly...
+p = recuerdo = I remember · perfectamente = perfectly
++ Me acuerdo muy bien de... = I remember myself very well of...
+e0 = I remember perfectly what I carried put on.
+e1 = I remember perfectly his face of surprise.
+@77-06 = It was a before and an after.
+p = fue = it was · un antes = a before · y un después = and an after
++ Marcó un antes y un después. = It marked a before and an after.
+e0 = That trip was a before and an after for me.
+e1 = Being a mother was a before and an after.
+@77-07 = I cried of the emotion.
+p = lloré = I cried · de la emoción = of the emotion
+- Lloré de alegría. = I cried of joy. | Specifically happy tears.
+e0 = When they gave me the news, I cried of the emotion.
+e1 = I cried of the emotion in her graduation.
+@77-08 = I felt that the time was stopping itself.
+p = sentí que = I felt that · el tiempo = the time · se detenía = was stopping (itself)
++ Fue como si todo se detuviera. = It was as if everything stopped itself.
+e0 = When I saw her enter, I felt that the time was stopping itself.
+e1 = I felt that the time was stopping itself while I waited the result.
+@77-09 = It was a moment very special.
+p = fue = it was · un momento = a moment · muy especial = very special
++ Fue muy especial. = It was very special.
+e0 = Being all together was a moment very special.
+e1 = It was a moment very special for the family.
+@77-10 = Still I move myself to the remember it. (= I still get emotional remembering it.)
+p = todavía = still · me emociono = I move myself (get emotional) · al recordarlo = to the remember it
+e0 = Ten years passed and still I move myself to the remember it.
+e1 = Still I move myself to the remember it, pardon.
+@77-11 = I have it engraved. (= It's etched in my memory.)
+p = lo tengo = I have it · grabado = engraved (recorded)
++ Lo tengo grabado en la memoria. = I have it engraved in the memory.
+e0 = What he told me that night, I have it engraved.
+e1 = His face of happiness... I have it engraved.
+@77-12 = I couldn't believe it.
+p = no lo podía = I couldn't (it) · creer = believe
++ No me lo creía. = I didn't believe it to myself.
+e0 = When I saw my name in the list, I couldn't believe it.
+e1 = I couldn't believe it: we had won!
+@77-13 = I remember myself even of...
+p = me acuerdo = I remember myself · hasta = even · de = of
++ Recuerdo incluso... = I remember including...
+e0 = I remember myself even of the song that was sounding.
+e1 = I remember myself even of the smell of the kitchen.
+@77-14 = In that instant I knew that...
+p = en ese instante = in that instant · supe que = I knew that
++ En ese momento entendí que... = In that moment I understood that...
+e0 = In that instant I knew that I wanted to stay myself here.
+e1 = In that instant I knew that he was the person of my life.
+@77-15 = It was unforgettable.
+p = fue = it was · inolvidable = unforgettable
++ Nunca lo voy a olvidar. = Never am I going to forget it.
+e0 = The night in the desert was unforgettable.
+e1 = It was unforgettable, of truth.
+@77-16 = I keep it in the heart.
+p = lo guardo = I keep it · en el corazón = in the heart
++ Lo llevo conmigo. = I carry it with me.
+e0 = That trip with my grandmother, I keep it in the heart.
+e1 = I keep it in the heart forever.
+@77-17 = It was the best sensation of the world.
+p = fue = it was · la mejor = the best · sensación = sensation · del mundo = of the world
++ No hay nada que se le compare. = There's nothing that compares itself to it.
+e0 = Crossing the goal was the best sensation of the world.
+e1 = Hugging to my son for first time was the best sensation of the world.
+@77-18 = It's of those things that one doesn't forget.
+p = es de = it's of · esas cosas = those things · que no se olvidan = that one doesn't forget
++ Nunca se me va a olvidar. = Never is it going to forget itself on me. (= I'll never forget it.)
+e0 = Seeing the northern lights is of those things that one doesn't forget.
+e1 = His speech is of those things that one doesn't forget.
+@77-19 = It gave me a lot of peace.
+p = me dio = it gave me · mucha paz = a lot of peace
++ Me sentí en paz. = I felt myself in peace.
+e0 = Saying goodbye to him like that gave me a lot of peace.
+e1 = Seeing the sea that morning gave me a lot of peace.
+@77-20 = It was a moment unique.
+p = fue = it was · un momento = a moment · único = unique
++ Fue irrepetible. = It was unrepeatable.
+e0 = Seeing to all the family together was a moment unique.
+e1 = It was a moment unique; never is it going to repeat itself.
+D0 = Which is the most special moment of your life?
+D1 = The day that I arrived to Puerto Rico for first time. I remember it as if it were yesterday.
+D2 = Why?
+D3 = It was a before and an after. They were trembling on me the legs to the go down from the plane.
+D4 = And what do you remember?
+D5 = I remember perfectly the smell to tortillas in the street. I remember myself even of the song in the taxi.
+D6 = How pretty!
+D7 = And when my family host hugged me, it made itself on me a knot in the throat. I cried of the emotion.
+D8 = Did you feel yourself in house?
+D9 = Yes. In that instant I knew that I was going to stay myself a lot of time. I couldn't believe it.
+D10 = It was a moment very special, then.
+D11 = It was unforgettable. I have it engraved. Still I move myself to the remember it.
+
+## 78 v2
+@78-01 = I learned to... when...
+p = aprendí a = I learned to · cuando = when
+- Empecé a... cuando... = I started to... when... | Started, not learned.
+e0 = I learned to swim when I had four years. (= when I was four)
+e1 = I learned to cook when I went myself to live alone.
+@78-02 = I learned alone. (a woman says "sola")
+p = aprendí = I learned · solo = alone
++ Soy autodidacta. = I'm self-taught.
+e0 = I play the guitar, but I learned alone.
+e1 = Nobody taught me; I learned alone.
+@78-03 = It taught me... (= ... taught me.)
+p = me enseñó = it taught me
++ Aprendí con... = I learned with...
+e0 = To knit taught me my grandmother.
+e1 = It taught me a friend of the university.
+@78-04 = To base of practice. (= Through practice.)
+p = a base de = to base of (= through) · práctica = practice
++ Practicando mucho. = Practicing a lot.
+e0 = How did you learn to speak like this? To base of practice.
+e1 = I improved to base of practice, nothing more.
+@78-05 = I took a course of...
+p = tomé = I took · un curso = a course · de = of
++ Hice un curso de... = I made a course of...
+e0 = I took a course of photography in line.
+e1 = I took a course of cooking the year past.
+@78-06 = Watching videos in internet.
+p = viendo = watching (seeing) · videos = videos · en internet = in internet
++ Con tutoriales. = With tutorials.
+e0 = How did you learn to cut the hair? Watching videos in internet.
+e1 = All of it I learned it watching videos in internet.
+@78-07 = To the beginning it cost me a lot. (= it was very hard for me)
+p = al principio = to the beginning · me costó = it cost me · mucho = a lot
++ Al principio fue difícil. = To the beginning it was difficult.
+e0 = To the beginning it cost me a lot, but now it's easy.
+e1 = To the beginning it cost me a lot to understand the grammar.
+@78-08 = I mistook myself many times. (= I made lots of mistakes.)
+p = me equivoqué = I mistook myself · muchas veces = many times
++ Fallé mucho. = I failed a lot.
+e0 = I mistook myself many times before of that it came out for me.
+e1 = I mistook myself many times, and like that I learned.
+@78-09 = I grabbed to it the trick. (= I got the hang of it.)
+p = le agarré = I grabbed to it · el truco = the trick
++ Ya le entendí. = Already I understood it.
+e0 = To the beginning I couldn't, but I grabbed to it the trick. (= I got the hang of it)
+e1 = After of a week, I grabbed to it the trick.
+c = {"all":"I caught to it the hit. (= I got the hang of it; \"coger el golpe\")"}
+@78-10 = I learned... to the force. (= because I had to)
+p = aprendí = I learned · a la fuerza = to the force
++ Aprendí por necesidad. = I learned for necessity.
+e0 = I learned to drive to the force, when I moved myself to the countryside.
+e1 = I learned Spanish to the force, in the work.
+@78-11 = Explained it to me a friend. (= A friend explained it to me.)
+p = me lo explicó = explained it to me · un amigo = a friend
++ Un amigo me enseñó. = A friend taught me.
+e0 = I didn't know to use the app, but explained it to me a friend.
+e1 = Explained it to me a friend and I understood it right away.
+@78-12 = I learned it of memory. (= by heart)
+p = lo aprendí = I learned it · de memoria = of memory
++ Me lo aprendí de memoria. = I learned it to myself of memory.
+e0 = The poem I learned it of memory in the school.
+e1 = I learned it of memory, but I didn't understand it.
+@78-13 = I practiced all the days. (= I used to practice every day.)
+p = practicaba = I practiced (used to practice) · todos los días = all the days
++ Le dedicaba un rato diario. = I dedicated to it a while daily.
+e0 = I practiced all the days, although it be ten minutes.
+e1 = I practiced all the days after of the school.
+@78-14 = I learned from my errors.
+p = aprendí = I learned · de mis errores = from my errors
++ Los errores me enseñaron. = The errors taught me.
+e0 = It wasn't easy, but I learned from my errors.
+e1 = I learned from my errors and now I make it better.
+@78-15 = Still I continue learning.
+p = todavía = still · sigo = I continue · aprendiendo = learning
+- Siempre se aprende algo. = Always one learns something. | A general saying.
+e0 = I speak quite well, but still I continue learning.
+e1 = I carry years cooking (= I've been cooking for years) and still I continue learning.
+@78-16 = To proof and error. (= By trial and error.)
+p = a prueba = to proof (trial) · y error = and error
++ Probando y equivocándome. = Trying and mistaking myself.
+e0 = I learned to cook to proof and error.
+e1 = All the of the computer I learned it to proof and error.
+@78-17 = I threw myself to the water. (= I just dove in.)
+p = me tiré = I threw myself · al agua = to the water
++ Me lancé. = I launched myself.
+e0 = I didn't know nothing of sales, but I threw myself to the water.
+e1 = With the Spanish, I threw myself to the water and I started to speak.
+@78-18 = Nobody is born knowing.
+p = nadie = nobody · nace = is born · sabiendo = knowing
++ Todos empezamos de cero. = All we start from zero.
+e0 = Calm, nobody is born knowing.
+e1 = Ask without fear; nobody is born knowing.
+@78-19 = The practice makes to the master. (= Practice makes perfect.)
+p = la práctica = the practice · hace = makes · al maestro = to the master
++ Practicando se aprende. = Practicing one learns.
+e0 = To the beginning I was very bad, but the practice makes to the master.
+e1 = Continue trying it; the practice makes to the master.
+@78-20 = I learned over the march. (= as I went)
+p = aprendí = I learned · sobre la marcha = over the march (= on the go)
++ Fui aprendiendo en el camino. = I went learning in the road.
+e0 = Nobody trained me; I learned over the march.
+e1 = I learned over the march, with a lot of errors.
+D0 = How well you play the guitar! How did you learn?
+D1 = I learned alone, watching videos in internet.
+D2 = In serious? You didn't take classes?
+D3 = I took a course of theory after, but the basic taught it to me my uncle.
+D4 = And when did you start?
+D5 = I learned to play when I had fifteen years. To the beginning it cost me a lot.
+D6 = I imagine myself.
+D7 = I mistook myself many times, but I practiced all the days.
+D8 = And when did it come out for you?
+D9 = After of some months I grabbed to it the trick. It was to base of practice.
+D10 = I also want to learn.
+D11 = I teach you! I learned from my errors, so I know what not to make. But still I continue learning.
+
+## 79 v2
+@79-01 = First...
+p = primero = first
++ Para empezar... = To start...
+e0 = First we went to the market.
+e1 = First he called me, and then he wrote to me.
+@79-02 = Then...
+p = luego = then (later)
++ Después... = After...
+e0 = Then we went ourselves to dine.
+e1 = We ate and then we gave a turn. (= went for a walk)
+@79-03 = After of that...
+p = después de = after of · eso = that
++ A continuación... = In continuation... (= Next...)
+e0 = After of that, I didn't return to see him.
+e1 = After of that, everything changed.
+@79-04 = While...
+p = mientras = while
+- Mientras tanto... = While so much... (= Meanwhile...) | Starts a sentence on its own, without saying what else was happening.
+e0 = While I was cooking, he put the table. (= set the table)
+e1 = While we were waiting, it started to rain.
+@79-05 = Before of...
+p = antes de = before of
+- Previamente... = Previously... | Formal; not followed by an event.
+e0 = Before of going out, I reviewed the windows.
+e1 = Before of the meeting, I talked with my boss.
+@79-06 = Immediately after...
+p = inmediatamente = immediately · después = after
++ Justo después... = Just after...
+e0 = Immediately after of the crash, arrived the ambulance.
+e1 = Immediately after, called me my mom.
+@79-07 = To the same time...
+p = al mismo tiempo = to the same time
++ A la vez... = To the time... (= At once...)
+e0 = Sounded the phone and, to the same time, they touched the door. (= knocked)
+e1 = To the same time, in the other room, started the party.
+@79-08 = Some minutes after...
+p = unos minutos = some minutes · después = after
++ Al poco rato... = To the little while...
+e0 = Some minutes after, arrived the taxi.
+e1 = I went myself and some minutes after I gave myself account of that I had forgotten the keys.
+@79-09 = The following was...
+p = lo siguiente = the following (thing) · fue = was
++ El siguiente paso fue... = The following step was...
+e0 = The following was to look for apartment.
+e1 = The following was to talk with the bank.
+@79-10 = For last... (= Lastly...)
+p = por último = for last
++ Finalmente... = Finally...
+e0 = For last, we signed the contract.
+e1 = For last, we said goodbye ourselves of all.
+@79-11 = From that moment... (= From that moment on...)
+p = a partir de = from · ese momento = that moment
++ Desde ese momento... = Since that moment...
+e0 = From that moment, we were inseparable.
+e1 = From that moment, everything was more easy.
+@79-12 = In how much... (= As soon as...)
+p = en cuanto = in how much (= as soon as)
++ Apenas... = Barely... (= As soon as...)
+e0 = In how much I arrived, they put me to work.
+e1 = In how much he saw me, he put himself to cry.
+@79-13 = Until that...
+p = hasta que = until
+e0 = We waited and waited until that for end they opened.
+e1 = Everything was going well until that it broke itself down the car.
+@79-14 = Already by then...
+p = ya = already · para entonces = by then (for then)
++ Para ese momento... = By that moment...
+e0 = Already by then we were exhausted.
+e1 = He arrived at the eleven. Already by then all had gone themselves.
+@79-15 = And to the end...
+p = y = and · al final = to the end
++ Y finalmente... = And finally...
+e0 = And to the end, we didn't go to no side. (= anywhere)
+e1 = And to the end, everything was worth the pain.
+@79-16 = Act following... (= Right after that...)
+p = acto = act · seguido = following
++ Inmediatamente... = Immediately...
+e0 = He signed the contract and act following he resigned.
+e1 = Arrived the police. Act following, they closed the street.
+@79-17 = From good ones to first ones... (= Out of the blue...)
+p = de buenas = from good (ones) · a primeras = to first (ones)
++ Así, de la nada... = Like this, from the nothing...
+e0 = From good ones to first ones, he told me that he was going himself.
+e1 = Everything was going well and, from good ones to first ones, it canceled itself. (= out of the blue, it was canceled)
+@79-18 = To the end of a while...
+p = al cabo de = to the end of · un rato = a while
++ Después de un tiempo... = After of a time...
+e0 = To the end of a while, arrived the ambulance.
+e1 = We waited and, to the end of a while, they attended us.
+@79-19 = The first that I made was...
+p = lo primero = the first (thing) · que hice = that I made · fue = was
+- Primero que nada... = First than nothing... (= First of all...) | Starts a list; not about what you did.
+e0 = The first that I made was to call to my mom.
+e1 = To the arrive, the first that I made was to sleep.
+@79-20 = In an opening and closing of eyes... (= In the blink of an eye...)
+p = en un abrir = in an opening · y cerrar = and closing · de ojos = of eyes
++ En un segundo... = In a second...
+e0 = In an opening and closing of eyes, they finished themselves the tickets.
+e1 = In an opening and closing of eyes, already had passed ten years.
+D0 = How was the move?
+D1 = A madness. First arrived the truck late.
+D2 = And then?
+D3 = Then it didn't fit the sofa for the door. While we were trying it, it started to rain.
+D4 = No!
+D5 = Before of that it wetted itself everything, we covered it with plastic. To the same time, my sister was looking for another exit.
+D6 = And what did you do?
+D7 = The following was to remove the door. Some minutes after, entered the sofa.
+D8 = Good!
+D9 = After of that, everything was more fast. In how much it stopped raining, we took out everything.
+D10 = We worked until that we couldn't more. Already by then they were the twelve.
+D11 = For last, we asked for pizza. And to the end, we slept on the floor. From that moment, I swore to not move myself never more!
+
+## 80 v2
+@80-01 = Surely... (= Most likely...)
+p = seguramente = surely (most likely)
++ Lo más seguro es que... = The most sure is that...
+e0 = Surely he stayed himself asleep. (= he overslept)
+e1 = Surely there was a lot of traffic.
+@80-02 = It will have been... (= It must have been...)
+p = habrá sido = it will have been
++ Seguro fue... = Sure it was...
+e0 = It will have been the wind what threw the flowerpot.
+e1 = It will have been an error of the bank.
+@80-03 = He/She must have...
+p = debe haber = he/she must have
++ Tiene que haber... = He/She has to have...
+e0 = The door is open; he must have gone out.
+e1 = It must have happened something, never he arrives late.
+@80-04 = It will have forgotten itself on him/her. (= He/She must have forgotten.)
+p = se le habrá olvidado = it will have forgotten itself on him/her
++ A lo mejor se le olvidó. = At the best it forgot itself on him/her. (= Maybe he/she forgot.)
+e0 = He didn't answer the message. It will have forgotten itself on him.
+e1 = It will have forgotten itself on her that it was today.
+@80-05 = It can be that... (= It may be that...)
+p = puede que = it can be that
++ Es posible que... = It's possible that...
+e0 = It can be that he hasn't seen the email.
+e1 = It can be that he be sick.
+@80-06 = The most probable is that...
+p = lo más probable = the most probable · es que = is that
++ Lo más seguro es que... = The most sure is that...
+e0 = The most probable is that he has lost himself. (= he got lost)
+e1 = The most probable is that they cancel the game.
+@80-07 = It wouldn't seem strange to me that... (= It wouldn't surprise me if...)
+p = no me extrañaría = it wouldn't seem strange to me · que = that
++ No me sorprendería que... = It wouldn't surprise me that...
+e0 = It wouldn't seem strange to me that he resigned.
+e1 = It wouldn't seem strange to me that already she knew it.
+@80-08 = I have the suspicion of that...
+p = tengo = I have · la sospecha = the suspicion · de que = of that
++ Sospecho que... = I suspect that...
+e0 = I have the suspicion of that someone read my diary.
+e1 = I have the suspicion of that they didn't tell us everything.
+@80-09 = Something happened to him/her.
+p = algo = something · le pasó = happened to him/her
+- Algo pasó. = Something happened. | Not specifically to that person.
+e0 = He doesn't answer since yesterday; something happened to him.
+e1 = Something happened to her, she always lets know.
+@80-10 = I have the premonition of that... (= I have a hunch that...)
+p = tengo = I have · el presentimiento = the premonition (hunch) · de que = of that
++ Me da la impresión de que... = It gives me the impression of that...
+e0 = I have the premonition of that already he's not coming.
+e1 = I have the premonition of that something he's plotting.
+@80-11 = Everything indicates that...
+p = todo = everything · indica = indicates · que = that
++ Todo apunta a que... = Everything points to that...
+e0 = Everything indicates that it was an accident.
+e1 = Everything indicates that they went themselves of hurry.
+@80-12 = It would be for... (= It was probably because of...)
+p = sería = it would be · por = for
++ Habrá sido por... = It will have been for...
+e0 = He arrived of bad humor. It would be for the traffic.
+e1 = It would be for the heat that I didn't sleep.
+@80-13 = I don't discard that... (= I don't rule out that...)
+p = no descarto = I don't discard · que = that
++ Puede ser que... = It can be that...
+e0 = I don't discard that it has been to purpose.
+e1 = I don't discard that it return to happen.
+@80-14 = It gives me the impression of that...
+p = me da = it gives me · la impresión = the impression · de que = of that
++ Me parece que... = It seems to me that...
+e0 = It gives me the impression of that they were fought. (= on bad terms)
+e1 = It gives me the impression of that it didn't please him.
+@80-15 = One will have to wait to see.
+p = habrá que = one will have to · esperar = wait · a ver = to see
++ Ya veremos. = Already we'll see.
+e0 = We don't know what happened. One will have to wait to see.
+e1 = One will have to wait to see what says the doctor.
+@80-16 = It smells to me to that... (= I suspect that...)
+p = me huele = it smells to me · a que = to that
++ Sospecho que... = I suspect that...
+e0 = It smells to me to that he's not going to come.
+e1 = It smells to me to that there's something more behind of this.
+@80-17 = I bet to that...
+p = apuesto = I bet · a que = to that
++ Seguro que... = Sure that...
+e0 = I bet to that he stayed himself asleep.
+e1 = I bet to that it was his brother.
+@80-18 = Something tells me that...
+p = algo = something · me dice = tells me · que = that
++ Tengo el presentimiento de que... = I have the premonition of that...
+e0 = Something tells me that it wasn't an accident.
+e1 = Something tells me that already he knew it.
+@80-19 = Tying ends... (= Putting two and two together...)
+p = atando = tying · cabos = (rope) ends
++ Si uno junta las piezas... = If one joins the pieces...
+e0 = Tying ends, I believe that they're going to move themselves.
+e1 = Tying ends, I understood why he didn't want to come.
+@80-20 = What will have happened to him/her? (= What could have happened?)
+p = qué = what · le habrá pasado = will have happened to him/her
+- ¿Le habrá pasado algo? = Will something have happened to him/her? | Asks whether, not what.
+e0 = He doesn't answer since yesterday. What will have happened to him?
+e1 = What will have happened to him? Never he arrives late.
+D0 = Rodrigo didn't arrive to the meeting and he doesn't answer.
+D1 = Surely he stayed himself asleep.
+D2 = I don't know. He never arrives late. Something happened to him.
+D3 = It can be that it has died itself on him the cellphone.
+D4 = Yesterday he was strange. It gives me the impression of that he had problems.
+D5 = It would be for the of the project. They scolded him.
+D6 = I have the suspicion of that he's looking for another job.
+D7 = It wouldn't seem strange to me that he resigned. I have the premonition of that already he has an offer.
+D8 = The most probable is that today he has gone to an interview.
+D9 = Everything indicates that yes. It will have been an interview early.
+D10 = I don't discard that it be that. He must have turned off the cellphone.
+D11 = Good, it will have forgotten itself on him to let know. One will have to wait to see.

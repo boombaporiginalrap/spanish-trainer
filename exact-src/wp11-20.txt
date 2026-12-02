@@ -1,0 +1,1353 @@
+## P11 v2
+@P11-01 = I need to certify a document.
+p = necesito = I need · certificar = to certify · un documento = a document
++ Necesito que me certifiquen esto. = I need that they certify me this.
+e0 = Good days, I need to certify a document.
+e1 = I need to certify a document for migration.
+@P11-02 = How much do you charge for...?
+p = cuánto = how much · cobran = do you (all) charge · por = for
++ ¿Cuánto cuesta...? = How much does... cost?
+e0 = How much do you charge for certifying a copy?
+e1 = How much do you charge for a power notarial?
+@P11-03 = I need a copy certified.
+p = necesito = I need · una copia = a copy · certificada = certified
++ Necesito una copia autenticada. = I need a copy authenticated.
+e0 = Of the passport, I need a copy certified.
+e1 = I need a copy certified of the title. (= diploma)
+@P11-04 = I would like to make a power. (= a power of attorney)
+p = quisiera = I would like · hacer = to make · un poder = a power (of attorney)
++ Quiero otorgar un poder notarial. = I want to grant a power notarial.
+e0 = I would like to make a power so that my lawyer sign for me.
+e1 = I would like to make a power to sell the car.
+@P11-05 = Do they have to be the two present?
+p = tienen que estar = have to be · los dos = the two · presentes = present
++ ¿Tenemos que venir los dos? = Do we have to come the two?
+e0 = To sign, do they have to be the two present?
+e1 = Do they have to be the two present or can one come?
+@P11-06 = What do I have to bring?
+p = qué = what · tengo que = do I have to · traer = bring
++ ¿Qué documentos necesito? = What documents do I need?
+e0 = For the signing, what do I have to bring?
+e1 = What do I have to bring besides of the passport?
+@P11-07 = Can you explain it to me before of signing?
+p = me lo puede explicar = can you explain it to me · antes de firmar = before of signing
++ Antes de firmar, quiero entenderlo bien. = Before of signing, I want to understand it well.
+e0 = My Spanish isn't perfect. Can you explain it to me before of signing?
+e1 = Can you explain it to me before of signing, please?
+@P11-08 = Do I need a translator?
+p = necesito = do I need · un traductor = a translator
++ ¿Necesito un perito traductor? = Do I need an expert translator? (= certified) | Asks how long.
+x ¿Necesito un perito traductor? (Mexico)
+e0 = I don't speak Spanish perfect. Do I need a translator?
+e1 = Do I need a translator official to sign?
+@P11-09 = Where do I sign?
+p = dónde = where · firmo = do I sign
++ ¿Firmo aquí? = Do I sign here?
+e0 = Very good. Where do I sign?
+e1 = Where do I sign, in each sheet?
+@P11-10 = When can I pick it up?
+p = cuándo = when · puedo recogerlo = can I pick it up
+- ¿Cuándo está listo? = When is it ready? | Asks when it's done, not when you can collect it.
+e0 = When can I pick it up?
+e1 = When can I pick it up? I need it the Monday.
+@P11-11 = There's an error in my name.
+p = hay = there is · un error = an error · en mi nombre = in my name
++ Mi nombre está mal escrito. = My name is badly written.
+e0 = Pardon, there's an error in my name.
+e1 = There's an error in my name: it's with two L's.
+@P11-12 = Only I have one surname.
+p = solo tengo = only I have · un apellido = one surname
++ No tengo segundo apellido. = I don't have second surname.
+e0 = Only I have one surname; leave the second in blank.
+e1 = Only I have one surname, like in many countries.
+@P11-13 = Does one need appointment?
+p = se necesita = does one need · cita = appointment
++ ¿Hay que agendar? = Must one schedule?
+e0 = For certifying copies, does one need appointment?
+e1 = Does one need appointment or can I go directly?
+@P11-14 = Is it valid in the foreign? (= abroad)
+p = es válido = is it valid · en el extranjero = in the foreign (abroad)
++ ¿Me sirve en otro país? = Does it serve me in another country?
+e0 = Is it valid in the foreign or do I need apostille?
+e1 = This power, is it valid in the foreign?
+@P11-15 = How many copies do I need?
+p = cuántas copias = how many copies · necesito = do I need
+- ¿Traigo copias? = Do I bring copies? | Yes/no, not how many.
+e0 = How many copies do I need, one or two?
+e1 = How many copies do I need of the identification?
+@P11-16 = Could you read it to me in high voice? (= aloud)
+p = me lo podría leer = could you read it to me · en voz alta = in high voice (aloud)
+- ¿Lo podemos leer juntos? = Can we read it together? | You read too.
+e0 = My Spanish written isn't very good. Could you read it to me in high voice?
+e1 = Could you read it to me in high voice before of signing?
+@P11-17 = Can I sign in representation of...? (= on behalf of)
+p = puedo firmar = can I sign · en representación de = in representation of
++ ¿Puedo firmar por...? = Can I sign for...?
+e0 = My wife is of trip. Can I sign in representation of her?
+e1 = Can I sign in representation of the company?
+@P11-18 = Do you give me a copy simple? (= a plain copy, not certified)
+p = me da = do you give me · una copia = a copy · simple = simple (plain)
++ ¿Me da una fotocopia? = Do you give me a photocopy?
+e0 = Besides of the certified one, do you give me a copy simple?
+e1 = Do you give me a copy simple for me?
+@P11-19 = Do the fees include taxes?
+p = los honorarios = the fees (honoraria) · incluyen = include · impuestos = taxes
++ ¿El precio ya incluye el IVA? = Does the price already include the VAT? | IVA = VAT; in PR the sales tax is the IVU.
+e0 = Before of signing, do the fees include taxes?
+e1 = Do the fees include taxes or is it apart?
+@P11-20 = I need that it be ready for the... (= I need it ready by the...)
+p = necesito que = I need that · esté listo = it be ready · para el = for the (= by the)
++ Lo necesito para el... = I need it for the...
+e0 = I need that it be ready for the Monday; I travel the Tuesday.
+e1 = I need that it be ready for the fifteen without fail.
+D0 = Notary's office twelve, good days.
+D1 = Good days. I need to certify a document and I would like to make a power. Does one need appointment?
+D2 = For the power, yes. For what is it?
+D3 = So that my lawyer sign for me. Is it valid in the foreign?
+D4 = If you apostille it, yes.
+D5 = What do I have to bring?
+D6 = Your passport and a copy.
+D7 = Do I need a translator? My Spanish isn't perfect.
+D8 = If you don't understand well, yes, one official.
+D9 = And how much do you charge for the power?
+D10 = Three thousand pesos. The fees of the translator are apart.
+D11 = Perfect. Ah, and only I have one surname.
+D12 = There's no problem. We leave it like that.
+D13 = Thanks. When can I pick it up?
+H0 = Do you bring your identification?
+H1 = Read with attention before of signing.
+H2 = Sign in each sheet and put your rubric.
+H3 = We need two witnesses.
+H4 = Put your fingerprint here.
+H5 = It's ready in three days working.
+H6 = The fees are apart.
+W0 = the notary's office
+W1 = the notary
+W2 = to certify
+W3 = the power notarial (= power of attorney)
+W4 = the signature
+W5 = the rubric (= initials / short signature)
+W6 = the witness
+W7 = the print (= fingerprint)
+W8 = the fees (the honoraria)
+W9 = the deed (literally: the writing)
+
+## P12 v2
+@P12-01 = I would like to report a sinister. (= an incident; insurance word for an accident or loss)
+p = quisiera = I would like · reportar = to report · un siniestro = a "sinister" (an insured incident)
++ Quiero abrir un reclamo. = I want to open a claim.
+e0 = Good afternoons, I would like to report a sinister.
+e1 = I would like to report a sinister; they crashed me the car.
+@P12-02 = They crashed me. (= Someone crashed into me.)
+p = me chocaron = they crashed (into) me
++ Me chocó otro carro. = Crashed me another car.
+e0 = They crashed me from behind in a traffic light.
+e1 = They crashed me and the other went himself.
+@P12-03 = My number of policy is...
+p = mi número = my number · de póliza = of policy · es = is
++ La póliza es la... = The policy is the...
+e0 = My number of policy is four, five, eight...
+e1 = My number of policy is the one that ends in thirty.
+@P12-04 = What does my policy cover?
+p = qué cubre = what does... cover · mi póliza = my policy
++ ¿Qué incluye el seguro? = What does the insurance include?
+e0 = Before of nothing, what does my policy cover?
+e1 = What does my policy cover in case of theft?
+@P12-05 = How much is the deductible?
+p = cuánto es = how much is · el deducible = the deductible
++ ¿Cuánto me toca pagar a mí? = How much does it touch me to pay to me?
+e0 = For this repair, how much is the deductible?
+e1 = How much is the deductible if it was my fault?
+@P12-06 = It wasn't my fault.
+p = no fue = it wasn't · mi culpa = my fault
++ Yo no tuve la culpa. = I didn't have the fault.
+e0 = It wasn't my fault; the other passed himself the light in red.
+e1 = It wasn't my fault, I was parked.
+@P12-07 = I have photos of the damage.
+p = tengo = I have · fotos = photos · del daño = of the damage
++ Saqué fotos. = I took out photos.
+e0 = I have photos of the damage and of the other plate.
+e1 = I have photos of the damage; do I send them to you?
+@P12-08 = When arrives the adjuster?
+p = cuándo = when · llega = arrives · el ajustador = the adjuster
+- ¿Cuánto tarda el perito? = How much does the expert take? (= How long?) | Asks how long, and "perito" is used in other countries.
+e0 = I'm in the corner. When arrives the adjuster?
+e1 = When arrives the adjuster? I carry an hour here.
+@P12-09 = How much does the reimbursement take? (= How long does the reimbursement take?)
+p = cuánto tarda = how much does... take · el reembolso = the reimbursement
++ ¿Cuándo me devuelven el dinero? = When do you all return me the money?
+e0 = Already I paid the consultation. How much does the reimbursement take?
+e1 = How much does the reimbursement take, more or less?
+@P12-10 = I want to report a theft.
+p = quiero = I want · reportar = to report · un robo = a theft
+- Me robaron... = They robbed me... | Says what happened, not that you're filing a report.
+e0 = I want to report a theft; they took off me the cellphone in the metro.
+e1 = I want to report a theft of my bicycle.
+@P12-11 = To what workshop do I take it?
+p = a qué taller = to what workshop · lo llevo = do I take it
++ ¿Cuál es el taller autorizado? = Which is the workshop authorized?
+e0 = To what workshop do I take it? Do you have agreement with some?
+e1 = To what workshop do I take it so that cover it the insurance?
+@P12-12 = What number of report do you give me?
+p = qué número = what number · de reporte = of report · me da = do you give me
++ ¿Me da un número de folio? = Do you give me a number of folio?
+e0 = Before of hanging up, what number of report do you give me?
+e1 = What number of report do you give me to give it follow-up?
+@P12-13 = They rejected me the claim.
+p = me rechazaron = they rejected me · el reclamo = the claim
++ No me aprobaron el reclamo. = They didn't approve me the claim.
+e0 = They rejected me the claim and I don't understand why.
+e1 = They rejected me the claim; I want to appeal.
+@P12-14 = Can you send it to me for written? (= in writing)
+p = me lo puede mandar = can you send it to me · por escrito = for written (in writing)
++ Lo quiero por escrito. = I want it for written.
+e0 = Can you send it to me for written, please?
+e1 = Can you send it to me for written to the email?
+@P12-15 = Who pays the crane? (= the tow truck)
+p = quién paga = who pays · la grúa = the crane (tow truck)
++ ¿La grúa la cubre el seguro? = The crane, covers it the insurance?
+e0 = The car doesn't start. Who pays the crane?
+e1 = Who pays the crane, you all or I?
+@P12-16 = I want to increase the coverage.
+p = quiero = I want · aumentar = to increase · la cobertura = the coverage
++ Quiero ampliar la póliza. = I want to expand the policy.
+e0 = I bought myself a car new; I want to increase the coverage.
+e1 = I want to increase the coverage to include theft.
+@P12-17 = Does this affect my premium?
+p = esto afecta = does this affect · mi prima = my premium
+- ¿Me va a subir el seguro? = Is it going to raise me the insurance? | Casual; asks only if the price rises.
+e0 = If I report the crash, does this affect my premium?
+e1 = Does this affect my premium of the next year?
+@P12-18 = How much time do I have to report it?
+p = cuánto tiempo = how much time · tengo = do I have · para reportarlo = to report it
++ ¿Hay un plazo para reclamar? = Is there a deadline to claim?
+e0 = Barely today I saw it. How much time do I have to report it?
+e1 = How much time do I have to report it without losing the coverage?
+@P12-19 = I'm not conforming with the amount. (= not satisfied with the amount)
+p = no estoy conforme = I'm not conforming · con el monto = with the amount
+- Me parece muy poco. = It seems to me very little. | Plainer, less formal.
+e0 = The repair costs the double. I'm not conforming with the amount.
+e1 = I'm not conforming with the amount that they offer me.
+@P12-20 = Can you explain to me the exclusions?
+p = me puede explicar = can you explain to me · las exclusiones = the exclusions
++ ¿Qué no cubre? = What doesn't it cover?
+e0 = Before of contracting, can you explain to me the exclusions?
+e1 = Can you explain to me the exclusions of the policy?
+D0 = Insurances Andes, in what can I help you?
+D1 = I would like to report a sinister. They crashed me in a traffic light.
+D2 = Are there people injured?
+D3 = No, we're well. My number of policy is four, five, eight, two.
+D4 = Thanks. Don't move yourself from the place and don't sign nothing.
+D5 = Of agreement. It wasn't my fault; the other passed himself the light in red. I have photos of the damage.
+D6 = Perfect. Send them by the app.
+D7 = When arrives the adjuster?
+D8 = In some forty minutes.
+D9 = The car doesn't start. Who pays the crane?
+D10 = Covers it your policy.
+D11 = And how much is the deductible? To what workshop do I take it?
+D12 = If it wasn't your fault, you don't pay deductible. The adjuster tells you the workshop.
+D13 = Very good. What number of report do you give me?
+H0 = Are there people injured?
+H1 = Where occurred the sinister? (= the incident)
+H2 = Don't move yourself from the place.
+H3 = Don't sign nothing until that arrive the adjuster.
+H4 = Your policy doesn't cover that damage.
+H5 = It touches you to pay the deductible.
+H6 = Your number of report is...
+W0 = the policy
+W1 = the "sinister" (= insured incident: an accident or loss)
+W2 = the claim | Also: la reclamación
+W3 = the deductible
+W4 = the adjuster | Also: el perito, el liquidador
+W5 = the insurer (= insurance company)
+W6 = the reimbursement
+W7 = the crane (= tow truck)
+W8 = the workshop (= repair shop)
+W9 = the plate (= license plate) | Also: la tablilla (PR); in DR, la placa
+
+## P13 v2
+@P13-01 = I want to make a denunciation. (= to file a police report)
+p = quiero = I want · hacer = to make · una denuncia = a denunciation (a police report)
++ Vengo a poner una denuncia. = I come to put a denunciation.
+e0 = Good afternoons, I want to make a denunciation.
+e1 = I want to make a denunciation for theft.
+@P13-02 = They robbed me the wallet. (= They stole my wallet; cartera = wallet, or purse in some countries)
+p = me robaron = they robbed me (stole from me) · la cartera = the wallet
++ Me robaron la billetera. = They robbed me the billfold.
+e0 = They robbed me the wallet in the market.
+e1 = They robbed me the wallet with all my cards.
+@P13-03 = I lost my passport.
+p = perdí = I lost · mi pasaporte = my passport
++ Se me perdió el pasaporte. = It lost itself on me the passport. (= I lost my passport.)
+e0 = I lost my passport and the embassy asks me for a denunciation.
+e1 = I lost my passport yesterday in the taxi.
+@P13-04 = It happened around of the...
+p = pasó = it happened · alrededor de = around · las = the (hour)
++ Fue como a las... = It was like at the...
+e0 = It happened around of the ten of the night.
+e1 = It happened around of the three, going out of the bank.
+@P13-05 = I didn't see on him the face.
+p = no le vi = I didn't see (on him) · la cara = the face
++ No lo vi bien. = I didn't see him well.
+e0 = Everything was very fast; I didn't see on him the face.
+e1 = I didn't see on him the face, but he carried a cap red.
+@P13-06 = It was a man of some... years.
+p = era = it was · un hombre = a man · de unos = of some (about) · ... años = ... years
++ Tendría unos... años. = He would have some... years. (= He must have been about...)
+e0 = It was a man of some thirty years, thin.
+e1 = It was a man of some twenty years, in motorcycle.
+@P13-07 = I need a copy of the denunciation.
+p = necesito = I need · una copia = a copy · de la denuncia = of the denunciation
++ ¿Me da una constancia? = Do you give me a certificate?
+e0 = For the insurance, I need a copy of the denunciation.
+e1 = I need a copy of the denunciation for the embassy.
+@P13-08 = He threatened me with a knife.
+p = me amenazó = he threatened me · con un cuchillo = with a knife
+- Tenía un arma. = He had a weapon. | Usually means a gun; not a knife.
+e0 = He threatened me with a knife and asked me for the cellphone.
+e1 = He threatened me with a knife in the stop of the bus.
+@P13-09 = Do you obtain me an interpreter? (= Can you get me an interpreter?)
+p = me consigue = do you obtain me · un intérprete = an interpreter
+- ¿Hay alguien que hable inglés? = Is there someone that speak English? | Asks for any English speaker.
+e0 = It's complicated. Do you obtain me an interpreter?
+e1 = Do you obtain me an interpreter of English?
+@P13-10 = I want to call to my embassy.
+p = quiero = I want · llamar = to call · a mi embajada = to my embassy
+- Necesito contactar a mi consulado. = I need to contact to my consulate. | The consulate, not the embassy.
+e0 = I'm foreigner. I want to call to my embassy.
+e1 = Before of signing, I want to call to my embassy.
+@P13-11 = They carried for themselves... (= They took...)
+p = se llevaron = they carried for themselves
++ Me quitaron... = They took from me...
+e0 = They carried for themselves the computer and the passport.
+e1 = They broke the window and they carried for themselves everything.
+@P13-12 = They entered to rob to my house. (= They broke into my house.)
+p = entraron = they entered · a robar = to rob · a mi casa = (to) my house
++ Hubo un robo en mi casa. = There was a robbery in my house.
+e0 = Last night they entered to rob to my house.
+e1 = They entered to rob to my house while I was of trip.
+@P13-13 = What do I have to make now?
+p = qué = what · tengo que hacer = do I have to make · ahora = now
++ ¿Cuál es el siguiente paso? = Which is the following step?
+e0 = Already I made the denunciation. What do I have to make now?
+e1 = What do I have to make now with the cards?
+@P13-14 = There's a camera in the corner.
+p = hay = there is · una cámara = a camera · en la esquina = in the corner
+- Lo pudo grabar una cámara. = It could record it a camera. | A guess, no camera located.
+e0 = There's a camera in the corner; maybe it recorded it.
+e1 = There's a camera in the corner of the store.
+@P13-15 = Can you repeat me more slowly?
+p = me puede repetir = can you repeat me · más despacio = more slowly
+- ¿Puede hablar más despacio? = Can you talk more slowly? | Slower from now on, not repeating.
+e0 = Pardon, can you repeat me more slowly?
+e1 = Can you repeat me more slowly the last part?
+@P13-16 = I want that it be recorded in the denunciation.
+p = quiero que = I want that · conste = it be recorded (it stand) · en la denuncia = in the denunciation
++ Que quede escrito, por favor. = That it stay written, please.
+e0 = Also he pushed me; I want that it be recorded in the denunciation.
+e1 = I want that it be recorded in the denunciation that there was a witness.
+@P13-17 = Already I blocked my cards.
+p = ya = already · bloqueé = I blocked · mis tarjetas = my cards
+- Ya cancelé las tarjetas. = Already I canceled the cards. | Canceled for good, not blocked.
+e0 = Yes, already I blocked my cards from the app.
+e1 = Already I blocked my cards; it lacks me the cellphone.
+@P13-18 = Is there some possibility of recovering it?
+p = hay = is there · alguna posibilidad = some possibility · de recuperarlo = of recovering it
++ ¿Lo podrán encontrar? = Will they be able to find it?
+e0 = It had photos important. Is there some possibility of recovering it?
+e1 = Is there some possibility of recovering it with the camera of the store?
+@P13-19 = I have fear of that he return.
+p = tengo miedo = I have fear · de que vuelva = of that he return
+- No me siento seguro en casa. = I don't feel myself safe in house. | General; a woman says "segura".
+e0 = He knows where I live; I have fear of that he return.
+e1 = I have fear of that he return this night.
+@P13-20 = Do you all let me know if you find something?
+p = me avisan = do you all let me know · si encuentran = if you find · algo = something
++ ¿Me llaman si hay novedades? = Do you call me if there are novelties? (= news)
+e0 = Here is my number. Do you all let me know if you find something?
+e1 = Do you all let me know if you find something, please?
+D0 = Good afternoons. What happened to you?
+D1 = I want to make a denunciation. They robbed me the wallet.
+D2 = Are you wounded?
+D3 = No, but he threatened me with a knife.
+D4 = At what hour did it occur and where?
+D5 = It happened around of the nine, in the street Bolívar. There's a camera in the corner.
+D6 = How was the person?
+D7 = It was a man of some twenty-five years. I didn't see on him the face; he carried hood.
+D8 = What did they rob from you exactly?
+D9 = They carried for themselves the wallet with two cards and the license.
+D10 = Read your declaration and sign here, to the foot.
+D11 = Can you repeat me more slowly?
+D12 = Sign here below. Here you have your number of denunciation.
+D13 = Thanks. I need a copy of the denunciation for the bank. What do I have to make now?
+H0 = What happened to you?
+H1 = At what hour did it occur?
+H2 = How was the person?
+H3 = What did they rob from you exactly?
+H4 = Are you wounded?
+H5 = Read your declaration and sign.
+H6 = Here you have your number of denunciation.
+W0 = the denunciation (= police report)
+W1 = the police station | Also: el cuartel (PR), el destacamento (DR), la comandancia
+W2 = the robbery (= theft)
+W3 = the assault (= mugging / holdup)
+W4 = the wallet (or purse) | Also: la billetera (wallet); in some countries la cartera is a handbag
+W5 = the suspect
+W6 = the declaration (= statement)
+W7 = the embassy
+W8 = the consulate
+W9 = the witness
+
+## P14 v2
+@P14-01 = Do you take me to...?
+p = me lleva = do you take me · a = to
++ A..., por favor. = To..., please.
+e0 = Good ones. Do you take me to the terminal north?
+e1 = Do you take me to this address, please?
+@P14-02 = How much do you charge me until...?
+p = cuánto = how much · me cobra = do you charge me · hasta = until
++ ¿Cuánto sale hasta...? = How much does it come out until...?
+e0 = How much do you charge me until the center?
+e1 = How much do you charge me until the terminal of buses?
+@P14-03 = Do you use taximeter? (= the meter)
+p = usa = do you use · taxímetro = taximeter
++ ¿Pone el taxímetro? = Do you put the taximeter?
+e0 = Before of going out, do you use taximeter?
+e1 = Do you use taximeter or is it rate fixed?
+@P14-04 = Here is fine.
+p = aquí = here · está bien = is fine
++ Déjeme aquí. = Leave me here.
+e0 = Here is fine, thanks.
+e1 = Here is fine; I walk the rest.
+@P14-05 = In the next to the right.
+p = en la próxima = in the next (one) · a la derecha = to the right
++ Dé vuelta a la derecha en la siguiente. = Give turn to the right in the following.
+e0 = In the next to the right, please.
+e1 = Continue straight and in the next to the right.
+@P14-06 = Can you wait me a moment?
+p = me puede esperar = can you wait me · un momento = a moment
++ Espéreme cinco minutos. = Wait me five minutes.
+e0 = Can you wait me a moment? I go for a suitcase.
+e1 = Can you wait me a moment here? Already I return.
+@P14-07 = I have a little of hurry. (= I'm in a bit of a hurry.)
+p = tengo = I have · un poco = a little · de prisa = of hurry
+- Voy tarde. = I go late. | Late already, not just hurrying.
+e0 = I have a little of hurry; my flight goes out at the six. (= leaves)
+e1 = I have a little of hurry. Is there a road more fast?
+@P14-08 = Do you accept card?
+p = acepta = do you accept · tarjeta = card
++ ¿Puedo pagar con tarjeta? = Can I pay with card?
+e0 = Before of going up: do you accept card?
+e1 = Do you accept card or only cash?
+@P14-09 = Do you have change of...? (= change for...)
+p = tiene = do you have · cambio = change · de = of (for)
+x ¿Tiene vuelto? (Southern Cone)
+e0 = Do you have change of five hundred?
+e1 = Pardon, do you have change of a bill big?
+@P14-10 = Already I asked for a car by the app.
+p = ya = already · pedí = I asked for (ordered) · un carro = a car · por la app = by the app
++ Ya pedí un Uber. = Already I asked for an Uber.
+x Ya pedí un Uber. / Ya pedí un auto.
+e0 = No, thanks, already I asked for a car by the app.
+e1 = Already I asked for a car by the app; it arrives in three minutes.
+@P14-11 = Are you...?
+p = usted es = are you
++ ¿Viene por...? = Do you come for...?
+e0 = Hello, are you Carlos?
+e1 = Are you the one of the car gray?
+@P14-12 = I'm in the corner.
+p = estoy = I am · en la esquina = in the corner
+- Estoy afuera del... = I'm outside of the... | Names a building, not the corner.
+e0 = I'm in the corner, next to the pharmacy.
+e1 = I'm in the corner of in front.
+@P14-13 = Can you open the trunk?
+p = puede abrir = can you open · el baúl = the trunk
++ ¿Puede abrir el maletero? = Can you open the trunk? ("maletero")
++ ¿Puede abrir el baúl? = Can you open the trunk? ("baúl") | PR and DR.
+x ¿Puede abrir el maletero / el baúl?
+e0 = I bring a suitcase. Can you open the trunk?
+e1 = Can you open the trunk, please?
+@P14-14 = Can you lower the air?
+p = puede bajar = can you lower · el aire = the air
+x ¿Le puede bajar al aire? (Mexico)
+e0 = Pardon, can you lower the air?
+e1 = Can you lower the air or open the window?
+@P14-15 = He left me in another place.
+p = me dejó = he left me · en otro lugar = in another place
++ No me dejó donde pedí. = He didn't leave me where I asked.
+e0 = The driver left me in another place.
+e1 = He left me in another place and he charged me of more.
+@P14-16 = Can you leave me in the door?
+p = me puede dejar = can you leave me · en la puerta = in the door
++ ¿Me deja enfrente? = Do you leave me in front?
+e0 = It's raining. Can you leave me in the door?
+e1 = Can you leave me in the door of the hotel?
+@P14-17 = Better let's go ourselves for...
+p = mejor = better · vámonos = let's go · por = for
++ ¿Y si nos vamos por...? = And if we go ourselves for...?
+e0 = Better let's go ourselves for the avenue; the center is impossible.
+e1 = Better let's go ourselves for the bridge.
+@P14-18 = Go with calm, please.
+p = vaya = go · con calma = with calm · por favor = please
++ Más despacio, por favor. = More slowly, please.
+e0 = I don't have hurry. Go with calm, please.
+e1 = Go with calm, please; I'm dizzying myself. (= I'm getting carsick)
+@P14-19 = Stop where you can.
+p = pare = stop · donde pueda = where you can
++ Donde pueda orillarse. = Where you can edge yourself.
+e0 = Here already it is. Stop where you can.
+e1 = Stop where you can, I walk.
+@P14-20 = Do you give me a proof? (= a receipt)
+p = me da = do you give me · un comprobante = a proof (receipt)
++ ¿Me da un ticket? = Do you give me a ticket?
+e0 = It's for the company. Do you give me a proof?
+e1 = Do you give me a proof with the date?
+D0 = Good afternoons. To where do I carry you?
+D1 = Do you take me to the terminal two of the airport? I have a little of hurry.
+D2 = Clear. There's a lot of traffic for the center.
+D3 = Do you use taximeter?
+D4 = To the airport it's rate fixed: three hundred.
+D5 = It's fine. Do you accept card?
+D6 = Only cash, pardon.
+D7 = There's no problem. Can you open the trunk? I bring a suitcase.
+D8 = Ready. Put on yourself the belt.
+D9 = Pardon, can you lower the air?
+D10 = Yes, clear. Does it seem to you if I go myself for the ring road?
+D11 = Yes, perfect. ... There, the terminal two. Here is fine.
+D12 = They're three hundred.
+D13 = Do you have change of five hundred?
+H0 = To where do I carry you?
+H1 = For where do you want that I go myself?
+H2 = There's a lot of traffic for the center.
+H3 = Does it seem to you if I go myself for the ring road?
+H4 = They're a hundred twenty.
+H5 = I don't bring change.
+H6 = Put on yourself the belt.
+W0 = the taximeter (= meter)
+W1 = the fare (the rate)
+W2 = the driver | Also: el chofer, el taxista
+W3 = the trunk | Also: el maletero
+W4 = the change (money)
+W5 = the corner
+W6 = the traffic light
+W7 = the block
+W8 = the stop of taxis (= taxi stand)
+W9 = the car
+
+## P15 v2
+@P15-01 = Does this bus go to...?
+p = este autobús = this bus · va a = go to
+- ¿Pasa por...? = Does it pass by...? | Passes by; it may not end there.
+e0 = Pardon, does this bus go to the plaza?
+e1 = Does this bus go to the university?
+c = Does this bus go for...? ("guagua" = bus)
+@P15-02 = Where do I lower myself for...? (= Where do I get off for...?)
+p = dónde = where · me bajo = do I lower myself (get off) · para = for
++ ¿Cuál es la parada para...? = Which is the stop for...?
+e0 = Where do I lower myself for the museum?
+e1 = Where do I lower myself for the hospital general?
+@P15-03 = Do you let me know when we arrive?
+p = me avisa = do you let me know · cuando lleguemos = when we arrive
++ ¿Me dice dónde bajarme? = Do you tell me where to lower myself? (= where to get off)
+e0 = I go to the plaza. Do you let me know when we arrive?
+e1 = Do you let me know when we arrive to the avenue Juárez?
+@P15-04 = How much is the fare?
+p = cuánto es = how much is · el pasaje = the fare (the passage)
++ ¿Cuánto cuesta el boleto? = How much does the ticket cost?
+e0 = How much is the fare until the center?
+e1 = How much is the fare with card?
+@P15-05 = Where do I recharge the card?
+p = dónde = where · recargo = do I recharge (top up) · la tarjeta = the card
++ ¿Dónde le pongo saldo a la tarjeta? = Where do I put balance to the card?
+e0 = Pardon, where do I recharge the card?
+e1 = Where do I recharge the card of the metro?
+@P15-06 = What line takes me to...?
+p = qué línea = what line · me lleva = takes me · a = to
++ ¿Cómo llego en metro a...? = How do I arrive in metro to...?
+e0 = What line takes me to the station Insurgentes?
+e1 = What line takes me to the cathedral?
+@P15-07 = Where do I have to transfer?
+p = dónde = where · tengo que = do I have to · transbordar = transfer
++ ¿Dónde cambio de línea? = Where do I change of line?
+e0 = To go to the airport, where do I have to transfer?
+e1 = Where do I have to transfer for the line three?
+@P15-08 = In what direction?
+p = en qué = in what · dirección = direction
++ ¿De qué lado? = Of what side?
+e0 = For the center, in what direction?
+e1 = In what direction, toward Pantitlán or Observatorio?
+@P15-09 = Each how much does it pass? (= How often does it come?)
+p = cada cuánto = each how much (= how often) · pasa = does it pass
++ ¿Cada cuánto viene? = Each how much does it come?
+e0 = Each how much passes the forty-two?
+e1 = Each how much does it pass the Sundays?
+@P15-10 = Already passed the...?
+p = ya = already · pasó = passed · el = the
++ ¿Se me fue el...? = Did it go itself on me the...? (= Did I miss the...?)
+e0 = Excuse me, already passed the ten?
+e1 = Already passed the last bus?
+@P15-11 = I get myself off in the corner! (= I'm getting off at the corner!)
+p = me bajo = I get (myself) off · en la esquina = at the corner
++ En la esquina, por favor. = In the corner, please.
+e0 = I get myself off in the corner, please!
+e1 = I get myself off here, please!
+cdr = I dismount in the corner. (= I'm getting off at the corner; "desmontarse")
+@P15-12 = Is it occupied? (= Is it taken?)
+p = está = is it · ocupado = occupied
++ ¿Está libre? = Is it free?
+e0 = Pardon, is it occupied?
+e1 = Is occupied this seat?
+@P15-13 = With permission. (= Excuse me, to get past)
+p = con = with · permiso = permission
++ Permiso. = Permission.
+e0 = With permission, I lower myself here.
+e1 = With permission, with permission...
+@P15-14 = Sit yourself, please. (= take my seat)
+p = siéntese = sit yourself · por favor = please
++ Tome mi lugar. = Take my place.
+e0 = Ma'am, sit yourself, please.
+e1 = Sit yourself, please; I lower myself soon.
+@P15-15 = Until what hour is there metro?
+p = hasta qué hora = until what hour · hay metro = is there metro
+- ¿A qué hora cierra el metro? = At what hour does the metro close? | Asks when stations close.
+e0 = Until what hour is there metro the Saturdays?
+e1 = Until what hour is there metro? I don't want to stay myself without transport.
+@P15-16 = Do you open me the door of behind? (= the back door)
+p = me abre = do you open me · la puerta = the door · de atrás = of behind (the back)
++ ¡Atrás, por favor! = Behind, please! (= back door)
+e0 = Pardon! Do you open me the door of behind?
+e1 = Do you open me the door of behind, please? I lower myself here.
+@P15-17 = Which suits me more to arrive to...?
+p = cuál = which · me conviene más = suits me more · para llegar a = to arrive to
+- ¿Qué es lo más rápido para ir a...? = What is the most fast to go to...? | Fastest, not best overall.
+e0 = Which suits me more to arrive to the airport?
+e1 = Which suits me more to arrive to the university, the metro or the bus?
+@P15-18 = I believe that I took the one that wasn't. (= I took the wrong one.)
+p = creo que = I believe that · tomé = I took · el que no era = the one that wasn't
++ Me subí al equivocado. = I raised myself to the mistaken one. (= I got on the wrong one.)
+e0 = This one doesn't go to the center? I believe that I took the one that wasn't.
+e1 = I believe that I took the one that wasn't. Where do I lower myself?
+@P15-19 = Is a lot missing for...? (= Is it much farther to...?)
+p = falta mucho = is a lot missing · para = for (until)
+- ¿Cuántas paradas faltan para...? = How many stops are missing for...? | Asks for a number of stops.
+e0 = Pardon, is a lot missing for the plaza?
+e1 = Is a lot missing for the station central?
+@P15-20 = It passed itself on me the stop. (= I missed my stop.)
+p = se me pasó = it passed itself on me · la parada = the stop
++ Me pasé de parada. = I passed myself of stop.
+e0 = Oh, it passed itself on me the stop!
+e1 = It passed itself on me the stop. How do I return?
+D0 = Pardon, does this bus go to the avenue Reforma?
+D1 = No, this one goes to the north. Take the one that says "Reforma".
+D2 = Each how much does it pass?
+D3 = Each ten minutes. There it comes.
+D4 = How much is the fare?
+D5 = Ten pesos. Move yourselves for behind. (= Move to the back.)
+D6 = Excuse me, is it occupied?
+D7 = No, sit yourself.
+D8 = Thanks. Where do I lower myself for the museum?
+D9 = In the plaza. Then take the metro, line two.
+D10 = Do you let me know when we arrive?
+D11 = Yes. ... It's here.
+D12 = With permission! ... Pardon, where do I recharge the card of the metro?
+D13 = In the machines, next to the turnstiles.
+H0 = Go up, go up. (= Get on, get on; the bus helper calling out)
+H1 = Move yourselves for behind, please. (= Move to the back.)
+H2 = Next station...
+H3 = Permit to go down before of going up. (= Let people off before getting on.)
+H4 = You don't have balance sufficient.
+H5 = End of the route.
+H6 = Not that one; take the one that says "Centro".
+W0 = the bus | Also: la guagua (PR, DR), el bus
+W1 = the stop
+W2 = the fare (the passage) | Also: el boleto, la tarifa
+W3 = the card (= transit card)
+W4 = to recharge (= to top up)
+W5 = the line
+W6 = to transfer (= to change lines)
+W7 = the platform
+W8 = the route
+W9 = the seat
+
+## P16 v2
+@P16-01 = A ticket for..., please.
+p = un boleto = a ticket · para = for (to) · por favor = please
++ Un pasaje para... = A passage for... (= a ticket to) | South America; also PR and DR.
+x Un pasaje para... (South America)
+e0 = A ticket for Ponce, please.
+e1 = A ticket for Mendoza, please, for tomorrow.
+c = A passage for..., please. (= A ticket to...)
+@P16-02 = At what hour does the next go out? (= leave)
+p = a qué hora = at what hour · sale = does... go out · el próximo = the next (one)
++ ¿Cuándo sale el siguiente? = When does the following go out?
+e0 = For Puebla, at what hour does the next go out?
+e1 = At what hour does the next go out? It went itself on me the one of the eight. (= I missed it)
+@P16-03 = Is it direct or does it make stops?
+p = es directo = is it direct · o hace = or does it make · escalas = stops (layovers)
+- ¿Para en muchos lugares? = Does it stop in many places? | Asks how many stops.
+e0 = Is it direct or does it make stops in the road?
+e1 = Before of buying, is it direct or does it make stops?
+@P16-04 = How much does the trip last? (= How long does the trip last?)
+p = cuánto = how much · dura = last · el viaje = the trip
++ ¿Cuántas horas son? = How many hours are they?
+e0 = How much does the trip last until the coast?
+e1 = How much does the trip last in the nocturnal?
+@P16-05 = Do you have seat of window?
+p = tiene = do you have · asiento = seat · de ventanilla = of window
+- Quiero ventanilla. = I want window. | A request, not a question.
+e0 = Do you have seat of window in the side right?
+e1 = Do you have seat of window? If not, aisle.
+@P16-06 = From what platform does it go out? (= leave)
+p = de qué andén = from what platform · sale = does it go out
+- ¿Por qué puerta se aborda? = By what door does one board? | A gate, not a platform.
+e0 = Excuse me, from what platform does the one of Mayagüez go out?
+e1 = From what platform does it go out? I don't see it in the screen.
+@P16-07 = Where do I document the suitcase? (= check the suitcase)
+p = dónde = where · documento = do I document (check) · la maleta = the suitcase
+- ¿Dónde dejo el equipaje? = Where do I leave the luggage? | Could mean storage, not checking it on the bus.
+e0 = Where do I document the suitcase big?
+e1 = Where do I document the suitcase, here or below?
+@P16-08 = I want to change my ticket.
+p = quiero = I want · cambiar = to change · mi boleto = my ticket
+- ¿Puedo cambiar la fecha? = Can I change the date? | Only the date.
+e0 = I want to change my ticket for the Thursday.
+e1 = I want to change my ticket; does it have cost?
+@P16-09 = Does it make a stop to eat?
+p = hace = does it make · una parada = a stop · para comer = to eat
+- ¿Para en algún lado? = Does it stop in some side? | Any stop, not a meal stop.
+e0 = They're ten hours. Does it make a stop to eat?
+e1 = Does it make a stop to eat or do I take something?
+@P16-10 = Is this the one of the...? (= the... o'clock one)
+p = este es = is this · el de las = the one of the (hour)
+- ¿Este va a...? = Does this one go to...? | Asks the destination, not the time.
+e0 = Pardon, is this the one of the ten for Mérida?
+e1 = Is this the one of the nine and half?
+@P16-11 = I believe that you're in my seat.
+p = creo que = I believe that · está = you are · en mi asiento = in my seat
+- Ese es mi lugar. = That is my place. | Blunter.
+e0 = Pardon, I believe that you're in my seat. I have the twelve.
+e1 = I believe that you're in my seat; do you let me see your ticket?
+@P16-12 = Is there discount for students?
+p = hay = is there · descuento = discount · para estudiantes = for students
+- ¿Tienen alguna promoción? = Do you have some promotion? | Any deal, not student discount.
+e0 = Is there discount for students or teachers?
+e1 = Is there discount for students? I bring credential.
+@P16-13 = Going and return. (= Round trip.)
+p = ida = going (one way) · y vuelta = and return
+x Redondo (Mexico).
+e0 = Going and return, please; I return the Sunday.
+e1 = Does it come out more cheap going and return?
+@P16-14 = It goes with delay. (= It's running late.)
+p = va = it goes · con retraso = with delay
++ Viene atrasado. = It comes delayed.
+e0 = They say that the bus goes with delay.
+e1 = It goes with delay; it goes out at the eleven.
+@P16-15 = Where is the room of waiting? (= waiting room)
+p = dónde está = where is · la sala = the room · de espera = of waiting
++ ¿Dónde espero? = Where do I wait?
+e0 = Excuse me, where is the room of waiting?
+e1 = Where is the room of waiting of first class?
+@P16-16 = Does the bus have bathroom?
+p = el autobús = the bus · tiene = have · baño = bathroom
++ ¿Hay baño adentro? = Is there bathroom inside?
+e0 = They're twelve hours. Does the bus have bathroom?
+e1 = Does the bus have bathroom or must one wait to the stop?
+c = Does the bus have bathroom? ("guagua")
+@P16-17 = Can I go up with this backpack? (= get on)
+p = puedo subir = can I go up (get on) · con esta mochila = with this backpack
++ ¿Esta la puedo llevar conmigo? = This one, can I take it with me?
+e0 = It's small. Can I go up with this backpack?
+e1 = Can I go up with this backpack or do I have to deliver it? (= or do I have to check it?)
+@P16-18 = It went itself on me the bus. (= I missed the bus.)
+p = se me fue = it went itself on me · el autobús = the bus
++ Perdí el autobús. = I lost the bus.
+e0 = It went itself on me the bus for the traffic. What can I do?
+e1 = It went itself on me the bus of the ten.
+c = {"all":"It went itself on me the bus. (\"guagua\" = bus)"}
+@P16-19 = Do you look after me the place a moment? (= watch my seat)
+p = me cuida = do you look after me · el lugar = the place · un momento = a moment
++ ¿Me guarda el asiento? = Do you keep me the seat?
+e0 = I go to the bathroom. Do you look after me the place a moment?
+e1 = Do you look after me the place a moment? Already I return.
+@P16-20 = At what hour do we arrive, more or less?
+p = a qué hora = at what hour · llegamos = do we arrive · más o menos = more or less
++ ¿Como a qué hora llegamos? = Like at what hour do we arrive?
+e0 = They're going to pick me up. At what hour do we arrive, more or less?
+e1 = At what hour do we arrive, more or less, if there isn't traffic?
+D0 = Next. To where do you travel?
+D1 = A ticket for Ponce, please. At what hour does the next go out?
+D2 = At the eleven and half. Simple or round? (= One way or round trip?)
+D3 = Going and return. Is there discount for students?
+D4 = Yes, with credential. Window or aisle?
+D5 = Do you have seat of window? And is it direct or does it make stops?
+D6 = It's direct. Window, the fourteen.
+D7 = How much does the trip last? Does it make a stop to eat?
+D8 = Six hours, with a stop of fifteen minutes.
+D9 = Perfect. From what platform does it go out?
+D10 = From the five. But it goes with delay; it goes out at the twelve.
+D11 = Then, where is the room of waiting?
+D12 = To the bottom, to the right. (= At the back, on the right.)
+D13 = Thanks. Ah, where do I document the suitcase?
+H0 = Simple or round? (= One way or round trip?)
+H1 = Window or aisle?
+H2 = It goes out by the platform five.
+H3 = Your ticket and an identification.
+H4 = Passengers with destination to..., favor of boarding. (= please board)
+H5 = We'll make a stop of fifteen minutes.
+H6 = Already there are no places for today.
+W0 = the terminal of buses (= bus station) | Also: la terminal de guaguas (PR, DR)
+W1 = the ticket | Also: el pasaje (PR, DR)
+W2 = the platform (= bay)
+W3 = simple (= one way) | Also: solo ida
+W4 = going and return (= round trip)
+W5 = the aisle
+W6 = the little window (= window seat / ticket window)
+W7 = the luggage
+W8 = the departure (the exit)
+W9 = the arrival
+
+## P17 v2
+@P17-01 = Where do I deliver the suitcases? (= Where do I check my bags?)
+p = dónde = where · entrego = do I deliver (hand in) · las maletas = the suitcases
++ ¿Dónde hago el check-in? = Where do I make the check-in?
+e0 = For the flight of the ten, where do I deliver the suitcases?
+e1 = Where do I deliver the suitcases with this airline?
+c = Where do I check the suitcases? ("chequear")
+@P17-02 = How many suitcases can I take?
+p = cuántas maletas = how many suitcases · puedo llevar = can I take
+- ¿Cuánto equipaje incluye? = How much luggage does it include? | Asks what the fare includes, by weight or amount.
+e0 = How many suitcases can I take without paying?
+e1 = With this fare, how many suitcases can I take?
+@P17-03 = How much does the excess of luggage cost?
+p = cuánto cuesta = how much does... cost · el exceso = the excess · de equipaje = of luggage
++ ¿Cuánto pago por el sobrepeso? = How much do I pay for the overweight?
+e0 = It weighs twenty-five kilos. How much does the excess of luggage cost?
+e1 = How much does the excess of luggage cost by kilo?
+@P17-04 = This one goes of hand. (= This one is carry-on.)
+p = esta = this one · va = goes · de mano = of hand (carry-on)
++ Esta la llevo conmigo. = This one, I take it with me.
+e0 = This one, one checks it, and this one goes of hand. (= is carry-on)
+e1 = No, this one goes of hand; it's small.
+@P17-05 = Can I choose seat?
+p = puedo escoger = can I choose · asiento = seat
+- ¿Me puede dar ventanilla? = Can you give me window? | Asks for a specific seat.
+e0 = Can I choose seat or does one assign it?
+e1 = Can I choose seat next to my wife?
+@P17-06 = From what door does it go out? (= From which gate does it leave?)
+p = de qué puerta = from what door (gate) · sale = does it go out
+- ¿Cuál es la sala de abordaje? = Which is the room of boarding? | A waiting area, not the gate.
+e0 = The flight to Punta Cana, from what door does it go out?
+e1 = From what door does it go out? In the pass it doesn't say.
+@P17-07 = I lost my connection. (= I missed my connection.)
+p = perdí = I lost (I missed) · mi conexión = my connection
++ Se me fue la conexión. = It went itself on me the connection.
+e0 = The first flight delayed itself and I lost my connection. (= missed)
+e1 = I lost my connection. Can you all put me in the following?
+@P17-08 = Where do I pick up the luggage?
+p = dónde = where · recojo = do I pick up · el equipaje = the luggage
++ ¿Dónde están las maletas? = Where are the suitcases?
+e0 = Pardon, where do I pick up the luggage of the flight of Santiago?
+e1 = Where do I pick up the luggage? What belt is it?
+@P17-09 = I come of tourism. (= I'm here as a tourist.)
+p = vengo = I come · de turismo = of tourism
++ Vengo de vacaciones. = I come of vacations.
+e0 = I come of tourism, for two weeks.
+e1 = I come of tourism; I stay myself in a hotel of the center.
+@P17-10 = I stay myself... days.
+p = me quedo = I stay myself · ... días = ... days
++ Voy a estar... días. = I'm going to be... days.
++ Me voy a quedar... días. = I'm going to stay myself... days.
+e0 = I stay myself ten days.
+e1 = I stay myself fifteen days, here is the ticket of return.
+@P17-11 = I don't have nothing to declare.
+p = no tengo = I don't have · nada = nothing · que declarar = to declare
++ Nada que declarar. = Nothing to declare.
+e0 = No, I don't have nothing to declare.
+e1 = I don't have nothing to declare; only clothes.
+@P17-12 = Must one take out the computer?
+p = hay que = must one · sacar = take out · la computadora = the computer
++ ¿Saco la laptop? = Do I take out the laptop?
+e0 = Must one take out the computer of the backpack?
+e1 = Must one take out the computer and the liquids?
+@P17-13 = Does the flight go at time? (= Is the flight on time?)
+p = el vuelo = the flight · va = go · a tiempo = at time
+- ¿Hay retraso? = Is there delay? | Asks about a delay directly.
+e0 = Pardon, does the flight go at time?
+e1 = Does the flight go at time or is there delay?
+@P17-14 = Where does one take the taxis authorized?
+p = dónde = where · se toman = does one take · los taxis = the taxis · autorizados = authorized
++ ¿Dónde están los taxis seguros? = Where are the taxis safe?
+e0 = Excuse me, where does one take the taxis authorized?
+e1 = Where does one take the taxis authorized, inside or outside?
+@P17-15 = I go in transit.
+p = voy = I go · en tránsito = in transit
++ Solo estoy haciendo conexión. = I'm only making connection.
+e0 = I don't go out of the airport; I go in transit.
+e1 = I go in transit to San Juan. Do I have to pass immigration?
+@P17-16 = I go just of time. (= I'm cutting it close.)
+p = voy = I go · justo de tiempo = just of time (= barely on time)
++ Voy con el tiempo encima. = I go with the time on top. (= pressed for time)
+e0 = Pardon, I go just of time. Do you let me pass?
+e1 = I go just of time; my flight goes out in forty minutes.
+@P17-17 = Can I take this in the cabin?
+p = puedo llevar = can I take · esto = this · en la cabina = in the cabin
++ ¿Esto pasa en el equipaje de mano? = Does this pass in the luggage of hand?
+e0 = It's a perfume small. Can I take this in the cabin?
+e1 = Can I take this in the cabin or do I have to deliver it? (= or do I have to check it?)
+@P17-18 = Can you give me a seat of aisle?
+p = me puede dar = can you give me · un asiento = a seat · de pasillo = of aisle
+- Prefiero pasillo. = I prefer aisle. | A preference, not a request.
+e0 = If it's possible, can you give me a seat of aisle?
+e1 = Can you give me a seat of aisle in front?
+@P17-19 = Where does one pass immigration?
+p = dónde = where · se pasa = does one pass · migración = immigration
++ ¿Por dónde es migración? = By where is immigration?
+e0 = I finish of arriving. (= I just arrived.) Where does one pass immigration?
+e1 = Pardon, where does one pass immigration for foreigners?
+@P17-20 = Already are they boarding?
+p = ya = already · están abordando = are they boarding
++ ¿Ya empezó el abordaje? = Already did the boarding start?
+e0 = The flight to Puerto Plata, already are they boarding?
+e1 = Already are they boarding? Did I arrive at time?
+D0 = Good days. Your passport, please. To where do you travel?
+D1 = To San Juan, with stopover in Santo Domingo. How many suitcases can I take?
+D2 = One in hold and one of hand. (= One checked bag and one carry-on.)
+D3 = Good. This one goes of hand. Can I choose seat?
+D4 = Yes. But your suitcase exceeds the weight allowed.
+D5 = Oh. How much does the excess of luggage cost?
+D6 = Forty dollars. Here you have your pass of boarding.
+D7 = Thanks. From what door does it go out?
+D8 = From the twelve. The boarding starts at the nine.
+D9 = (In Santo Domingo) Pardon, I go in transit to San Juan, but I lost my connection.
+D10 = Don't worry yourself; we put you in the one of the four.
+D11 = (In San Juan) Where do I pick up the luggage of the flight of Santo Domingo?
+D12 = In the belt three.
+D13 = Thanks. Where does one take the taxis authorized?
+H0 = Your passport and your pass of boarding.
+H1 = How many suitcases are you going to document?
+H2 = Your suitcase exceeds the weight allowed.
+H3 = Which is the motive of your trip?
+H4 = How much time are you going to stay yourself?
+H5 = Take off yourself the belt and the shoes.
+H6 = The boarding starts at the...
+H7 = Your flight is delayed.
+W0 = the pass of boarding (= boarding pass)
+W1 = to document (= to check a bag / to check in) | Also: chequear (PR, DR)
+W2 = the luggage of hand (= carry-on)
+W3 = the door (= gate)
+W4 = the stopover (= layover)
+W5 = the connection (connecting flight)
+W6 = the customs
+W7 = the belt (= baggage carousel) | Also: la cinta
+W8 = the delay | Also: la demora
+W9 = to board | Also: embarcar
+
+## P18 v2
+@P18-01 = Full, please. (= Fill it up.)
+p = lleno = full · por favor = please
++ Llénelo, por favor. = Fill it, please.
+e0 = Full, please, of regular.
+e1 = Full, please. Do you accept card?
+@P18-02 = Put to it... of the regular.
+p = póngale = put to it · de la regular = of the regular
+- Quinientos de regular, por favor. = Five hundred of regular, please. | One fixed amount.
+e0 = Put to it five hundred of the regular.
+e1 = Put to it twenty liters of the regular.
+@P18-03 = Do you review me the oil? (= check the oil)
+p = me revisa = do you review me · el aceite = the oil
+x ¿Me checa el aceite? (Mexico)
+e0 = Do you review me the oil, please?
+e1 = Do you review me the oil and the water?
+@P18-04 = Do you review me the tires?
+p = me revisa = do you review me · las llantas = the tires
+- ¿Me pone aire? = Do you put me air? | Fills them, doesn't just check.
++ ¿Me revisa las gomas? = Do you review me the rubbers? (= tires) | PR and DR.
+x ¿Me pone aire? / ¿Me revisa las gomas? (Argentina)
+e0 = Do you review me the tires? I believe that one is low.
+e1 = Do you review me the tires, please?
+c = {"all":"Do you review me the rubbers? (\"gomas\" = tires)"}
+@P18-05 = Where is the air?
+p = dónde está = where is · el aire = the air
+- ¿Tienen aire? = Do you have air? | Asks if there is any.
+e0 = Pardon, where is the air?
+e1 = Where is the air? I want to inflate the tires.
+@P18-06 = Do you give me the invoice? (an official tax receipt)
+p = me da = do you give me · la factura = the invoice
+- ¿Me da el ticket? = Do you give me the ticket? | A simple receipt, not a tax invoice.
+e0 = Do you give me the invoice, please?
+e1 = Do you give me the invoice to name of the company?
+@P18-07 = It's in zeros, true? (= It's at zero, right?)
+p = está = it is · en ceros = in zeros · verdad = true (= right?)
++ ¿Me enseña que está en cero? = Do you show me that it's in zero?
+e0 = Before of starting: it's in zeros, true?
+e1 = It's in zeros, true? I didn't reach to see it.
+@P18-08 = Is there bathroom?
+p = hay = is there · baño = bathroom
+- ¿Dónde está el baño? = Where is the bathroom? | Assumes there is one.
+e0 = Pardon, is there bathroom?
+e1 = Is there bathroom? Does one pay?
+@P18-09 = It lit itself on me a light. (= A warning light came on.)
+p = se me prendió = it lit itself on me · una luz = a light
++ Se me encendió una luz. = It lit itself on me a light.
+e0 = It lit itself on me a light in the dashboard.
+e1 = It lit itself on me a light red. Is it serious?
+@P18-10 = Do you clean me the windshield?
+p = me limpia = do you clean me · el parabrisas = the windshield
++ ¿Me lava el vidrio? = Do you wash me the glass?
+e0 = Do you clean me the windshield, please?
+e1 = And do you clean me the windshield?
+@P18-11 = How much is missing for the next gas station? (= How far to the next one?)
+p = cuánto falta = how much is missing · para = for (until) · la próxima gasolinera = the next gas station
+- ¿Hay otra gasolinera adelante? = Is there another gas station ahead? | Yes/no, not how far.
+e0 = How much is missing for the next gas station?
+e1 = I go to half tank. How much is missing for the next gas station?
+cdr = How much is missing for the next pump? ("bomba" = gas station in DR)
+@P18-12 = Is it of self-service?
+p = es de = is it of · autoservicio = self-service
++ ¿Me sirvo yo? = Do I serve myself?
+e0 = Is it of self-service or do they attend me?
+e1 = Pardon, is it of self-service?
+@P18-13 = It's diesel.
+p = es = it's · diésel = diesel
++ Lleva diésel. = It carries diesel.
+e0 = Wait! It's diesel.
+e1 = It's diesel, not gasoline.
+@P18-14 = It punctured itself on me a tire. (= I got a flat tire.)
+p = se me pinchó = it punctured itself on me · una llanta = a tire
+x Se me ponchó una llanta (Mexico, Central America) / Se me pinchó una goma (Argentina).
+e0 = It punctured itself on me a tire in the highway.
+e1 = It punctured itself on me a tire. Here do they fix it?
+c = {"all":"It punctured itself on me a rubber. (goma = tire)"}
+@P18-15 = Stay with the change. (= Keep the change.)
+p = quédese = stay (yourself) · con el cambio = with the change
++ Así está bien. = Like this it's fine.
+e0 = Thanks. Stay with the change.
+e1 = Stay with the change, young one.
+@P18-16 = Do you review me the water of the radiator?
+p = me revisa = do you review me · el agua = the water · del radiador = of the radiator
+- ¿Me revisa el anticongelante? = Do you review me the antifreeze? | Coolant, not water.
+e0 = It heats itself a lot. Do you review me the water of the radiator?
+e1 = Do you review me the water of the radiator, please?
+@P18-17 = Can I pay in the store?
+p = puedo pagar = can I pay · en la tienda = in the store
++ ¿Se paga adentro? = Does one pay inside?
+e0 = I don't bring cash. Can I pay in the store?
+e1 = Can I pay in the store with card?
+@P18-18 = Do you have washing of cars?
+p = tienen = do you (all) have · lavado = washing · de autos = of cars
++ ¿Lavan carros? = Do you wash cars?
+e0 = After of the highway... do you have washing of cars?
+e1 = Do you have washing of cars here or near?
+@P18-19 = Do you sell me a liter of oil?
+p = me vende = do you sell me · un litro = a liter · de aceite = of oil
+- ¿Tiene aceite para motor? = Do you have oil for motor? | Asks if they have it.
+e0 = Do you sell me a liter of oil for motor?
+e1 = Do you sell me a liter of oil? Of the same that you put to it.
+@P18-20 = It put itself on me a nail in the tire. (= I picked up a nail in my tire.)
+p = se me metió = it put itself on me · un clavo = a nail · en la llanta = in the tire
++ Tengo un clavo en la llanta. = I have a nail in the tire.
+e0 = It put itself on me a nail in the tire. Can you all patch it?
+e1 = I believe that it put itself on me a nail in the tire.
+c = {"all":"It put itself on me a nail in the rubber. (goma = tire)"}
+D0 = Good afternoons. How much do I put to you?
+D1 = Full, please. It's diesel.
+D2 = Very good. It's in zeros.
+D3 = Thanks. It lit itself on me a light in the dashboard. Do you review me the oil?
+D4 = Clear. ... It lacks to it a liter of oil.
+D5 = Put to it one, please. Do you review me the tires also?
+D6 = The one of behind is a little low. The air is over there.
+D7 = Perfect. Do you clean me the windshield?
+D8 = With pleasure. Are you going to want invoice?
+D9 = Yes, do you give me the invoice? And is there bathroom?
+D10 = Yes, behind of the store.
+D11 = How much is missing for the next gas station, by the highway to Puebla?
+D12 = Like a hundred kilometers. They're one thousand two hundred.
+D13 = Here you have. Stay with the change.
+H0 = How much do I put to you?
+H1 = Regular or premium?
+H2 = It's in zeros.
+H3 = Do I review you something?
+H4 = Are you going to want invoice?
+H5 = It lacks to it a liter of oil.
+H6 = Do you pay with card or cash?
+W0 = the gas station | Also: la bomba (DR)
+W1 = the gasoline
+W2 = the tank
+W3 = the tire | Also: la goma (PR, DR), la rueda
+W4 = the oil
+W5 = the windshield
+W6 = the dashboard (the board)
+W7 = to puncture (= to get a flat) | Also: ponchar (PR, DR) — se me ponchó la goma
+W8 = the liter
+W9 = the dispatcher (= pump attendant)
+
+## P19 v2
+@P19-01 = The car makes a noise strange.
+p = el carro = the car · hace = makes · un ruido = a noise · raro = strange
++ El carro suena raro. = The car sounds strange.
++ El carro está haciendo un ruido raro. = The car is making a noise strange. (right now)
+e0 = The car makes a noise strange when I brake.
+e1 = The car makes a noise strange to the start.
+@P19-02 = It doesn't start.
+p = no arranca = it doesn't start
++ No prende. = It doesn't turn on.
+e0 = This morning it doesn't start.
+e1 = It doesn't start; I believe that it's the battery.
+@P19-03 = Can you give me a budget? (= an estimate)
+p = me puede dar = can you give me · un presupuesto = a budget (estimate)
++ ¿Me da una cotización? = Do you give me a quote?
+e0 = Before of fixing it, can you give me a budget?
+e1 = Can you give me a budget for written? (= in writing)
+@P19-04 = When would it be ready?
+p = cuándo = when · estaría listo = would it be ready
+- ¿Cuánto tarda? = How much does it take? (= How long?) | Asks the duration, not the day.
+e0 = When would it be ready? I need it for the Friday.
+e1 = When would it be ready, more or less?
+@P19-05 = It touches it the service. (= It's due for its service.)
+p = le toca = it touches it (= it's due for) · el servicio = the service
++ Le toca mantenimiento. = It touches it maintenance.
+e0 = It touches it the service of the ten thousand kilometers.
+e1 = It touches it the service; how much does it cost?
+@P19-06 = The brakes squeak.
+p = los frenos = the brakes · rechinan = squeak
++ Chillan los frenos. = Shriek the brakes.
+e0 = The brakes squeak a lot.
+e1 = The brakes squeak when I go down a slope.
+@P19-07 = It heats itself up a lot. (= It overheats.)
+p = se calienta = it heats itself up · mucho = a lot
++ Se sobrecalienta. = It overheats itself.
++ Se está calentando mucho. = It's heating itself up a lot. (right now)
+e0 = In the traffic it heats itself up a lot.
+e1 = It heats itself up a lot and goes out vapor.
+@P19-08 = Is it urgent or can it wait?
+p = es urgente = is it urgent · o puede esperar = or can it wait
++ ¿Lo tengo que arreglar ya? = Do I have to fix it already?
+e0 = That thing of the suspension, is it urgent or can it wait?
+e1 = Is it urgent or can it wait to the month that comes?
+@P19-09 = Call me before of doing any thing.
+p = llámeme = call me · antes de hacer = before of doing · cualquier cosa = any thing
++ No haga nada sin avisarme. = Don't make nothing without letting me know.
+e0 = Call me before of doing any thing, please.
+e1 = Call me before of doing any thing that isn't the oil.
+@P19-10 = Are the pieces original? (= the parts)
+p = las piezas = the pieces (parts) · son originales = are... original
+x ¿Las refacciones son de agencia? (Mexico)
+e0 = Are the pieces original or generic?
+e1 = Are the pieces original? Do they have warranty?
+@P19-11 = Does it have warranty?
+p = tiene = does it have · garantía = warranty
++ ¿Lo garantizan? = Do you guarantee it?
+e0 = Does it have warranty the work?
+e1 = Does it have warranty? How many months?
+@P19-12 = Can you show me the piece old?
+p = me puede enseñar = can you show me · la pieza vieja = the piece old (part)
+- ¿Me guarda la pieza que cambió? = Do you keep me the piece that you changed? | Asks to keep it, not to see it.
+e0 = Can you show me the piece old?
+e1 = Before of throwing it, can you show me the piece old?
+@P19-13 = It continues making the same noise.
+p = sigue haciendo = it continues making · el mismo ruido = the same noise
+- No quedó bien. = It didn't stay well. | General complaint, no noise mentioned.
+e0 = I picked it up yesterday and it continues making the same noise.
+e1 = It continues making the same noise when I give turn.
+@P19-14 = It throws oil. (= It's leaking oil.)
+p = tira = it throws (leaks) · aceite = oil
++ Gotea aceite. = It drips oil.
++ Está tirando aceite. = It's throwing oil. (right now)
+e0 = It throws oil; there's a stain in the garage.
+e1 = I believe that it throws oil by below.
+@P19-15 = It discharged itself on me the battery. (= My battery died.)
+p = se me descargó = it discharged itself on me · la batería = the battery
++ Se me murió la batería. = It died itself on me the battery.
+e0 = I left the lights turned on and it discharged itself on me the battery.
+e1 = It discharged itself on me the battery. Do you pass me current? (= give me a jump)
+@P19-16 = Is it worth the pain to fix it? (= Is it worth fixing?)
+p = vale la pena = is it worth the pain (= worth it) · arreglarlo = to fix it
++ ¿Conviene repararlo? = Does it suit to repair it?
+e0 = It's a car old. Is it worth the pain to fix it?
+e1 = With that budget, is it worth the pain to fix it?
+@P19-17 = It makes a noise metallic.
+p = hace = it makes · un ruido = a noise · metálico = metallic
++ Suena como a fierro. = It sounds like to iron.
++ Está haciendo un ruido metálico. = It's making a noise metallic. (right now)
+e0 = When I brake, it makes a noise metallic.
+e1 = It makes a noise metallic below, like something loose.
+@P19-18 = It gives jerks to the accelerate. (= when accelerating)
+p = da = it gives · tirones = jerks (tugs) · al acelerar = to the accelerate
+x Se jalonea. (Mexico)
+e0 = Since yesterday it gives jerks to the accelerate.
+e1 = It gives jerks to the accelerate, over all in cold.
+@P19-19 = Can you make me a review general? (= a general check-up)
+p = me puede hacer = can you make me · una revisión = a review · general = general
++ ¿Le puede echar un ojo a todo? = Can you throw an eye at everything?
+e0 = I go to the coast. Can you make me a review general?
+e1 = Can you make me a review general before of the trip?
+@P19-20 = That piece, already I changed it, it makes little. (= recently)
+p = esa pieza = that piece (part) · ya la cambié = already I changed it · hace poco = it makes little (= recently)
+- Eso es nuevo. = That is new. | Doesn't say you changed it.
+e0 = The battery? That piece, already I changed it, it makes little.
+e1 = That piece, already I changed it, it makes little; I have the invoice.
+D0 = Good days. What happens to the car?
+D1 = The car makes a noise strange, and the brakes squeak.
+D2 = Since when does it make that noise?
+D3 = A week. And in the traffic it heats itself up a lot.
+D4 = Leave it to me until tomorrow and I tell you.
+D5 = Good, but call me before of doing any thing. Can you give me a budget?
+D6 = (To the day following) One must change the pads of brake and the thermostat.
+D7 = Is it urgent or can it wait?
+D8 = The brakes, urgent. The rest, it's nothing serious.
+D9 = It's fine, the brakes. Are the pieces original?
+D10 = Yes. The hand of work (= labor) is apart.
+D11 = Does it have warranty? And when would it be ready?
+D12 = Six months of warranty. Tomorrow in the afternoon.
+D13 = Perfect. Can you show me the piece old when you change it?
+H0 = Since when does it make that noise?
+H1 = One must change the pads of brake.
+H2 = I have to ask for the piece.
+H3 = Leave it to me until tomorrow.
+H4 = The hand of work (= labor) is apart.
+H5 = It's nothing serious.
+H6 = Already it's ready. (= It's done.)
+W0 = the workshop mechanic (= repair shop)
+W1 = the budget (= estimate) | Also: la cotización
+W2 = the piece (= part)
+W3 = the brakes
+W4 = the pads of brake (= brake pads)
+W5 = the battery
+W6 = the motor (= engine)
+W7 = the hand of work (= labor)
+W8 = the warranty
+W9 = to pass current (= to jump-start) | Also: pasar cables, dar puente
+
+## P20 v2
+@P20-01 = I have a reservation to name of...
+p = tengo = I have · una reservación = a reservation · a nombre de = to name of
++ Tengo una reserva a nombre de... = I have a reserve to name of...
+e0 = I have a reservation to name of Jordan Smith.
+e1 = Good ones, I have a reservation to name of my company.
+@P20-02 = What does the insurance include?
+p = qué incluye = what does... include · el seguro = the insurance
++ ¿Qué cubre? = What does it cover?
+e0 = What does the insurance basic include?
+e1 = What does the insurance include? Does it cover theft?
+@P20-03 = My card already includes insurance.
+p = mi tarjeta = my card · ya incluye = already includes · seguro = insurance
+- Ya tengo cobertura. = Already I have coverage. | Doesn't say where from.
+e0 = No, thanks, my card already includes insurance.
+e1 = My card already includes insurance of collision.
+@P20-04 = How much is the deposit?
+p = cuánto es = how much is · el depósito = the deposit
++ ¿Cuánto me retienen en la tarjeta? = How much do you all retain to me in the card? (= How much do you hold on my card?)
+e0 = How much is the deposit in guarantee? (= the security deposit)
+e1 = How much is the deposit and when do you release it?
+@P20-05 = Is it automatic?
+p = es = is it · automático = automatic
++ ¿Tiene transmisión automática? = Does it have transmission automatic?
+e0 = Is it automatic or standard?
+e1 = Pardon, is it automatic? I don't know to drive standard.
+@P20-06 = Do I deliver it with the tank full?
+p = lo entrego = do I deliver it · con el tanque = with the tank · lleno = full
+- ¿Cómo es lo de la gasolina? = How is the thing of the gasoline? | Open question about the policy.
+e0 = Do I deliver it with the tank full or equal as you all give it to me? (= or the same as it was when you gave it to me?)
+e1 = Do I deliver it with the tank full? And if not?
+@P20-07 = Already it had that scratch. (= It already had that scratch: it was there before I took it.)
+p = ya = already · tenía = it had (imperfect: a state that already existed, not «tuvo» = got, at one moment) · ese rayón = that scratch
+- Ese golpe ya estaba. = That blow already was (there). (= That dent was already there.) | A dent, not a scratch.
+e0 = Before of going out: already it had that scratch in the door. (= Before I leave: that scratch on the door was already there.)
+e1 = Already it had that scratch; I have it in photo. (= That scratch was already there; I have a photo of it.)
+@P20-08 = Can you note down this blow? (= this dent)
+p = puede anotar = can you note down · este golpe = this blow (dent)
++ Que quede anotado, por favor. = That it stay noted, please. (= Please make a note of it.)
+e0 = Can you note down this blow in the sheet?
+e1 = Can you note down this blow and that scratch?
+@P20-09 = Can I add another driver?
+p = puedo agregar = can I add · otro conductor = another driver
++ ¿Puede manejar alguien más? = Can drive someone more?
+e0 = Can I add another driver? Does it cost more?
+e1 = Can I add another driver, my partner?
+@P20-10 = Mileage unlimited?
+p = kilometraje = mileage (kilometer-age) · ilimitado = unlimited
++ ¿Hay límite de kilómetros? = Is there limit of kilometers?
+e0 = Mileage unlimited or is there a limit?
+e1 = Is it with mileage unlimited?
+@P20-11 = Can I return it in another city?
+p = puedo devolverlo = can I return it · en otra ciudad = in another city
++ ¿Lo puedo dejar en otra sucursal? = Can I leave it in another branch?
+e0 = Can I return it in another city?
+e1 = Can I return it in another city? How much does it cost?
+@P20-12 = What do I do if I have an accident?
+p = qué hago = what do I do · si tengo = if I have · un accidente = an accident
++ ¿A quién llamo en caso de choque? = To whom do I call in case of crash?
+e0 = What do I do if I have an accident? To whom do I call?
+e1 = For if by chance, what do I do if I have an accident? (= Just in case, what do I do if I have an accident?)
+@P20-13 = That charge wasn't in the reservation.
+p = ese cargo = that charge · no estaba = wasn't · en la reservación = in the reservation
+- No me dijeron de ese cargo. = They didn't tell me of that charge. | About being told, not the booking.
+e0 = Pardon, that charge wasn't in the reservation.
+e1 = That charge wasn't in the reservation; I want to remove it.
+@P20-14 = Do you have chair for baby? (= a baby seat)
+p = tiene = do you have · silla = chair (seat) · para bebé = for baby
+- ¿Rentan sillas de auto? = Do you rent chairs of car? | Any car seat, for rent.
+e0 = Do you have chair for baby? Does it have cost?
+e1 = Do you have chair for baby and an elevator for child? (= a booster seat)
+@P20-15 = I come to return the car.
+p = vengo a = I come to · devolver = return · el carro = the car
++ Vengo a entregar el auto. = I come to deliver the auto.
+e0 = Good ones, I come to return the car.
+e1 = I come to return the car; it's in the parking.
+@P20-16 = What happens if I return it late?
+p = qué pasa = what happens · si lo devuelvo = if I return it · tarde = late
++ ¿Cobran por retraso? = Do you charge for delay?
+e0 = My flight arrives of night. What happens if I return it late?
+e1 = What happens if I return it late, an hour?
+@P20-17 = I want the insurance without deductible.
+p = quiero = I want · el seguro = the insurance · sin deducible = without deductible
++ Quiero la cobertura total. = I want the coverage total.
+e0 = To not worry myself, I want the insurance without deductible.
+e1 = I want the insurance without deductible. How much is it by day? (= per day)
+@P20-18 = Does it bring GPS? (= Does it come with GPS?)
+p = trae = does it bring (come with) · GPS = GPS
++ ¿Tiene navegador? = Does it have navigator?
+e0 = I don't know the zone. Does it bring GPS?
+e1 = Does it bring GPS or do I use the cellphone?
+@P20-19 = Can you change me to a pickup? (= to an SUV)
+p = me puede cambiar = can you change me · a una camioneta = to a pickup (SUV/van)
+- ¿Tiene algo más grande? = Do you have something more big? | Any bigger car.
+e0 = We're five with suitcases. Can you change me to a pickup?
+e1 = Can you change me to a pickup? I pay the difference.
+@P20-20 = Where is there a gas station close to here?
+p = dónde hay = where is there · una gasolinera = a gas station · cerca de aquí = close to here
++ ¿Hay una gasolinera cerca? = Is there a gas station close?
+e0 = I have to deliver it full. Where is there a gas station close to here?
+e1 = Where is there a gas station close to here, before of the airport?
+cdr = Where is there a pump close to here? ("bomba" = gas station)
+D0 = Good afternoons. Do you have reservation?
+D1 = Yes, I have a reservation to name of Jordan Smith.
+D2 = Your license and a card of credit. Are you going to want the insurance complete? (= Will you want full insurance?)
+D3 = What does the insurance basic include? My card already includes insurance of collision.
+D4 = The basic is civil responsibility (= liability), obligatory.
+D5 = Then only the basic. How much is the deposit?
+D6 = A thousand dollars; one releases at the delivering the car. (= A thousand dollars; it's released when you return the car.)
+D7 = Is it automatic? And is it with mileage unlimited?
+D8 = Yes to the two. Let's review the vehicle together. (= Yes to both.)
+D9 = Already it had that scratch in the door. Can you note down this blow also? (= That scratch on the door was already there. Can you note this dent too?)
+D10 = Ready, noted. One delivers with the same level of gasoline. (= Done, noted. It's returned with the same fuel level.)
+D11 = Can I add another driver?
+D12 = Yes, they're ten dollars by day. Sign here and here. (= It's ten dollars a day.)
+D13 = One more question: what do I do if I have an accident?
+H0 = Your license and a card of credit.
+H1 = Are you going to want the insurance complete? (= Will you want full insurance?)
+H2 = To you we retain a deposit in the card. (= We'll put a hold on your card.)
+H3 = Let's review the vehicle together.
+H4 = One delivers with the same level of gasoline. (= It's returned with the same fuel level.)
+H5 = You have a charge for delay. (= There's a late fee.)
+H6 = Sign here and here.
+W0 = to rent
+W1 = the license of driving (= driver's license) | Also: la licencia de conducir (PR, DR), el permiso de conducir
+W2 = the insurance
+W3 = the deposit (= hold)
+W4 = standard (= manual transmission) | Also: mecánico, de cambios
+W5 = the mileage (kilometer-age)
+W6 = the scratch | Also: el rayado, la raya
+W7 = the blow (= dent)
+W8 = the tank full
+W9 = the parking (lot)

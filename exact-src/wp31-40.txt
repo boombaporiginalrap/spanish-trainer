@@ -1,0 +1,1342 @@
+## P31 v2
+@P31-01 = I look for something for...
+p = busco = I look for · algo = something · para = for (to)
++ Necesito algo que sirva para... = I need something that serves for...
++ Estoy buscando algo para... = I'm looking for something for...
+e0 = I look for something for covering a hole in the wall.
+e1 = I look for something for unclogging the washbasin.
+@P31-02 = I don't know how it calls itself. (= what it's called)
+p = no sé = I don't know · cómo se llama = how it calls itself
++ No me sé el nombre. = I don't know myself the name.
+e0 = I don't know how it calls itself, but it's like this of big.
+e1 = I don't know how it calls itself; I brought a photo.
+@P31-03 = I need one equal to this one.
+p = necesito = I need · uno igual = one equal · a este = to this one
++ ¿Tiene uno como este? = Do you have one like this one?
+e0 = It broke itself. I need one equal to this one.
+e1 = I need one equal to this one, but more long.
+@P31-04 = Can you take me out a copy of this key?
+p = me puede sacar = can you take me out · una copia = a copy · de esta llave = of this key
++ ¿Hacen duplicados de llaves? = Do you make duplicates of keys?
+e0 = Can you take me out a copy of this key?
+e1 = Can you take me out a copy of this key? Better two.
+@P31-05 = What do I need for a wall of concrete?
+p = qué necesito = what do I need · para una pared = for a wall · de concreto = of concrete
+x ¿Qué taquetes necesito? (Mexico) / ¿Qué tarugos? (Argentina)
+e0 = I'm going to hang a mirror. What do I need for a wall of concrete?
+e1 = What do I need for a wall of concrete? And what drill bit?
+@P31-06 = Do you lend me a screwdriver?
+p = me presta = do you lend me · un destornillador = a screwdriver
+x ¿Me presta un desarmador? (Mexico)
+e0 = Do you lend me a screwdriver to try it?
+e1 = Do you lend me a screwdriver a moment?
+@P31-07 = Which comes out better for me? (= Which is the better deal?)
+p = cuál = which · me sale mejor = comes out better for me
++ ¿Cuál conviene más? = Which suits more?
+e0 = Between this one and this one, which comes out better for me?
+e1 = Which comes out better for me for use of house?
+@P31-08 = Can you cut it for me to the measure? (= to size)
+p = me lo pueden cortar = can you (all) cut it for me · a la medida = to the measure
++ ¿Hacen cortes? = Do you make cuts?
+e0 = Can you cut it for me to the measure? One meter twenty.
+e1 = Can you cut it for me to the measure here?
+@P31-09 = What paint serves for the bathroom?
+p = qué pintura = what paint · sirve = serves (works) · para el baño = for the bathroom
++ ¿Qué pintura aguanta la humedad? = What paint holds up the humidity?
+e0 = There's humidity. What paint serves for the bathroom?
+e1 = What paint serves for the bathroom, matte or satin?
+@P31-10 = Can you match it for me?
+p = me lo puede = can you (it, for me) · igualar = match (make equal)
++ ¿Me prepara este color? = Do you prepare me this color?
+e0 = I bring a piece of the wall. Can you match it for me?
+e1 = Can you match it for me in a liter?
+@P31-11 = It fused itself the bulb. (= The light bulb burned out.)
+p = se fundió = it fused itself (burned out) · la bombilla = the bulb
++ Se quemó la bombilla. = It burned itself the bulb. ("bombilla")
+x Se quemó la bombilla / la ampolleta (Chile) / la bombita (Argentina).
+e0 = It fused itself the bulb of the kitchen; I bring the old one.
+e1 = It fused itself the bulb. Which is equal to this one?
+cdr = It fused itself the bulb. ("bombillo" = bulb in DR)
+@P31-12 = Can I return it if it doesn't stay on me? (= if it doesn't fit)
+p = lo puedo devolver = can I return it · si no me queda = if it doesn't stay on me
++ ¿Se puede cambiar? = Can one change it?
+e0 = Can I return it if it doesn't stay on me?
+e1 = It's for my house. Can I return it if it doesn't stay on me?
+@P31-13 = Do you sell by piece or by box?
+p = venden = do you (all) sell · por pieza = by piece · o por caja = or by box
++ ¿Me vende sueltos? = Do you sell me loose ones?
+e0 = The screws, do you sell by piece or by box?
+e1 = Do you sell by piece or by box? I only need six.
+@P31-14 = What measure is it? (= What size?)
+p = qué medida = what measure (size) · es = is it
++ ¿De qué tamaño es? = Of what size is it?
+e0 = This screw, what measure is it?
+e1 = What measure is it, of half inch?
+@P31-15 = Do you make deliveries to domicile? (= home deliveries)
+p = hacen = do you (all) make · entregas = deliveries · a domicilio = to domicile (home)
++ ¿Me lo pueden llevar? = Can you all carry it to me?
+e0 = They're ten sacks of cement. Do you make deliveries to domicile?
+e1 = Do you make deliveries to domicile in this zone?
+@P31-16 = Do you rent tools?
+p = alquilan = do you (all) rent · herramientas = tools
++ ¿Rentan herramientas? = Do you rent tools? ("rentar") | PR and DR.
+x ¿Rentan herramientas? (Mexico, Central America)
+e0 = Only I'm going to use it one time. Do you rent tools?
+e1 = Do you rent tools, like a drill?
+@P31-17 = Does this hold weight?
+p = esto = this · aguanta = hold · peso = weight
++ ¿Cuánto peso soporta? = How much weight does it support?
+e0 = It's for a shelf with books. Does this hold weight?
+e1 = Does this hold weight, like some twenty kilos?
+@P31-18 = Does it come with instructions?
+p = viene = does it come · con instrucciones = with instructions
++ ¿Trae instructivo? = Does it bring an instruction sheet?
+e0 = Never I have installed one. Does it come with instructions?
+e1 = Does it come with instructions in Spanish?
+@P31-19 = Can you assemble it for me?
+p = me lo pueden = can you (all) (it, for me) · armar = assemble
+- ¿Hacen instalación? = Do you make installation? | Installing in your home, not assembling.
+e0 = I don't know to assemble furnitures. Can you assemble it for me?
+e1 = Can you assemble it for me here? I pay the difference.
+@P31-20 = It's for someone without experience.
+p = es para = it's for · alguien = someone · sin experiencia = without experience
+- Soy principiante. = I'm a beginner. | About you, a little more experience.
+e0 = It's for someone without experience; something easy, please.
+e1 = Don't give me the professional one; it's for someone without experience.
+D0 = Good ones. What do we give you?
+D1 = I look for something for hanging a mirror. I don't know how it calls itself.
+D2 = Is the wall of concrete or of plaster?
+D3 = Of concrete. What do I need?
+D4 = These, of the six, with drill bit of the six.
+D5 = Do you sell by piece or by box? I only need four.
+D6 = By piece, without problem.
+D7 = Perfect. And it fused itself the bulb of the kitchen. I need one equal to this one.
+D8 = I have this normal one and this LED.
+D9 = Which comes out better for me?
+D10 = The LED; it lasts years.
+D11 = The LED, then. Can I return it if it doesn't stay on me?
+D12 = Yes, with the ticket. Something more?
+D13 = Yes: can you take me out a copy of this key?
+H0 = For what are you going to use it?
+H1 = Of what measure?
+H2 = Do you bring the piece old?
+H3 = That one already we don't handle it. (= we don't carry it anymore)
+H4 = The keys take five minutes.
+H5 = Pass to pay to the box. (= register)
+H6 = Try it, and if it doesn't serve, you bring it to me.
+W0 = the hardware store (the iron-shop)
+W1 = the screw
+W2 = the nail
+W3 = the screw
+W4 = the screwdriver
+W5 = the drill
+W6 = the drill bit
+W7 = the bulb (= light bulb) | Also: el bombillo (PR, DR)
+W8 = the tape of insulating (= electrical tape) | Also: la cinta aislante
+W9 = the glue
+
+## P32 v2
+@P32-01 = I would like to cut myself the hair. (= get my hair cut)
+p = quisiera = I would like · cortarme = to cut myself · el pelo = the hair
++ Vengo a cortarme el cabello. = I come to cut myself the hair.
+e0 = Good ones, I would like to cut myself the hair. Do you have time now?
+e1 = I would like to cut myself the hair the Saturday.
+@P32-02 = Nothing more the ends. (= Just the ends; just a trim.)
+p = nada más = nothing more (= only) · las puntas = the ends (the tips)
++ Solo despuntar. = Only to de-tip. (= just trim the ends)
+e0 = Nothing more the ends, please.
+e1 = Nothing more the ends; I'm leaving it to grow.
+@P32-03 = Cut to it some two centimeters.
+p = córtele = cut (off of it) · unos = some (about) · dos centímetros = two centimeters
++ Quítele dos dedos. = Remove two fingers from it.
+e0 = Cut to it some two centimeters, no more.
+e1 = Behind, cut to it some two centimeters.
+@P32-04 = More short to the sides.
+p = más corto = more short · a los lados = to the sides
++ Rebajado a los lados. = Lowered to the sides.
+e0 = More short to the sides and a little more long above.
+e1 = More short to the sides, with machine of the two. (= number-two clipper)
+@P32-05 = I want something like this.
+p = quiero = I want · algo = something · así = like this
++ Como en esta foto. = Like in this photo.
+e0 = Look, I want something like this.
+e1 = I want something like this, but a little more long.
+@P32-06 = Not so short, please.
+p = no tan corto = not so short · por favor = please
++ Que no quede muy corto. = That it not stay very short.
+e0 = Not so short, please; the last time it stayed on me very short.
+e1 = Not so short, please, above.
+@P32-07 = Do you fix me the beard?
+p = me arregla = do you fix me · la barba = the beard
++ ¿Me recorta la barba? = Do you trim me the beard?
+e0 = Do you fix me the beard also?
+e1 = Do you fix me the beard? Only to outline it.
+@P32-08 = I would like to dye myself the hair.
+p = quisiera = I would like · teñirme = to dye myself · el pelo = the hair
++ Quisiera pintarme el pelo. = I would like to paint myself the hair.
+e0 = I would like to dye myself the hair of a tone more clear.
+e1 = I would like to dye myself the hair to cover the gray hairs.
+@P32-09 = With fringe. (= With bangs.)
+p = con = with · flequillo = fringe (bangs)
+x Con flequillo (Spain, Argentina) / con capul (Colombia) / con chasquilla (Chile).
+e0 = I want it with fringe, but not very short.
+e1 = With fringe of side, please.
+cpr = With bangs. ("pollina")
+@P32-10 = Can you dry it for me?
+p = me lo puede = can you (it, for me) · secar = dry
++ ¿Me hace un brushing? = Do you make me a brushing? (= a blow-dry)
+e0 = I have a party. Can you dry it for me with dryer?
+e1 = Can you dry it for me straight?
+@P32-11 = Like this it's perfect.
+p = así = like this · está perfecto = it's perfect
+- Me encantó. = It enchanted me. | Praise, not "stop here".
+e0 = Like this it's perfect, thanks!
+e1 = No, no, like this it's perfect; don't cut more.
+@P32-12 = Can you cut me a little bit more here?
+p = me puede cortar = can you cut me · un poquito más = a little bit more · aquí = here
++ Aquí quedó un poco largo. = Here it stayed a little long.
+e0 = Can you cut me a little bit more here, behind?
+e1 = This side is more long. Can you cut me a little bit more here?
+@P32-13 = I have the hair curly.
+p = tengo = I have · el pelo = the hair · rizado = curly
+- Tengo el pelo ondulado. = I have the hair wavy. | Wavy, not curly.
+x Tengo el pelo chino (Mexico) / crespo (Colombia) / ondulado.
+e0 = I have the hair curly; don't cut it in dry, please.
+e1 = I have the hair curly and it sponges itself a lot. (= puffs up)
+@P32-14 = Do you have appointment available for...?
+p = tiene = do you have · cita = appointment · disponible = available · para = for
++ ¿Tiene un espacio para...? = Do you have a space for...?
+e0 = Do you have appointment available for the Friday in the afternoon?
+e1 = Do you have appointment available for tomorrow with Laura?
+@P32-15 = How much is it with washing?
+p = cuánto es = how much is it · con lavado = with washing
++ ¿Incluye lavado? = Does it include washing?
+e0 = The cut, how much is it with washing?
+e1 = How much is it with washing and drying?
+@P32-16 = I want a change of look.
+p = quiero = I want · un cambio = a change · de look = of look
++ Quiero algo diferente. = I want something different.
+e0 = I'm bored of the same; I want a change of look.
+e1 = I want a change of look, but not very radical.
+@P32-17 = Something easy to comb. (= easy to style)
+p = algo = something · fácil = easy · de peinar = to comb (to style)
++ Algo práctico. = Something practical.
+e0 = I don't have time in the mornings; something easy to comb.
+e1 = I want something easy to comb, that not need dryer.
+@P32-18 = That it look natural.
+p = que se vea = that it look · natural = natural
++ Nada muy llamativo. = Nothing very eye-catching.
+e0 = The color, that it look natural, please.
+e1 = That it look natural, nothing very marked.
+@P32-19 = What cut stays better on me? (= suits me best)
+p = qué corte = what cut · me queda mejor = stays better on me
++ ¿Qué me recomienda para mi cara? = What do you recommend me for my face?
+e0 = You're the expert. What cut stays better on me?
+e1 = What cut stays better on me with this face?
+@P32-20 = It enchanted me how it stayed. (= I loved how it turned out.)
+p = me encantó = it enchanted me (= I loved) · cómo quedó = how it stayed
++ Quedó precioso. = It stayed precious.
+e0 = It enchanted me how it stayed! Thanks.
+e1 = It enchanted me how it stayed; I return the month that comes.
+D0 = Hello! What are we going to do to ourselves today?
+D1 = I would like to cut myself the hair. I want something like this.
+D2 = Let's see the photo... Go. With machine or with scissors?
+D3 = More short to the sides, with machine. Above with scissors.
+D4 = What number?
+D5 = The two. And above, not so short, please.
+D6 = How much do I remove from it above?
+D7 = Cut to it some two centimeters.
+D8 = Ready. Like this is it fine, or do I remove from it more?
+D9 = Can you cut me a little bit more here, behind?
+D10 = Clear. And the beard?
+D11 = Yes, do you fix me the beard also?
+D12 = With pleasure. Do I put on you a little of wax?
+D13 = No, thanks. Like this it's perfect.
+H0 = What are we going to do to ourselves today?
+H1 = How much do I remove from it?
+H2 = With machine or with scissors?
+H3 = What number? (clipper size)
+H4 = Pass to wash yourself. (= Come to the sink for your wash.)
+H5 = Like this is it fine, or do I remove from it more?
+H6 = Do I put on you a little of wax?
+W0 = the hair salon | Also: el salón de belleza
+W1 = the barbershop
+W2 = the cut (= haircut)
+W3 = the ends (the tips, of the hair)
+W4 = the fringe (= bangs) | Also: la pollina (PR)
+W5 = the machine (= clippers)
+W6 = the scissors
+W7 = the dye
+W8 = the gray hairs
+W9 = the dryer (= hair dryer) | Also: el secador
+
+## P33 v2
+@P33-01 = How much does the monthly fee cost?
+p = cuánto cuesta = how much does... cost · la mensualidad = the monthly fee
++ ¿Cuánto es el mes? = How much is the month?
+e0 = How much does the monthly fee cost without contract?
+e1 = How much does the monthly fee cost with classes included?
+@P33-02 = Must one pay inscription? (= a sign-up fee)
+p = hay que = must one · pagar = pay · inscripción = inscription (sign-up fee)
++ ¿Cobran matrícula? = Do you charge enrollment?
+e0 = Besides of the month, must one pay inscription?
+e1 = Must one pay inscription or is it in promotion?
+@P33-03 = Can I do a class of trial?
+p = puedo hacer = can I do · una clase = a class · de prueba = of trial
++ ¿Tienen un día de prueba? = Do you have a day of trial?
+e0 = Can I do a class of trial free?
+e1 = Can I do a class of trial of spinning?
+@P33-04 = Which is the schedule of the classes?
+p = cuál es = which is · el horario = the schedule · de las clases = of the classes
++ ¿A qué hora son las clases? = At what hour are the classes?
+e0 = Which is the schedule of the classes of yoga?
+e1 = Which is the schedule of the classes the Saturdays?
+@P33-05 = Are you using this machine?
+p = estás usando = are you using · esta máquina = this machine
+- ¿Te falta mucho? = Does it lack to you a lot? | Assumes they're using it.
+e0 = Pardon, are you using this machine?
+e1 = Are you using this machine or can I do a series?
+@P33-06 = Can we alternate?
+p = podemos = can we · alternar = alternate
++ ¿Me dejas meterme entre series? = Do you let me put myself in between series?
++ ¿Nos turnamos? = Do we turn ourselves?
+e0 = Can we alternate? You do a series and I another.
+e1 = Can we alternate in the bench?
+@P33-07 = How does one use this machine?
+p = cómo = how · se usa = does one use · esta máquina = this machine
++ ¿Me enseña a usarla? = Do you teach me to use it?
+e0 = Pardon, how does one use this machine?
+e1 = How does one use this machine? For what muscle is it?
+@P33-08 = I hurt myself the knee. (= I hurt my knee.)
+p = me lastimé = I hurt myself · la rodilla = the knee
++ Tengo una lesión en la rodilla. = I have an injury in the knee.
+e0 = I hurt myself the knee, it makes a year; nothing of jumps.
+e1 = I believe that I hurt myself the knee running.
+@P33-09 = I want to go down of weight. (= lose weight)
+p = quiero = I want · bajar = to go down · de peso = of weight
++ Quiero adelgazar. = I want to thin down. (= lose weight)
+e0 = I want to go down of weight and to have more energy.
+e1 = I want to go down of weight, some five kilos.
+@P33-10 = I want to gain mass muscular.
+p = quiero = I want · ganar = to gain · masa muscular = mass muscular
+- Quiero ponerme más fuerte. = I want to put myself stronger. | Strength, not size.
+e0 = I want to gain mass muscular in the arms.
+e1 = I want to gain mass muscular without hurting myself.
+@P33-11 = Are there lockers?
+p = hay = are there · lockers = lockers
+- ¿Dónde dejo mis cosas? = Where do I leave my things? | Open question.
+e0 = Are there lockers? Do I need padlock?
+e1 = Are there lockers in the dressing room?
+@P33-12 = Can I freeze the membership?
+p = puedo congelar = can I freeze · la membresía = the membership
++ ¿Se puede pausar? = Can one pause it?
+e0 = I go myself a month. Can I freeze the membership?
+e1 = Can I freeze the membership without cost?
+@P33-13 = I want to cancel my membership.
+p = quiero cancelar = I want to cancel · mi membresía = my membership
++ Me quiero dar de baja. = I want to give myself of low. (= to cancel)
+e0 = I move myself; I want to cancel my membership.
+e1 = I want to cancel my membership. What do I have to do?
+@P33-14 = Do you help me with the last one? (= spot me)
+p = me ayudas = do you help me · con la última = with the last one
++ ¿Me echas una mano? = Do you throw me a hand?
+e0 = Do you help me with the last one? It's heavy.
+e1 = Hear, do you help me with the last repetition?
+@P33-15 = Is it free?
+p = está = is it · libre = free
++ ¿Alguien la está usando? = Is someone using it?
+e0 = The treadmill of here, is it free?
+e1 = Pardon, is free this bench?
+@P33-16 = Do you assemble me a routine?
+p = me armas = do you assemble me · una rutina = a routine
++ ¿Me haces un plan de entrenamiento? = Do you make me a plan of training?
+e0 = I want to go down of weight. Do you assemble me a routine?
+e1 = Do you assemble me a routine of three days by week?
+@P33-17 = I'm starting from zero.
+p = estoy empezando = I'm starting · de cero = from zero
++ Soy principiante total. = I'm beginner total.
+e0 = It makes years that I don't do exercise; I'm starting from zero.
+e1 = Have patience with me, I'm starting from zero.
+@P33-18 = Each how much should I come? (= How often?)
+p = cada cuánto = each how much (= how often) · debería = should I · venir = come
++ ¿Cuántas veces por semana? = How many times by week?
+e0 = To see results, each how much should I come?
+e1 = Each how much should I come to the beginning?
+@P33-19 = Do you correct me the posture? (= my form)
+p = me corriges = do you correct me · la postura = the posture
+- ¿Lo estoy haciendo bien? = Am I doing it well? | Asks, doesn't request correction.
+e0 = I don't know if I'm doing it well. Do you correct me the posture?
+e1 = Do you correct me the posture in the squat?
+@P33-20 = At what hour is there less people?
+p = a qué hora = at what hour · hay = is there · menos gente = less people
++ ¿Cuándo está más vacío? = When is it more empty?
+e0 = It doesn't please me to wait the machines. At what hour is there less people?
+e1 = At what hour is there less people, in the morning or in the night?
+D0 = Hello! Can I help you?
+D1 = Hello. How much does the monthly fee cost?
+D2 = Eight hundred to the month.
+D3 = Must one pay inscription?
+D4 = The inscription is in promotion this month: free.
+D5 = Can I do a class of trial? Which is the schedule of the classes?
+D6 = Clear. Yoga at the seven and spinning at the eight.
+D7 = Perfect. Are there lockers?
+D8 = Yes, bring your padlock.
+D9 = Welcome. Which is your objective?
+D10 = I want to gain mass muscular. But I hurt myself the knee the year past.
+D11 = Then nothing of jumps. Do three series of twelve here, and keep the back straight.
+D12 = How does one use this machine? ... Pardon, are you using this machine?
+D13 = It lacks me a series. Can we alternate?
+H0 = Which is your objective?
+H1 = Do three series of twelve.
+H2 = Keep the back straight.
+H3 = Don't lock the knees.
+H4 = Does it lack to you a lot?
+H5 = Return the weights to their place.
+H6 = The inscription is in promotion this month.
+W0 = the gymnasium (= gym) | Also: el gym
+W1 = the monthly fee | Also: la cuota mensual
+W2 = the inscription (= sign-up fee) | Also: la matrícula
+W3 = the membership
+W4 = the walker (= treadmill)
+W5 = the weights
+W6 = the series (= set)
+W7 = the repetition (= rep)
+W8 = the dressing room (= locker room) | Also: el vestuario
+W9 = the trainer
+
+## P34 v2
+@P34-01 = I would like a chip prepaid. (= a prepaid SIM)
+p = quisiera = I would like · un chip = a chip (= SIM card) · prepago = prepaid
++ Quiero una SIM prepago. = I want a SIM prepaid.
+e0 = I would like a chip prepaid with data.
+e1 = I would like a chip prepaid for a month.
+@P34-02 = What plans do you have?
+p = qué planes = what plans · tienen = do you (all) have
++ ¿Qué paquetes tienen? = What packages do you have?
+e0 = What plans do you have with data unlimited?
+e1 = What plans do you have without term forced?
+@P34-03 = How many gigs does it include?
+p = cuántos gigas = how many gigs · incluye = does it include
++ ¿Cuántos datos trae? = How many data does it bring?
+e0 = That plan, how many gigs does it include?
+e1 = How many gigs does it include and how much does it last?
+@P34-04 = I want to do a recharge. (= a top-up)
+p = quiero hacer = I want to do · una recarga = a recharge (top-up)
++ Quiero recargar saldo. = I want to recharge balance.
+e0 = I want to do a recharge of two hundred.
+e1 = I want to do a recharge to this number.
+@P34-05 = Does it work to call to the foreign? (= abroad)
+p = funciona = does it work · para llamar = to call · al extranjero = to the foreign (abroad)
++ ¿Incluye llamadas internacionales? = Does it include calls international?
+e0 = Does it work to call to the foreign or is it apart?
+e1 = Does it work for calling to the abroad? (= Does it work for international calls?)
+@P34-06 = My cellphone is liberated. (= unlocked)
+p = mi celular = my cellphone · está liberado = is liberated (unlocked)
++ Mi teléfono es libre. = My phone is free.
+e0 = Yes, my cellphone is liberated.
+e1 = My cellphone is liberated; I bought it in another country. (= My phone is unlocked; I bought it abroad.)
+@P34-07 = I don't have signal.
+p = no tengo = I don't have · señal = signal
++ No agarra señal. = It doesn't grab signal.
+e0 = Since yesterday I don't have signal.
+e1 = I don't have signal in my house.
+@P34-08 = They don't work for me the data.
+p = no me funcionan = they don't work for me · los datos = the data
++ No tengo internet en el celular. = I don't have internet in the cellphone.
+e0 = I put the chip, but they don't work for me the data.
+e1 = They don't work for me the data in the street.
+@P34-09 = It broke itself on me the screen.
+p = se me rompió = it broke itself on me · la pantalla = the screen
++ Se me estrelló la pantalla. = It shattered itself on me the screen.
+e0 = It fell itself on me and it broke itself on me the screen.
+e1 = It broke itself on me the screen. How much does it cost to change it?
+@P34-10 = Can you configure it for me? (= set it up)
+p = me lo puede = can you (it, for me) · configurar = configure (set up)
++ ¿Me ayuda a configurarlo? = Do you help me to configure it?
+e0 = I don't understand the settings. Can you configure it for me?
+e1 = Can you configure it for me in English?
+@P34-11 = I want to port my number. (= transfer it to a new carrier)
+p = quiero = I want · portar = to port (carry) · mi número = my number
++ Quiero cambiarme de compañía con mi número. = I want to change myself of company with my number.
+e0 = I want to port my number of another company.
+e1 = I want to port my number; how much does it take?
+@P34-12 = Is there term forced? (= a minimum term)
+p = hay = is there · plazo = term · forzoso = forced
++ ¿Hay permanencia mínima? = Is there permanence minimum?
+e0 = Is there term forced or can I cancel when I want?
+e1 = Is there term forced in the plan of internet?
+@P34-13 = The internet is very slow.
+p = el internet = the internet · está = is · muy lento = very slow
+- Se cae mucho el internet. = It falls itself a lot the internet. | Cuts out, not slow.
+e0 = The internet is very slow in the nights.
+e1 = The internet is very slow since they installed it.
+@P34-14 = When do you come to install it?
+p = cuándo = when · vienen = do you (all) come · a instalarlo = to install it
++ ¿Para cuándo es la instalación? = For when is the installation?
+e0 = Already I contracted. When do you come to install it?
+e1 = When do you come to install it? I work in the mornings.
+@P34-15 = Already I restarted the modem.
+p = ya = already · reinicié = I restarted · el módem = the modem
++ Ya lo apagué y lo prendí. = Already I turned it off and I turned it on.
+e0 = Yes, already I restarted the modem two times.
+e1 = Already I restarted the modem and it continues the same.
+@P34-16 = Does this plan include roaming?
+p = este plan = this plan · incluye = include · roaming = roaming
++ ¿Funciona en el extranjero? = Does it work in the foreign? (= abroad)
+e0 = I travel often. Does this plan include roaming?
+e1 = Does this plan include roaming in other countries?
+@P34-17 = They finished themselves on me the data. (= My data ran out.)
+p = se me acabaron = they finished themselves on me · los datos = the data
++ Me quedé sin datos. = I stayed myself without data.
+e0 = They finished themselves on me the data and they lack ten days.
+e1 = They finished themselves on me the data. How do I buy more?
+@P34-18 = I want to cancel my line.
+p = quiero cancelar = I want to cancel · mi línea = my line
++ Quiero dar de baja mi número. = I want to give of low my number.
+e0 = I return myself to my country; I want to cancel my line.
+e1 = I want to cancel my line. Is there penalty?
+@P34-19 = Can you liberate me the phone? (= unlock it)
+p = me pueden liberar = can you liberate me · el teléfono = the phone
++ ¿Me lo desbloquean? = Do you unblock it for me?
+e0 = Already I finished the contract. Can you liberate me the phone?
+e1 = Can you liberate me the phone to use it in another country?
+@P34-20 = Do you have case for this model?
+p = tienen = do you (all) have · funda = case (cover) · para este modelo = for this model
++ ¿Tienen protector para este celular? = Do you have protector for this cellphone?
+e0 = I finish of buying it. (= I just bought it.) Do you have case for this model?
+e1 = Do you have case for this model and mica? (= screen protector)
+D0 = Good afternoons. In what do I help you?
+D1 = I would like a chip prepaid. What plans do you have?
+D2 = This one of two hundred pesos to the month. It includes networks social unlimited.
+D3 = How many gigs does it include?
+D4 = Ten gigs. Is your device liberated?
+D5 = Yes, my cellphone is liberated. Does it work to call to the foreign?
+D6 = To the majority of the countries, yes. (= To most countries, yes.)
+D7 = Perfect. Is there term forced?
+D8 = No, it's prepaid. I need an identification to activate it.
+D9 = Here you have. Can you configure it for me?
+D10 = Ready, already it's activated. (= Done, it's activated.)
+D11 = Mmm... they don't work for me the data.
+D12 = Restart the phone... Now?
+D13 = Now yes. And another thing: the internet of my house is very slow. When do you come to install it if I change myself with you all?
+H0 = Is your device liberated?
+H1 = I need an identification to activate it.
+H2 = It includes networks social unlimited.
+H3 = Prepaid or plan?
+H4 = Already it's activated. (= It's activated now.)
+H5 = Turn off and turn on the modem.
+H6 = We're going to send you a technician.
+W0 = the cellphone
+W1 = the chip (= SIM card) | Also: la SIM, la tarjeta SIM
+W2 = prepaid
+W3 = the plan (monthly contract) | Also: el plan pospago
+W4 = the recharge (= top-up)
+W5 = the data (mobile data)
+W6 = the signal
+W7 = liberated (= unlocked) | Also: libre
+W8 = the modem (router) | Also: el router
+W9 = the screen
+
+## P35 v2
+@P35-01 = Do you charge by kilo?
+p = cobran = do you (all) charge · por kilo = by kilo
+- ¿Cómo cobran? = How do you charge? | Open question.
+e0 = Do you charge by kilo or by piece?
+e1 = Do you charge by kilo with drying included?
+@P35-02 = For when is it? (= When will it be ready?)
+p = para cuándo = for when · está = is it (ready)
++ ¿Cuándo lo recojo? = When do I pick it up?
+e0 = For when is it? I go myself the Friday.
+e1 = For when is it if I leave it today?
+@P35-03 = I need it for tomorrow.
+p = lo necesito = I need it · para mañana = for tomorrow
+- Es urgente. = It's urgent. | No deadline given.
+e0 = I need it for tomorrow at first hour.
+e1 = I need it for tomorrow; do you charge extra?
+@P35-04 = Can you wash it in dry? (= dry-clean it)
+p = lo pueden lavar = can you (all) wash it · en seco = in dry
++ ¿Hacen tintorería? = Do you do dry-cleaning?
+e0 = This jacket, can you wash it in dry?
+e1 = Can you wash it in dry? It's of wool.
+@P35-05 = It has a stain of...
+p = tiene = it has · una mancha = a stain · de = of
++ Está manchado de... = It's stained of...
+e0 = It has a stain of wine here.
+e1 = It has a stain of grease in the sleeve.
+@P35-06 = Will it remove itself? (= Will it come out?)
+p = se quitará = will it remove itself (come out)
++ ¿Sale esa mancha? = Goes out that stain?
+e0 = It's of wine red. Will it remove itself?
+e1 = Will it remove itself or already doesn't it have remedy?
+@P35-07 = With water cold, please.
+p = con agua fría = with water cold · por favor = please
++ Que no se lave con agua caliente. = That one not wash it with water hot.
+e0 = With water cold, please, for that it doesn't shrink itself.
+e1 = The (stuff) of color, with water cold, please.
+@P35-08 = Without softener, please.
+p = sin suavizante = without softener · por favor = please
++ No le pongan suavizante. = Don't put to it softener.
+e0 = Without softener, please; I'm allergic.
+e1 = The towels, without softener, please.
+@P35-09 = Do you iron it also?
+p = lo planchan = do you (all) iron it · también = also
++ ¿Incluye planchado? = Does it include ironing?
+e0 = The pants, do you iron them also?
+e1 = Do you iron it also, or is it apart?
+@P35-10 = It lacks a garment. (= A garment is missing.)
+p = falta = it lacks · una prenda = a garment
++ No está mi... = My... isn't.
+e0 = It lacks a garment: a shirt blue.
+e1 = Pardon, it lacks a garment; I left twelve.
+@P35-11 = This isn't mine.
+p = esto = this · no es = isn't · mío = mine
++ Esto es de otra persona. = This is of another person.
+e0 = No, this isn't mine; it's of another client.
+e1 = Pardon, this isn't mine; you all confused yourselves. (= you mixed it up)
+@P35-12 = It shrank itself.
+p = se encogió = it shrank (itself)
++ Quedó más chico. = It stayed more small.
+e0 = This sweater shrank itself very, very much.
+e1 = It shrank itself; now it doesn't stay on me. (= it doesn't fit)
+@P35-13 = Do you pick up to domicile? (= at home)
+p = recogen = do you (all) pick up · a domicilio = to domicile
++ ¿Pasan por la ropa? = Do you pass by for the clothes?
+e0 = Do you pick up to domicile and deliver it?
+e1 = Do you pick up to domicile in this zone?
+@P35-14 = How works the machine?
+p = cómo = how · funciona = works · la máquina = the machine
++ ¿Cómo se usa la lavadora? = How does one use the washer?
+e0 = It's my first time. How works the machine?
+e1 = How works the machine? Does one pay with coins?
+@P35-15 = I come to pick up my clothes.
+p = vengo a = I come to · recoger = pick up · mi ropa = my clothes
++ Vengo por mi ropa. = I come for my clothes.
+e0 = I come to pick up my clothes; here is the ticket.
+e1 = I come to pick up my clothes to name of Sara.
+@P35-16 = Do you use detergent without smell?
+p = usan = do you (all) use · detergente = detergent · sin olor = without smell
+- ¿Puedo traer mi propio jabón? = Can I bring my own soap? | Brings your own instead.
+e0 = I have the skin sensitive. Do you use detergent without smell?
+e1 = Do you use detergent without smell or can I bring mine?
+@P35-17 = This garment is delicate.
+p = esta prenda = this garment · es delicada = is delicate
++ Esto es muy fino. = This is very fine.
+e0 = Care, this garment is delicate; it's of silk.
+e1 = This garment is delicate; better by hand.
+@P35-18 = Can you fold it for me?
+p = me lo pueden = can you (all) (it, for me) · doblar = fold
++ ¿Lo entregan doblado? = Do you deliver it folded?
+e0 = Can you fold it for me? I don't have time.
+e1 = Can you fold it for me in place of hanging it?
+@P35-19 = Do you have service the same day?
+p = tienen = do you (all) have · servicio = service · el mismo día = the same day
++ ¿Lo tienen para hoy? = Do you have it for today?
+e0 = I have a dinner today. Do you have service the same day?
+e1 = Do you have service the same day? Until what hour?
+@P35-20 = Can you hang it in hanger?
+p = lo pueden colgar = can you (all) hang it · en gancho = in hanger
++ ¿Me lo entregan colgado? = Do you deliver it to me hung?
+e0 = The jacket, can you hang it in hanger?
+e1 = Can you hang it in hanger for that it doesn't wrinkle itself?
+D0 = Good afternoons. Washing or dry-cleaning?
+D1 = The two things. This bag for washing. Do you charge by kilo?
+D2 = Yes. They're four kilos. Did you review the pockets?
+D3 = Yes. With water cold and without softener, please.
+D4 = Noted. And for dry-cleaning?
+D5 = This jacket. Can you wash it in dry? It has a stain of wine.
+D6 = We don't guarantee you that it remove itself the stain.
+D7 = Good, hopefully it remove itself. For when is it?
+D8 = It's for the Thursday.
+D9 = I need it for tomorrow. I have a wedding.
+D10 = The service express costs the double. Keep your ticket.
+D11 = (To the day following) I come to pick up my clothes.
+D12 = Here is everything.
+D13 = Pardon, it lacks a garment, and this T-shirt... this isn't mine.
+H0 = They're four kilos.
+H1 = It's for tomorrow after of the five.
+H2 = We don't guarantee you that it remove itself the stain.
+H3 = Did you review the pockets?
+H4 = The service express costs the double.
+H5 = Keep your ticket.
+H6 = To name of whom?
+W0 = the laundry (= laundromat / laundry service)
+W1 = the dry cleaner's (literally: the dye shop)
+W2 = to wash in dry (= to dry-clean)
+W3 = the stain
+W4 = the softener (= fabric softener)
+W5 = to shrink oneself
+W6 = the garment (item of clothing)
+W7 = the jacket (= blazer) | Also: la chaqueta, el blazer
+W8 = the T-shirt
+W9 = the dryer
+
+## P36 v2
+@P36-01 = What food do you recommend me for...?
+p = qué alimento = what food · me recomienda = do you recommend me · para = for
++ ¿Qué alimento me recomienda? = What food do you recommend me?
+e0 = What food do you recommend me for a dog older?
+e1 = What food do you recommend me for a cat with the stomach sensitive?
+@P36-02 = He's of breed small.
+p = es de = he's of · raza = breed (race) · pequeña = small
++ Es chiquito. = He's very little.
+e0 = He's of breed small, he weighs five kilos.
+e1 = He's of breed small, a chihuahua.
+@P36-03 = I would like to schedule a bath for my dog.
+p = quisiera = I would like · agendar = to schedule · un baño = a bath · para mi perro = for my dog
++ ¿Tienen espacio para bañar a mi perro? = Do you have space to bathe to my dog?
+e0 = I would like to schedule a bath for my dog the Saturday.
+e1 = I would like to schedule a bath for my dog with cut.
+@P36-04 = Only bath, without cut.
+p = solo baño = only bath · sin corte = without cut
++ Nada más bañarlo. = Nothing more (than) to bathe him.
+e0 = Only bath, without cut, please.
+e1 = This time only bath, without cut.
+@P36-05 = Do you cut him the nails?
+p = le cortan = do you cut him · las uñas = the nails
++ ¿Incluye corte de uñas? = Does it include cut of nails?
+e0 = Do you cut him the nails also?
+e1 = Do you cut him the nails? He puts himself nervous. (= gets nervous)
+@P36-06 = He's a little nervous. (female dog: "nerviosa")
+p = es = he is · un poco = a little · nervioso = nervous
++ Se asusta fácil. = He scares himself easy. (= He gets scared easily.)
+e0 = Careful, he's a little nervous with strangers.
+e1 = He's a little nervous with the dryer.
+@P36-07 = He bites if they touch him the paws.
+p = muerde = he bites · si le tocan = if they touch him · las patas = the paws
+- No le gusta que le toquen las patas. = It doesn't please him that they touch him the paws. | Milder; no biting.
+e0 = I warn you: he bites if they touch him the paws.
+e1 = He bites if they touch him the paws; better with muzzle.
+@P36-08 = At what hour do I pass by for him? (female: "por ella")
+p = a qué hora = at what hour · paso = do I pass by · por él = for him
++ ¿Cuándo está listo? = When is he ready?
+e0 = At what hour do I pass by for him?
+e1 = I leave him now. At what hour do I pass by for him?
+@P36-09 = Do you have something for the fleas?
+p = tienen = do you (all) have · algo = something · para las pulgas = for the fleas
+- ¿Qué me recomienda para las garrapatas? = What do you recommend me for the ticks? | Ticks, not fleas.
+x ¿Qué me recomienda para las garrapatas (ticks)?
+e0 = He scratches himself a lot. Do you have something for the fleas?
+e1 = Do you have something for the fleas that be for cat?
+@P36-10 = Do you have sand for cat? (= cat litter)
+p = tienen = do you (all) have · arena = sand · para gato = for cat
++ ¿Venden arena para gato? = Do you sell sand for cat?
+e0 = Do you have sand for cat without smell?
+e1 = Do you have sand for cat in bag big?
+@P36-11 = What size of leash?
+p = qué talla = what size · de correa = of leash
+- ¿Qué tamaño de collar? = What size of collar? | A collar, not a leash.
+e0 = For a dog of ten kilos, what size of leash?
+e1 = What size of leash stays on this one? (= fits)
+@P36-12 = He has the vaccines to the day. (= up to date)
+p = tiene = he has · las vacunas = the vaccines · al día = to the day (= up to date)
++ Ya está vacunado. = Already he's vaccinated.
+e0 = Yes, he has the vaccines to the day; I bring the booklet.
+e1 = He has the vaccines to the day, the last was in March.
+@P36-13 = Do you leave him smelling tasty? (= smelling nice)
+p = lo dejan = do you (all) leave him · oliendo = smelling · rico = tasty (nice)
+- ¿Le ponen perfume? = Do you put perfume on him? | Asks about perfume only.
+e0 = Do you leave him smelling tasty? He smells horrible.
+e1 = Do you leave him smelling tasty, with perfume?
+@P36-14 = I need a carrier for plane.
+p = necesito = I need · una transportadora = a carrier · para avión = for plane
++ Necesito una jaula de viaje. = I need a cage of travel.
+e0 = I move myself; I need a carrier for plane.
+e1 = I need a carrier for plane, of cabin.
+@P36-15 = He stayed precious. (= He turned out gorgeous.) (female: "preciosa")
+p = quedó = he stayed · precioso = precious (gorgeous)
++ Quedó muy bonito. = He stayed very pretty.
+e0 = Oh, he stayed precious! Thanks.
+e1 = He stayed precious, and he smells very well.
+@P36-16 = What toy do you recommend me?
+p = qué juguete = what toy · me recomienda = do you recommend me
+- ¿Qué le compro para que se entretenga? = What do I buy him for that he entertain himself? | Anything, not only toys.
+e0 = He breaks everything. What toy do you recommend me?
+e1 = What toy do you recommend me for a puppy?
+@P36-17 = He's very restless. (female: "inquieta")
+p = es = he is · muy inquieto = very restless
++ Tiene mucha energía. = He has a lot of energy.
+e0 = He's very restless; he doesn't stay still not even a minute.
+e1 = Care to the bathe him, he's very restless.
+@P36-18 = Do you have prizes for dog? (= dog treats)
+p = tienen = do you (all) have · premios = prizes (treats) · para perro = for dog
++ ¿Tienen golosinas para perro? = Do you have sweets for dog?
+e0 = I'm training him. Do you have prizes for dog?
+e1 = Do you have prizes for dog that be natural?
+@P36-19 = Don't cut him a lot the hair.
+p = no le corten = don't cut him · mucho = a lot · el pelo = the hair
+- Solo un recorte. = Only a trim. | Says what to do, not what not to do.
+e0 = Don't cut him a lot the hair; it makes cold.
+e1 = Only even him out; don't cut him a lot the hair.
+@P36-20 = Can you bathe him with shampoo special?
+p = lo pueden bañar = can you (all) bathe him · con champú = with shampoo · especial = special
+- Traigo su champú. = I bring his shampoo. | You bring it.
+e0 = He has the skin sensitive. Can you bathe him with shampoo special?
+e1 = Can you bathe him with shampoo special? It bring I.
+D0 = Esthetics Canine Firulais (= Dog Grooming), good afternoons.
+D1 = Good afternoons. I would like to schedule a bath for my dog.
+D2 = What breed is he and how much does he weigh?
+D3 = He's of breed small, a poodle of six kilos.
+D4 = Bath with cut or only bath?
+D5 = Only bath, without cut. Do you cut him the nails?
+D6 = Yes, it's included. Does he bite?
+D7 = He's a little nervous, and he bites if they touch him the paws.
+D8 = Don't worry yourself, we have experience. Do you bring his booklet of vaccination?
+D9 = Yes, he has the vaccines to the day. Ah, and I believe that he has fleas.
+D10 = We give him a bath anti-flea, then.
+D11 = Perfect. At what hour do I pass by for him?
+D12 = He's ready at the two.
+D13 = (At the two) He stayed precious!
+H0 = What breed is it?
+H1 = How much does it weigh?
+H2 = Does it bite?
+H3 = Do you bring his booklet of vaccination?
+H4 = He had many knots; one had to shave him.
+H5 = He's ready at the two.
+H6 = Bath with cut or only bath?
+W0 = the store of pets (= pet store) | Also: la veterinaria (often doubles as a store), el pet shop
+W1 = the esthetics canine (= dog groomer's) | Also: la peluquería canina
+W2 = the food (= pet food) | Also: la comida para perro / para gato
+W3 = the leash (the strap) | Also: la traílla, la cadena
+W4 = the collar
+W5 = the fleas
+W6 = the sand for cat (= cat litter)
+W7 = the card of vaccination (= vaccination record) | Also: el carnet de vacunas
+W8 = the muzzle
+W9 = the carrier (= pet carrier) | Also: el kennel, la jaula
+
+## P37 v2
+@P37-01 = A coffee American, please. (= An Americano)
+p = un café = a coffee · americano = American · por favor = please
++ Me da un americano. = You give me an Americano.
+e0 = A coffee American, please, medium.
+e1 = A coffee American, please, without sugar.
+@P37-02 = With milk de-lactosed. (= lactose-free milk)
+p = con leche = with milk · deslactosada = de-lactosed (lactose-free)
++ Con leche sin lactosa. = With milk without lactose.
+e0 = A cappuccino with milk de-lactosed.
+e1 = With milk de-lactosed, please, if you have.
+@P37-03 = Do you have milk of almond?
+p = tienen = do you (all) have · leche = milk · de almendra = of almond
+- ¿Tienen leche vegetal? = Do you have milk vegetable? | Any non-dairy milk.
+e0 = Do you have milk of almond or of oat?
+e1 = Do you have milk of almond? Does it cost extra?
+@P37-04 = Of size medium.
+p = de tamaño = of size · mediano = medium
++ Mediano. = Medium.
+e0 = Of size medium, please.
+e1 = A latte of size medium.
+@P37-05 = For drinking here. (= for here)
+p = para tomar = for drinking · aquí = here
++ Para aquí. = For here.
+e0 = For drinking here, in cup, please.
+e1 = For drinking here, thanks.
+@P37-06 = Which is the key of the wifi? (= the wifi password)
+p = cuál es = which is · la clave = the key (password) · del wifi = of the wifi
+- ¿Tienen internet? = Do you have internet? | Yes/no, not the password.
+e0 = Pardon, which is the key of the wifi?
+e1 = Which is the key of the wifi? It doesn't connect me.
+cpr = Which is the password of the wifi? ("password")
+@P37-07 = Are there plugs by here? (= outlets)
+p = hay = are there · enchufes = plugs (outlets) · por aquí = by here
+- ¿Dónde puedo conectar la compu? = Where can I connect the computer? | Asks where, for the laptop.
+e0 = Are there plugs by here? It finishes itself on me the battery.
+e1 = Are there plugs by here close to the window?
+@P37-08 = Rather decaffeinated. (= Actually, decaf.)
+p = más bien = rather (more well) · descafeinado = decaffeinated
++ Que sea descafeinado. = That it be decaffeinated.
+e0 = Better... rather decaffeinated, that already it's late.
+e1 = A cortado, rather decaffeinated.
+@P37-09 = Do you heat it up for me?
+p = me lo calienta = do you heat it up for me
++ ¿Lo pueden calentar? = Can you heat it up?
+e0 = The croissant, do you heat it up for me?
+e1 = Do you heat it up for me a little bit, please?
+@P37-10 = To name of whom? (= Under what name?)
+p = a nombre de = to name of · quién = whom
+- ¿Ese es el mío? = Is that one mine? | Asks if it's yours.
+e0 = I ordered a latte. To name of whom did you put it?
+e1 = Pardon, to name of whom? I didn't hear.
+@P37-11 = I believe that this is mine.
+p = creo que = I believe that · este es = this is · el mío = mine (the mine)
++ Ese es mío, ¿no? = That one is mine, no?
+e0 = Pardon, I believe that this is mine; it says Ana.
+e1 = I believe that this is mine, the one of oat.
+@P37-12 = It's very sweet.
+p = está = it is · muy dulce = very sweet
++ Tiene mucha azúcar. = It has a lot of sugar.
+e0 = Pardon, it's very sweet. I ordered it without sugar.
+e1 = It's very sweet for me.
+@P37-13 = Is occupied this table?
+p = está ocupada = is occupied · esta mesa = this table
+- ¿Me puedo sentar aquí? = Can I sit myself here? | Asks permission.
+e0 = Pardon, is occupied this table?
+e1 = Is occupied this table or can I sit myself?
+@P37-14 = Do you put it for me in a cup for taking?
+p = me lo pone = do you put it for me · en un vaso = in a cup (glass) · para llevar = for taking
++ ¿Me lo cambia a vaso? = Do you change it to cup for me?
+e0 = I have to go myself. Do you put it for me in a cup for taking?
+e1 = Do you put it for me in a cup for taking, with lid?
+@P37-15 = The thing of always. (= The usual.)
+p = lo de siempre = the thing of always
++ Como siempre. = Like always.
+e0 = Hello! The thing of always, please.
+e1 = The thing of always, but today big.
+@P37-16 = Well loaded, please. (= Nice and strong.)
+p = bien cargado = well loaded (strong) · por favor = please
++ Fuerte, por favor. = Strong, please.
+e0 = An American well loaded, please.
+e1 = Well loaded, please; I slept little.
+@P37-17 = With a little bit of sugar.
+p = con = with · poquita azúcar = a little bit of sugar
++ Poco dulce. = Little sweet.
+e0 = A coffee with milk, with a little bit of sugar.
+e1 = The juice, with a little bit of sugar, please.
+@P37-18 = Do you give me a glass of water?
+p = me da = do you give me · un vaso = a glass · de agua = of water
+x ¿Me regala un vaso de agua? (Colombia, Central America)
+e0 = And apart, do you give me a glass of water?
+e1 = Do you give me a glass of water, please?
+@P37-19 = Do you charge me, please? (= Can I pay?)
+p = me cobra = do you charge me · por favor = please
+- ¿Cuánto le debo? = How much do I owe you? | Asks the amount.
+e0 = Excuse me, do you charge me, please?
+e1 = Do you charge me, please? I have hurry.
+@P37-20 = Today it craved itself on me something different. (= Today I'm craving something different.)
+p = hoy = today · se me antojó = it craved itself on me · algo diferente = something different
++ Hoy quiero cambiar. = Today I want to change.
+e0 = No, today it craved itself on me something different: a chai.
+e1 = Today it craved itself on me something different. What do you suggest me?
+D0 = Hello! What do I prepare you?
+D1 = A coffee American, please... no, rather decaffeinated.
+D2 = Small, medium or big?
+D3 = Of size medium. Do you have milk of almond?
+D4 = Of oat or with milk de-lactosed.
+D5 = With milk de-lactosed, then. And a croissant. Do you heat it up for me?
+D6 = Clear. For here or for taking?
+D7 = For drinking here. Which is the key of the wifi?
+D8 = The key is in the ticket. Your name?
+D9 = Ana. Are there plugs by here?
+D10 = Next to the window.
+D11 = (To a sir) Pardon, is occupied this table?
+D12 = No, forward. (= go ahead)
+D13 = (In the bar) I believe that this is mine; it says Ana.
+H0 = What do I prepare you?
+H1 = Small, medium or big?
+H2 = With milk whole or de-lactosed?
+H3 = For here or for taking?
+H4 = Your name?
+H5 = The key is in the ticket.
+H6 = We carry it to you to the table.
+W0 = the coffee shop (= café) | Also: el café
+W1 = the American (= Americano coffee)
+W2 = the cortado (= "cut": espresso with a dash of milk)
+W3 = de-lactosed (= lactose-free)
+W4 = decaffeinated (= decaf)
+W5 = the cup for taking (= to-go cup)
+W6 = the lid
+W7 = the plug (= power outlet) | Also: el tomacorriente
+W8 = the key (= password) | Also: la contraseña
+W9 = the croissant
+
+## P38 v2
+@P38-01 = Two tickets for the showing of the...
+p = dos boletos = two tickets · para la función = for the showing · de las = of the (hour)
+x Dos entradas para las... (Argentina, Spain)
+e0 = Two tickets for the showing of the eight, please.
+e1 = Two tickets for the showing of the five and half.
+@P38-02 = Is there discount for...?
+p = hay = is there · descuento = discount · para = for
++ ¿Tienen precio especial para...? = Do you have price special for...?
+e0 = Is there discount for students?
+e1 = Is there discount for older ones of sixty?
+@P38-03 = Still are there places? (= Are there still seats?)
+p = todavía = still · hay = are there · lugares = places (seats)
++ ¿Quedan entradas? = Remain entries?
+e0 = For today, still are there places?
+e1 = Still are there places together?
+@P38-04 = Is it subtitled or dubbed?
+p = está = is it · subtitulada = subtitled · o doblada = or dubbed
+- ¿Es en versión original? = Is it in version original? | Yes/no.
+e0 = That movie, is it subtitled or dubbed?
+e1 = Is it subtitled or dubbed the one of the nine?
+@P38-05 = Two places together, please.
+p = dos lugares = two places (seats) · juntos = together · por favor = please
++ Que estén juntos. = That they be together.
+e0 = Two places together, please, in the center.
+e1 = Two places together, please, not very ahead.
+@P38-06 = At what hour closes the museum?
+p = a qué hora = at what hour · cierra = closes · el museo = the museum
++ ¿Hasta qué hora está abierto? = Until what hour is it open?
+e0 = At what hour closes the museum today?
+e1 = At what hour closes the museum the Sundays?
+@P38-07 = Are there visits guided in English?
+p = hay = are there · visitas guiadas = visits guided (tours) · en inglés = in English
+- ¿Tienen audioguía? = Do you have audio guide? | A recording, not a person.
+e0 = Are there visits guided in English or only in Spanish?
+e1 = Are there visits guided in English today?
+@P38-08 = Can one take photos?
+p = se pueden = can one · tomar = take · fotos = photos
++ ¿Está permitido fotografiar? = Is it allowed to photograph?
+e0 = Pardon, can one take photos?
+e1 = Can one take photos without flash?
+@P38-09 = Where do I leave the backpack?
+p = dónde = where · dejo = do I leave · la mochila = the backpack
+- ¿Hay paquetería? = Is there package room? (= bag check) | Yes/no.
+e0 = One can't pass with backpack. Where do I leave the backpack?
+e1 = Where do I leave the backpack? Is there cloakroom?
+@P38-10 = Already I bought them in line. (= online)
+p = ya = already · los compré = I bought them · en línea = in line (online)
+- Tengo los boletos en el celular. = I have the tickets in the cellphone. | Says where they are.
+e0 = Already I bought them in line; here is the code.
+e1 = Already I bought them in line. Do I have to print them?
+@P38-11 = How much does the show last? (= How long does the show last?)
+p = cuánto = how much · dura = last · la función = the show (showing)
+- ¿A qué hora termina? = At what hour does it end? | A clock time, not a length.
+e0 = How much does the show last? Does it have intermission?
+e1 = How much does the show last, more or less?
+@P38-12 = Is it apt for children? (= suitable)
+p = es = is it · apta = apt (suitable) · para niños = for children
+- ¿Pueden entrar niños? = Can children enter? | Allowed, not suitable.
+e0 = Is it apt for children of eight years?
+e1 = That play, is it apt for children?
+@P38-13 = Is there entry free some day?
+p = hay = is there · entrada gratuita = entry free · algún día = some day
++ ¿Algún día es gratis? = Some day is it free?
+e0 = Is there entry free some day of the week?
+e1 = Is there entry free some day for residents?
+@P38-14 = Which is the line for...?
+p = cuál es = which is · la fila = the line · para = for
++ ¿Dónde se hace la cola para...? = Where does one make the line for...?
+e0 = Which is the line for the ones that already have ticket?
+e1 = Which is the line for buying?
+@P38-15 = Can one change it for another day?
+p = se puede = can one · cambiar = change it · para otro día = for another day
++ ¿Me lo pueden reprogramar? = Can you reprogram it for me?
+e0 = I'm not going to be able to go. Can one change it for another day?
+e1 = Can one change it for another day or does it lose itself? (= or is it lost)
+@P38-16 = Can one enter with food?
+p = se puede = can one · entrar = enter · con comida = with food
++ ¿Se permite comer adentro? = Does one permit to eat inside? (= Is eating inside allowed?)
+e0 = I bring a bottle of water. Can one enter with food?
+e1 = Can one enter with food or do I leave it here?
+@P38-17 = From where does one see better?
+p = desde dónde = from where · se ve = does one see · mejor = better
+- ¿Cuáles son los mejores lugares? = Which are the best places? | "Best" may mean price or comfort.
+e0 = It's the first time that I come. From where does one see better?
+e1 = From where does one see better the stage?
+@P38-18 = Can one enter with the show started?
+p = se puede entrar = can one enter · con la función = with the show · empezada = started
++ ¿Dejan entrar tarde? = Do they let enter late?
+e0 = I go late. Can one enter with the show started?
+e1 = Can one enter with the show started or must one wait?
+@P38-19 = Do the children pay?
+p = los niños = the children · pagan = pay
+- ¿Hasta qué edad es gratis? = Until what age is it free? | Asks the age limit.
+e0 = She has four years. Do the children pay?
+e1 = Do the children pay entry complete?
+@P38-20 = Do you show me the plan of the seats?
+p = me enseña = do you show me · el plano = the plan (map) · de los asientos = of the seats
+- ¿Dónde quedan estos lugares? = Where do these places stay? | About specific seats.
+e0 = Before of paying, do you show me the plan of the seats?
+e1 = Do you show me the plan of the seats? I want to see where they stay.
+D0 = Good nights. For what showing?
+D1 = Two tickets for the showing of the nine. Still are there places?
+D2 = Yes, but few remain.
+D3 = Is it subtitled or dubbed?
+D4 = Subtitled.
+D5 = Perfect. Two places together, please.
+D6 = Choose your seats in the screen.
+D7 = These two. Is there discount for students?
+D8 = Yes, with credential valid.
+D9 = Here it is. How much does the show last?
+D10 = Two hours and a quarter. The room three, to the left.
+D11 = Thanks. Ah, and tomorrow we go to the museum. At what hour closes the museum?
+D12 = At the six. The entry is free the Sundays for nationals and residents.
+D13 = How good! Are there visits guided in English?
+H0 = For what showing?
+H1 = Choose your seats in the screen.
+H2 = It's sold out. (literally: exhausted)
+H3 = Only places separate remain.
+H4 = The entry is free the Sundays for nationals and residents.
+H5 = One doesn't permit to pass with food. (= You can't bring food in.)
+H6 = The room three, to the left.
+W0 = the box office (= ticket office)
+W1 = the ticket | Also: la entrada
+W2 = the showing (= performance)
+W3 = exhausted (= sold out)
+W4 = subtitled
+W5 = dubbed (literally: doubled)
+W6 = the line (= row) | Also: la cola
+W7 = the intermission | Also: el entreacto
+W8 = the visit guided (= guided tour)
+W9 = the package room (= bag check / cloakroom) | Also: el guardarropa
+
+## P39 v2
+@P39-01 = Who is it?
+p = quién = who · es = is it
++ ¿Sí? = Yes?
+x ¿Sí? / ¿Bueno? (Mexico, on the intercom)
+e0 = Who is it? ... Ah, already I go down.
+e1 = Who is it? I don't wait to nobody.
+@P39-02 = Already I go down. (= I'm coming down.)
+p = ya = already (right now) · bajo = I go down
++ En un momento bajo. = In a moment I go down.
+e0 = Already I go down! Two minutes.
+e1 = Already I go down, wait me a moment.
+@P39-03 = Leave it with the doorman, please.
+p = déjelo = leave it · con el portero = with the doorman · por favor = please
+- Déjelo en la recepción. = Leave it in the reception. | A desk, not a person.
+e0 = I'm not in house. Leave it with the doorman, please.
+e1 = Leave it with the doorman, please; already it's paid.
+@P39-04 = Already it's paid.
+p = ya = already · está pagado = it's paid
+- Lo pagué en línea. = I paid it in line. (= online) | Says how you paid.
+e0 = Already it's paid with card, in the app.
+e1 = No, already it's paid since yesterday.
+@P39-05 = Where do I sign of received? (= sign for it)
+p = dónde = where · firmo = do I sign · de recibido = of received
++ ¿Dónde firmo? = Where do I sign?
+e0 = Where do I sign of received?
+e1 = Thanks. Where do I sign of received, here?
+@P39-06 = I didn't order this.
+p = no pedí = I didn't order (ask for) · esto = this
+- Esto no es mío. = This isn't mine. | Ownership, not ordering.
+e0 = Pardon, I didn't order this. Is it for the 202?
+e1 = I didn't order this; I believe that you mistook yourself of apartment.
+@P39-07 = It lacks something in the order.
+p = falta = it lacks · algo = something · en el pedido = in the order
++ No vino completo. = It didn't come complete.
+e0 = It lacks something in the order: the fries.
+e1 = It lacks something in the order; I ordered two drinks.
+@P39-08 = It's the building of the door green.
+p = es = it's · el edificio = the building · de la puerta verde = of the door green
+- Es la casa de reja negra. = It's the house of gate black. | A different kind of place.
+e0 = It's the building of the door green, next to the pharmacy.
+e1 = It's the building of the door green; touch the 4B.
+@P39-09 = Touch the bell of the... (= Ring the bell for...)
+p = toque = touch · el timbre = the bell · del = of the
++ Marque el... = Dial the...
+e0 = Touch the bell of the 302, please.
+e1 = Touch the bell of the apartment B.
+@P39-10 = To you it I entrust. (= I'm counting on you with it.)
+p = se lo encargo = I entrust it to you
++ Por favor, con cuidado. = Please, with care.
+e0 = It's fragile; to you it I entrust.
+e1 = To you it I entrust: leave it in the door, please. (= Please leave it at the door.)
+@P39-11 = Here you have, for you. (a tip)
+p = aquí tiene = here you have · para usted = for you
+x Para el refresco. (Mexico)
+e0 = Thanks. Here you have, for you.
+e1 = Here you have, for you; thanks for bringing it up.
+@P39-12 = Already does it come on the way?
+p = ya = already · viene = does it come · en camino = on the way
+- ¿Cuánto le falta? = How much lacks to it? | Asks the time left.
+e0 = It makes an hour that I ordered. Already does it come on the way?
+e1 = Already does it come on the way or does it continue in the store?
+@P39-13 = It arrived cold.
+p = llegó = it arrived · frío = cold
++ Llegó todo frío. = Arrived everything cold.
+e0 = The order arrived cold and late.
+e1 = It arrived cold; the soup already doesn't serve.
+@P39-14 = I come to leave a package for...
+p = vengo a = I come to · dejar = leave · un paquete = a package · para = for
++ Traigo algo para... = I bring something for...
+e0 = I come to leave a package for Mrs. Ruiz.
+e1 = I come to leave a package for the 5C.
+@P39-15 = Can you bring it up?
+p = lo puede = can you (it) · subir = bring it up
+- ¿Me ayuda a subirlo? = Do you help me to bring it up? | You carry it together.
+e0 = It's very heavy. Can you bring it up?
+e1 = Can you bring it up to the third floor?
+@P39-16 = Can you call me when you're below?
+p = me puede llamar = can you call me · cuando esté = when you're · abajo = below (downstairs)
++ Márqueme cuando llegue. = Dial me when you arrive.
+e0 = The bell doesn't serve. Can you call me when you're below?
+e1 = Can you call me when you're below? I go down right away.
+@P39-17 = Already I open for you.
+p = ya = already (right now) · le abro = I open for you
++ Ahí le abro. = There I open for you.
+e0 = Yes, it's here. Already I open for you.
+e1 = Already I open for you; it's the third floor.
+@P39-18 = I mistook myself of address in the app. (= I put the wrong address in the app.)
+p = me equivoqué = I mistook (myself) · de dirección = of address · en la app = in the app
++ Puse mal la dirección. = I put the address badly.
+e0 = Pardon, I mistook myself of address in the app. It's the number 40.
+e1 = I mistook myself of address in the app; can you come here?
+@P39-19 = If I'm not, leave it to the neighbor.
+p = si no estoy = if I'm not (here) · déjeselo = leave it (to him) · al vecino = to the neighbor
++ Si no contesto, déjelo con el vecino. = If I don't answer, leave it with the neighbor.
+e0 = If I'm not, leave it to the neighbor of the 301.
+e1 = I'm going to go out a while. If I'm not, leave it to the neighbor.
+@P39-20 = Thanks for bringing it up.
+p = gracias = thanks · por subirlo = for bringing it up
+- Muy amable, gracias. = Very kind, thanks. | General thanks.
+e0 = It weighed a lot. Thanks for bringing it up.
+e1 = Thanks for bringing it up, very kind.
+D0 = (Intercom) Package delivery!
+D1 = Who is it?
+D2 = I bring a package for Beatriz Torres. I don't find the number.
+D3 = It's the building of the door green. Touch the bell of the 302.
+D4 = Ah, already I saw it. It's heavy.
+D5 = Can you bring it up? Already I go down if not.
+D6 = I bring it up for you. ... Do you sign me here?
+D7 = Where do I sign of received? ... Already it's paid, true?
+D8 = Yes, it's paid.
+D9 = Thanks. Here you have, for you.
+D10 = (An hour later, in the app) I ordered the dinner, it makes an hour. Already does it come on the way?
+D11 = Your order already arrived. The delivery person is outside.
+D12 = (Opens) Mmm... it lacks something in the order, and it arrived cold.
+D13 = We feel it. (= We're sorry.) We make you a refund.
+H0 = Package delivery!
+H1 = I bring a package for...
+H2 = Your order from...
+H3 = Do you sign me here?
+H4 = Do you pay in cash or with card?
+H5 = I don't find the number.
+H6 = I'm outside.
+W0 = the deliverer (= delivery person) | Also: el mensajero
+W1 = the order
+W2 = the package service (= courier company)
+W3 = the doorbell
+W4 = the intercom
+W5 = the tip
+W6 = of received ("as received", when you sign for something)
+W7 = to domicile (= home delivery)
+W8 = the bars (= gate)
+W9 = on the way (in road)
+
+## P40 v2
+@P40-01 = I'm the mom of...
+p = soy = I am · la mamá = the mom · de = of
+- Soy el papá de... = I'm the dad of... | For a father.
+e0 = Much pleasure, I'm the mom of Lucas, of second B.
+e1 = I'm the mom of Emma; we have appointment at the four.
+@P40-02 = How does he/she go in class?
+p = cómo = how · va = does he/she go · en clase = in class
+- ¿Cómo lo ve? = How do you see him? | The child overall, not just class.
+e0 = Teacher, how does he go in class?
+e1 = How does he go in class with the Spanish?
+@P40-03 = It's costing him/her... (= He/She is having a hard time with...)
+p = le está costando = it's costing him/her (= is hard for him/her)
++ Le está costando trabajo... = It's costing him/her work...
++ Se le dificulta... = It difficults itself for him/her... (= ... is hard for him/her)
+x Le está costando trabajo... / Se le dificulta...
+e0 = It's costing him the reading.
+e1 = It's costing him to make friends.
+@P40-04 = How can we support him in house? (for a girl: "la")
+p = cómo = how · lo podemos apoyar = can we support him · en casa = in house
++ ¿Qué podemos hacer en casa? = What can we do in house?
+e0 = How can we support him in house with the math?
+e1 = How can we support him in house? Do we read to him more?
+@P40-05 = In house we speak English.
+p = en casa = in house · hablamos = we speak · inglés = English
++ Nuestra lengua en casa es el inglés. = Our language in house is the English.
+e0 = In house we speak English, for that it costs him the Spanish.
+e1 = In house we speak English, but we practice Spanish.
+@P40-06 = Today he's not going to go to the school; he's sick. (for a girl: "enferma")
+p = hoy = today · no va a ir = he's not going to go · a la escuela = to the school · está enfermo = he's sick
++ Hoy falta porque está enfermo. = Today he misses because he's sick.
+e0 = Good days, teacher. Today he's not going to go to the school; he's sick.
+e1 = Today he's not going to go to the school; he's sick, he has fever.
+@P40-07 = What material does he/she need?
+p = qué material = what material · necesita = does he/she need
++ ¿Cuál es la lista de útiles? = Which is the list of supplies?
+e0 = For this year, what material does he need?
+e1 = What material does he need for the project?
+@P40-08 = Picks him up his dad today. (= His dad picks him up today; for a girl: "La recoge")
+p = lo recoge = picks him up · su papá = his dad · hoy = today
++ Hoy pasa por él su papá. = Today passes by for him his dad.
++ Hoy lo va a recoger su papá. = Today is going to pick him up his dad.
+e0 = Picks him up his dad today, at the two.
+e1 = I let you know that picks him up his dad today.
+@P40-09 = He told me that they bother him. (for a girl: "la molestan")
+p = me dijo = he told me · que lo molestan = that they bother him
+- Creo que le hacen bullying. = I believe that they do bullying to him. | Stronger; your own conclusion.
+e0 = He told me that they bother him in the recess.
+e1 = He told me that bother him some children of another group.
+@P40-10 = When is the meeting of parents?
+p = cuándo es = when is · la reunión = the meeting · de padres = of parents
+x ¿Cuándo es la reunión de apoderados? (Chile)
+e0 = When is the meeting of parents of the trimester?
+e1 = When is the meeting of parents? I didn't see the notice.
+@P40-11 = Is there homework all the days?
+p = hay = is there · tarea = homework (task) · todos los días = all the days
+- ¿Cuánta tarea dejan? = How much homework do they leave? | Amount, not frequency.
+e0 = Is there homework all the days or only between week?
+e1 = Is there homework all the days? How much time does it take him?
+@P40-12 = He's allergic to... (for a girl: "alérgica")
+p = es = he is · alérgico = allergic · a = to
++ Tiene alergia a... = He/She has allergy to...
+e0 = He's allergic to the nuts; please, care in the recess.
+e1 = He's allergic to the penicillin.
+@P40-13 = To whom do I let know if...?
+p = a quién = to whom · le aviso = do I let know · si = if
++ ¿Con quién hablo si...? = With whom do I talk if...?
+e0 = To whom do I let know if he's going to miss?
+e1 = To whom do I let know if changes the person that picks him up?
+@P40-14 = Thanks for your patience with him. (for a girl: "con ella")
+p = gracias = thanks · por su paciencia = for your patience · con él = with him
+- Le agradezco mucho todo. = I thank you a lot for everything. | General thanks.
+e0 = Of truth, thanks for your patience with him.
+e1 = Thanks for your patience with him; it has been a difficult year.
+@P40-15 = Can we continue in contact?
+p = podemos seguir = can we continue · en contacto = in contact
++ ¿Me mantiene al tanto? = Do you keep me to the so-much (= up to date)?
+e0 = Can we continue in contact by mail?
+e1 = Can we continue in contact to see how he advances?
+@P40-16 = How does he carry himself with his classmates? (= get along)
+p = cómo = how · se lleva = does he carry himself · con sus compañeros = with his classmates
+- ¿Tiene amigos en el salón? = Does he have friends in the classroom? | Yes/no.
+e0 = In the academic he goes well. How does he carry himself with his classmates?
+e1 = How does he carry himself with his classmates in the recess?
+@P40-17 = Is there something that we should know?
+p = hay algo = is there something · que debamos saber = that we should know
++ ¿Algo más que nos quiera comentar? = Something more that you want to comment to us?
+e0 = Before of finishing, is there something that we should know?
+e1 = Is there something that we should know over his behavior?
+@P40-18 = We want that he feel included. (for a girl: "incluida")
+p = queremos que = we want that · se sienta = he feel (himself) · incluido = included
++ Que no se sienta aparte. = That he not feel apart.
+e0 = He's new in the country; we want that he feel included.
+e1 = We want that he feel included in the projects of group.
+@P40-19 = Does it cost him to concentrate himself?
+p = le cuesta = does it cost him (is it hard for him) · concentrarse = to concentrate (himself)
+- ¿Se distrae mucho? = Does he distract himself a lot? | Distraction, not concentration.
+e0 = In house he distracts himself a lot. Does it cost him to concentrate himself here also?
+e1 = Does it cost him to concentrate himself in the afternoons?
+@P40-20 = What can we reinforce in vacations?
+p = qué = what · podemos reforzar = can we reinforce · en vacaciones = in vacations
++ ¿Qué practicamos en las vacaciones? = What do we practice in the vacations?
+e0 = To not lose the rhythm, what can we reinforce in vacations?
+e1 = What can we reinforce in vacations, reading or math?
+D0 = Good afternoons, pass. You are...?
+D1 = I'm the mom of Lucas, of second B. Thanks for receiving me. How does he go in class?
+D2 = He's very participative and goes very well in math. But he distracts himself easily.
+D3 = Yes... and it's costing him the reading in Spanish. In house we speak English.
+D4 = It's normal. I recommend you that he read twenty minutes daily.
+D5 = How can we support him in house, besides of that?
+D6 = Talk with him of what he reads. And review the homework.
+D7 = Is there homework all the days?
+D8 = From Monday to Thursday.
+D9 = Another thing: he told me that they bother him in the recess.
+D10 = Thanks for letting me know. I'm going to be attentive.
+D11 = I thank you for it. Can we continue in contact by mail?
+D12 = Clear that yes.
+D13 = Thanks for your patience with him.
+H0 = He's very participative.
+H1 = He distracts himself easily.
+H2 = He didn't deliver the homework.
+H3 = He goes very well in math.
+H4 = I recommend you that he read twenty minutes daily.
+H5 = Sign the report card, please.
+H6 = The exit (= dismissal) is at the two on point.
+W0 = the teacher | Also: la profesora / el profesor, la miss (in many private schools)
+W1 = the meeting of parents (= parents' meeting)
+W2 = the homework (the task)
+W3 = the bulletin (= report card) | Also: la libreta de calificaciones
+W4 = the supplies (= school supplies)
+W5 = the recess
+W6 = the group (= class of students) | Also: el curso, el salón, la sección
+W7 = the grade (the qualification) | Also: la nota
+W8 = to miss (= to be absent)
+W9 = the exit (= dismissal / pickup time)

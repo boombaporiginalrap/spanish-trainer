@@ -1,0 +1,22 @@
+import json, glob, os
+base = os.path.join(os.path.dirname(__file__), '..', 'usted-src')
+cand = {}
+for line in open(os.path.join(base, '_candidates.tsv'), encoding='utf-8'):
+    p = line.rstrip('\n').split('\t')
+    if len(p) >= 3: cand[p[0]] = p[2]
+m = {}
+for f in sorted(glob.glob(os.path.join(base, 'b*.tsv'))):
+    for line in open(f, encoding='utf-8'):
+        line = line.rstrip('\n')
+        if not line: continue
+        i, u = line.split('\t', 1)
+        if i not in cand: raise SystemExit('unknown id ' + i + ' in ' + f)
+        if cand[i] != u: m[cand[i]] = u
+for f in sorted(glob.glob(os.path.join(base, 'x*.tsv'))):
+    for line in open(f, encoding='utf-8'):
+        line = line.rstrip('\n')
+        if line: a, u = line.split('\t', 1); m[a] = u
+out = os.path.join(base, '..', 'content', 'usted.js')
+parts = json.load(open(os.path.join(base, 'parts.json'), encoding='utf-8'))
+open(out, 'w', encoding='utf-8').write('window.CONTENT = window.CONTENT || {};\nwindow.CONTENT.usted = ' + json.dumps(m, ensure_ascii=False, indent=0) + ';\nwindow.CONTENT.ustedParts = ' + json.dumps(parts, ensure_ascii=False, indent=0) + ';\n')
+print(len(m), 'usted lines')

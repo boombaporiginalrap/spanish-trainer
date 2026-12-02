@@ -1,0 +1,10 @@
+const fs=require('fs'),vm=require('vm');const dir='/home/user/spanish-trainer';
+const ctx={window:{}};vm.createContext(ctx);const run=f=>vm.runInContext(fs.readFileSync(f,'utf8'),ctx,{filename:f});
+run(dir+'/content.js');fs.readdirSync(dir+'/lessons').sort().forEach(f=>run(dir+'/lessons/'+f));
+run(dir+'/places/p-meta.js');fs.readdirSync(dir+'/places').sort().filter(f=>f!=='p-meta.js').forEach(f=>run(dir+'/places/'+f));
+fs.readdirSync(dir+'/stretch').sort().forEach(f=>run(dir+'/stretch/'+f));
+const C=ctx.window.CONTENT,S=C.stretch;const out=[];
+const add=(k,T,list)=>out.push('## '+k+' '+T.title+'\n'+list.map(e=>e.id.replace(/^P?\d+-/,"")+" "+e.es+" = "+e.en).join(' | '));
+Object.keys(C.lessons).sort((a,b)=>a-b).forEach(n=>add(n,C.lessons[n],[...C.lessons[n].expressions.filter(e=>e.level==='core'),...(S[n]||[])]));
+Object.keys(C.places).sort((a,b)=>a-b).forEach(n=>add('P'+n,C.places[n],[...C.places[n].expressions.filter(e=>e.level==='core'),...(S['P'+n]||[])]));
+fs.writeFileSync(process.argv[2],out.join('\n'));

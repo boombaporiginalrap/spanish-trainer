@@ -1,0 +1,1173 @@
+// Word-for-word pass (v2): English follows the Spanish words; "(= ...)" gives the natural English when the word-for-word sounds odd. p = word breakdown.
+## 1 v2
+@1-01 = Much pleasure. (= Nice to meet you.)
+p = mucho = much · gusto = pleasure
++ Un placer. = A pleasure. | A little warmer.
+e0 = —I am Daniel. —Much pleasure, I am Carla.
+e1 = Much pleasure, Mrs. Ramírez. Thanks for receiving me.
+@1-02 = Equally. (= Likewise. / You too.)
+p = igualmente = equally
++ El gusto es mío. = The pleasure is mine. | Only as a reply to "nice to meet you", not to "have a good weekend".
+e0 = —Much pleasure. —Equally.
+e1 = —That you have good end of week! (= Have a good weekend!) —Equally.
+@1-03 = I call myself..., but they say me... (= My name is..., but they call me...)
+p = me llamo = I call myself · pero = but · me dicen = they say me
++ Mi nombre es..., pero me dicen... = My name is..., but they say me... | "Me llamo" is more common.
+e0 = I call myself Alejandra, but they say me Ale.
+e1 = I call myself Francisco, but all say me Pancho.
+@1-04 = I am from..., but I live in...
+p = soy de = I am from · pero = but · vivo en = I live in
+- Nací en..., pero vivo en... = I was born in..., but I live in... | Says where you were born, not where you're from.
+e0 = I am from Ponce, but I live in Santo Domingo since it makes two years. (= I've lived in Santo Domingo for two years.)
+e1 = I'm not of here, but I live in San Juan for work. (= I'm not from here, but I live in San Juan for work.)
+@1-05 = I dedicate myself to... (= I work in... / What I do is...)
+p = me dedico = I dedicate myself · a = to
++ Trabajo en... = I work in... | Also for a place: "Trabajo en un banco" = I work at a bank.
+e0 = I dedicate myself to the translation. (= I work in translation.)
+e1 = I dedicate myself to design pages web for small businesses.
+@1-06 = I am learning Spanish because...
+p = estoy aprendiendo = I am learning · español = Spanish · porque = because
++ Estoy estudiando español porque... = I am studying Spanish because... | "Studying" suggests classes or books.
+e0 = I am learning Spanish because I want to travel through South America.
+e1 = I am learning Spanish because my partner is Dominican.
+@1-07 = I carry... living here. (= I've been living here for...)
+p = llevo = I carry · viviendo = living · aquí = here
++ Vivo aquí desde hace... = I live here since it makes... (= I've lived here for...) | Same meaning, different structure.
+e0 = I carry three years living here. (= I've been living here for three years.)
+e1 = I carry little time living here, still I lose myself in the metro. (= I've only been here a short time; I still get lost.)
+@1-08 = I present to you to... (= Let me introduce you to...)
+p = te = to you · presento = I present · a = to
+x Este es... / Esta es...
++ Este es... = This is... (a man) | Simpler; you just name the person.
++ Esta es... = This is... (a woman) | Simpler; you just name the person.
+e0 = I present to you to my brother Pablo.
+e1 = I present to you to Marta; she works with me.
+@1-09 = And you, to what do you dedicate yourself? (= And what do you do for a living?)
+p = y tú = and you · a qué = to what · te dedicas = do you dedicate yourself
++ ¿Y tú en qué trabajas? = And you, in what do you work? | Same question, more direct.
+e0 = I work in a hospital. And you, to what do you dedicate yourself?
+e1 = How interesting. And you, to what do you dedicate yourself?
+c = And what you do? (= And what do you do? In PR and DR "tú" often goes before the verb.)
+@1-10 = From where are you? (= Where are you from?)
+p = de dónde = from where · eres = are you
++ ¿De qué parte eres? = From what part are you? | Asks for the region or city.
+e0 = You have an accent interesting. From where are you?
+e1 = From where are you? From here or from outside?
+c = From where you are? (= Where are you from?)
+@1-11 = I believe that we don't know each other. (= I don't think we've met.)
+p = creo que = I believe that · no nos conocemos = we don't know each other
++ Creo que no nos han presentado. = I believe that they haven't presented us. (= introduced us)
+e0 = Hello, I believe that we don't know each other. I am Ana.
+e1 = I believe that we don't know each other; I work with Tomás.
+@1-12 = For end we know each other! (= At last we meet!)
+p = por fin = for end (= at last) · nos conocemos = we know each other (= we meet)
+- ¡Qué bueno conocerte en persona! = How good to know you in person! (= to meet you in person) | Doesn't say "at last".
+e0 = For end we know each other! Already it was hour. (= About time!)
+e1 = For end we know each other in person, after of so many video calls!
+@1-13 = They have talked to me a lot of you. (= I've heard a lot about you.)
+p = me han hablado = they have talked to me · mucho = a lot · de ti = of you
++ He oído hablar mucho de ti. = I have heard talk a lot of you.
+e0 = They have talked to me a lot of you, and all good.
+e1 = Much pleasure. They have talked to me a lot of you.
+@1-14 = You can say me... (= You can call me...)
+p = puedes = you can · decirme = say me
++ Dime... = Say me... (= Call me...) | Shorter. Careful: on its own, "¡Dime!" means "Tell me!"
+e0 = I call myself Elizabeth, but you can say me Liz. (= call me Liz)
+e1 = You can say me Toni; all the world says me like that. (= everybody calls me that)
+@1-15 = How did you know to...? (= How did you meet...?)
+p = cómo = how · conociste = did you know (= did you meet) · a = to
++ ¿De dónde conoces a...? = From where do you know to...? | Asks where, not how.
+e0 = How did you know to Pedro? (= How did you meet Pedro?)
+e1 = And how did you know to your wife?
+@1-16 = Delighted of knowing you. (= Nice to meet you; a woman says "Encantada")
+p = encantado = delighted · de conocerte = of knowing you
++ Un placer conocerte. = A pleasure to know you. (= to meet you)
+e0 = Delighted of knowing you, Julia.
+e1 = Delighted of knowing you for end. (= Nice to finally meet you.)
+@1-17 = It fell to me to live in several countries. (= I ended up living in several countries; it wasn't my choice.)
+p = me tocó = it fell to me · vivir = to live · en varios países = in several countries
+- He vivido en varios lugares. = I have lived in several places. | Doesn't say it wasn't your choice.
+e0 = For the work of my dad, it fell to me to live in several countries.
+e1 = It fell to me to live in several countries before of completing twenty years.
+@1-18 = Already we had seen each other, no? (= We've met before, right?)
+p = ya = already · nos habíamos visto = we had seen each other · ¿no? = no? (= right?)
+- Tu cara me suena. = Your face sounds to me. (= Your face looks familiar.) | You're not sure you've met.
+e0 = Your face sounds to me... already we had seen each other, no?
+e1 = Already we had seen each other, no? In the wedding of Marcos.
+@1-19 = For questions of work... (= For work reasons...)
+p = por = for · cuestiones = questions (matters) · de trabajo = of work
++ Por motivos de trabajo... = For motives of work... (= For work reasons...) | A little more formal.
+e0 = I moved myself here for questions of work.
+e1 = For questions of work, I travel almost all the weeks.
+@1-20 = Tell me a little of you.
+p = cuéntame = tell me · un poco = a little · de ti = of you
+- ¿Y tú qué me cuentas? = And you, what do you tell me? (= And what's new with you?) | Asks for news, not about who they are.
+e0 = Good, already you know of me. Tell me a little of you.
+e1 = Tell me a little of you: what do you do in your free time?
+D0 = Hello, I believe that we don't know each other. I'm Valeria.
+D1 = Much pleasure, Valeria. I call myself Samantha, but they say me Sam.
+D2 = Equally, Sam. How did you know to Diego?
+D3 = We work together. Ah! Then you are the sister of Diego. They have talked to me a lot of you.
+D4 = I hope that good things! From where are you? You have an accent very pretty.
+D5 = I'm not of here, but I live in San Juan. (= I'm not from here, but I live in San Juan.)
+D6 = And how much time do you carry here? (= How long have you been here?)
+D7 = I carry two years living here. I am learning Spanish because I want to stay myself much time.
+D8 = How good! And you, to what do you dedicate yourself?
+D9 = I dedicate myself to the graphic design. And you?
+D10 = I am doctor. Look, there comes my boyfriend. I present to you to Andrés.
+D11 = Hello! For end we know each other! Diego always talks of you.
+
+## 2 v2
+@2-01 = And what brings you for here? (= What brings you here?)
+p = y qué = and what · te trae = brings you · por aquí = for here
+- ¿Y cómo llegaste aquí? = And how did you arrive here? | Asks how, not why.
+e0 = Hello, I am Marta. And what brings you for here?
+e1 = And what brings you for here? Work or vacations?
+@2-02 = What do you do in your time free? (= in your free time)
+p = qué haces = what do you do · en tu tiempo libre = in your time free
+- ¿Qué te gusta hacer? = What pleases you to do? | What you like, not what you actually do.
+e0 = Good, already enough of work. What do you do in your time free?
+e1 = What do you do in your time free when you aren't traveling?
+c = What you do in your time free? (= What do you do in your free time?)
+@2-03 = It makes how much that...? (= How long have you been...?)
+p = hace = it makes (here: ago) · cuánto = how much · que = that
++ ¿Desde cuándo...? = Since when...? | Same question; can sound surprised.
+e0 = It makes how much that you live in this city? (= How long have you been living in this city?)
+e1 = It makes how much that you work with Laura? (= How long have you been working with Laura?)
+@2-04 = And that? (= How come?)
+p = y = and · eso = that
++ ¿Por qué? = Why? | More direct.
+e0 = —I'm going to move to Puerto Rico. —And that? (= How come?)
+e1 = —I left of taking coffee. (= I quit coffee.) —And that? If it enchanted you. (= But you loved it.)
+@2-05 = What coincidence! (= What a coincidence!)
+p = qué = what · casualidad = coincidence (chance)
++ ¡Qué coincidencia! = What coincidence! | Same.
+e0 = You also studied in Puebla? What coincidence!
+e1 = What coincidence! My sister lives in that same street.
+@2-06 = We have that in common.
+p = tenemos = we have · eso = that · en común = in common
++ En eso nos parecemos. = In that we resemble each other. (= We're alike in that.)
+e0 = You hate to rise early? We have that in common.
+e1 = The two we lived in the foreign of children (= abroad as children); we have that in common.
+@2-07 = Always have you lived here? (= Have you always lived here?)
+p = siempre = always · has vivido = have you lived · aquí = here
+- ¿Eres de aquí? = Are you from here? | Where they're from, not how long they've lived here.
+e0 = You know very well the neighborhood. Always have you lived here?
+e1 = Always have you lived here or did you arrive, it makes little? (= recently)
+@2-08 = And what such does it go for you with...? (= How's it going with...?)
+p = y qué tal = and what such · te va = does it go for you · con = with
++ ¿Cómo vas con...? = How do you go with...? | Shorter.
+e0 = And what such does it go for you with the new job?
+e1 = And what such does it go for you with the classes of guitar?
+@2-09 = Tell me more.
+p = cuéntame = tell me · más = more
+- ¿Y cómo fue? = And how was it? | About one experience.
+e0 = You lived in a boat? Tell me more.
+e1 = That sounds incredible. Tell me more.
+@2-10 = How did you end...? (= How did you end up...?)
+p = cómo = how · terminaste = did you end
++ ¿Cómo llegaste a...? = How did you arrive to...? (= How did you come to...?)
+e0 = How did you end living in Samaná? (= end up)
+e1 = How did you end working in something so different?
+@2-11 = It enchants me..., and to you? (= I love..., and you?)
+p = me encanta = it enchants me (= I love) · ¿y a ti? = and to you?
++ A mí me gusta mucho..., ¿y a ti? = To me it pleases me a lot..., and to you? (= I really like..., and you?) | "Me gusta mucho" = I like it a lot; "me encanta" = I love it.
+e0 = It enchants me the cinema of terror, and to you? (= I love horror movies, and you?)
+e1 = It enchants me to cook the Sundays, and to you?
+@2-12 = How interesting!
+p = qué = how · interesante = interesting
+- ¡Qué bien! = How good! | Pleased, not interested.
+- ¡Qué bueno! = How good! | Pleased, not interested.
+e0 = You restore furnitures antique? How interesting!
+e1 = How interesting! Never had I known to a beekeeper. (= met)
+@2-13 = Never would I have imagined it. (= I would never have imagined it.)
+p = nunca = never · lo = it · hubiera imaginado = would I have imagined
++ Nunca lo habría pensado. = Never would I have thought it.
+e0 = You were a professional dancer? Never would I have imagined it.
+e1 = Never would I have imagined it; you seem so calm.
+@2-14 = What is it that most pleases you of...? (= What do you like most about...?)
+p = qué es lo que = what is it that · más = most · te gusta = pleases you (= you like) · de = of
++ ¿Qué te gusta más de...? = What pleases you more of...? | Shorter.
+e0 = What is it that most pleases you of your job?
+e1 = What is it that most pleases you of living here?
+@2-15 = Already you fall well to me. (= I like you already.)
+p = ya = already · me caes bien = you fall well to me (= I like you)
++ Me caes muy bien. = You fall very well to me. (= I really like you.) | No "already".
+e0 = You also hate the cilantro? Already you fall well to me.
+e1 = Haha, already you fall well to me.
+@2-16 = Already I was saying. (= I thought so! / I knew it!)
+p = ya = already · decía yo = I was saying
++ Me lo imaginaba. = I was imagining it to myself. (= I figured.)
+e0 = You are from Puerto Rico? Already I was saying, for the accent. (= I thought so, because of the accent.)
+e1 = Already I was saying that I had seen you before. (= I knew I'd seen you before.)
+@2-17 = One notices that it impassions you. (= You can tell you're passionate about it.)
+p = se nota = one notices · que = that · te apasiona = it impassions you
++ Se ve que lo disfrutas mucho. = One sees that you enjoy it a lot.
+e0 = You talk of your work with a lot of energy. One notices that it impassions you.
+e1 = One notices that it impassions you the music.
+@2-18 = It gives me curiosity to know... (= I'm curious to know...)
+p = me da = it gives me · curiosidad = curiosity · saber = to know
++ Tengo curiosidad por saber... = I have curiosity for knowing...
+e0 = It gives me curiosity to know how you arrived to this country.
+e1 = It gives me curiosity to know what made you change of career.
+@2-19 = Now that you mention it...
+p = ahora que = now that · lo mencionas = you mention it
++ Ahora que lo dices... = Now that you say it...
+e0 = Now that you mention it, I also studied there.
+e1 = Now that you mention it, yes I know that place.
+@2-20 = And how is a normal day for you? (= What's a normal day like for you?)
+p = y cómo es = and how is · un día normal = a normal day · para ti = for you
++ ¿Cómo es tu día a día? = How is your day to day?
+e0 = You work from house, no? (= from home) And how is a normal day for you?
+e1 = It sounds intense. And how is a normal day for you?
+D0 = Hello, I am Inés. And what brings you for here?
+D1 = I came with a friend. He is photographer and I came to see the exhibition.
+D2 = Always have you lived here?
+D3 = No, I am from Vancouver. But already I carry a time here. (= I've been here a while now.)
+D4 = And it makes how much that you're in Santo Domingo? (= how long have you been in Santo Domingo?)
+D5 = Almost two years. To the beginning I was going to stay myself six months.
+D6 = And that? How did you end staying yourself so much time? (= end up staying so long)
+D7 = I enamored myself of the food, literally. (= I fell in love with the food.) Now I work in a restaurant.
+D8 = How interesting! What is it that most pleases you of cooking here?
+D9 = The markets. It enchants me to go early to buy, and to you?
+D10 = To me also! I go all the Saturdays. We have that in common.
+D11 = What coincidence! Then already you fall well to me.
+
+## 3 v2
+@3-01 = What heat it makes today! (= It's so hot today!)
+p = qué calor = what heat · hace = it makes · hoy = today
+- ¡Qué frío hace! = What cold it makes! (= It's so cold!) | The opposite weather.
+e0 = What heat it makes today! One can't even walk.
+e1 = Phew, what heat it makes today! Do you have water?
+@3-02 = What such your end of week? (= How was your weekend?)
+p = qué tal = what such · tu fin de semana = your end of week (= weekend)
++ ¿Cómo te fue el fin de semana? = How did it go for you the end of week?
+e0 = Good days, what such your end of week? (= Good morning, how was your weekend?)
+e1 = What such your end of week? Did you make something? (= do anything)
+@3-03 = For the least, already it's Friday. (= At least it's Friday already.)
+p = por lo menos = for the least (= at least) · ya = already · es viernes = it's Friday
++ Menos mal que ya es viernes. = Less bad that already it's Friday. (= Good thing it's Friday.)
+e0 = What week so heavy... For the least, already it's Friday.
+e1 = For the least, already it's Friday and tomorrow we rest.
+@3-04 = Do you carry much while waiting? (= Have you been waiting a long while?)
+p = llevas = do you carry · mucho rato = much while · esperando = waiting
++ ¿Hace mucho que esperas? = Does it make much that you wait? (= Have you been waiting long?)
++ ¿Llevas mucho tiempo esperando? = Do you carry much time waiting? | "Tiempo" (time) can sound longer than "rato" (a while).
+e0 = Excuse, do you carry much while waiting?
+e1 = Do you carry much while waiting for the bus?
+@3-05 = It seems that it's going to rain.
+p = parece que = it seems that · va a llover = it's going to rain
+- Se está nublando. = It's clouding itself. | Describes the sky; doesn't predict rain.
+e0 = Better we go ourselves, it seems that it's going to rain.
+e1 = It seems that it's going to rain again this afternoon.
+@3-06 = The traffic is impossible.
+p = el tráfico = the traffic · está = is · imposible = impossible
++ Hay un tráfico terrible. = There is a traffic terrible.
+e0 = Pardon for arriving late, the traffic is impossible.
+e1 = At this hour the traffic is impossible.
+@3-07 = And what such everything? (= And how's everything?)
+p = y qué tal = and what such · todo = everything
++ ¿Cómo va todo? = How goes everything?
+e0 = Hello, Pablo! And what such everything?
+e1 = And what such everything for the house?
+cpr = What is it that there is? (= What's up? very casual)
+cdr = What is it that? (= What's up? very casual)
+@3-08 = Here, in the struggle. (= Hanging in there.)
+p = aquí = here · en la lucha = in the struggle
+- Aquí, tranquilo. = Here, calm. (= Taking it easy.) | Things are calm, not a struggle.
+e0 = —How are you? —Here, in the struggle.
+e1 = Here, in the struggle, as always.
+cpr = Here, struggling. ("bregar" = to struggle)
+@3-09 = All good, and you?
+p = todo = all · bien = good · ¿y tú? = and you?
++ Bien, gracias, ¿y tú? = Fine, thanks, and you?
+e0 = —What such? —All good, and you?
+e1 = All good, and you? How goes the work?
+@3-10 = How much time without seeing you! (= Long time no see!)
+p = cuánto tiempo = how much time · sin verte = without seeing you
++ ¡Hace mucho que no te veía! = It makes much that I wasn't seeing you! (= I hadn't seen you in so long!)
++ ¡Cuánto tiempo! = How much time! (= It's been so long!)
+e0 = Andrea! How much time without seeing you!
+e1 = How much time without seeing you! Where had you put yourself? (= Where have you been hiding?)
+@3-11 = Did you see the game?
+p = viste = did you see · el partido = the game (the match)
+- ¿Viste cómo quedó el partido? = Did you see how the game ended up? | The score, not whether they watched it.
+e0 = Did you see the game of last night? What big goal!
+e1 = Hear, did you see the game? I can't believe it.
+c = Did you see the game?
+@3-12 = Don't even tell me. (= Tell me about it.)
+p = ni = not even · me digas = tell me
++ ¡Y que lo digas! = And that you say it! (= You can say that again!)
+e0 = —The prices are very expensive. —Don't even tell me.
+e1 = Don't even tell me, I also was two hours in the line.
+@3-13 = It passed itself on me flying the week. (= The week flew by for me.)
+p = se me pasó = it passed itself on me · volando = flying · la semana = the week
+- El tiempo vuela. = The time flies. | A general saying, not about this week.
+e0 = Already it's Friday? It passed itself on me flying the week.
+e1 = With so much work, it passed itself on me flying the week.
+@3-14 = What pretty day, no? (= What a lovely day, isn't it?)
+p = qué bonito día = what pretty day · ¿no? = no? (= isn't it?)
++ Está precioso el día. = It's gorgeous the day.
+e0 = What pretty day, no? They give desires of going out. (= It makes you want to go out.)
+e1 = What pretty day, no? For end went out the sun. (= At last the sun came out.)
+@3-15 = Good, I leave you. (= Well, I'll let you go.)
+p = bueno = good · te dejo = I leave you
+- Bueno, me voy. = Good, I go myself. | About you leaving; less polite.
+e0 = Good, I leave you, that it makes itself late for me. (= it's getting late)
+e1 = Good, I leave you. That it go well for you!
+@3-16 = What do you tell of new? (= What's new with you?)
+p = qué cuentas = what do you tell · de nuevo = of new
++ ¿Qué hay de nuevo? = What is there of new? (= What's new?)
+e0 = Hello! What do you tell of new?
+e1 = It makes a while that I wasn't seeing you. What do you tell of new?
+@3-17 = There we go. (= Getting by.)
+p = ahí = there · vamos = we go
+x Ahí la llevo. (Mexico)
+e0 = —How are you? —There we go, with a lot of work.
+e1 = There we go, little to little.
+@3-18 = They give desires of... (= It makes you want to...)
+p = dan = they give · ganas = desires · de = of
+x Provoca... (Colombia, Venezuela)
+e0 = With this cold, they give desires of staying oneself in the bed.
+e1 = With a day like this, they give desires of going to the beach.
+@3-19 = Not even that you say it. (= You can say that again.)
+p = ni = not even · que lo digas = that you say it
++ ¡Y que lo digas! = And that you say it! (= You can say that again!)
+e0 = —What week so long. —Not even that you say it.
+e1 = Not even that you say it, this traffic is horrible.
+@3-20 = Good, that you have good day.
+p = bueno = good · que tengas = that you have · buen día = good day
+x Que te vaya bonito. (Mexico)
+e0 = It gave me pleasure to greet you. Good, that you have good day.
+e1 = Good, that you have good day. We see each other!
+D0 = Hello, Mateo! How much time without seeing you!
+D1 = Rocío! And what such everything?
+D2 = Here, in the struggle. Do you carry much while waiting for the bus?
+D3 = Like twenty minutes. The traffic is impossible.
+D4 = Don't even tell me. And on top, it seems that it's going to rain.
+D5 = Good, for the least, already it's Friday.
+D6 = It's truth. It passed itself on me flying the week.
+D7 = To me also. Hear, did you see the game yesterday?
+D8 = Clear! What big game. And what such your end of week past? Did you go to the beach?
+D9 = Yes, it made a heat! (= it was so hot!) All good, and you? Do you continue in the same office?
+D10 = I continue there. Oh, there comes my bus. Good, I leave you.
+D11 = Good! We see each other.
+
+## 4 v2
+@4-01 = I grew up in...
+p = crecí = I grew up · en = in
++ Me crié en... = I raised myself in... (= I was raised in...)
+e0 = I grew up in a town very small near of the coast.
+e1 = I was born in Ponce, but I grew up in San Juan.
+@4-02 = I come from a family... (= I come from a ... family.)
+p = vengo de = I come from · una familia = a family
++ Mi familia es... = My family is...
+e0 = I come from a family very big and very noisy.
+e1 = I come from a family of teachers.
+@4-03 = I studied... in...
+p = estudié = I studied · en = in
+- Me gradué de... en... = I graduated of... in... | Says you finished, not just studied.
+e0 = I studied economy in the University of Puerto Rico.
+e1 = I studied design in Santo Domingo and after I returned to house. (= home)
+@4-04 = Of child... (= As a child...; a woman says "De niña")
+p = de = of (= as) · niño = child (a boy)
++ Cuando era chico... = When I was small...
+e0 = Of child I passed the summers in house of my grandparents. (= at my grandparents' house)
+e1 = Of child I wanted to be astronaut.
+@4-05 = My dads are from... (= My parents are from...)
+p = mis papás = my dads · son de = are from
+- Mi familia es de... = My family is from... | Wider than your parents.
+e0 = My dads are from Korea, but I was born here.
+e1 = My dads are from towns different, so I grew between two cultures.
+@4-06 = I moved myself to... when I had... (= I moved to... when I was...)
+p = me mudé = I moved · a = to · cuando tenía = when I had (= when I was)
++ Llegué a... a los... = I arrived to... to the... (= at age...)
+e0 = I moved myself to San Juan when I had eighteen years. (= when I was eighteen)
+e1 = I moved myself to the capital when I had ten.
+@4-07 = Since I have memory... (= For as long as I can remember...)
+p = desde que = since · tengo memoria = I have memory
++ Desde siempre... = Since always...
+e0 = Since I have memory, it has pleased me to draw.
+e1 = Since I have memory, we pass the Christmas in house of my grandmother.
+@4-08 = I am the first of my family in... (= the first in my family to...; a woman says "la primera")
+p = soy el primero = I am the first · de mi familia = of my family · en = in (= to)
+e0 = I am the first of my family in going to the university.
+e1 = I am the first of my family in living in another country.
+@4-09 = When I finished the career... (= my degree)
+p = cuando terminé = when I finished · la carrera = the career (= the degree)
++ Al terminar la universidad... = To the finish the university... (= On finishing university...)
+e0 = When I finished the career, I went myself to travel a year.
+e1 = When I finished the career, I didn't have idea of what to do.
+@4-10 = My first job was...
+p = mi primer trabajo = my first job · fue = was
++ Empecé trabajando en... = I started working in...
+e0 = My first job was of waiter in a café. (= as a waiter)
+e1 = My first job was in a bookstore; there I enamored myself of the books. (= fell in love with)
+@4-11 = That marked me a lot. (= That really shaped me.)
+p = eso = that · me marcó = marked me · mucho = a lot
++ Eso me cambió. = That changed me.
+e0 = I lived a year in India. That marked me a lot.
+e1 = I lost to my grandfather very young. That marked me a lot.
+@4-12 = Always it has interested me... (= I've always been interested in...)
+p = siempre = always · me ha interesado = it has interested me
++ Siempre me ha llamado la atención... = Always it has called me the attention... (= ... has always caught my attention.)
+e0 = Always it has interested me the history of Latin America.
+e1 = Always it has interested me how the mind works.
+@4-13 = And you, where did you grow up?
+p = y tú = and you · dónde = where · creciste = did you grow up
+- ¿Y tú de dónde eres originalmente? = And you, from where are you originally? | Origin, not where they grew up.
+e0 = Good, that is my story. And you, where did you grow up?
+e1 = And you, where did you grow up? In the city?
+@4-14 = I have roots... (= I have ... roots.)
+p = tengo = I have · raíces = roots
++ Mi familia viene de... = My family comes from...
+e0 = I have roots Italian for part of my dad. (= on my dad's side)
+e1 = I have roots Dominican, but never I learned Spanish of girl. (= as a girl)
+@4-15 = It's a long story.
+p = es = it is · una larga historia = a long story
++ Es largo de contar. = It's long of telling.
+e0 = Why do I live in Puerto Rico? It's a long story.
+e1 = It's a long story, but I tell it to you with a coffee.
+@4-16 = I raised myself between... and... (= I was raised between... and...)
+p = me crié = I raised myself (= I was raised) · entre = between · y = and
++ Crecí entre... y... = I grew up between... and...
+e0 = I raised myself between Ponce and Mayagüez.
+e1 = I raised myself between the city and the countryside.
+@4-17 = I consider myself from...
+p = me considero = I consider myself · de = from
++ Me siento de... = I feel myself from... (= I feel I'm from...)
+e0 = I was born in another country, but I consider myself of here. (= I was born abroad, but I consider myself from here.)
+e1 = I consider myself from all parts and from none.
+@4-18 = Always I was the black sheep.
+p = siempre fui = always I was · la oveja negra = the black sheep
++ Siempre fui el diferente de la familia. = Always I was the different one of the family.
+e0 = All are lawyers; always I was the black sheep.
+e1 = In my family always I was the black sheep, the artist.
+@4-19 = With the time I gave myself account of that... (= Over time I realized that...)
+p = con el tiempo = with the time · me di cuenta de que = I gave myself account of that
++ Con los años entendí que... = With the years I understood that...
+e0 = With the time I gave myself account of that the mine was teaching. (= that my thing was teaching)
+e1 = With the time I gave myself account of that I missed my country.
+@4-20 = That was what brought me up to here. (= That's what brought me all the way here.)
+p = eso fue = that was · lo que = what · me trajo = brought me · hasta aquí = up to here
++ Así fue como llegué aquí. = Like that was how I arrived here. (= That's how I got here.)
+e0 = They offered me a job, and that was what brought me up to here.
+e1 = I enamored myself of the language. That was what brought me up to here.
+D0 = You have an accent very particular. From where are you?
+D1 = It's a long story. I was born in Santiago, but I grew in Santo Domingo.
+D2 = And when did you go yourself from Korea? (= leave Korea)
+D3 = I moved myself here when I had five years. My parents are from another country. (= I moved here when I was five. My parents are from another country.)
+D4 = And the Spanish?
+D5 = Of girl I had many friends Dominican in the school. Always it has interested me the language.
+D6 = And what did you study?
+D7 = I studied journalism in San Diego. I am the first of my family in going to the university.
+D8 = What pride! And after? (= How proud they must be!)
+D9 = When I finished the career, I went myself a year to Samaná as volunteer. That marked me a lot.
+D10 = I come from a family very traditional, so it was a big change. And you, where did you grow up?
+D11 = Here same, in Santo Domingo. (= Right here) Since I have memory, I live in this neighborhood.
+
+## 5 v2
+@5-01 = In my whiles free... (= In my free time...)
+p = en = in · mis ratos libres = my whiles free
++ Cuando tengo tiempo libre... = When I have time free...
+e0 = In my whiles free, it pleases me to paint.
+e1 = In my whiles free, I go out to run through the park.
+@5-02 = I'm very fan of... (= I'm a big fan of...)
+p = soy = I am · muy fan = very fan · de = of
++ Me fascina... = It fascinates me...
+e0 = I'm very fan of the series Korean.
+e1 = I'm very fan of the cooking Dominican.
+@5-03 = Lately it gave me for... (= Lately I've gotten into...)
+p = últimamente = lately · me dio por = it gave me for (= I got into)
++ Hace poco empecé a... = It makes little that I started to... (= I recently started to...)
+e0 = Lately it gave me for making bread in house. (= I've gotten into making bread at home)
+e1 = Lately it gave me for climbing. (= I've gotten into climbing)
+@5-04 = It relaxes me a lot...
+p = me relaja = it relaxes me · mucho = a lot
+- Me ayuda a desconectarme... = It helps me to disconnect myself... | Helps you switch off, rather than relaxes you.
+e0 = It relaxes me a lot to cook after of the work.
+e1 = It relaxes me a lot to walk through the beach.
+@5-05 = I'm not very good for... (= I'm not very good at...; a woman says "buena")
+p = no soy = I'm not · muy bueno = very good · para = for
++ Soy malísimo para... = I'm very bad for... | Stronger.
+e0 = I'm not very good for dancing, but I try it.
+e1 = I'm not very good for the sports of team.
+@5-06 = To it I dedicate much time to... (= I dedicate a lot of time to...)
+p = le dedico = to it I dedicate · mucho tiempo = much time · a = to
++ Paso mucho tiempo... = I pass much time... (= I spend a lot of time...)
+e0 = To it I dedicate much time to the photography.
+e1 = To it I dedicate much time to my garden the ends of week.
+@5-07 = What pleases you to do the ends of week? (= What do you like to do on weekends?)
+p = qué = what · te gusta hacer = pleases you to do · los fines de semana = the ends of week (= on weekends)
++ ¿Qué haces los fines de semana? = What do you do the ends of week?
+e0 = What pleases you to do the ends of week? Do you go out much?
+e1 = And you, what pleases you to do the ends of week?
+@5-08 = I do it for pleasure.
+p = lo hago = I do it · por gusto = for pleasure
+- Es solo un pasatiempo. = It's only a hobby. | Says what it is, not why you do it.
+e0 = No, I don't sell my paintings; I do it for pleasure.
+e1 = I don't compete nor anything, I do it for pleasure.
+@5-09 = Before..., but I left it. (= I used to..., but I quit.)
+p = antes = before (= I used to) · pero = but · lo dejé = I left it (= I quit)
++ Antes..., pero ya no. = Before..., but already no.
+e0 = Before I played the piano, but I left it. (= I used to play)
+e1 = Before I played to the soccer all the Sundays, but I left it.
+@5-10 = It would please me to learn to...
+p = me gustaría = it would please me (= I would like) · aprender a = to learn to
++ Tengo ganas de aprender a... = I have desires of learning to... (= I'm eager to learn to...)
+e0 = It would please me to learn to play the guitar.
+e1 = It would please me to learn to dive this year.
+@5-11 = I'm very put into... (= I'm really into...; a woman says "metida")
+p = estoy = I am · muy metido = very put into · en = into
+- Estoy obsesionado con... = I'm obsessed with... | Stronger.
+e0 = I'm very put into the chess lately.
+e1 = I'm very put into the world of the coffee of specialty.
+@5-12 = It's not the mine. (= It's not my thing.)
+p = no es = it's not · lo mío = the mine (= my thing)
++ No me llama mucho. = It doesn't call me much. (= It doesn't appeal to me much.)
+e0 = I tried it, but the golf is not the mine.
+e1 = Thanks, but the karaoke is not the mine.
+@5-13 = It's my form of disconnecting myself. (= It's how I switch off.)
+p = es = it is · mi forma = my form · de desconectarme = of disconnecting myself
++ Me ayuda a despejarme. = It helps me to clear myself. (= It helps me clear my head.)
+e0 = Knitting is my form of disconnecting myself.
+e1 = Going out in bike is my form of disconnecting myself from the work.
+@5-14 = And you, do you have some hobby?
+p = y tú = and you · tienes = do you have · algún pasatiempo = some hobby
+- ¿Y tú qué haces para relajarte? = And you, what do you do to relax yourself? | About relaxing, not hobbies.
+e0 = I make ceramics. And you, do you have some hobby?
+e1 = And you, do you have some hobby strange?
+@5-15 = It impassions me... (= I'm passionate about...)
+p = me apasiona = it impassions me
++ Me encanta... = It enchants me... (= I love...) | Less intense.
+e0 = It impassions me the music of the years seventy.
+e1 = It impassions me to teach.
+@5-16 = I hooked myself with... (= I got hooked on...)
+p = me enganché = I hooked myself · con = with
++ Me volví adicto a... = I became addicted to... | Stronger.
+e0 = I tried a class and I hooked myself with the climbing.
+e1 = I hooked myself with that series in a week.
+@5-17 = They pass themselves on me the hours... (= I lose track of time...)
+p = se me pasan = they pass themselves on me · las horas = the hours
++ Pierdo la noción del tiempo... = I lose the notion of the time...
+e0 = They pass themselves on me the hours painting.
+e1 = When I read, they pass themselves on me the hours without giving myself account.
+@5-18 = More than anything...
+p = más que = more than · nada = anything (literally: nothing)
++ Sobre todo... = Above all...
+e0 = I run more than anything to clear myself. (= to clear my head)
+e1 = More than anything, I do it for the people that I know.
+@5-19 = To it I'm grabbing the taste to... (= I'm getting a taste for...)
+p = le estoy agarrando = I'm grabbing (for it) · el gusto = the taste · a = to
++ Le estoy tomando el gusto a... = To it I'm taking the taste to...
+e0 = To it I'm grabbing the taste to cooking. (= I'm starting to enjoy cooking.)
+e1 = To the beginning it didn't please me, but to it I'm grabbing the taste to the yoga.
+@5-20 = Still it lacks me a lot, but... (= I still have a long way to go, but...)
+p = todavía = still · me falta = it lacks me · mucho = a lot · pero = but
++ Todavía estoy aprendiendo, pero... = Still I am learning, but...
+e0 = Still it lacks me a lot, but already I play some songs.
+e1 = Still it lacks me a lot, but I enjoy it a heap.
+D0 = And you, do you have some hobby?
+D1 = Yes, in my whiles free I make photography. To it I dedicate much time to that.
+D2 = How good! And do you sell your photos?
+D3 = No, no, I do it for pleasure. It's my form of disconnecting myself.
+D4 = And what pleases you to do the ends of week?
+D5 = It relaxes me a lot to cook. And lately it gave me for making bread. (= I've gotten into making bread)
+D6 = In serious? I'm not very good for the cooking.
+D7 = It's more easy of what it seems. Before I went to the gym, but I left it for the bread.
+D8 = Haha, the gym neither is the mine.
+D9 = Now I'm very put into the dough mother. (= sourdough) It impassions me.
+D10 = It would please me to learn to make bread some day.
+D11 = I teach you! And you teach me to take good photos.
+
+## 6 v2
+@6-01 = We are... siblings. (= There are ... of us.)
+p = somos = we are · hermanos = siblings (literally: brothers)
+- Tengo... hermanos. = I have... siblings. | Counts the others, not you: "Somos cuatro" = "Tengo tres".
+e0 = We are four siblings: two men and two women.
+e1 = We are three siblings and I am the one of the middle.
+@6-02 = I am son unique. (= I'm an only child; a woman says "hija única")
+p = soy = I am · hijo único = son unique (= only child)
+e0 = I don't have siblings, I am son unique.
+e1 = I am son unique, so my cousins are like my siblings.
+@6-03 = I am the oldest. (a woman says "la mayor")
+p = soy = I am · el mayor = the oldest (literally: the bigger)
+- Soy el menor. = I'm the youngest. | The opposite.
+- Soy el de en medio. = I am the one of in middle.
+e0 = I am the oldest, so always I looked after to my siblings.
+e1 = We are three and I am the oldest.
+@6-04 = I carry myself very well with... (= I get along very well with...)
+p = me llevo = I carry myself (= I get along) · muy bien = very well · con = with
++ Tengo muy buena relación con... = I have very good relationship with...
+e0 = I carry myself very well with my sister younger. (= I get along very well)
+e1 = I carry myself very well with my in-laws, for luck.
+@6-05 = We resemble each other a lot. (= We're very alike.)
+p = nos parecemos = we resemble each other · mucho = a lot
++ Somos muy parecidos. = We are very similar.
+e0 = My dad and I resemble each other a lot; the two we are stubborn.
+e1 = We resemble each other a lot physically, but not in the character.
+@6-06 = I came out to my mom. (= I take after my mom.)
+p = salí = I came out · a mi mamá = to my mom
+- Salí a mi papá. = I came out to my dad. | The other parent.
+e0 = I'm very organized; I came out to my mom.
+e1 = In the stubborn I came out to my mom.
+@6-07 = My family is very united. (= My family is very close.)
+p = mi familia = my family · es = is · muy unida = very united
++ Somos muy unidos. = We are very united.
+e0 = My family is very united; we eat together all the Sundays.
+e1 = My family is very united, although we live far.
+@6-08 = We see each other little, but... (= We don't see each other much, but...)
+p = nos vemos = we see each other · poco = little · pero = but
++ Aunque no nos vemos mucho... = Although we don't see each other much...
+e0 = We see each other little, but we talk all the days.
+e1 = We see each other little, but when we join ourselves it's a party. (= when we get together)
+@6-09 = Do you have siblings?
+p = tienes = you have · hermanos = siblings (literally: brothers)
+- ¿Cuántos hermanos tienes? = How many siblings do you have? | Assumes they have some.
+e0 = Do you have siblings or are you son unique?
+e1 = Do you have siblings? Older or younger?
+@6-10 = He's like a brother for me.
+p = es = he is · como = like · un hermano = a brother · para mí = for me
++ Es como mi hermano. = He's like my brother.
+e0 = My cousin Javier is like a brother for me.
+e1 = I know him since the five years; he's like a brother for me. (= I've known him since we were five.)
+@6-11 = In my house always... (= At my house we always...)
+p = en mi casa = in my house · siempre = always
++ En mi familia siempre... = In my family always...
+e0 = In my house always one dined late.
+e1 = In my house always there's music.
+@6-12 = I have a relationship complicated with...
+p = tengo = I have · una relación complicada = a relationship complicated · con = with
++ Las cosas con... son difíciles. = The things with... are difficult.
+e0 = I have a relationship complicated with my father.
+e1 = I have a relationship complicated with my brother older, but we're improving.
+@6-13 = My dads are separated. (= My parents are separated.)
+p = mis papás = my dads · están separados = are separated
+- Mis papás están divorciados. = My dads are divorced. | Divorced is legal and final; separated may not be.
+e0 = My dads are separated since I had ten years.
+e1 = My dads are separated, but they carry themselves well. (= they're on good terms)
+@6-14 = I miss a lot to my family.
+p = extraño = I miss · mucho = a lot · a mi familia = to my family
++ Me hace mucha falta mi familia. = It makes me much lack my family. (= I really miss my family.)
+e0 = It pleases me to live here, but I miss a lot to my family.
+e1 = In Christmas I miss a lot to my family.
+@6-15 = And does your family live close?
+p = y tu familia = and does your family · vive = live · cerca = close
+- ¿Tu familia está aquí? = Is your family here? | Asks if they're in this city at all.
+e0 = And does your family live close or do you see it little?
+e1 = And does your family live close? Do you see them often?
+@6-16 = We are nail and flesh. (= We're inseparable.)
+p = somos = we are · uña = nail · y = and · carne = flesh
++ Somos inseparables. = We are inseparable.
+e0 = My sister and I are nail and flesh.
+e1 = Since children, my cousin and I are nail and flesh.
+@6-17 = Of such stick, such splinter. (= Like father, like son.)
+p = de tal palo = of such stick · tal astilla = such splinter
+- Salió igualito a su papá. = He came out the same to his dad. | About one person, not a saying.
+e0 = Your son also is musician. Of such stick, such splinter!
+e1 = My dad is stubborn and I also. Of such stick, such splinter.
+@6-18 = He's the pampered one of the house. (= the family favorite)
+p = es = he is · el consentido = the pampered one · de la casa = of the house
++ Es el mimado de la familia. = He's the spoiled one of the family.
+e0 = My younger brother is the pampered one of the house.
+e1 = The dog is the pampered one of the house, the truth. (= honestly)
+@6-19 = It fell to me to look after to my siblings.
+p = me tocó = it fell to me · cuidar = to look after · a mis hermanos = to my siblings
++ Yo cuidaba a mis hermanos. = I looked after to my siblings. | Doesn't say it was your duty.
+e0 = My parents worked a lot, so it fell to me to look after to my siblings.
+e1 = Since I was the oldest, it fell to me to look after to my siblings.
+@6-20 = The family is the first. (= Family comes first.)
+p = la familia = the family · es = is · lo primero = the first
++ Primero está la familia. = First is the family.
+e0 = I rejected the job because the family is the first.
+e1 = For me, the family is the first.
+D0 = Do you have siblings?
+D1 = Yes, we are four siblings. I am the oldest.
+D2 = How pretty! I am daughter unique. (= an only child)
+D3 = And weren't you feeling yourself alone?
+D4 = No, because my cousin Clara lived to the side. (= next door) We grew together.
+D5 = Haha. And does your family live close?
+D6 = No, they're in Mendoza. We see each other little, but we talk all the days.
+D7 = I understand you. I miss a lot to my family. My family is very united.
+D8 = With whom do you carry yourself best? (= get along best)
+D9 = I carry myself very well with my mom. We resemble each other a lot. In the talkative, I came out to my mom. (= I take after my mom)
+D10 = In my house always talked my dad. My dads are separated, but they carry themselves well. (= they're on good terms)
+D11 = That is the important.
+
+## 7 v2
+@7-01 = We should go out some day.
+p = deberíamos = we should · salir = go out · algún día = some day
++ Tenemos que vernos un día de estos. = We have to see each other one of these days.
+e0 = I passed it very well talking with you. (= I had a great time) We should go out some day.
+e1 = We should go out some day to take something.
+cpr = We have to hang out one of these days. ("janguear" = to hang out)
+@7-02 = Do you pass me your number?
+p = me pasas = you pass me · tu número = your number
++ ¿Me das tu WhatsApp? = Do you give me your WhatsApp?
++ ¿Me das tu número? = Do you give me your number?
+e0 = Do you pass me your number? Like that I let you know if there's another class.
+e1 = Hear, do you pass me your number?
+@7-03 = You fell very well to me. (= I really liked you.)
+p = me caíste = you fell... to me · muy bien = very well
++ Me agradaste mucho. = You pleased me a lot. (= I liked you a lot.)
+e0 = Hear, you fell very well to me. One must see each other another time.
+e1 = You fell very well to me from the first day.
+@7-04 = If some day you need something, let me know.
+p = si = if · algún día = some day · necesitas algo = you need something · avísame = let me know
++ Para lo que necesites. = For what you need. | Shorter, same offer.
+e0 = You finish of arriving to the city (= you just arrived), so if some day you need something, let me know.
+e1 = If some day you need something, let me know, of truth. (= truly)
+@7-05 = Do you join yourself? (= Will you join us?)
+p = te unes = you join
++ ¿Vienes con nosotros? = Do you come with us?
++ ¿Te quieres unir? = Do you want to join yourself?
+e0 = We're going to go to eat tacos. Do you join yourself?
+e1 = We play soccer the Thursdays. Do you join yourself?
+@7-06 = We continue in contact. (= We'll keep in touch.)
+p = seguimos = we continue · en contacto = in contact
++ Estamos en contacto. = We are in contact. (= We'll be in touch.)
++ Sigamos en contacto. = Let's continue in contact.
+e0 = Good, we continue in contact, yes?
+e1 = I have to go myself, but we continue in contact.
+@7-07 = I follow you in Instagram.
+p = te sigo = I follow you · en Instagram = in Instagram
+- ¿Cómo te encuentro en Instagram? = How do I find you in Instagram? | A question, not a statement.
+e0 = Which is your user? I follow you in Instagram.
+e1 = Already I follow you in Instagram, accept me.
+@7-08 = One must repeat it. (= We have to do it again.)
+p = hay que = one must · repetirlo = repeat it
++ Tenemos que repetirlo. = We have to repeat it.
+e0 = What good night! One must repeat it.
+e1 = The dinner was incredible; one must repeat it soon.
+@7-09 = I passed it very well. (= I had a really good time.)
+p = la pasé = I passed it (= I had a time) · muy bien = very well
++ Me divertí mucho. = I amused myself a lot. (= I had a lot of fun.)
+e0 = Thanks for inviting me, I passed it very well.
+e1 = I passed it very well with your friends.
+cpr = I passed it brutal. (= I had an awesome time.)
+cdr = I passed it too well. (= I had a really, really good time.)
+@7-10 = When you want. (= Whenever you want.)
+p = cuando = when · quieras = you want
+- Con gusto. = With pleasure. | A reply to thanks, not "anytime".
+e0 = —Thanks for the help. —When you want.
+e1 = —Do we repeat? —When you want!
+@7-11 = We knew each other in... (= We met in/at...)
+p = nos conocimos = we knew each other (= we met) · en = in
+e0 = We knew each other in the class of yoga. (= We met in yoga class.)
+e1 = We knew each other in a trip to Punta Cana, it makes years. (= years ago)
+@7-12 = I feel myself very at ease with you.
+p = me siento = I feel · muy a gusto = very at ease · contigo = with you
++ Contigo estoy muy cómoda. = With you I am very comfortable. | Said by a woman; a man says "cómodo".
+e0 = I don't know why, but I feel myself very at ease with you.
+e1 = I feel myself very at ease with you; it's as if we knew each other of always.
+@7-13 = Already we are friends, no? (= We're friends now, right? Two women say "amigas".)
+p = ya = already · somos amigos = we are friends · ¿no? = no? (= right?)
+e0 = Don't talk to me of "usted", already we are friends, no?
+e1 = Already we are friends, no? Then I tell you a secret.
+c = Already we are buddies, no? (= We're buddies now, right?)
+@7-14 = It gives me a little of embarrassment... (= I feel a little shy about...)
+p = me da = it gives me · un poco de = a little of · pena = embarrassment (shyness)
++ Me da vergüenza... = It gives me shame... (= I'm embarrassed to...) | Stronger.
+e0 = It gives me a little of embarrassment to talk with people new.
+e1 = It gives me a little of embarrassment to write to him first.
+@7-15 = Let me know when you return.
+p = avísame = let me know · cuando vuelvas = when you return
+e0 = Good trip! Let me know when you return.
+e1 = Let me know when you return and we take ourselves a coffee.
+@7-16 = We made click. (= We clicked.)
+p = hicimos = we made · clic = click
++ Nos caímos bien de inmediato. = We fell well to each other of immediate. (= We liked each other right away.)
+e0 = We knew each other in a wedding and we made click right away. (= we clicked)
+e1 = We made click from the first day. (= We clicked)
+@7-17 = One must see each other more often.
+p = hay que = one must · vernos = see each other · más seguido = more often
++ Tenemos que vernos más. = We have to see each other more.
+e0 = I passed it incredible. One must see each other more often.
+e1 = One must see each other more often, not each six months.
+@7-18 = We have to put ourselves to the day. (= We have to catch up.)
+p = tenemos que = we have to · ponernos = put ourselves · al día = to the day (= up to date)
+- Tenemos mucho que contarnos. = We have a lot to tell each other. | A statement, not a plan.
+e0 = It makes centuries! (= It's been ages!) We have to put ourselves to the day. (= catch up)
+e1 = We have to put ourselves to the day with a coffee.
+@7-19 = Already you are of the house. (= You're one of the household now.)
+p = ya = already · eres = you are · de la casa = of the house
+- Estás en tu casa. = You're in your house. (= Make yourself at home.) | Said to any guest, not about belonging.
+e0 = You don't have to thank; already you are of the house.
+e1 = Serve yourself what you want, already you are of the house.
+@7-20 = Here you have a friend.
+p = aquí = here · tienes = you have · un amigo = a friend
++ Cuenta conmigo. = Count with me.
+e0 = You aren't alone in this city. Here you have a friend.
+e1 = What it be, you call me. Here you have a friend.
+c = Here you have a buddy.
+D0 = Hear, you fell very well to me. How is it that we hadn't seen each other before?
+D1 = You to me also! Good, we knew each other in the class of ceramics, but never we had talked.
+D2 = It's that it gives me a little of embarrassment to talk with people new.
+D3 = Well, one doesn't notice it. I passed it very well today.
+D4 = I also. One must repeat it. Do you pass me your number?
+D5 = Clear. And I follow you in Instagram also.
+D6 = The Saturday we're going to go to a market of crafts with some friends. Do you join yourself?
+D7 = It would enchant me, but the Saturday I go out of trip. (= I leave on a trip)
+D8 = Then let me know when you return. We should go out some day with calm.
+D9 = Yes! And if some day you need something, let me know. I feel myself very at ease with you.
+D10 = Already we are friends, no?
+D11 = Clear! We continue in contact.
+
+## 8 v2
+@8-01 = Would it please you to...? (= Would you like to...?)
+p = te gustaría = would it please you (= would you like)
++ ¿Quieres...? = Do you want to...? | More direct.
+e0 = Would it please you to go to the cinema the Friday?
+e1 = Would it please you to come to dine to my house?
+@8-02 = Do you have plans for...?
+p = tienes = you have · planes = plans · para = for
+- ¿Estás libre el...? = Are you free the...? | Asks about a specific day.
+e0 = Do you have plans for the Saturday in the night?
+e1 = Do you have plans for the bridge? (puente = a holiday that joins a weekend)
+@8-03 = What does it seem to you if...? (= How about we...?)
+p = qué = what · te parece = does it seem to you · si = if
++ ¿Y si...? = And if...? (= What if...?)
+e0 = What does it seem to you if we go to the beach the Sunday?
+e1 = What does it seem to you if we dine in that place new?
+@8-04 = Do you encourage yourself to...? (= Are you up for...?)
+p = te animas = you encourage yourself (= you're up for it) · a = to
+- ¿Qué tal si...? = What such if...? | A suggestion, not a dare.
+e0 = Do you encourage yourself to go up the hill tomorrow early?
+e1 = Do you encourage yourself to try the Ethiopian restaurant?
+@8-05 = I'm going to make a gathering in my house. (= have people over at my house)
+p = voy a hacer = I'm going to make · una reunión = a gathering (a meeting) · en mi casa = in my house
++ Voy a hacer una fiesta. = I'm going to make a party. | Bigger than a "reunión".
+e0 = The Saturday I'm going to make a gathering in my house. Do you come?
+e1 = I'm going to make a gathering in my house for my birthday.
+cpr = I'm going to make a party in house.
+cdr = I'm going to make a "coro" in my house. (coro = get-together, in DR)
+@8-06 = You are invited. (to a woman: "Estás invitada")
+p = estás = you are · invitado = invited
+- Están todos invitados. = You are all invited. | To a group.
+e0 = It's the Friday at the eight. You are invited, clear.
+e1 = You're invited to the wedding, with your partner.
+@8-07 = If you want, you can bring to someone.
+p = si quieres = if you want · puedes traer = you can bring · a alguien = someone
++ Trae a quien quieras. = Bring to whom you want.
+e0 = It's going to be something small, but if you want, you can bring to someone.
+e1 = If you want, you can bring to someone; there's food of extra. (= to spare)
+@8-08 = I invite. (= It's on me.)
+p = yo = I · invito = invite (= pay)
++ Te invito yo. = I invite you, I. (= It's on me.)
+e0 = Let's go for a coffee, I invite.
+e1 = Today I invite, the next pay you.
+@8-09 = When does it stay well to you? (= When works for you?)
+p = cuándo = when · te queda bien = does it stay well to you
++ ¿Cuándo puedes? = When can you?
+e0 = It would enchant me to see you. When does it stay well to you?
+e1 = When does it stay well to you, the Tuesday or the Thursday?
+@8-10 = I pass by for you at the... (= I'll pick you up at...)
+p = paso por ti = I pass by for you · a las = at (o'clock)
++ Te recojo a las... = I pick you up at the...
+e0 = I pass by for you at the seven and we go ourselves together.
+e1 = If you want, I pass by for you at the nine.
+c = I look for you at... (= I'll pick you up at...)
+@8-11 = You don't have to bring nothing. (= anything)
+p = no tienes que = you don't have to · traer = bring · nada = nothing
++ No hace falta que traigas nada. = It doesn't make lack that you bring nothing. (= You don't need to bring anything.)
++ No necesitas traer nada. = You don't need to bring nothing.
+e0 = Of truth, you don't have to bring nothing.
+e1 = You don't have to bring nothing, only desires of passing it well.
+@8-12 = It's going to be very good.
+p = va a estar = it's going to be · buenísimo = very good
++ Va a estar increíble. = It's going to be incredible.
+e0 = Plays a band in live. (= There's a live band.) It's going to be very good!
+e1 = Come yourself, it's going to be very good.
+cpr = It's going to be brutal. (= awesome)
+cdr = It's going to be hard. (= awesome)
+@8-13 = It would enchant me that you came. (= I'd love for you to come.)
+p = me encantaría = it would enchant me · que vinieras = that you came
++ Me daría mucho gusto que vinieras. = It would give me a lot of pleasure that you came.
+e0 = It's my graduation and it would enchant me that you came.
+e1 = It's not obligatory, but it would enchant me that you came.
+@8-14 = Let me know if you encourage yourself. (= Let me know if you're up for it.)
+p = avísame = let me know · si te animas = if you encourage yourself (= if you're up for it)
++ Me dices si te animas. = You tell me if you encourage yourself.
+e0 = We're going to be in the park all the afternoon. Let me know if you encourage yourself.
+e1 = There's no hurry, let me know if you encourage yourself.
+@8-15 = It's something calm. (= It's low-key.)
+p = es = it is · algo = something · tranquilo = calm
++ Es algo sencillo. = It's something simple.
+e0 = Don't worry yourself for the clothes, it's something calm.
+e1 = It's something calm, only some friends and a pizza.
+@8-16 = It occurred itself to me that we could...
+p = se me ocurrió = it occurred itself to me · que = that · podríamos = we could
++ Estaba pensando que podríamos... = I was thinking that we could...
+e0 = It occurred itself to me that we could go to the market the Saturday.
+e1 = It occurred itself to me that we could cook together.
+@8-17 = You can't tell me that no. (= You can't say no to me.)
+p = no me puedes decir = you can't tell me · que no = no (literally: that no)
++ No acepto un no por respuesta. = I don't accept a no for answer.
+e0 = It's my birthday, you can't tell me that no.
+e1 = There are tacos and music in live. You can't tell me that no.
+@8-18 = Come as you want. (= Come however you like.)
+p = ven = come · como quieras = as you want
++ No hay que arreglarse. = One must not fix oneself. (= no need to dress up)
+e0 = It's something very casual; come as you want.
+e1 = Don't worry yourself for the clothes, come as you want.
+@8-19 = I wait for you starting from the... (= I'll expect you from... on.)
+p = te espero = I wait for you · a partir de las = starting from the
++ Llega cuando puedas, desde las... = Arrive when you can, from the...
+e0 = I wait for you starting from the eight.
+e1 = I wait for you starting from the seven, without hurry.
+@8-20 = It would give us a lot of pleasure to count with your presence. (formal)
+p = nos daría = it would give us · mucho gusto = a lot of pleasure · contar con = to count with · tu presencia = your presence
++ Sería un honor que nos acompañaras. = It would be an honor that you accompanied us.
+e0 = The Saturday is the wedding. It would give us a lot of pleasure to count with your presence.
+e1 = It would give us a lot of pleasure to count with your presence in the opening.
+D0 = Hear, do you have plans for the Saturday?
+D1 = I believe that no. For? (= Why?)
+D2 = I'm going to make a gathering in my house for my birthday. You are invited.
+D3 = How good! Is it something big?
+D4 = No, it's something calm. Some fifteen friends. If you want, you can bring to someone.
+D5 = Do I carry something of drinking?
+D6 = You don't have to bring nothing. It's going to be very good, already you'll see.
+D7 = And at what hour?
+D8 = Like at the eight. If you want, I pass by for you at the seven and half.
+D9 = Perfect. And the Sunday, what does it seem to you if we go to breakfast for continuing celebrating? I invite.
+D10 = Go! (= Deal!) Do you encourage yourself to go to the market of San Ángel after?
+D11 = It can be. We see it that day.
+
+## 9 v2
+@9-01 = Clear that yes! (= Of course!)
+p = claro que sí = clear that yes
++ ¡Por supuesto! = For supposed! (= Of course!)
+e0 = —Do you come to the party? —Clear that yes!
+e1 = Clear that yes! At what hour do we see each other?
+@9-02 = It would enchant me. (= I'd love to.)
+p = me encantaría = it would enchant me
++ Con mucho gusto. = With much pleasure.
+e0 = —Do you want to come to dine? —It would enchant me.
+e1 = It would enchant me, thanks for thinking in me. (= of me)
+@9-03 = Count with me! (= Count me in!)
+p = cuenta = count · conmigo = with me (= on me)
++ ¡Yo me sumo! = I add myself! (= I'm in!)
+e0 = A trip to the beach? Count with me!
+e1 = For the move, count with me.
+@9-04 = What pain, but I can't. (= What a shame, but I can't.)
+p = qué pena = what pain (= what a shame) · pero = but · no puedo = I can't
++ Qué lástima, pero no puedo. = What pity, but I can't.
+e0 = What pain, but I can't; that day I work.
+e1 = The Saturday? What pain, but I can't.
+@9-05 = Already I have a commitment.
+p = ya = already · tengo = I have · un compromiso = a commitment
++ Ya tengo planes. = Already I have plans.
+e0 = Thanks, but that day already I have a commitment.
+e1 = Already I have a commitment family the Sunday.
+@9-06 = It will be for the next. (= Maybe next time.)
+p = será = it will be · para la próxima = for the next (time)
++ Quedará para otra ocasión. = It will stay for another occasion.
++ Tal vez la próxima. = Maybe the next.
+e0 = This time I can't, but it will be for the next.
+e1 = What pity! It will be for the next.
+@9-07 = Thanks for the invitation.
+p = gracias = thanks · por la invitación = for the invitation
++ Gracias por invitarme. = Thanks for inviting me.
+e0 = Thanks for the invitation, there I will be.
+e1 = Thanks for the invitation, but this time I can't.
+@9-08 = Let me see and I let you know.
+p = déjame ver = let me see · y = and · te aviso = I let you know
++ Lo reviso y te digo. = I review it and I tell you.
+e0 = It sounds good. Let me see and I let you know.
+e1 = Let me see and I let you know tomorrow.
+@9-09 = Hopefully I could, but... (= I wish I could, but...)
+p = ojalá = hopefully (literally: may God want) · pudiera = I could · pero = but
++ Me encantaría, pero... = It would enchant me, but... (= I'd love to, but...)
+e0 = Hopefully I could, but I have to study.
+e1 = Hopefully I could, but I'm outside of the city that end of week.
+@9-10 = At what hour is it?
+p = a qué hora = at what hour · es = is it
++ ¿A qué hora empieza? = At what hour does it start?
+e0 = It sounds good. At what hour is it?
+e1 = At what hour is the dinner?
+@9-11 = Do I carry something? (= Shall I bring something?)
+p = llevo = do I carry · algo = something
++ ¿Quieres que lleve algo? = Do you want that I carry something?
++ ¿Debo llevar algo? = Must I carry something?
++ ¿Tengo que llevar algo? = Do I have to carry something?
+e0 = There I will be! Do I carry something?
+e1 = Do I carry something of dessert?
+@9-12 = I go around very tired. (= I'm really tired lately; a woman says "cansada")
+p = ando = I go around · muy cansado = very tired
++ Estoy muerto de cansancio. = I'm dead of tiredness. | Stronger.
++ Estoy muy cansado. = I'm very tired.
+e0 = Today no, I go around very tired.
+e1 = I go around very tired this week; better another day.
+@9-13 = Maybe I arrive a little late.
+p = tal vez = maybe · llegue = I arrive · un poco tarde = a little late
+- Llego un poco más tarde. = I arrive a little more late. | Certain, not "maybe".
+e0 = Yes I go, but maybe I arrive a little late.
+e1 = Maybe I arrive a little late because I go out at the eight.
+@9-14 = I don't lose it on myself for nothing. (= I won't miss it for anything.)
+p = no me lo pierdo = I don't lose it on myself · por nada = for nothing
++ Ahí estaré sin falta. = There I'll be without fail.
+e0 = Your wedding? I don't lose it on myself for nothing.
+e1 = I don't lose it on myself for nothing of the world.
+@9-15 = Do we leave it for another day?
+p = lo dejamos = do we leave it · para otro día = for another day
++ ¿Lo cambiamos para otro día? = Do we change it for another day?
++ ¿Lo podemos hacer otro día? = Can we do it another day?
+e0 = Today something went out for me. (= came up) Do we leave it for another day?
+e1 = Do we leave it for another day? This week is impossible.
+@9-16 = I take you the word. (= I'll take you up on that.)
+p = te tomo = I take you · la palabra = the word
++ Acepto encantado. = I accept delighted. | A woman says "encantada".
+e0 = You invite me to dine? I take you the word.
+e1 = I take you the word: the Saturday I go.
+@9-17 = There I will be without fail.
+p = ahí = there · estaré = I will be · sin falta = without fail
++ No falto. = I don't miss it.
+e0 = The Friday at the nine? There I will be without fail.
+e1 = There I will be without fail, thanks for inviting me.
+@9-18 = Already I agreed with... (= I already made plans with...)
+p = ya = already · quedé con = I agreed with (= made plans with)
++ Ya tengo planes con... = Already I have plans with...
+e0 = It would enchant me, but already I agreed with my friends.
+e1 = That day already I agreed with my sister.
+@9-19 = This time I pass.
+p = esta vez = this time · paso = I pass
++ Esta vez no voy a poder. = This time I'm not going to be able.
+e0 = Thanks, but this time I pass. I'm exhausted.
+e1 = This time I pass, but invite me to the next.
+@9-20 = You don't know how much it would please me to go.
+p = no sabes = you don't know · cuánto = how much · me gustaría ir = it would please me to go
++ De verdad me encantaría ir. = Of truth it would enchant me to go.
+e0 = You don't know how much it would please me to go, but that day I work.
+e1 = You don't know how much it would please me to go to your wedding.
+D0 = The Friday we celebrate the birthday of Toño in a karaoke. Do you come?
+D1 = Clear that yes! At what hour is it?
+D2 = At the nine.
+D3 = Perfect, although maybe I arrive a little late. I go out late from the work.
+D4 = Nothing happens. (= No problem.) And the Saturday we make a meal in my house.
+D5 = It would enchant me. Do I carry something?
+D6 = A dessert, if you want. Ah, and the Sunday we're going to run ten kilometers.
+D7 = Haha, what pain, but I can't. Already I have a commitment.
+D8 = A commitment or laziness?
+D9 = The two things. After of two parties, I'm going to go around very tired.
+D10 = Good, it will be for the next.
+D11 = Thanks for the invitation. To the birthday of Toño I don't lose it on myself for nothing.
+
+## 10 v2
+@10-01 = Good, I go myself going. (= Well, I'm heading out.)
+p = bueno = good · me voy = I go myself · yendo = going (leaving)
++ Bueno, ya me voy. = Good, already I go myself. (= I'm leaving now.)
+e0 = Good, I go myself going, that tomorrow I rise early. (= I'm heading out)
+e1 = Already it's late. Good, I go myself going. (= I'm heading out)
+@10-02 = We see each other soon. (= See you soon.)
+p = nos vemos = we see each other · pronto = soon
++ Nos vemos. = We see each other. (= See you.)
+e0 = Bye! We see each other soon.
+e1 = We see each other soon, yes?
+@10-03 = Take care of yourself a lot.
+p = cuídate = take care of yourself · mucho = a lot
++ Cuídate. = Take care of yourself.
+e0 = Good, take care of yourself a lot.
+e1 = Take care of yourself a lot and greet to your mom.
+@10-04 = Greetings to your family.
+p = saludos = greetings · a tu familia = to your family
+x Mándale saludos a...
++ Mándale saludos a... = Send to him/her greetings to...
++ Salúdame a tu familia. = Greet me to your family. (= Say hi to your family for me.)
+e0 = That it go very well for you. Greetings to your family.
+e1 = Greetings to your family from my part. (= from me)
+@10-05 = That it go well for you. (= Have a good one.)
+p = que = that · te vaya = it go... for you · bien = well
++ Que te vaya muy bien. = That it go very well for you.
+e0 = That it go well for you in the exam!
+e1 = Good, that it go well for you.
+c = That God bless you.
+@10-06 = It was a pleasure.
+p = fue = it was · un gusto = a pleasure
++ Fue un placer. = It was a pleasure.
+e0 = It was a pleasure to know you. (= to meet you)
+e1 = It was a pleasure to see you after of so much time.
+@10-07 = I have to go myself. (= I have to go.)
+p = me tengo que ir = I have to go (myself)
++ Ya me tengo que ir. = Already I have to go myself. (= I have to go now.)
+e0 = Pardon, I have to go myself; I have an appointment.
+e1 = I have to go myself, but we continue talking.
+@10-08 = Write to me when you arrive.
+p = escríbeme = write to me · cuando llegues = when you arrive
++ Avísame cuando llegues. = Let me know when you arrive.
+e0 = Already it's of night; write to me when you arrive.
+e1 = Write to me when you arrive to house, yes?
+@10-09 = Already it made itself late for me. (= It's late for me already.)
+p = ya = already · se me hizo tarde = it made itself late for me
++ Se me hace tarde. = It's making itself late for me. (= I'm running late.)
++ Ya es tarde. = Already it's late. | Just states the time, doesn't say you're running late.
+e0 = Oops, already it made itself late for me! I call you later.
+e1 = Already it made itself late for me for the meeting.
+@10-10 = Thanks for everything.
+p = gracias = thanks · por todo = for everything
++ Mil gracias por todo. = A thousand thanks for everything.
+e0 = Thanks for everything, the dinner was delicious.
+e1 = I go myself tomorrow. Thanks for everything.
+@10-11 = Until the next. (= Until next time.)
+p = hasta = until · la próxima = the next (time)
++ Hasta luego. = Until later.
+e0 = Until the next, friends!
+e1 = It was a great night. Until the next.
+@10-12 = That you rest. (= Rest well.)
+p = que = that · descanses = you rest
++ Que duermas bien. = That you sleep well.
++ Duerme bien. = Sleep well.
+e0 = Good nights, that you rest.
+e1 = Tomorrow we talk. That you rest.
+@10-13 = I'm going to miss you.
+p = te = you · voy a extrañar = I'm going to miss
++ Me vas a hacer mucha falta. = You're going to make me much lack. (= I'm going to miss you a lot.)
+e0 = I can't believe that you go yourself. I'm going to miss you.
+e1 = I'm going to miss you very much.
+@10-14 = Any thing, you let me know. (= If anything comes up, let me know.)
+p = cualquier cosa = any thing · me avisas = you let me know
++ Cualquier cosa, me llamas. = Any thing, you call me.
+e0 = Good, I go myself. Any thing, you let me know.
+e1 = Any thing, you let me know by WhatsApp.
+cpr = Any thing, you let me know.
+@10-15 = Good trip! (= Have a good trip!)
+p = buen = good · viaje = trip
++ ¡Que tengas buen viaje! = That you have good trip!
+e0 = Good trip! Send me photos.
+e1 = Good trip and that you amuse yourself!
+@10-16 = Don't lose yourself. (= Don't be a stranger.)
+p = no te pierdas = don't lose yourself
+- Seguimos en contacto. = We continue in contact. | Neutral, not a warm request.
+e0 = It was a pleasure to see you. Don't lose yourself, eh?
+e1 = Don't lose yourself; write to me from time in when. (= from time to time)
+@10-17 = That you arrive well. (= Get there safely.)
+p = que = that · llegues = you arrive · bien = well
++ Llega con bien. = Arrive with good. (= Arrive safely.)
+e0 = That you arrive well. Let me know when you are in house.
+e1 = Already it's late. That you arrive well.
+@10-18 = I go myself with very good taste of mouth. (= with a great impression)
+p = me voy = I go myself · con muy buen sabor = with very good taste · de boca = of mouth
++ Me voy muy contento. = I go myself very happy. | A woman says "contenta".
+e0 = Thanks for everything; I go myself with very good taste of mouth.
+e1 = The meeting was excellent. I go myself with very good taste of mouth.
+@10-19 = A pleasure, as always.
+p = un placer = a pleasure · como siempre = as always
++ Siempre es un gusto. = Always it's a pleasure.
+e0 = Thanks for the dinner. A pleasure, as always.
+e1 = A pleasure, as always. We see each other the month that comes.
+@10-20 = Already I say goodbye myself. (= I'll say goodbye now.)
+p = ya = already · me despido = I say goodbye myself
++ Me retiro. = I withdraw myself. (= I'm off.) | Formal.
+e0 = Good, already I say goodbye myself. Thanks for the invitation.
+e1 = Already I say goodbye myself, that tomorrow I rise early.
+D0 = Good, I go myself going. Tomorrow I go out early to the airport.
+D1 = It's certain! Good trip!
+D2 = Thanks. And thanks for everything, the dinner was delicious.
+D3 = It was a pleasure to have you here. I'm going to miss you.
+D4 = I also. Oops, already it made itself late for me! Still I don't make the suitcase. (= I haven't packed yet)
+D5 = Write to me when you arrive to San Juan.
+D6 = Clear. Greetings to your family.
+D7 = I tell them. Take care of yourself a lot.
+D8 = You also. Any thing, you let me know.
+D9 = Equal. Good, that it go well for you and that you rest.
+D10 = I have to go myself of truth. We see each other soon!
+D11 = Until the next!

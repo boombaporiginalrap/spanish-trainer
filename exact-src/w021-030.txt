@@ -1,0 +1,1157 @@
+## 21 v2
+@21-01 = How do you say? (= Sorry, what did you say?)
+p = cómo = how · dices = you say
++ ¿Perdón? = Pardon?
+e0 = How do you say? With the noise I didn't hear you.
+e1 = How do you say? That he resigned?
+@21-02 = Forgive, I didn't understand you.
+p = perdona = forgive · no te entendí = I didn't understand you
++ Disculpa, no te entendí. = Excuse, I didn't understand you.
++ Perdón, no entendí. = Pardon, I didn't understand.
+e0 = Forgive, I didn't understand you. What did you say to the end?
+e1 = Forgive, I didn't understand you well the address.
+@21-03 = Can you repeat it to me?
+p = me lo = it to me · puedes repetir = can you repeat
++ ¿Me lo repites? = Do you repeat it to me?
++ ¿Puedes repetirlo? = Can you repeat it?
+e0 = Can you repeat it to me, please? I want to note it down.
+e1 = Forgive, can you repeat it to me more slowly?
+@21-04 = Could you speak a little more slowly?
+p = podrías = could you · hablar = speak · un poco = a little · más despacio = more slowly
++ Más despacio, por favor. = More slowly, please.
+e0 = Could you speak a little more slowly? Still I am learning.
+e1 = Pardon, could you speak a little more slowly?
+@21-05 = What do you want to say with...? (= What do you mean by...?)
+p = qué = what · quieres decir = do you want to say (= do you mean) · con = with
++ ¿Qué entiendes por...? = What do you understand by...?
+e0 = What do you want to say with "complicated"?
+e1 = What do you want to say with that it's not good moment?
+@21-06 = To what do you refer?
+p = a qué = to what · te refieres = you refer
++ ¿Qué quieres decir? = What do you want to say? (= What do you mean?)
+e0 = —There are some problems. —To what do you refer?
+e1 = To what do you refer exactly?
+@21-07 = In what sense?
+p = en qué = in what · sentido = sense
++ ¿Por qué lo dices? = Why do you say it?
+e0 = —That restaurant is different. —In what sense?
+e1 = In what sense do you say that it's risky?
+@21-08 = Or be it, that...? (= So you're saying that...?)
+p = o sea = or be it (= I mean / so) · que = that
++ Entonces, ¿quieres decir que...? = Then, do you want to say that...?
++ O sea, ¿me estás diciendo que...? = Or be it, are you telling me that...?
+e0 = Or be it, that you don't come to the dinner?
+e1 = Or be it, that we have to start from zero?
+@21-09 = If I don't understand badly... (= If I've got this right...)
+p = si no entiendo = if I don't understand · mal = badly
++ Si entendí bien... = If I understood well...
+e0 = If I don't understand badly, the meeting is the Thursday.
+e1 = If I don't understand badly, you want to change of career.
+@21-10 = Do you give me an example? (= Can you give me an example?)
+p = me das = you give me · un ejemplo = an example
++ ¿Por ejemplo? = For example?
+e0 = It doesn't stay clear to me. Do you give me an example?
+e1 = Do you give me an example of how one uses it?
+@21-11 = It didn't stay clear to me... (= ... wasn't clear to me.)
+p = no me quedó = it didn't stay... to me · claro = clear
++ No entendí bien... = I didn't understand well...
+e0 = It didn't stay clear to me the thing of the schedule.
+e1 = It didn't stay clear to me who takes charge of what.
+@21-12 = What does... signify? (= What does... mean?)
+p = qué = what · significa = does... signify
++ ¿Qué quiere decir...? = What does... want to say? (= What does... mean?)
+e0 = What does "guagua" signify? (= bus, in PR and DR)
+e1 = What does that expression signify?
+@21-13 = How does one say... in Spanish?
+p = cómo = how · se dice = does one say · en español = in Spanish
+- ¿Cómo se llama esto en español? = How does this call itself in Spanish? | For an object you point at.
+e0 = How does one say "deadline" in Spanish?
+e1 = How does one say "to procrastinate" in Spanish?
+@21-14 = Pardon? (= Sorry?)
+p = perdón = pardon
++ ¿Cómo? = How? (= What? / Sorry?)
+e0 = —Do you pass me the salt? —Pardon? —The salt, please.
+e1 = Pardon? I didn't hear well.
+@21-15 = Pardon, I lost myself. (= I got lost.)
+p = perdón = pardon · me perdí = I lost myself
++ Perdón, ya no te sigo. = Pardon, already I don't follow you.
+e0 = Pardon, I lost myself. Can you return to the thing of the budget?
+e1 = Pardon, I lost myself in the part of the taxes.
+@21-16 = Do you refer to that...? (= Do you mean that...?)
+p = te refieres = you refer · a que = to that
++ ¿Quieres decir que...? = Do you want to say that...?
+e0 = Do you refer to that I should resign?
+e1 = Do you refer to that the problem is the price?
+@21-17 = I don't know if I'm understanding you well.
+p = no sé si = I don't know if · te estoy entendiendo = I'm understanding you · bien = well
++ No sé si te sigo. = I don't know if I follow you.
+e0 = I don't know if I'm understanding you well: do you want to sell the house?
+e1 = Forgive, I don't know if I'm understanding you well.
+@21-18 = Could you explain it to me of another form?
+p = me lo = it to me · podrías explicar = could you explain · de otra forma = of another form
++ ¿Me lo explicas de otra manera? = Do you explain it to me of another way?
+e0 = I continue without understanding. Could you explain it to me of another form?
+e1 = Could you explain it to me of another form, with an example?
+@21-19 = Let's see if I understood it...
+p = a ver = let's see · si lo entendí = if I understood it
++ A ver si te entendí... = Let's see if I understood you...
+e0 = Let's see if I understood it: you pay the hotel and I the flight.
+e1 = Let's see if I understood it, the exam is oral?
+@21-20 = And that why? (= How come? / Why's that?)
+p = y = and · eso = that · por qué = why
++ ¿Por qué lo dices? = Why do you say it? (= What makes you say that?)
+e0 = —I go myself to live to the abroad. —And that why? (= —I'm moving abroad. —How come?)
+e1 = And that why? There aren't classes tomorrow? (= How come? No classes tomorrow?)
+D0 = Well, then the Saturday we go out at the six, we pass by Rosa and from there straight to the sierra.
+D1 = Forgive, I didn't understand you. Could you speak a little more slowly?
+D2 = Pardon! That the Saturday we go out at the six of the morning.
+D3 = How do you say? At the six of the morning?
+D4 = Yes, to avoid the traffic. And one must carry clothes warm, because above it makes very much cold.
+D5 = What does "abrigada" signify?
+D6 = Clothes for the cold: a sweater, a hat, gloves...
+D7 = Ah, and how does one say "hiking boots" in Spanish?
+D8 = Boots of mountain. Ah, and Rosa says that the road is a little complicated.
+D9 = In what sense? Is it dangerous?
+D10 = No, no. It's long and steep, nothing more.
+D11 = Or be it, that I have to be in form? If I don't understand badly, we're going to walk all the day.
+D12 = Some five hours. But it's worth the pain, I promise it to you!
+
+## 22 v2
+@22-01 = Pardon that I interrupt you, but...
+p = perdón = pardon · que te interrumpa = that I interrupt you · pero = but
++ Disculpa que te interrumpa... = Excuse that I interrupt you...
+e0 = Pardon that I interrupt you, but already the taxi arrived.
+e1 = Pardon that I interrupt you, but that is not what he said.
+@22-02 = Can I say something?
+p = puedo = can I · decir = say · algo = something
++ ¿Me dejan decir algo? = Do you all let me say something?
+e0 = Can I say something before of that you all continue?
+e1 = Pardon, can I say something?
+@22-03 = Excuse, a question.
+p = disculpa = excuse · una pregunta = a question
++ Perdona, una duda. = Forgive, a doubt. (= a question)
+e0 = Excuse, a question: is this for today?
+e1 = Excuse, a question quick.
+@22-04 = Before of that it forget itself on me... (= Before I forget...)
+p = antes de que = before of that · se me olvide = it forget itself on me
+e0 = Before of that it forget itself on me, tomorrow there's no class.
+e1 = Before of that it forget itself on me, I brought you your book.
+@22-05 = Only one second.
+p = solo = only · un segundo = one second
++ Un momento. = One moment.
+e0 = Only one second, I want to clarify something.
+e1 = Pardon, only one second, they're calling me.
+@22-06 = If you permit me...
+p = si = if · me permites = you permit me
++ Con permiso... = With permission...
+e0 = If you permit me, I want to add something.
+e1 = If you permit me, I explain to you how we made it.
+@22-07 = Forgive, but over that...
+p = perdona = forgive · pero = but · sobre eso = over that
+e0 = Forgive, but over that, already I talked with the client.
+e1 = Forgive, but over that I have another information.
+@22-08 = Since we are talking of...
+p = ya que = since · estamos hablando = we're talking · de = of
++ Ya que estamos con... = Since we're with...
+e0 = Since we are talking of trips, does someone know Samaná?
+e1 = Since we are talking of money, when do they pay us?
+@22-09 = I interrupt you a little moment.
+p = te interrumpo = I interrupt you · un momentito = a little moment
+e0 = I interrupt you a little moment: at what hour is it?
+e1 = I interrupt you a little moment, already I return.
+@22-10 = Continue, continue. (= Go on, go on.)
+p = sigue = continue
++ Adelante, sigue. = Forward, continue.
+e0 = Oh, pardon. Continue, continue.
+e1 = No, no, continue, continue, I listen to you.
+@22-11 = Pardon, I cut you. (= I cut you off.)
+p = perdón = pardon · te corté = I cut you (off)
++ Perdón, te interrumpí. = Pardon, I interrupted you.
+e0 = Pardon, I cut you. What were you saying?
+e1 = Oh, pardon, I cut you.
+@22-12 = In what were you? (= What were you saying?)
+p = en qué = in what · estabas = were you
++ ¿Qué me decías? = What were you telling me?
++ ¿Qué estabas diciendo? = What were you saying?
+e0 = Ready, already I hung up. In what were you?
+e1 = Pardon, in what were you?
+@22-13 = Let me finish.
+p = déjame = let me · terminar = finish
+- Ya casi termino. = Already I almost finish. (= I'm almost done.) | Telling them, not asking them to wait.
+e0 = Wait, let me finish.
+e1 = Let me finish and after you tell me.
+@22-14 = A little thing...
+p = una cosita = a little thing
++ Un detallito... = A little detail...
+e0 = A little thing before of continuing: the meeting changed itself. (= was changed)
+e1 = Pardon, a little thing: who brings the cake?
+@22-15 = I permit myself to add that... (= Allow me to add that...)
+p = me permito = I permit myself · añadir = to add · que = that
++ Quisiera agregar que... = I would like to add that...
+e0 = I permit myself to add that the budget is already approved.
+e1 = I permit myself to add that the client was of agreement.
+@22-16 = Forgive that I put myself in, but... (= Sorry for butting in, but...)
+p = perdona = forgive · que me meta = that I put myself in · pero = but
++ Disculpa que me entrometa, pero... = Excuse that I meddle, but...
+e0 = Forgive that I put myself in, but I know that place.
+e1 = Forgive that I put myself in, but I believe that there's an error.
+@22-17 = Before of continuing...
+p = antes de = before of · seguir = continuing
++ Antes de continuar... = Before of continuing...
+e0 = Before of continuing, can we clarify the dates?
+e1 = Before of continuing, a question quick.
+@22-18 = You're going to excuse me, but...
+p = me vas a disculpar = you're going to excuse me · pero = but
++ Lo siento, pero tengo que interrumpir. = I feel it, but I have to interrupt. (= I'm sorry)
+e0 = You're going to excuse me, but that is not what we agreed.
+e1 = You're going to excuse me, but I have to correct you.
+@22-19 = Taking up again what you were saying...
+p = retomando = taking up again · lo que decías = what you were saying
++ Volviendo a lo tuyo... = Returning to the yours...
+e0 = Pardon for that. Taking up again what you were saying, what happened after?
+e1 = Taking up again what you were saying of the trip...
+@22-20 = A little second, that it goes itself away on me the idea. (= the idea is slipping away)
+p = un segundito = a little second · que = that · se me va = it goes itself away on me · la idea = the idea
++ Espera, que se me olvida. = Wait, that it forgets itself on me. (= before I forget)
+e0 = A little second, that it goes itself away on me the idea: and the budget?
+e1 = Pardon, a little second, that it goes itself away on me the idea.
+D0 = ...and then the project is going to divide itself in three phases, starting in March...
+D1 = Pardon that I interrupt you, but March wasn't very soon?
+D2 = Let me finish and I explain to you.
+D3 = Pardon, I cut you. Continue, continue.
+D4 = The first phase is only design, for that there's no problem.
+D5 = Excuse, a question: who takes charge of the design?
+D6 = The team of Paula.
+D7 = If you permit me, a little thing: Paula is of vacations in March.
+D8 = Ah, I didn't know it. Since we are talking of vacations, does someone more go himself?
+D9 = Before of that it forget itself on me: I go myself the last week of April.
+D10 = Perfect. I interrupt you a little moment, they're calling me... Ready. In what was I? (= Where was I?)
+D11 = In the phase two.
+
+## 23 v2
+@23-01 = Changing of subject... (= Changing the subject...)
+p = cambiando = changing · de tema = of subject
++ Pasando a otra cosa... = Passing to another thing...
+e0 = Changing of subject, how did it go for you in the interview?
+e1 = Good, changing of subject, already did you see the new series?
+@23-02 = For certain... (= By the way...)
+p = por cierto = for certain (= by the way)
++ A todo esto... = To all this... (= By the way...)
+e0 = For certain, already did you pay to Julio?
+e1 = For certain, it enchanted me your gift.
+@23-03 = Speaking of...
+p = hablando = speaking · de = of
++ Y hablando de... = And speaking of...
+e0 = Speaking of food, where do we dine today?
+e1 = Speaking of Pedro, did you know that he marries himself? (= he's getting married)
+@23-04 = Hear, and what happened with...?
+p = oye = hear · y qué pasó = and what happened · con = with
++ ¿Y en qué quedó lo de...? = And in what did the of... stay? (= And how did... end up?)
+e0 = Hear, and what happened with the apartment that you were going to see?
+e1 = Hear, and what happened with your trip to Puerto Rico?
+@23-05 = That reminds me...
+p = eso = that · me recuerda = reminds me
++ Eso me hace pensar en... = That makes me think in...
+e0 = That reminds me that I have to call to my grandmother.
+e1 = That reminds me a story very funny.
+@23-06 = Ah, it was forgetting itself on me to tell you... (= Oh, I almost forgot to tell you...)
+p = ah = ah · se me olvidaba = it was forgetting itself on me · contarte = to tell you
++ ¡No te conté que...! = I didn't tell you that...!
+e0 = Ah, it was forgetting itself on me to tell you: they accepted me in the master's!
+e1 = Ah, it was forgetting itself on me to tell you that I saw Laura.
+@23-07 = Good, let's leave that subject.
+p = bueno = good · dejemos = let's leave · ese tema = that subject
++ Mejor no hablemos de eso. = Better let's not talk of that.
+e0 = Good, let's leave that subject, that we're going to fight ourselves.
+e1 = Good, let's leave that subject for another day.
+@23-08 = Better let's talk of another thing.
+p = mejor = better · hablemos = let's talk · de otra cosa = of another thing
+- Hablemos de algo más alegre. = Let's talk of something more happy. | Says the new topic should be happier.
+e0 = Phew, what subject so sad. Better let's talk of another thing.
+e1 = Better let's talk of another thing, no?
+@23-09 = To purpose... (= By the way... / Speaking of which...)
+p = a propósito = to purpose (= by the way)
++ Por cierto... = For certain... (= By the way...)
+e0 = To purpose, do you come the Saturday?
+e1 = To purpose of books, I finished the one that you lent me.
+@23-10 = Returning to the of... (= Going back to the thing about...)
+p = volviendo = returning · a lo de = to the of
++ Retomando lo de... = Taking up again the of...
+e0 = Returning to the of the party, who brings the music?
+e1 = Returning to the of the budget, one must decide today.
+@23-11 = I don't want to talk of that.
+p = no quiero = I don't want · hablar de eso = to talk of that
++ Prefiero no hablar de eso. = I prefer to not talk of that.
+e0 = Forgive, but I don't want to talk of that now.
+e1 = I don't want to talk of that. What such your week?
+@23-12 = And you, what do you tell me? (= What's new with you?)
+p = y tú = and you · qué = what · me cuentas = you tell me
++ ¿Y tú cómo vas? = And you, how do you go?
+e0 = Good, already enough of me. And you, what do you tell me?
+e1 = And you, what do you tell me? How goes everything?
+c = And what you tell me? (= And what's new with you?)
+@23-13 = Nothing to see, but... (= Unrelated, but...)
+p = nada que ver = nothing to see (= nothing to do with it) · pero = but
++ Sin relación, pero... = Without relation, but...
+e0 = Nothing to see, but did someone see my keys?
+e1 = Nothing to see, but today I saw a dog the same to the yours.
+@23-14 = Since you mention it...
+p = ya que = since · lo mencionas = you mention it
++ Ahora que lo mencionas... = Now that you mention it...
+e0 = Since you mention it, I also wanted to talk of the trip.
+e1 = Since you mention it, do you return me the book?
+@23-15 = That is another subject.
+p = eso es = that is · otro tema = another subject
++ Eso es harina de otro costal. = That is flour of another sack. (= That's a different matter.)
+e0 = The salary is important, but that is another subject.
+e1 = That is another subject; now let's talk of the schedule.
+@23-16 = Passing to another thing... (= Moving on...)
+p = pasando = passing · a otra cosa = to another thing
++ Pasando a otro tema... = Passing to another subject...
+e0 = Good, passing to another thing, how goes your mom?
+e1 = Passing to another thing, already do you have plans for December?
+@23-17 = Without changing much of subject...
+p = sin cambiar = without changing · mucho = much · de tema = of subject
++ Por la misma línea... = For the same line...
+e0 = Without changing much of subject, did you see the news of yesterday?
+e1 = Without changing much of subject, I also had a problem like that.
+@23-18 = That gives for another conversation. (= That's a whole other conversation.)
+p = eso da = that gives · para otra conversación = for another conversation
++ Eso es para otro día. = That is for another day.
+e0 = The politics here... phew, that gives for another conversation.
+e1 = That gives for another conversation, with a coffee.
+@23-19 = Let's leave it there.
+p = dejémoslo = let's leave it · ahí = there
++ Mejor no sigamos con eso. = Better let's not continue with that.
+e0 = We're not going to be of agreement. Let's leave it there.
+e1 = Let's leave it there for today, does it seem to you?
+@23-20 = I wanted to ask you something...
+p = te quería = I wanted (to you) · preguntar = to ask · algo = something
++ Tengo una pregunta para ti. = I have a question for you.
+e0 = Hear, I wanted to ask you something: do you know to a good dentist?
+e1 = I wanted to ask you something over the work.
+D0 = ...and for that my mother-in-law already doesn't talk to me.
+D1 = Phew, what complicated.
+D2 = Yes. Good, let's leave that subject. And you, what do you tell me?
+D3 = Ah, it was forgetting itself on me to tell you: I change myself of job!
+D4 = How good! Hear, and what happened with the offer of Santiago?
+D5 = It's that one. I go myself in January. Speaking of Santiago, does your brother continue there?
+D6 = Yes, yes. That reminds me that I have to call him.
+D7 = For certain, how much does one pay of rent there?
+D8 = Quite. But that is another subject. And your girlfriend, what does she say?
+D9 = I don't want to talk of that. Changing of subject, do you go to the wedding of Rosa?
+D10 = Clear! Nothing to see, but already did you try the café new of the corner?
+D11 = Since you mention it, do we go now? Returning to the of the wedding, I tell you there.
+
+## 24 v2
+@24-01 = And then what happened?
+p = y luego = and then · qué pasó = what happened
++ ¿Y después? = And after?
+e0 = And then what happened? Did they give you back the money?
+e1 = It can't be! And then what happened?
+@24-02 = And how did it go for you?
+p = y cómo = and how · te fue = did it go for you
++ ¿Qué tal te fue? = What such it went for you?
+e0 = You had the interview today, no? And how did it go for you?
+e1 = And how did it go for you in the trip?
+@24-03 = And you, what did you do?
+p = y tú = and you · qué hiciste = what did you do
+- ¿Y cómo reaccionaste? = And how did you react? | Your reaction, not your actions.
+e0 = He shouted at you? And you, what did you do?
+e1 = And you, what did you do when the light went itself? (= when the power went out)
+c = And what you did? (= And what did you do?)
+@24-04 = Uh-huh.
+p = ajá = uh-huh
++ Mjm. = Mm-hm.
+e0 = —And then my boss arrived... —Uh-huh.
+e1 = Uh-huh, uh-huh, I follow you.
+@24-05 = I imagine myself. (= I can imagine.)
+p = me imagino = I imagine (to myself)
++ Ya me imagino. = Already I imagine myself.
+e0 = —It was a horrible day. —I imagine myself.
+e1 = I imagine myself, with so much work...
+@24-06 = And what such it was? (= And how was it?)
+p = y qué tal = and what such · estuvo = it was
++ ¿Qué tal? = What such?
+e0 = You went to the concert? And what such it was?
+e1 = And what such was the food?
+@24-07 = How good. (= That's great.)
+p = qué = how · bueno = good
++ ¡Qué bien! = How well! (= Great!)
+e0 = Already do you feel yourself better? How good.
+e1 = How good that it pleased you.
+cpr = How nice! (English "nice", used in PR)
+@24-08 = To me something similar happened to me.
+p = a mí = to me · me pasó = happened to me · algo parecido = something similar
++ A mí me pasó lo mismo. = To me the same happened to me.
+e0 = You lost the passport? To me something similar happened to me in Rome.
+e1 = To me something similar happened to me with my landlord.
+@24-09 = Already I see. (= I see.)
+p = ya = already · veo = I see
++ Ya entiendo. = Already I understand.
+e0 = Ah, already I see. For that you didn't come.
+e1 = Already I see, it has sense.
+@24-10 = And what do you think to do? (= And what do you plan to do?)
+p = y qué = and what · piensas hacer = do you think to do
++ ¿Y qué vas a hacer? = And what are you going to do?
++ ¿Y qué estás pensando hacer? = And what are you thinking to do?
+e0 = They offered you the position in San Juan. And what do you think to do?
+e1 = And what do you think to do with the apartment?
+@24-11 = That sounds great.
+p = eso = that · suena = sounds · genial = great
+- ¡Qué buen plan! = What good plan! | Praises the plan itself.
+e0 = A month in Patagonia? That sounds great.
+e1 = That sounds great, tell me when you return!
+cpr = That sounds brutal. (= awesome)
+cdr = That sounds great.
+@24-12 = And how did you feel yourself?
+p = y cómo = and how · te sentiste = did you feel
+e0 = You saw him after of ten years? And how did you feel yourself?
+e1 = And how did you feel yourself to the finish?
+@24-13 = Not even do I imagine it to myself. (= I can't even imagine.)
+p = ni = not even · me lo imagino = I imagine it
++ No me lo puedo imaginar. = I can't imagine it to myself.
+e0 = Thirty hours of trip? Not even do I imagine it to myself.
+e1 = Not even do I imagine it to myself, it must have been very hard.
+@24-14 = With reason. (= No wonder.)
+p = con = with · razón = reason
++ Ahora entiendo. = Now I understand.
+e0 = You didn't sleep nothing? With reason you're so tired.
+e1 = Ah, with reason you weren't answering.
+@24-15 = And what more? (= And what else?)
+p = y qué = and what · más = more
++ ¿Qué más hay de nuevo? = What more is there of new?
+e0 = How good the of the job. And what more?
+e1 = And what more do you tell me?
+@24-16 = And in what did everything stay? (= And how did it all end up?)
+p = y en qué = and in what · quedó = stay · todo = everything
++ ¿Y cómo terminó? = And how did it end?
+e0 = And in what did it stay all the of the apartment?
+e1 = And in what did it stay everything with your boss?
+@24-17 = Don't leave me with the doubt. (= Don't leave me hanging.)
+p = no me dejes = don't leave me · con la duda = with the doubt
++ ¡Sigue, sigue! = Continue, continue!
+e0 = And what did she answer you? Don't leave me with the doubt.
+e1 = Go, don't leave me with the doubt!
+@24-18 = And you, how did you take it?
+p = y tú = and you · cómo = how · lo tomaste = did you take it
++ ¿Y cómo te sentiste con eso? = And how did you feel yourself with that?
+e0 = They fired you like that of sudden? And you, how did you take it?
+e1 = How strong. (= That's rough.) And you, how did you take it?
+@24-19 = I'm all ears.
+p = soy = I am · todo oídos = all ears
++ Te escucho. = I listen to you.
+e0 = Let's see, tell me, I'm all ears.
+e1 = I'm all ears, what happened?
+@24-20 = And which is the plan now?
+p = y cuál es = and which is · el plan = the plan · ahora = now
++ ¿Y ahora qué sigue? = And now what follows?
+e0 = Already you finished the master's. And which is the plan now?
+e1 = You all moved yourselves. And which is the plan now?
+D0 = The end of week I went to the wedding of my cousin in the countryside.
+D1 = And what such it was?
+D2 = Pretty, but to the half the light went itself. (= the power went out)
+D3 = No! And then what happened?
+D4 = All took out the cellphone to light and continued dancing.
+D5 = Haha, and you, what did you do?
+D6 = It fell to me to help with the generator. I didn't sleep nothing.
+D7 = With reason you have that face. I imagine myself.
+D8 = But it was fun. The newlyweds were happy.
+D9 = How good. To me something similar happened to me in a birthday.
+D10 = In serious? And how did it go for you?
+D11 = Worse, it rained and there wasn't roof! And what more? Already did you return to the work?
+
+## 25 v2
+@25-01 = Good question.
+p = buena = good · pregunta = question
++ Excelente pregunta. = Excellent question.
+e0 = Good question. I hadn't thought it.
+e1 = Hmm, good question. Let me see.
+@25-02 = Let me think it.
+p = déjame = let me · pensarlo = think it
++ Lo tengo que pensar. = I have to think it.
+e0 = I don't know what to tell you, let me think it.
+e1 = Let me think it and tomorrow I answer you.
+@25-03 = Never had I asked it to myself. (= I had never asked myself that.)
+p = nunca = never · me lo había preguntado = had I asked it to myself
++ Nunca lo había pensado. = Never had I thought it.
+e0 = Why does it please me the coffee? Never had I asked it to myself.
+e1 = How curious, never had I asked it to myself.
+@25-04 = You grabbed me unprepared. (= You caught me off guard; a woman says "desprevenida")
+p = me agarraste = you grabbed me · desprevenido = unprepared
++ No me lo esperaba. = I wasn't expecting it to myself.
+e0 = Haha, you grabbed me unprepared.
+e1 = You grabbed me unprepared with that question.
+c = You grabbed me out of base. (= You caught me off guard.)
+@25-05 = Phew, how difficult.
+p = uf = phew · qué difícil = how difficult
++ Qué pregunta tan difícil. = What question so difficult.
+e0 = Beach or mountain? Phew, how difficult.
+e1 = Phew, how difficult to choose only one.
+@25-06 = Like that of sudden, I don't know.
+p = así = like that · de repente = of sudden · no sé = I don't know
++ Así de pronto, no se me ocurre. = Like that of quick, it doesn't occur to me.
+e0 = My favorite book? Like that of sudden, I don't know.
+e1 = Like that of sudden, I don't know, but I let you know.
+@25-07 = Hmm, let's see...
+p = mmm = hmm · a ver = let's see (literally: to see)
++ Déjame ver... = Let me see...
+e0 = Hmm, let's see... I believe that it was in 2015.
+e1 = What would I do with a million? Hmm, let's see...
+@25-08 = It's a question complicated.
+p = es = it is · una pregunta = a question · complicada = complicated
++ No es fácil de contestar. = It's not easy of answering.
+e0 = If I'm happy? It's a question complicated.
+e1 = It's a question complicated, but I'm going to answer you.
+@25-09 = Why do you ask it?
+p = por qué = why · lo preguntas = do you ask it
++ ¿Y eso por qué? = And that, why?
+e0 = That if I have car? Yes, why do you ask it?
+e1 = Why do you ask it? Did something happen?
+@25-10 = I prefer to not answer.
+p = prefiero = I prefer · no contestar = to not answer
++ Paso. = I pass.
+e0 = How much do I earn? I prefer to not answer.
+e1 = With all affection, I prefer to not answer that.
+@25-11 = That is very personal.
+p = eso es = that is · muy personal = very personal
++ Eso es privado. = That is private.
+e0 = Haha, that is very personal.
+e1 = That is very personal, I'm not going to answer you.
+@25-12 = It depends of the day.
+p = depende = it depends · del día = of the day
++ Según el día. = According to the day.
+e0 = If it pleases me my job? It depends of the day.
+e1 = It depends of the day; at times yes, at times no.
+@25-13 = I answer you with another question.
+p = te contesto = I answer you · con otra pregunta = with another question
+e0 = I answer you with another question: what would you do?
+e1 = I answer you with another question: why does it interest you?
+@25-14 = And that, to what does it come? (= Where did that come from?)
+p = y eso = and that · a qué viene = to what does it come
++ ¿Y esa pregunta? = And that question?
+e0 = Haha, and that, to what does it come?
+e1 = That if I believe in ghosts? And that, to what does it come?
+@25-15 = I would have to think it well.
+p = tendría que = I would have to · pensarlo = think it · bien = well
+e0 = Living in another country? I would have to think it well.
+e1 = I would have to think it well before of saying yes.
+@25-16 = You put me to think. (= You got me thinking.)
+p = me pusiste = you put me · a pensar = to think
++ Me dejaste pensando. = You left me thinking.
+e0 = Phew, you put me to think. Never had I seen it like that.
+e1 = You put me to think with that question.
+@25-17 = Of entry, I would tell you that... (= Right off the bat, I'd say that...)
+p = de entrada = of entry (= right away) · te diría = I would tell you · que = that
++ Así a primera vista... = Like that at first sight...
+e0 = Of entry, I would tell you that yes, but let me think it.
+e1 = Of entry, I would tell you that the problem is the price.
+@25-18 = Ooh, you put it difficult for me. (= You made it hard for me.)
+p = uy = ooh · me la pusiste = you put it... for me · difícil = difficult
++ Esa sí está difícil. = That one yes is difficult. (= That one really is hard.)
+e0 = My favorite food? Ooh, you put it difficult for me.
+e1 = Ooh, you put it difficult for me. Let me see...
+@25-19 = Can I pass?
+p = puedo = can I · pasar = pass
++ Paso. = I pass.
+e0 = My worst defect? Can I pass?
+e1 = Haha, that one is difficult. Can I pass?
+@25-20 = That one I keep for myself.
+p = esa = that one · me la guardo = I keep for myself
+- Eso es secreto. = That is secret. | A statement, not a playful dodge.
+e0 = How much do I earn? That one I keep for myself.
+e1 = That one I keep for myself, haha.
+D0 = Hear, if you could live in whatever era, which would you choose?
+D1 = Haha, and that, to what does it come? You grabbed me unprepared.
+D2 = I'm reading a novel historical.
+D3 = Good question. Hmm, let's see... Never had I asked it to myself.
+D4 = The twenties? The Renaissance?
+D5 = Phew, how difficult. Like that of sudden, I don't know.
+D6 = Good, another: are you happy with your life?
+D7 = It's a question complicated. It depends of the day.
+D8 = And how much do you earn?
+D9 = That is very personal. I prefer to not answer. Why do you ask it?
+D10 = For the novel, haha. Would you move yourself to Mars?
+D11 = I would have to think it well. I answer you with another question: would you go?
+
+## 26 v2
+@26-01 = I explain it to you of another form.
+p = te lo explico = I explain it to you · de otra forma = of another form
++ Te lo digo de otra manera. = I say it to you of another way.
+e0 = No, wait, I explain it to you of another form.
+e1 = I explain it to you of another form, with an example.
+@26-02 = Do I explain myself? (= Do you see what I mean?)
+p = me explico = do I explain myself
++ ¿Me entiendes? = Do you understand me?
+e0 = It's not that I don't want, it's that I can't. Do I explain myself?
+e1 = I need more time, do I explain myself?
+@26-03 = Or be it... (= I mean...)
+p = o sea = or be it (= I mean)
++ Es decir... = It is to say... (= That is...)
+e0 = He arrived late, or be it, as always.
+e1 = It didn't enchant me. Or be it, it was fine, but nothing more.
+@26-04 = It is to say... (= That is to say...)
+p = es decir = it is to say
++ O sea... = Or be it... (= I mean...)
+e0 = We see each other in fifteen days, it is to say, the day twelve.
+e1 = It's an NGO, it is to say, an organization without ends of profit. (= a nonprofit)
+@26-05 = Don't misinterpret me. (= Don't get me wrong.)
+p = no me malinterpretes = don't misinterpret me
++ No me entiendas mal. = Don't understand me badly.
+e0 = Don't misinterpret me, it enchants me your idea, but...
+e1 = Don't misinterpret me: I'm not angry.
+@26-06 = I refer to...
+p = me refiero = I refer · a = to
++ Hablo de... = I talk of...
++ Me estoy refiriendo a... = I'm referring to...
+e0 = No, I refer to the other movie.
+e1 = I refer to what happened in the meeting.
+@26-07 = It's like when...
+p = es como = it's like · cuando = when
+- Imagínate que... = Imagine that... | Sets up an imaginary case, not a familiar one.
+e0 = It's like when you look for the keys and you have them in the hand.
+e1 = It's like when you learn to drive: to the beginning you think in everything.
+@26-08 = For that you understand me... (= So that you understand me...)
+p = para que = for that · me entiendas = you understand me
+e0 = For that you understand me, it's like a bank but for seeds.
+e1 = For that you understand me, I tell you how everything started.
+@26-09 = What happens is that... (= The thing is that...)
+p = lo que pasa = what happens · es que = is that
++ Es que... = It's that...
+e0 = What happens is that I don't have time this week.
+e1 = Yes I want to go, what happens is that I don't have money.
+@26-10 = In few words...
+p = en pocas palabras = in few words
++ Resumiendo... = Summarizing...
+e0 = In few words: there's no budget.
+e1 = In few words, we move ourselves in March.
+@26-11 = It's not that..., but that... (= It's not that..., but rather...)
+p = no es que = it's not that · sino que = but that
++ No es que..., es que... = It's not that..., it's that...
+e0 = It's not that it doesn't please me, but that I'm full.
+e1 = It's not that I don't want to help you, but that I don't know how.
+@26-12 = I put you an example. (= I'll give you an example.)
+p = te pongo = I put you · un ejemplo = an example
+- Por ejemplo... = For example... | Starts the example directly.
+e0 = I put you an example: the year past the same happened.
+e1 = It's not so difficult. I put you an example.
+@26-13 = More well... (= Rather...)
+p = más bien = more well
++ Mejor dicho... = Better said...
+e0 = I'm not sad, more well tired.
+e1 = It's not expensive; more well it's an investment.
+@26-14 = I don't know how to explain it.
+p = no sé = I don't know · cómo = how · explicarlo = to explain it
++ No sé cómo decirlo. = I don't know how to say it.
+e0 = It's a strange sensation, I don't know how to explain it.
+e1 = I don't know how to explain it, but something doesn't square to me. (= doesn't add up)
+@26-15 = Basically...
+p = básicamente = basically
+- En resumen... = In summary... | Sums up what was said, rather than simplifying it.
+e0 = Basically, we stayed ourselves without gas. (= we ran out of gas)
+e1 = Basically, you have to fill out this form and already. (= and that's it)
+@26-16 = Let's put it like this:
+p = pongámoslo = let's put it · así = like this
++ Digámoslo así: = Let's say it like this:
+e0 = Let's put it like this: if you don't pay, there's no service.
+e1 = Let's put it like this: it's like a gym for the mind.
+@26-17 = It doesn't go for there. (= That's not what I mean.)
+p = no va = it doesn't go · por ahí = for there
++ No me refiero a eso. = I don't refer to that.
+e0 = No, no, it doesn't go for there; I'm not criticizing to nobody.
+e1 = It doesn't go for there the thing.
+@26-18 = To put it in context...
+p = para ponerlo = to put it · en contexto = in context
++ Para que tengas el contexto... = So that you have the context...
+e0 = To put it in context, this happened, it makes ten years. (= ten years ago)
+e1 = To put it in context, here almost nobody has car.
+@26-19 = I explain myself better:
+p = me explico = I explain myself · mejor = better
++ Lo digo de otra forma: = I say it of another form:
+e0 = Pardon, I explain myself better: it's not that I don't want, it's that I can't.
+e1 = I explain myself better: I need the report today, not tomorrow.
+@26-20 = I don't know if I'm giving myself to be understood. (= I don't know if I'm making myself understood.)
+p = no sé si = I don't know if · me estoy dando a entender = I'm giving myself to be understood
++ No sé si me explico. = I don't know if I explain myself.
+e0 = It's complicated... I don't know if I'm giving myself to be understood.
+e1 = I don't know if I'm giving myself to be understood, but it's important.
+D0 = Then, you don't want to go to the party of the office?
+D1 = Don't misinterpret me. It's not that I don't want, but that I don't feel myself comfortable.
+D2 = How? Why?
+D3 = What happens is that I don't know to almost nobody. Or be it, yes, but only of sight.
+D4 = But you carry a year there. (= you've been there a year)
+D5 = Yes, but I work from house. I put you an example: the week past someone asked me if I was the new one.
+D6 = Haha, already I understand.
+D7 = It's like when you arrive to a party where all know each other less you. Do I explain myself?
+D8 = Perfectly. Then you're not bored of the work?
+D9 = No, more well a little isolated. I don't know how to explain it.
+D10 = In few words, you need that someone present you.
+D11 = Basically, yes. It is to say, if you go, I go.
+
+## 27 v2
+@27-01 = And that, how was it?
+p = y eso = and that · cómo fue = how was it
++ ¿Cómo pasó eso? = How did that happen?
+e0 = You lived in a boat? And that, how was it?
+e1 = You knew to the president? And that, how was it?
+@27-02 = What was the most difficult?
+p = qué fue = what was · lo más difícil = the most difficult
++ ¿Qué te costó más? = What cost you more?
+e0 = What was the most difficult of moving yourself alone?
+e1 = You ran a marathon. What was the most difficult?
+@27-03 = And how did he/she react?
+p = y cómo = and how · reaccionó = did he/she react
+- ¿Y qué cara puso? = And what face did he/she put? | Only the facial expression.
+e0 = Did you tell to your mom? And how did she react?
+e1 = And how did your boss react when you quit?
+@27-04 = Do you repent yourself? (= Do you regret it?)
+p = te arrepientes = do you repent yourself
+e0 = You left the medicine for the music. Do you repent yourself?
+e1 = Do you repent yourself of having gone so young?
+@27-05 = Would you return to do it? (= Would you do it again?)
+p = lo = it · volverías a hacer = would you return to do (= do again)
++ ¿Lo repetirías? = Would you repeat it?
+e0 = It was very hard, but would you return to do it?
+e1 = Would you return to do it knowing what you know now?
+@27-06 = What made you decide yourself? (= What made you make up your mind?)
+p = qué = what · te hizo = made you · decidirte = decide yourself
++ ¿Por qué te decidiste? = Why did you decide yourself?
+e0 = You were carrying years thinking it. What made you decide yourself?
+e1 = What made you decide yourself for this city?
+@27-07 = How did you give yourself account? (= How did you realize?)
+p = cómo = how · te diste cuenta = did you give yourself account
++ ¿Cómo lo supiste? = How did you know it?
+e0 = He was lying to you? How did you give yourself account?
+e1 = How did you give yourself account of that you wanted to be chef?
+@27-08 = And what did he/she tell you?
+p = y qué = and what · te dijo = did he/she tell you
++ ¿Y qué te contestó? = And what did he/she answer you?
+e0 = Did you talk with him? And what did he tell you?
+e1 = And what did the doctor tell you?
+@27-09 = Since when...?
+p = desde cuándo = since when
++ ¿Hace cuánto...? = It makes how much...? (= How long ago...?)
+e0 = Since when do you play the violin?
+e1 = Since when does it please you the soccer?
+@27-10 = And to the end, what did you do?
+p = y al final = and to the end · qué hiciste = what did you do
+- ¿Y en qué quedó? = And in what did it stay? (= How did it end up?) | The outcome, not what you did.
+e0 = And to the end, what did you do with the dog?
+e1 = You had two offers. And to the end, what did you do?
+c = And to the end what you did? (= And in the end what did you do?)
+@27-11 = How is that? (= What's that like?)
+p = cómo = how · es eso = is that
++ ¿Y cómo funciona? = And how does it work?
+e0 = You work of night in a lighthouse? How is that?
+e1 = You live without cellphone? How is that?
+@27-12 = What is it that most you miss?
+p = qué es lo que = what is it that · más = most · extrañas = you miss
++ ¿Qué extrañas más? = What do you miss more?
+e0 = What is it that most you miss of your country?
+e1 = Now that you left the city, what is it that most you miss?
+@27-13 = And what did you learn of that?
+p = y qué = and what · aprendiste = did you learn · de eso = of that
++ ¿Qué te dejó esa experiencia? = What did that experience leave you?
+e0 = You lost a lot of money. And what did you learn of that?
+e1 = And what did you learn of that, to the end?
+@27-14 = Did it cost you a lot? (= Was it hard for you?)
+p = te costó = did it cost you · mucho = a lot
++ ¿Fue difícil? = Was it difficult?
+e0 = You learned Russian you alone. Did it cost you a lot?
+e1 = Did it cost you a lot to adapt yourself?
+@27-15 = And now what follows?
+p = y ahora = and now · qué sigue = what follows
++ ¿Y ahora qué? = And now what?
+e0 = You finished the thesis. And now what follows?
+e1 = And now what follows for you?
+@27-16 = And that, to what did it owe itself? (= And what was that due to?)
+p = y eso = and that · a qué = to what · se debió = did it owe itself
++ ¿Y por qué fue? = And why was it?
+e0 = They closed the store? And that, to what did it owe itself?
+e1 = They went themselves from the country of sudden. And that, to what did it owe itself?
+@27-17 = How did you live it? (= What was that like for you?)
+p = cómo = how · lo viviste = did you live it
++ ¿Cómo fue para ti? = How was it for you?
+e0 = You were in the earthquake... how did you live it?
+e1 = A year in another country, alone. How did you live it?
+@27-18 = What took you to...? (= What led you to...?)
+p = qué = what · te llevó = took you · a = to
++ ¿Por qué decidiste...? = Why did you decide...?
+e0 = What took you to study medicine?
+e1 = What took you to move yourself here?
+@27-19 = And if it hadn't come out well?
+p = y si = and if · no hubiera salido = it hadn't come out · bien = well
++ ¿Y si te hubiera ido mal? = And if it had gone badly for you?
+e0 = You left everything for that business. And if it hadn't come out well?
+e1 = And if it hadn't come out well? Did you have a plan B?
+@27-20 = Is there something that you would make different?
+p = hay algo = is there something · que harías = that you would make · diferente = different
++ ¿Cambiarías algo? = Would you change something?
+e0 = Looking back, is there something that you would make different?
+e1 = Is there something that you would make different if you started of new?
+D0 = It makes two years I left my job in the bank and I opened a bakery. (= Two years ago...)
+D1 = Wow! And that, how was it?
+D2 = Always it pleased me to bake, but I made it only the Sundays.
+D3 = What made you decide yourself?
+D4 = One day my boss shouted at me for a silliness and I thought: already enough.
+D5 = And what did he tell you when you resigned?
+D6 = That I was crazy, haha.
+D7 = Did it cost you a lot to the beginning? What was the most difficult?
+D8 = To raise myself at the four of the morning all the days. (= Getting up at four every morning.)
+D9 = Do you repent yourself? Would you return to do it?
+D10 = For nothing. (= Not at all.) A thousand times.
+D11 = And now what follows?
+D12 = To open a second store. And what is it that most I miss of the bank? The air conditioned!
+
+## 28 v2
+@28-01 = In seriousness? (= Seriously?)
+p = en serio = in seriousness (= seriously)
++ ¿De verdad? = Of truth? (= Really?)
+e0 = In serious? You go yourself to live to the abroad? (= Seriously? You're moving abroad?)
+e1 = In seriousness you won the lottery?
+@28-02 = Don't tell me! (= You don't say!)
+p = no me digas = don't tell me
++ ¡No puede ser! = It can't be!
+e0 = Don't tell me! They marry themselves? (= They're getting married?)
+e1 = He quit? Don't tell me!
+@28-03 = I can't believe it!
+p = no lo puedo creer = I can't believe it
++ ¡Increíble! = Incredible!
+e0 = I can't believe it! We won!
+e1 = Already you have grandchildren? I can't believe it!
+@28-04 = What surprise! (= What a surprise!)
+p = qué = what · sorpresa = surprise
++ ¡Qué sorpresa tan grande! = What surprise so big!
+e0 = What surprise to see you here!
+e1 = A gift for me? What surprise!
+@28-05 = It can't be! (= No way!)
+p = no puede ser = it can't be
++ ¿En serio? = In serious? (= Really?)
+e0 = It can't be! Did you find yourself to a famous person? (= You ran into a celebrity?)
+e1 = It can't be, how expensive!
+cpr = Devil! (= Wow! / No way!)
+cdr = Wow! / No way! (mild, like "darn")
+@28-06 = You leave me without words.
+p = me dejas = you leave me · sin palabras = without words
++ No sé qué decir. = I don't know what to say.
++ Me quedé sin palabras. = I stayed myself without words.
+e0 = You did all this for me? You leave me without words.
+e1 = Of truth, you leave me without words.
+@28-07 = How that...? (= What do you mean...?)
+p = cómo = how · que = that
++ ¿Qué es eso de que...? = What is that of that...? (= What's this about...?)
+e0 = How that there's no light? (= What do you mean there's no power?)
+e1 = How that it cancels itself the flight? (= What do you mean the flight is canceled?)
+@28-08 = What madness! (= That's crazy!)
+p = qué = what · locura = madness
++ ¡Qué barbaridad! = What barbarity! (= How outrageous!)
+e0 = You drove twenty hours followed? (= straight) What madness!
+e1 = What madness of prices!
+@28-09 = Who would have said it? (= Who would have thought?)
+p = quién = who · lo hubiera dicho = would have said it
++ ¿Quién iba a pensar? = Who was going to think?
+e0 = The most shy of the class now is actor. Who would have said it?
+e1 = Who would have said it? They ended marrying themselves.
+@28-10 = I wasn't expecting it to myself.
+p = no me lo esperaba = I wasn't expecting it (for myself)
++ Me tomó por sorpresa. = It took me by surprise.
+e0 = They promoted me? I wasn't expecting it to myself.
+e1 = I wasn't expecting it to myself for nothing. (= at all)
+@28-11 = Incredible!
+p = increíble = incredible
++ ¡Impresionante! = Impressive!
+e0 = You did it in a week? Incredible!
+e1 = Incredible the view from here!
+@28-12 = How strong! (= That's rough! / How intense!)
+p = qué = how · fuerte = strong
++ ¡Qué impresión! = What impression! (= What a shock!)
+e0 = They fired him in front of all? How strong!
+e1 = How strong what happened to your neighbor!
+@28-13 = You're taking me the hair! (= You're pulling my leg!)
+p = me estás tomando = you're taking me · el pelo = the hair
++ ¿Es broma? = Is it joke?
+e0 = You, in a marathon? You're taking me the hair!
+e1 = You're taking me the hair! Of truth?
+c = You're kidding me! ("vacilar" = to tease)
+@28-14 = Oh, no!
+p = ay = oh · no = no
+- ¡Qué horror! = What horror! | Stronger, about something awful.
+e0 = Oh, no! You lost the passport?
+e1 = Oh, no! And now what do we make?
+cpr = Oh, blessed! (= Oh, poor thing! / Oh, what a shame!)
+@28-15 = Look nothing more! (= Well, just look at that!)
+p = mira = look · nada más = nothing more (= just)
++ ¡Mira tú! = Look, you! (= Well, well!)
+e0 = Your grandfather was from Galicia? Look nothing more!
+e1 = Look nothing more! I didn't know that you spoke French.
+@28-16 = It left me with the mouth open.
+p = me dejó = it left me · con la boca abierta = with the mouth open
+- Me quedé helado. = I stayed myself frozen. | Shock that stops you, not amazement.
+e0 = The news left me with the mouth open.
+e1 = His answer left me with the mouth open.
+@28-17 = What do you tell me! (= You don't say!)
+p = qué = what · me dices = do you tell me
++ ¡No me digas! = Don't tell me!
+e0 = They married themselves in secret? What do you tell me!
+e1 = What do you tell me! I didn't have idea.
+@28-18 = Now yes I have seen it all!
+p = ahora sí = now yes (= now really) · lo he visto todo = I have seen it all
++ ¡Lo que me faltaba ver! = What I was missing to see!
+e0 = A dog surfing? Now yes I have seen it all!
+e1 = Now yes I have seen it all! My dad in TikTok.
+@28-19 = Until that for end! (= Finally, at last!)
+p = hasta que = until · por fin = for end
++ ¡Por fin! = For end! (= At last!)
+e0 = Already did they give you the visa? Until that for end!
+e1 = Until that for end arrived the summer!
+@28-20 = Like that nothing more? (= Just like that?)
+p = así = like that · nada más = nothing more
++ ¿Así de fácil? = Like that of easy? (= That easy?)
+e0 = He resigned and he went himself? Like that nothing more?
+e1 = They gave you the job without interview? Like that nothing more?
+D0 = Do you remember yourself of Rodrigo, the one of the university?
+D1 = The one that never talked?
+D2 = That one. Now he is comedian and he presents himself in Netflix.
+D3 = In seriousness? You're taking me the hair!
+D4 = I swear it to you. And he married himself with an actress Dominican.
+D5 = Don't tell me! Who would have said it?
+D6 = And there's more: he comes to give a show here the Saturday.
+D7 = I can't believe it! What madness!
+D8 = Already I bought two tickets. One is for you.
+D9 = What surprise! You leave me without words. I wasn't expecting it to myself.
+D10 = The bad is that it's at the eleven of the night.
+D11 = How that at the eleven? Oh, no! Tomorrow I work early. Good, for Rodrigo, I unsleep myself. (= I'll stay up)
+
+## 29 v2
+@29-01 = Tell me everything.
+p = cuéntame = tell me · todo = everything
++ Quiero saberlo todo. = I want to know it all.
+e0 = You had a date? Tell me everything.
+e1 = You returned from your trip! Tell me everything.
+@29-02 = It enchants me the idea. (= I love the idea.)
+p = me encanta = it enchants me · la idea = the idea
++ ¡Qué buena idea! = What good idea!
+e0 = A club of reading in the neighborhood? It enchants me the idea.
+e1 = It enchants me the idea of going in bike.
+@29-03 = What emotion! (= How exciting!)
+p = qué = what · emoción = emotion (excitement)
++ ¡Qué emocionante! = How exciting!
+e0 = You go yourself to Puerto Rico tomorrow? What emotion!
+e1 = What emotion, already little lacks for the wedding!
+@29-04 = It interests me a lot.
+p = me interesa = it interests me · mucho = a lot
++ Me llama mucho la atención. = It calls me a lot the attention.
+e0 = That subject interests me a lot.
+e1 = It interests me a lot what you make in your foundation.
+@29-05 = I didn't know that.
+p = no sabía = I didn't know · eso = that
++ Ni idea tenía. = Not even idea I had.
+e0 = The octopuses have three hearts? I didn't know that.
+e1 = I didn't know that of your family.
+@29-06 = Continue telling. (= Go on.)
+p = sigue = continue · contando = telling
++ ¿Y luego? = And then?
+e0 = No, no, continue telling, it's very good.
+e1 = Continue telling, what happened after?
+@29-07 = You have me intrigued. (a woman says "intrigada")
+p = me tienes = you have me · intrigado = intrigued
++ Me muero de curiosidad. = I die myself of curiosity.
++ Me tienes curioso. = You have me curious.
+e0 = A surprise? You have me intrigued.
+e1 = You have me intrigued with that story.
+@29-08 = And how does it work?
+p = y cómo = and how · funciona = does it work
++ ¿Cómo es eso? = How is that?
+e0 = A cooperative of housing? And how does it work?
+e1 = It sounds interesting. And how does it work?
+@29-09 = How great! (= How cool!)
++ ¡Qué chévere! = How cool! | PR and DR.
+p = qué = how · genial = great
+- ¡Qué bien! = How well! (= How nice!) | Milder, everywhere.
+e0 = You go to see your favorite band? How great!
+e1 = How great is your house! (= Your house is so cool!)
+cpr = How brutal! (= How awesome!)
+cdr = How heavy! (= How cool! from English "heavy")
+@29-10 = How cool! (chévere = cool; very common in PR and DR)
+p = qué = how · chévere = cool
+- ¡Qué bien! = How well! (= How nice!) | Milder.
+e0 = You go yourself to Punta Cana? How cool!
+e1 = How cool your bike new!
+@29-11 = It would enchant me to know more. (= I'd love to know more.)
+p = me encantaría = it would enchant me · saber más = to know more
++ Cuéntame más. = Tell me more.
+e0 = It would enchant me to know more of your project.
+e1 = It would enchant me to know more over how you started.
+@29-12 = How pretty. (= How lovely.)
+p = qué = how · bonito = pretty
++ Qué lindo. = How lovely.
+e0 = Your grandfather taught you to fish? How pretty.
+e1 = How pretty what you did for her.
+@29-13 = That calls me a lot the attention. (= That really catches my attention.)
+p = eso = that · me llama = calls me · mucho = a lot · la atención = the attention
++ Eso me intriga. = That intrigues me.
+e0 = That calls me a lot the attention, how did you discover it?
+e1 = You studied astronomy? That calls me a lot the attention.
+@29-14 = Do you have photos?
+p = tienes = you have · fotos = photos
++ ¡Enséñame fotos! = Show me photos!
+e0 = You went to Patagonia? Do you have photos?
+e1 = How pretty your apartment new! Do you have photos?
+@29-15 = I listen to you.
+p = te escucho = I listen to you
++ Soy todo oídos. = I'm all ears.
++ Te estoy escuchando. = I'm listening to you.
+e0 = Tell me, I listen to you.
+e1 = Sit yourself, I listen to you.
+@29-16 = I die myself for knowing... (= I'm dying to know...)
+p = me muero = I die myself · por saber = for knowing
++ Tengo muchísimas ganas de saber... = I have very many desires of knowing...
+e0 = I die myself for knowing what he told you.
+e1 = I die myself for knowing how the story ends.
+@29-17 = What detail! (= How thoughtful! / How nice!)
+p = qué = what · detalle = detail (= thoughtful gesture)
+- ¡Qué bien! = How well! | Neutral; doesn't praise the people.
+e0 = They gifted you the trip? What detail!
+e1 = What detail that they helped you!
+cpr = How sharp! (= How great!)
+@29-18 = That sounds very promising.
+p = eso = that · suena = sounds · muy prometedor = very promising
++ Pinta muy bien. = It paints very well. (= It looks very good.)
+e0 = A business of coffee? That sounds very promising.
+e1 = That sounds very promising; hopefully it goes well for you.
+@29-19 = And how did it occur to you?
+p = y cómo = and how · se te ocurrió = did it occur to you
++ ¿De dónde sacaste la idea? = From where did you take out the idea?
+e0 = What idea so original! And how did it occur to you?
+e1 = And how did it occur to you to start that project?
+@29-20 = It would enchant me to see it some day.
+p = me encantaría = it would enchant me · verlo = to see it · algún día = some day
++ Algún día me lo tienes que enseñar. = Some day you have to show it to me.
+e0 = Your town sounds gorgeous. It would enchant me to see it some day.
+e1 = It would enchant me to see it some day, your workshop.
+D0 = Guess what! I go myself three months to make a volunteering.
+D1 = What emotion! Tell me everything.
+D2 = It's in a reserve of turtles in the coast of Culebra.
+D3 = How great! (= How cool!) And how does it work?
+D4 = In the night we patrol the beach and we look after the nests.
+D5 = I didn't know that. It interests me a lot.
+D6 = And in the morning we free to the little turtles.
+D7 = How pretty. Continue telling.
+D8 = There's something more, but I can't tell it to you still.
+D9 = You have me intrigued. That calls me a lot the attention.
+D10 = Already I'll tell you! My friend Lucía, of Ponce, also goes.
+D11 = It enchants me the idea. When you return, do you show me photos?
+
+## 30 v2
+@30-01 = Good, I don't take from you more time.
+p = bueno = good · no te quito = I don't take from you · más tiempo = more time
++ No te entretengo más. = I don't entertain you more. (= I won't keep you.)
+e0 = Good, I don't take from you more time. Thanks!
+e1 = Good, I don't take from you more time, that you're working.
+@30-02 = It gave me a lot of pleasure to talk with you.
+p = me dio = it gave me · mucho gusto = a lot of pleasure · hablar contigo = to talk with you
++ Qué gusto hablar contigo. = What pleasure to talk with you.
+e0 = It gave me a lot of pleasure to talk with you, of truth.
+e1 = It gave me a lot of pleasure to talk with you; one must repeat it.
+@30-03 = We continue talking. (= We'll keep talking.)
+p = seguimos = we continue · hablando = talking
++ Luego seguimos. = Later we continue.
+e0 = There comes my train. We continue talking.
+e1 = We continue talking by WhatsApp, go? (= OK?)
+@30-04 = Later I tell you.
+p = luego = later · te cuento = I tell you
++ Después te cuento. = After I tell you.
+e0 = Something incredible happened, but later I tell you.
+e1 = Later I tell you how it went for me.
+@30-05 = Already I let you work. (= I'll let you get back to work.)
+p = ya = already (= now) · te dejo = I let you · trabajar = work
++ Te dejo seguir. = I let you continue.
+e0 = Good, already I let you work.
+e1 = Already I let you work, that you have a lot.
+@30-06 = We talk. (= We'll talk.)
+p = hablamos = we talk
++ Hablamos luego. = We talk later.
+e0 = Good, we talk. Bye!
+e1 = We talk tomorrow.
+@30-07 = Then we stay like that. (= So that's settled.)
+p = entonces = then · quedamos = we stay · así = like that
++ Quedamos en eso. = We stay in that. (= We agree on that.)
+e0 = The Saturday at the six. Then we stay like that.
+e1 = Then we stay like that: you carry the food and I the drinks.
+@30-08 = I call you the next week.
+p = te llamo = I call you · la próxima semana = the next week
+- Te busco la próxima semana. = I look for you the next week. | In the Caribbean it can mean "I'll pick you up".
+e0 = I call you the next week to see the of the trip.
+e1 = Good, I call you the next week without fail.
+@30-09 = How good that we found each other. (= that we ran into each other)
+p = qué bueno = how good · que nos encontramos = that we found each other
++ Qué gusto encontrarte. = What pleasure to find you.
+e0 = How good that we found each other, it was making much that I wasn't seeing you.
+e1 = Good, how good that we found each other.
+@30-10 = Good, it was that. (= Well, that was it.)
+p = bueno = good · era eso = it was that
++ Eso era todo. = That was all.
+e0 = Good, it was that. Thanks for your time.
+e1 = Only I wanted to let you know. Good, it was that.
+@30-11 = Already I don't entertain you. (= I won't hold you up anymore.)
+p = ya no = already I don't · te entretengo = entertain you (= hold you up)
++ No te detengo más. = I don't stop you more.
+e0 = Oops, already it's late. Already I don't entertain you.
+e1 = Already I don't entertain you, because you're going to lose the bus.
+@30-12 = We're talking to each other. (= We'll be in touch.)
+p = nos estamos hablando = we're talking to each other
++ Estamos en contacto. = We're in contact.
+e0 = Perfect, we're talking to each other.
+e1 = Thanks for everything. We're talking to each other.
+@30-13 = Send me a message.
+p = mándame = send me · un mensaje = a message
++ Escríbeme. = Write to me.
+e0 = When you know the hour, send me a message.
+e1 = Send me a message when you arrive.
+@30-14 = After we continue it.
+p = después = after · lo seguimos = we continue it
++ Luego lo retomamos. = Later we take it up again.
+e0 = It enchants me this subject, but after we continue it.
+e1 = Already the meeting started; after we continue it.
+@30-15 = A hug.
+p = un abrazo = a hug
+- Un beso. = A kiss. | More affectionate; with close friends and family.
+e0 = Good, a hug and greetings to all.
+e1 = A hug big, we see each other soon.
+@30-16 = It was a pleasure to put ourselves to the day. (= to catch up)
+p = fue un gusto = it was a pleasure · ponernos al día = to put ourselves to the day
++ Qué bueno que nos pusimos al día. = How good that we put ourselves to the day.
+e0 = Good, it was a pleasure to put ourselves to the day.
+e1 = It was a pleasure to put ourselves to the day; one must repeat it.
+@30-17 = Any news, you tell me.
+p = cualquier novedad = any news (any novelty) · me cuentas = you tell me
++ Me avisas cómo sale todo. = You let me know how everything comes out.
+e0 = Luck with the interview. Any news, you tell me.
+e1 = Any news, you tell me, yes?
+@30-18 = Thanks for the while. (= Thanks for the time together.)
+p = gracias = thanks · por el rato = for the while
++ Gracias por tu tiempo. = Thanks for your time.
+e0 = I have to go myself. Thanks for the while.
+e1 = Thanks for the while, I passed it very well.
+@30-19 = After you tell me how it went for you.
+p = después = after · me cuentas = you tell me · cómo te fue = how it went for you
+x Luego me platicas. (Mexico)
+e0 = Much luck tomorrow. After you tell me how it went for you.
+e1 = Enjoy the trip, and after you tell me how it went for you.
+@30-20 = That you be very well.
+p = que = that · estés = you be · muy bien = very well
++ Cuídate mucho. = Take care of yourself a lot.
+e0 = Good, that you be very well. A hug.
+e1 = Thanks for calling. That you be very well.
+D0 = ...and like that was how we ended in the beach at the three of the morning.
+D1 = Haha! What story.
+D2 = Oh, look at the hour. Already I don't entertain you.
+D3 = Don't worry yourself. How good that we found each other.
+D4 = Yes, it gave me a lot of pleasure to talk with you.
+D5 = Hear, then the Thursday do we go to the concert?
+D6 = Yes! At the eight in the entrance. Then we stay like that.
+D7 = Perfect. Send me a message if something changes.
+D8 = Clear. Ah, and the of my job new... later I tell you.
+D9 = You left me with the doubt! Good, after we continue it.
+D10 = We continue talking. A hug.
+D11 = Equally. We talk!

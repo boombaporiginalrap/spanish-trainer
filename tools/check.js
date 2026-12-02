@@ -1,0 +1,38 @@
+const fs=require('fs'),vm=require('vm'),path=require('path');
+const dir='/home/user/spanish-trainer';
+const ctx={window:{}}; vm.createContext(ctx);
+vm.runInContext(fs.readFileSync(dir+'/content.js','utf8'),ctx);
+for (const f of fs.readdirSync(dir+'/lessons').sort()) vm.runInContext(fs.readFileSync(dir+'/lessons/'+f,'utf8'),ctx,{filename:f});
+const C=ctx.window.CONTENT;
+const norm=s=>String(s).normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9\s]/g,' ').replace(/\s+/g,' ').trim();
+const segs=f=>f.split(/\.\.\.|…/).map(norm).filter(Boolean);
+const match=(inp,f)=>{const h=' '+norm(inp)+' ';let p=0;for(const s of segs(f)){const i=h.indexOf(' '+s+' ',p);if(i<0)return false;p=i+s.length+1;}return true;};
+const req=['id','situation','level','es','en','function','cue','examples','alternatives','tier','register','variants'];
+const fns=['state','qualify','agree','disagree','clarify','respond','ask','close'];
+const probs=[]; const seen={};
+const nums=Object.keys(C.lessons).map(Number).sort((a,b)=>a-b);
+for(const n of nums){const L=C.lessons[n];
+  if(L.situation!==n) probs.push(n+' situation field');
+  const core=L.expressions.filter(e=>e.level==='core');
+  if(core.length!==15) probs.push(n+' core count '+core.length);
+  L.expressions.forEach((e,i)=>{
+    req.forEach(k=>{if(e[k]===undefined||e[k]==='')probs.push(e.id+' missing '+k);});
+    if(e.situation!==n) probs.push(e.id+' wrong situation');
+    if(e.level==='core'&&e.id!==n+'-'+String(i+1).padStart(2,'0')) probs.push(e.id+' id order');
+    if(!Array.isArray(e.examples)||e.examples.length!==2) probs.push(e.id+' examples');
+    if(!fns.includes(e.function)) probs.push(e.id+' function '+e.function);
+    if(!['A','B','C'].includes(e.tier)) probs.push(e.id+' tier');
+    if(e.tier==='B'&&!e.tierNote) probs.push(e.id+' tierNote');
+    if(!['informal','neutral','formal'].includes(e.register)) probs.push(e.id+' register');
+    if((e.alternatives||[]).length>2) probs.push(e.id+' >2 alts');
+    e.examples.forEach(x=>{ if(!match(x,e.es) && !Object.values(e.variants).some(v=>match(x,v))) probs.push(e.id+' example lacks expr: '+x); });
+    const k=norm(e.es); if(seen[k]) probs.push('DUPLICATE '+e.id+' = '+seen[k]+' ('+e.es+')'); else seen[k]=e.id;
+  });
+  const a=core.filter(e=>e.tier==='A').length; if(a/15<0.85) probs.push(n+' tierA '+a+'/15');
+  const d=L.dialogue||[]; if(d.length<10||d.length>14) probs.push(n+' dialogue lines '+d.length);
+  d.forEach((l,i)=>{if(!l.speaker||!l.es||!l.en) probs.push(n+' dialogue line '+i);});
+  const used=core.filter(e=>d.some(l=>[e.es,...Object.values(e.variants)].some(f=>match(l.es,f)))).length;
+  if(used<8) probs.push(n+' dialogue uses '+used+': missing '+core.filter(e=>!d.some(l=>[e.es,...Object.values(e.variants)].some(f=>match(l.es,f)))).map(e=>e.es).join(' | '));
+}
+console.log('lessons:',nums.length,'→',nums.join(','));
+console.log(probs.length?probs.join('\n'):'ALL CHECKS PASS');

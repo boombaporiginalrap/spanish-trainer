@@ -1,0 +1,1186 @@
+
+## 101 v2
+@101-01 = Would it please you to go out with me? (= Would you like to go out with me?)
+p = te gustaría = would it please you (= would you like) · salir = to go out · conmigo = with me
++ ¿Quieres salir conmigo? = Do you want to go out with me? | More direct.
+e0 = Hear, would it please you to go out with me this Saturday?
+e1 = You fall very well to me. Would it please you to go out with me?
+@101-02 = Are you going out with someone? (= Are you seeing someone?)
+p = estás saliendo = are you going out · con alguien = with someone
++ ¿Tienes pareja? = Do you have partner? | Asks about a relationship, not just dating.
+e0 = Pardon the question, but are you going out with someone?
+e1 = Are you going out with someone or are you single?
+@101-03 = It would enchant me to know you better. (= I'd love to get to know you better.)
+p = me encantaría = it would enchant me (= I'd love) · conocerte = to know you · mejor = better
++ Me gustaría conocerte más. = It would please me to know you more. | Softer.
+e0 = I passed it very well today. (= I had a great time.) It would enchant me to know you better.
+e1 = It would enchant me to know you better, if you want.
+@101-04 = Can I invite you to a coffee? (= Can I buy you a coffee?)
+p = te puedo invitar = can I invite you · a un café = to a coffee
++ ¿Vamos por un café? = Do we go for a coffee? | Doesn't say you'll pay.
+e0 = Can I invite you to a coffee after of class?
+e1 = If you have time, can I invite you to a coffee?
+@101-05 = I know a place that is going to enchant you. (= that you're going to love)
+p = conozco = I know · un lugar = a place · que te va a encantar = that is going to enchant you
+- Te quiero llevar a un lugar. = I want to take you to a place. | Doesn't promise they'll love it.
+e0 = I know a place that is going to enchant you, with music in live.
+e1 = If it pleases you the food Dominican, I know a place that is going to enchant you.
+@101-06 = Can I write to you? (= Can I text you?)
+p = te puedo = can I (to you) · escribir = write
+- ¿Me das tu número? = Do you give me your number? | Asks for the number itself.
+e0 = It gave me pleasure to know you. Can I write to you?
+e1 = Can I write to you to put ourselves of agreement?
+@101-07 = Without commitment. (= No pressure.)
+p = sin = without · compromiso = commitment
++ Sin presión. = Without pressure.
+e0 = It's only a coffee, without commitment.
+e1 = Think it, without commitment.
+@101-08 = If you don't want, nothing happens. (= it's no big deal)
++ Si no te animas, está bien. = If you don't encourage yourself, it's fine. (= If you're not up for it, that's fine.)
+p = si no quieres = if you don't want · no pasa nada = nothing happens
+x Si no te late, está bien. (Mexico)
+e0 = It would enchant me to go out with you, but if you don't want, nothing happens.
+e1 = If you don't want, nothing happens, of truth.
+@101-09 = What day comes to you well? (= What day works for you?)
+p = qué día = what day · te viene bien = comes to you well
++ ¿Qué día puedes? = What day can you?
+e0 = Great! What day comes to you well?
+e1 = What day comes to you well this week?
+@101-10 = We see each other there, then.
+p = nos vemos = we see each other · allá = there · entonces = then
++ Entonces ahí nos vemos. = Then there we see each other.
+e0 = At the eight in the square. We see each other there, then.
+e1 = Perfect, we see each other there, then.
+@101-11 = You put me nervous. (= You make me nervous.) (a woman says "nerviosa")
+p = me pones = you put me · nervioso = nervous
++ Me da un poco de nervios hablar contigo. = It gives me a little of nerves to talk with you.
+e0 = Pardon, it's that you put me nervous.
+e1 = I don't know what to say... you put me nervous.
+@101-12 = It makes a while that I wanted to ask you something. (= I've been wanting to ask you something.)
+p = hace rato = it makes a while (= for a while) · que te quería = that I wanted (you) · preguntar algo = to ask you something
++ Te quería preguntar algo desde hace tiempo. = I wanted to ask you something since it makes time. (= for a while)
+e0 = Hear, it makes a while that I wanted to ask you something.
+e1 = It makes a while that I wanted to ask you something, but it gave me embarrassment.
+@101-13 = How good that you asked it to me! (= I'm so glad you asked!)
+p = qué bueno = how good · que me lo preguntaste = that you asked it to me
+- ¡Pensé que nunca me lo ibas a preguntar! = I thought that never were you going to ask it to me! | Teasing; you were waiting.
+e0 = Yes! How good that you asked it to me!
+e1 = How good that you asked it to me! I also wanted.
+@101-14 = I prefer that we continue as friends.
+p = prefiero que = I prefer that · sigamos = we continue · como amigos = as friends
+- Te veo más como un amigo. = I see you more as a friend. | Explains why; to a woman: "una amiga".
+e0 = You fall very well to me, but I prefer that we continue as friends.
+e1 = Thanks, of truth, but I prefer that we continue as friends.
+@101-15 = You please me. (= I like you, romantically.)
+p = me gustas = you please me (= I like you)
++ Me gustas mucho. = You please me a lot.
+e0 = I have to tell it to you: you please me.
+e1 = You please me since I knew you.
+@101-16 = I die myself for inviting you to go out. (= I'm dying to ask you out.)
+p = me muero = I die myself · por invitarte = for inviting you · a salir = to go out
+- Llevo días queriendo invitarte. = I carry days wanting to invite you. | Says how long, not how much.
+e0 = I confess it to you: I die myself for inviting you to go out.
+e1 = I die myself for inviting you to go out, but I don't know if you want.
+@101-17 = And if one day of these we go for something?
+p = y si = and if · un día de estos = one day of these · vamos por algo = we go for something
++ ¿Y si salimos un día? = And if we go out one day?
+e0 = And if one day of these we go for something after of the work?
+e1 = Hear, and if one day of these we go for something?
+cpr = And if one day of these we go out to hang out? ("janguear", from English)
+@101-18 = I presense that we would carry ourselves well. (= I sense we'd get along.)
+p = presiento = I sense · que = that · nos llevaríamos bien = we would carry ourselves well (= get along)
++ Me da la impresión de que nos llevaríamos bien. = It gives me the impression of that we would carry ourselves well.
+x Me da la impresión de que nos llevaríamos bien.
+e0 = I don't know why, but I presense that we would carry ourselves well.
+e1 = I presense that we would carry ourselves well. Coffee?
+@101-19 = Already we have plan.
+p = ya = already · tenemos = we have · plan = plan
++ Ya quedamos, ¿eh? = Already we agreed, eh?
+e0 = The Friday to the concert? Perfect, already we have plan.
+e1 = Already we have plan: you choose the place.
+@101-20 = I don't want to put you in a tight spot.
+p = no te quiero poner = I don't want to put you · en un aprieto = in a tight spot (literally: in a squeeze)
++ No te sientas obligada. = Don't feel yourself obligated. | To a woman; to a man: "obligado".
+e0 = I don't want to put you in a tight spot; think it.
+e1 = If you can't, tell me. I don't want to put you in a tight spot.
+D0 = Hear, Vale, it makes a while that I wanted to ask you something.
+D1 = What happened? You scare me.
+D2 = Nothing bad. Good... are you going out with someone?
+D3 = No, why?
+D4 = Because it would enchant me to know you better. Would it please you to go out with me?
+D5 = Oh! How good that you asked it to me!
+D6 = In serious? Oof, pardon, you put me nervous.
+D7 = Haha, one notices. And to where are you going to carry me?
+D8 = I know a place that is going to enchant you. It has music in live.
+D9 = It sounds perfect.
+D10 = What day comes to you well?
+D11 = The Friday. At the eight in the square?
+D12 = We see each other there, then. Can I write to you before?
+D13 = Clear that yes.
+
+## 102 v2
+@102-01 = You see yourself very well. (= You look very good.)
+p = te ves = you see yourself · muy bien = very well
+- ¡Qué guapa estás! = How beautiful you are! (to a woman) | More flirtatious.
+- ¡Qué guapo estás! = How handsome you are! (to a man) | More flirtatious.
+x ¡Qué guapa estás! / ¡Qué guapo estás!
+e0 = Hello! You see yourself very well.
+e1 = You see yourself very well with that color.
+@102-02 = Did you arrive well? (= Did you get here OK?)
+p = llegaste = did you arrive · bien = well
+- ¿Qué tal el camino? = How about the road? | Asks about the journey, not about arriving safely.
+e0 = Hello! Did you arrive well? Did you find the place?
+e1 = Did you arrive well? There was a lot of traffic.
+@102-03 = Do we ask for something for sharing?
+p = pedimos = do we ask for · algo = something · para compartir = for sharing
+- ¿Pedimos unas entradas? = Do we ask for some starters? | Not necessarily to share.
+e0 = Everything sees itself tasty. Do we ask for something for sharing?
+e1 = Do we ask for something for sharing and then we see?
+@102-04 = Tell me something of you that nobody know.
+p = cuéntame = tell me · algo de ti = something of you · que nadie sepa = that nobody know
+- Cuéntame un secreto. = Tell me a secret. | Blunter.
+e0 = Let's see, tell me something of you that nobody know.
+e1 = Tell me something of you that nobody know. I tell you one of mine.
+@102-05 = What makes you happy?
+p = qué = what · te hace = makes you · feliz = happy
+- ¿Qué es lo que más disfrutas? = What is what most you enjoy? | Enjoyment, not happiness.
+e0 = Question serious: what makes you happy?
+e1 = And to you, what makes you happy of truth?
+@102-06 = I'm amusing myself a lot. (= I'm having a lot of fun.)
+p = me estoy divirtiendo = I'm amusing myself · mucho = a lot
++ La estoy pasando muy bien. = I'm passing it very well. (= having a great time)
+e0 = Of truth, I'm amusing myself a lot.
+e1 = I'm amusing myself a lot with you.
+@102-07 = You have a smile very pretty.
+p = tienes = you have · una sonrisa = a smile · muy bonita = very pretty
++ Me encanta tu sonrisa. = It enchants me your smile.
+e0 = For certain, you have a smile very pretty.
+e1 = You have a smile very pretty, have they told it to you?
+@102-08 = Do we divide the bill?
+p = dividimos = do we divide · la cuenta = the bill
++ ¿Pagamos mitad y mitad? = Do we pay half and half?
+e0 = Do we divide the bill or do you invite? Haha.
+e1 = Do we divide the bill? It seems to me the fair.
+@102-09 = This time invite I, the next you. (= This time I'm paying, next time you.)
+p = esta vez = this time · invito yo = invite I (I pay) · la próxima tú = the next you
++ Me toca a mí; la próxima te toca a ti. = It touches me to me; the next it touches you to you. (= It's my turn; next time it's yours.)
+e0 = No, no, this time invite I, the next you.
+e1 = This time invite I, the next you. Deal?
+@102-10 = How fast went itself the night.
+p = qué rápido = how fast · se fue = went itself · la noche = the night
++ Se me fue el tiempo volando. = It went itself on me the time flying.
+e0 = Already it's the twelve? How fast went itself the night.
+e1 = How fast went itself the night with you.
+@102-11 = Do I accompany you to your house? (= Shall I walk you home?)
+p = te acompaño = do I accompany you · a tu casa = to your house
+- ¿Te llevo? = Do I take you? | By car.
+e0 = Already it's late. Do I accompany you to your house?
+e1 = Do I accompany you to your house or do you ask for a taxi?
+@102-12 = It would please me to return to see you. (= I'd like to see you again.)
+p = me gustaría = it would please me (= I'd like) · volver a verte = to return to see you
++ ¿Nos volvemos a ver? = Do we return to see each other?
+e0 = I passed it incredible. It would please me to return to see you.
+e1 = It would please me to return to see you soon.
+@102-13 = I write to you when I arrive. (= I'll text you when I get home.)
+p = te escribo = I write to you · cuando llegue = when I arrive
++ Te aviso cuando esté en casa. = I let you know when I'm in house.
+e0 = Thanks for everything. I write to you when I arrive.
+e1 = I write to you when I arrive, yes?
+@102-14 = With you one can talk of everything.
+p = contigo = with you · se puede = one can · hablar de todo = talk of everything
++ Hablar contigo es muy fácil. = Talking with you is very easy.
+e0 = It enchants me that with you one can talk of everything.
+e1 = With you one can talk of everything, that pleases me.
+@102-15 = What do you look for in a partner?
+p = qué buscas = what do you look for · en una pareja = in a partner
++ ¿Qué estás buscando en una pareja? = What are you looking for in a partner?
+- ¿Qué es importante para ti en una relación? = What is important for you in a relationship? | About the relationship, not the person.
+e0 = I'm going to make you a question serious: what do you look for in a partner?
+e1 = And you, what do you look for in a partner?
+@102-16 = There's chemistry, no?
+p = hay = there is · química = chemistry · no = no (= right?)
+- Siento que conectamos. = I feel that we connect. | Says what you feel, doesn't ask.
+e0 = I don't know you, but there's chemistry, no?
+e1 = Haha, there's chemistry, no?
+@102-17 = You fall too well to me. (= I like you so much.)
+p = me caes = you fall... to me · demasiado bien = too well
++ Me caes increíble. = You fall incredible to me.
+e0 = Oh, you fall too well to me.
+e1 = You fall too well to me; I don't want that finish itself the night.
+@102-18 = Do you encourage yourself to another place? (= Are you up for another place?)
+p = te animas = do you encourage yourself (= are you up for it) · a otro lugar = to another place
++ ¿Seguimos la noche? = Do we continue the night?
+e0 = Still it's early. Do you encourage yourself to another place?
+e1 = Do you encourage yourself to another place? There's a bar here close.
+@102-19 = It went itself on me the time flying with you. (= Time flew with you.)
+p = se me fue = it went itself on me · el tiempo = the time · volando = flying · contigo = with you
++ Ni sentí las horas. = I didn't even feel the hours.
+e0 = Already it's the two. It went itself on me the time flying with you.
+e1 = It went itself on me the time flying with you, in serious.
+@102-20 = Let me know if you want to repeat. (= if you feel like doing it again)
+p = avísame = let me know · si quieres = if you want · repetir = to repeat
++ Si quieres, repetimos. = If you want, we repeat.
+e0 = I passed it great. Let me know if you want to repeat.
+e1 = Without pressure, let me know if you want to repeat.
+D0 = Hello, Tom! Pardon the lateness.
+D1 = Don't worry yourself. Did you arrive well? You see yourself very well.
+D2 = Thanks, you also. What pretty place!
+D3 = Everything sees itself tasty. Do we ask for something for sharing?
+D4 = Yes, some empanadas. Good, tell me of you.
+D5 = Better you first. Tell me something of you that nobody know.
+D6 = Haha, how difficult! I sing in the shower... very badly.
+D7 = It enchants me. Hear, I'm amusing myself a lot.
+D8 = I also. Already did you see the hour?
+D9 = Already it's the twelve? How fast went itself the night.
+D10 = Do we divide the bill?
+D11 = This time invite I, the next you. It would please me to return to see you.
+D12 = Deal done. Do you accompany me to take a taxi?
+D13 = Clear. I write to you when I arrive.
+
+## 103 v2
+@103-01 = For end I know you. (= At last I get to meet you; to a woman, usted)
+p = por fin = for end · la conozco = I know you (I meet you; "la" = you, a woman, usted)
++ Por fin lo conozco. = For end I know you. (to a man, usted)
+x Por fin lo conozco. (to a man)
+e0 = Much pleasure, ma'am. For end I know you.
+e1 = For end I know you! Lucía talks to me a lot of you.
+@103-02 = She has told me marvels of you all.
+p = me ha contado = she has told me · maravillas = marvels · de ustedes = of you all
+- Me han hablado mucho de usted. = They have talked to me a lot of you. | One person (usted), and "a lot", not "wonderful things".
+e0 = Much pleasure. Lucía has told me marvels of you all.
+e1 = For end I know you all; she has told me marvels of you all.
+@103-03 = Thanks for receiving me in your house.
+p = gracias = thanks · por recibirme = for receiving me · en su casa = in your house
+- Gracias por la invitación. = Thanks for the invitation. | Thanks for inviting, not for hosting.
+e0 = Thanks for receiving me in your house, it's precious.
+e1 = Many thanks for receiving me in your house.
+@103-04 = I brought something for the dessert.
+p = traje = I brought · algo = something · para el postre = for the dessert
+- Les traje un detallito. = I brought you all a little detail. (= a little something) | A small gift, not necessarily food.
+e0 = I brought something for the dessert: a cake of chocolate.
+e1 = I didn't know what to bring, so I brought something for the dessert.
+@103-05 = How tasty everything is!
+p = qué rico = how tasty · está todo = everything is
++ Todo está delicioso. = Everything is delicious.
+e0 = Ma'am, how tasty everything is!
+e1 = How tasty everything is! Did you prepare it?
+@103-06 = Do you give me the recipe?
+p = me da = do you give me · la receta = the recipe
+- ¿Cómo lo prepara? = How do you prepare it? | Asks how, not for the recipe.
+e0 = This soup is incredible. Do you give me the recipe?
+e1 = Do you give me the recipe? I want to try it in house.
+@103-07 = Do I help you with something? (usted)
+p = le ayudo = do I help you · con algo = with something
++ ¿Le echo una mano? = Do I throw you a hand? (= give you a hand)
+e0 = Do I help you with something in the kitchen?
+e1 = Ma'am, do I help you with something? Do I put the table?
+@103-08 = Your daughter is a person incredible.
+p = su hija = your daughter · es = is · una persona = a person · increíble = incredible
+- Su hijo es una persona increíble. = Your son is a person incredible. | Use this if your partner is a man.
+e0 = Of truth, your daughter is a person incredible.
+e1 = Your daughter is a person incredible; you have a lot to see in that.
+@103-09 = How did you all know each other? (= How did you meet?)
+p = cómo = how · se conocieron = did you all know each other · ustedes = you all
++ ¿Dónde se conocieron? = Where did you all know each other?
+e0 = Hear (you all), how did you all know each other?
+e1 = How did you all know each other? Lucía never has told it to me.
+@103-10 = Already I feel myself part of the family.
+p = ya = already · me siento = I feel myself · parte de la familia = part of the family
+- Me hacen sentir como en casa. = You all make me feel like in house. | Says what they do, not how you belong.
+e0 = Thanks for everything; already I feel myself part of the family.
+e1 = With you all already I feel myself part of the family.
+@103-11 = Don't bother yourself, please. (usted)
+p = no se moleste = don't bother yourself · por favor = please
++ No se preocupe por mí. = Don't worry yourself for me.
+e0 = Don't bother yourself, please, I serve myself.
+e1 = Don't bother yourself, please; I'm fine like this.
+@103-12 = Since when do you live here?
+p = desde cuándo = since when · viven = do you live · aquí = here
++ ¿Cuánto tiempo llevan viviendo aquí? = How much time do you all carry living here?
+- ¿Siempre han vivido aquí? = Have you always lived here? | A yes/no question.
+e0 = What pretty neighborhood. Since when do you live here?
+e1 = Since when do you live here? Always in this house?
+@103-13 = My parents send you greetings.
+p = mis papás = my parents · les mandan = send you · saludos = greetings
++ Mi familia los saluda. = My family greets you.
+e0 = For certain, my parents send you all greetings.
+e1 = My parents send you all greetings and they hope to know you all.
+@103-14 = It was a pleasure to know you all. (= to meet you)
+p = fue = it was · un placer = a pleasure · conocerlos = to know you all (to meet you)
++ Encantado de conocerlos. = Delighted of knowing you all. | A woman says "Encantada".
+e0 = Many thanks for everything. It was a pleasure to know you all.
+e1 = It was a pleasure to know you all for end.
+@103-15 = I hope to see you all soon.
+p = espero = I hope · verlos = to see you all · pronto = soon
++ Ojalá nos veamos pronto. = Hopefully we see each other soon.
+e0 = I hope to see you all soon. Thanks again!
+e1 = I hope to see you all soon, maybe in my house.
+@103-16 = If you permit me to opine... (usted)
+p = si me permite = if you permit me · opinar = to opine
+- Con todo respeto... = With all respect... | Warns of disagreement more strongly.
+e0 = If you permit me to opine, I see it a little different.
+e1 = If you permit me to opine, sir, in my country it's to the reverse.
+@103-17 = Already they told me of your famous enchiladas.
+p = ya me contaron = already they told me · de = of · sus famosas = your famous · enchiladas = enchiladas
+- Dicen que usted cocina delicioso. = They say that you cook delicious. | General, no dish named.
+e0 = Already they told me of your famous enchiladas, ma'am.
+e1 = For end! Already they told me of your famous enchiladas.
+cpr = Already they told me of your famous rice with pigeon peas.
+cdr = Already they told me of your famous sancocho. (= meat and root stew)
+@103-18 = I serve myself, don't worry yourself. (usted)
+p = me sirvo yo = I serve myself · no se preocupe = don't worry yourself
+- Ya estoy bien, gracias. = Already I'm fine, thanks. | Says you've had enough.
+e0 = Thanks, I serve myself, don't worry yourself.
+e1 = Already I ate very, very much. I serve myself, don't worry yourself.
+@103-19 = You have a family very pretty. (you = all of you)
+p = tienen = you have · una familia = a family · muy bonita = very pretty
+- Qué familia tan unida. = What a family so united. (= so close) | Praises closeness specifically.
+e0 = Of truth, you all have a family very pretty.
+e1 = You have a family very pretty; one notices the affection.
+@103-20 = I'm in good hands.
+p = estoy = I am · en buenas manos = in good hands
++ Me cuidan muy bien. = They look after me very well.
+e0 = Thanks for worrying yourself; I'm in good hands.
+e1 = With Lucía, I'm in good hands.
+D0 = Mom, dad, he is Daniel.
+D1 = Much pleasure, ma'am. For end I know you. Lucía has told me marvels of you all.
+D2 = Welcome, Daniel! Pass, pass. (= Come in, come in.)
+D3 = Thanks for receiving me in your house. I brought something for the dessert.
+D4 = You wouldn't have bothered yourself. Sit yourself.
+D5 = Do I help you with something, ma'am?
+D6 = No, no, you are the guest. To eat!
+D7 = How tasty everything is! Do you give me the recipe of the mole?
+D8 = Oh, it's secret of family... but to you I give it to you.
+D9 = And you all, how did you all know each other?
+D10 = In a dance, it makes forty years. (= forty years ago) She didn't want to even see me!
+D11 = Haha. For certain, my parents send you all greetings. Your daughter is a person incredible.
+D12 = How lovely. Here always you're welcome.
+D13 = Thanks. Already I feel myself part of the family. It was a pleasure to know you all.
+
+## 104 v2
+@104-01 = Welcome! Pass, pass. (= Come in, come in; to several people)
+p = bienvenidos = welcome (you all) · pasen = pass (you all)
++ ¡Adelante! = Forward! (= Come in!)
+e0 = Welcome! Pass, pass, because it makes cold.
+e1 = Hello! Welcome! Pass, pass.
+@104-02 = Feel yourselves like in house. (= Make yourselves at home.)
+p = siéntanse = feel yourselves · como en casa = like in house
++ Están en su casa. = You're in your house.
+e0 = Leave your things there and feel yourselves like in house.
+e1 = Feel yourselves like in house, of truth.
+@104-03 = Do I serve you something of drinking? (= Can I get you something to drink?)
+p = les sirvo = do I serve you · algo = something · de tomar = of drinking
++ ¿Qué les ofrezco? = What do I offer you all?
+e0 = Do I serve you all something of drinking? There's wine, water and juice.
+e1 = Before of eating, do I serve you all something of drinking?
+@104-04 = Put yourselves comfortable. (= Get comfortable.)
+p = pónganse = put yourselves · cómodos = comfortable
++ Relájense. = Relax yourselves.
+e0 = Put yourselves comfortable, the food takes a little while. (= Make yourselves comfortable)
+e1 = Take off yourselves the coats and put yourselves comfortable.
+@104-05 = The food already almost is. (= is almost ready)
+p = la comida = the food · ya = already · casi está = almost is
++ Ya casi comemos. = Already we almost eat.
+e0 = Ten minutes more; the food already almost is.
+e1 = The food already almost is, do you all help me to put the table?
+@104-06 = Does someone want more?
+p = alguien = someone · quiere = want · más = more
++ ¿Quién quiere repetir? = Who wants to repeat? (= Who wants seconds?)
+e0 = There's a lot of food. Does someone want more?
+e1 = Does someone want more rice?
+@104-07 = Serve yourselves what you want.
+p = sírvanse = serve yourselves · lo que quieran = what you want
++ Agarren lo que quieran. = Grab what you want.
+e0 = Everything is on the table; serve yourselves what you want.
+e1 = Serve yourselves what you want, without embarrassment.
+@104-08 = Don't worry yourselves for the dishes.
+p = no se preocupen = don't worry yourselves · por los platos = for the dishes
++ Déjenlo, yo lo hago después. = Leave it, I make it after.
+e0 = No, no, don't worry yourselves for the dishes.
+e1 = Don't worry yourselves for the dishes, tomorrow I wash them.
+@104-09 = Already do you all know to...? (= Have you met...?)
+p = ya = already · conocen a = do you all know to
+- Les presento a... = I present to you all... | Introduces directly, doesn't ask.
+e0 = Already do you all know to my neighbor Lucía?
+e1 = Hear (you all), already do you all know to Pablo? He works with me.
+@104-10 = All well for here?
+p = todo bien = all well · por aquí = for here
++ ¿Les hace falta algo? = Does something make lack to you? (= Do you need anything?)
+e0 = All well for here? Does something lack to you all?
+e1 = Hello, guys, all well for here?
+@104-11 = What pleasure that you came. (= I'm so glad you came.)
+p = qué gusto = what pleasure · que vinieron = that you came
++ Me alegra mucho que hayan venido. = It gladdens me a lot that you have come.
+e0 = What pleasure that you came! I missed you all.
+e1 = What pleasure that you came, of truth.
+@104-12 = Already you go yourselves? If barely it's early! (= But it's still early!)
+p = ya se van = already you go yourselves · si apenas = if barely (= but it's only) · es temprano = it's early
+- ¡Quédense un ratito más! = Stay yourselves a little while more! | Asks them to stay, doesn't protest.
+e0 = Already you go yourselves? If barely it's early!
+e1 = No! Already you go yourselves? If barely it's early! Stay yourselves a while more.
+@104-13 = Thanks for coming.
+p = gracias = thanks · por venir = for coming
++ Gracias por acompañarnos. = Thanks for accompanying us.
+e0 = Thanks for coming, that you arrive well!
+e1 = Thanks for coming; we passed it incredible.
+@104-14 = The next in your house. (= Next time at your place.)
+p = la próxima = the next (time) · en su casa = in your house
++ La próxima les toca a ustedes. = The next it touches you all to you all. (= Next time it's your turn.)
+e0 = Thanks for coming! The next in your house, eh?
+e1 = Haha, the next in your house.
+@104-15 = Take with you a little for tomorrow. (to several people)
+p = llévense = take (with you all) · un poco = a little · para mañana = for tomorrow
+- Les preparo algo para llevar. = I prepare you all something for carrying. | Food to take home, a different offer.
+x Les preparo un táper. (Mexico, Spain)
+e0 = It was left over a lot. Take with you a little for tomorrow.
+e1 = Take with you a little for tomorrow; I'm not going to finish it.
+@104-16 = My house is your house.
+p = mi casa = my house · es = is · tu casa = your house
++ Estás en tu casa. = You're in your house.
+e0 = Pass, my house is your house.
+e1 = Don't ask permission, my house is your house.
+@104-17 = Take seat, already I bring you something.
+p = tomen asiento = take seat (you all) · ya les traigo = already I bring you · algo = something
++ Siéntense, ya vengo. = Sit yourselves, already I come. (= I'll be right back.)
+e0 = Take seat, already I bring you something for nibbling.
+e1 = Take seat, already I bring you something of drinking.
+@104-18 = It's humble, but made with affection.
+p = está humilde = it's humble · pero = but · hecho con cariño = made with affection
+- Es algo sencillo. = It's something simple. | No mention of love.
+e0 = It's not big thing: it's humble, but made with affection.
+e1 = It's humble, but made with affection. Good benefit!
+@104-19 = You all stay yourselves to sleep if you want.
+p = se quedan = you all stay yourselves · a dormir = to sleep · si quieren = if you want
++ Se pueden quedar a dormir si quieren. = You all can stay yourselves to sleep if you want.
+- Hay un cuarto libre. = There's a free room. | Just a fact, not an invitation.
+e0 = Already it's late. You all stay yourselves to sleep if you want.
+e1 = There's space; you all stay yourselves to sleep if you want.
+@104-20 = Here always you're welcome.
+p = aquí = here · siempre = always · son bienvenidos = you're welcome
+- Vuelvan cuando quieran. = Return when you want. | An invitation to return.
+e0 = Thanks for coming; here always you're welcome.
+e1 = Already you know: here always you're welcome.
+D0 = Welcome! Pass, pass.
+D1 = Hello! I brought wine. What pretty apartment!
+D2 = Thanks. Feel yourselves like in house. Do I serve you all something of drinking?
+D3 = A beer, please.
+D4 = Put yourselves comfortable. Already do you all know to my neighbor Carla?
+D5 = Hello! Much pleasure.
+D6 = The food already almost is. Ten minutes.
+D7 = It smells delicious. Do I help you with something?
+D8 = No, all good. ... Ready: serve yourselves what you want.
+D9 = It's very, very tasty. Is there more?
+D10 = Clear! Does someone more want more?
+D11 = Good, already we go ourselves, because it's late. Let us wash the dishes.
+D12 = Don't worry yourselves for the dishes. Already you go yourselves? If barely it's early!
+D13 = What pleasure that you came. Thanks for coming. The next in your house!
+
+## 105 v2
+@105-01 = Health! (= Cheers!)
+p = salud = health
++ ¡Chin chin! = Chin chin! (the clink of glasses) | Playful.
+e0 = Health! For you all.
+e1 = Good, health, all!
+@105-02 = I want to make a toast.
+p = quiero hacer = I want to make · un brindis = a toast
++ Quisiera decir unas palabras. = I would like to say some words.
+e0 = Pardon, one moment: I want to make a toast.
+e1 = I want to make a toast for the hosts.
+@105-03 = Let's toast for...!
+p = brindemos = let's toast · por = for (to)
++ ¡Por...! = For...! (= To...!)
+e0 = Let's toast for the newlyweds!
+e1 = Let's toast for a year incredible!
+@105-04 = Happy birthday!
+p = feliz = happy · cumpleaños = birthday (complete-years)
++ ¡Felicidades en tu día! = Happinesses in your day! (= Congratulations on your day!)
+e0 = Happy birthday, Laura! How many do you complete?
+e1 = Happy birthday! I brought you a little gift.
+@105-05 = That you complete many more! (= Many happy returns!)
+p = que cumplas = that you complete (turn) · muchos más = many more
+- ¡Que sea un gran año! = That it be a great year! | About this year, not many more.
+e0 = Happy birthday and that you complete many more!
+e1 = That you complete many more, friend!
+@105-06 = Congratulations! (literally: happinesses)
+p = felicidades = congratulations (happinesses)
+x ¡Enhorabuena! (Spain)
+e0 = You graduated? Congratulations!
+e1 = Congratulations for the new job!
+@105-07 = You deserve it.
+p = te lo mereces = you deserve it
++ Te lo ganaste. = You earned it.
+e0 = Congratulations for the promotion! You deserve it.
+e1 = You deserve it, you worked very, very much.
+@105-08 = I'm very proud of you. (a woman says "orgullosa")
+p = estoy = I am · muy orgulloso = very proud · de ti = of you
+- ¡Qué orgullo! = What pride! | An exclamation, doesn't say who is proud.
+e0 = You graduated. I'm very proud of you.
+e1 = I'm very proud of you, of truth.
+@105-09 = Happy Christmas and prosperous year new!
+p = feliz Navidad = happy Christmas · y próspero = and prosperous · año nuevo = year new
+- ¡Felices fiestas! = Happy holidays! | Doesn't name Christmas.
+e0 = Happy Christmas and prosperous year new to all the family!
+e1 = Happy Christmas and prosperous year new! I wish you all the best.
+@105-10 = That you all pass it very well! (= Have a great time!)
+p = que la pasen = that you all pass it · muy bien = very well
++ ¡Que se diviertan! = That you all amuse yourselves!
+e0 = You go yourselves to the beach? That you all pass it very well!
+e1 = That you all pass it very well in the wedding!
+@105-11 = I wish you all the best.
+p = les deseo = I wish you all · lo mejor = the best
++ Que todo les salga muy bien. = That everything come out very well for you all.
+e0 = I wish you all the best in this new stage.
+e1 = Of heart, I wish you all the best.
+@105-12 = To dance! (= Let's dance!)
+p = a bailar = to dance
++ ¿Bailamos? = Do we dance?
+e0 = Already they put salsa! To dance!
+e1 = Enough of eating, to dance!
+@105-13 = What does one celebrate? (= What are we celebrating?)
+p = qué = what · se celebra = does one celebrate
++ ¿Cuál es el motivo? = Which is the motive?
+e0 = How much people! What does one celebrate?
+e1 = There's cake and balloons. What does one celebrate?
+@105-14 = For many years more.
+p = por = for (to) · muchos años más = many years more
++ ¡Que vengan muchos más! = That come many more!
+e0 = Congratulations for your twenty years together. For many years more!
+e1 = Health, and for many years more!
+@105-15 = I wouldn't miss it on myself. (= I wouldn't miss it.)
+p = no me lo perdería = I wouldn't miss it on myself
++ Ahí estaré sin falta. = There I'll be without fail.
+e0 = Your wedding? Clear, I wouldn't miss it on myself.
+e1 = I wouldn't miss it on myself, there I go with my best suit.
+@105-16 = Up, down, to the center and for inside! (a drinking toast)
+p = arriba = up · abajo = down · al centro = to the center · y pa' dentro = and for inside
+- ¡Hasta el fondo! = Until the bottom! (= Bottoms up!) | Means drink it all.
+e0 = Health! Up, down, to the center and for inside!
+e1 = All together: up, down, to the center and for inside!
+@105-17 = That it repeat itself. (= Here's to doing this again.)
+p = que se repita = that it repeat itself
++ ¡Que vengan más así! = That come more like this!
+e0 = What night! That it repeat itself.
+e1 = Thanks for inviting me. That it repeat itself!
+@105-18 = That live the birthday girl! (= Long live the birthday girl!)
+p = que viva = that... live (= long live) · la cumpleañera = the birthday girl
+- ¡Que viva el cumpleañero! = That live the birthday boy! | For a man.
+e0 = That live the birthday girl!
+e1 = That live the birthday girl! Bite, bite! (= bite the cake)
+@105-19 = You earned it to pulse. (= through your own hard work)
+p = te lo ganaste = you earned it · a pulso = to pulse (by your own arm)
++ Fue puro mérito tuyo. = It was pure merit of yours.
+e0 = That promotion you earned it to pulse.
+e1 = Nobody gifted you nothing: you earned it to pulse.
+@105-20 = I toast for the ones who couldn't be.
+p = brindo = I toast · por los que = for the ones who · no pudieron estar = couldn't be (here)
++ Por los ausentes. = For the absent ones.
+e0 = And I toast for the ones who couldn't be.
+e1 = Before of eating, I toast for the ones who couldn't be.
+D0 = How much people! What does one celebrate?
+D1 = The birthday of my mom! She completes sixty.
+D2 = Happy birthday, ma'am! That you complete many more!
+D3 = Oh, thanks, my daughter. (= sweetheart) How lovely.
+D4 = And besides, they gave me the job in the bank!
+D5 = In serious? Congratulations! You deserve it.
+D6 = I'm very proud of him.
+D7 = Pardon, a moment: I want to make a toast.
+D8 = Silence all!
+D9 = Let's toast for the lady Elena and for Andrés! I wish you all the best.
+D10 = Health!
+D11 = And for many years more!
+D12 = Already they put cumbia. To dance!
+D13 = Let's go!
+
+## 106 v2
+@106-01 = How well it stays on you! (= How good that looks on you!)
+p = qué bien = how well · te queda = it stays on you
++ Te queda pintado. = It stays painted on you. (= It fits you perfectly.)
+e0 = That shirt! How well it stays on you!
+e1 = Did you cut yourself the hair? How well it stays on you!
+@106-02 = You have very good taste.
+p = tienes = you have · muy buen gusto = very good taste
++ ¡Qué buen gusto! = What good taste!
+e0 = It enchants me your house. You have very good taste.
+e1 = You have very good taste for the music.
+@106-03 = One notices that you put a lot of affection to it.
+p = se nota = one notices · que le pones = that you put... to it · mucho cariño = a lot of affection
++ Se ve que lo haces con amor. = One sees that you make it with love.
+e0 = What garden so pretty. One notices that you put a lot of affection to it.
+e1 = One notices that you put a lot of affection to your work.
+@106-04 = It came out very good for you. (= It turned out really great.)
+p = te salió = it came out... for you · buenísimo = very good
++ ¡Te quedó increíble! = It stayed incredible for you!
+e0 = You made the cake? It came out very good for you.
+e1 = It came out very good for you the video, in serious.
+@106-05 = You're a crack. (= You're brilliant.)
+p = eres = you are · un crack = a crack (= a star, an ace)
++ Eres un genio. = You're a genius.
+e0 = You fixed the computer you alone? You're a crack.
+e1 = You're a crack for the numbers.
+c = You're a hard one. (= You're really good; "duro")
+@106-06 = You speak very pretty.
+p = hablas = you speak · muy bonito = very pretty
++ Te expresas muy bien. = You express yourself very well.
+e0 = It enchants me to listen to you; you speak very pretty.
+e1 = You speak very pretty, one notices that you read a lot.
+@106-07 = It enchants me how... (= I love how...)
+p = me encanta = it enchants me (= I love) · cómo = how
++ Me fascina cómo... = It fascinates me how...
+e0 = It enchants me how you tell the stories.
+e1 = It enchants me how you decorated the room.
+@106-08 = How kind you are.
+p = qué amable = how kind · eres = you are
++ Qué lindo de tu parte. = How lovely of your part.
+e0 = You brought me soup? How kind you are.
+e1 = Thanks for waiting for me, how kind you are.
+@106-09 = You have very good vibe.
++ Eres muy buena gente. = You're very good people. (= You're a really nice person.)
+p = tienes = you have · muy buena vibra = very good vibe
+e0 = You fall well to me; you have very good vibe.
+e1 = You have very good vibe, same as your friend.
+@106-10 = You made it very well.
+p = lo hiciste = you made it · muy bien = very well
++ ¡Bien hecho! = Well done!
+e0 = You were nervous, but you made it very well.
+e1 = You made it very well, you should be proud.
+@106-11 = It's not for so much. (= It's not that big a deal.)
+p = no es = it's not · para tanto = for so much
+- Ay, gracias, no exageres. = Oh, thanks, don't exaggerate. | Thanks them first, then plays it down.
+e0 = The cake? Thanks, but it's not for so much.
+e1 = It's not for so much, it was easy.
+@106-12 = Oh, thanks, you make me the day. (= you make my day)
+p = ay = oh · gracias = thanks · me haces el día = you make me the day
++ ¡Qué lindo, gracias! = How lovely, thanks!
+e0 = Of truth it pleased you? Oh, thanks, you make me the day.
+e1 = Oh, thanks, you make me the day with that.
+@106-13 = I say it in serious. (= I mean it.)
+p = lo digo = I say it · en serio = in serious
++ Te lo digo de verdad. = I tell it to you of truth.
+e0 = It's not for staying well, I say it in serious. (= not to be polite)
+e1 = I say it in serious: you're very talented.
+@106-14 = Where did you buy it?
+p = dónde = where · lo compraste = did you buy it
++ ¿De dónde lo sacaste? = From where did you take it out?
+e0 = What pretty watch! Where did you buy it?
+e1 = That hat is very, very good. Where did you buy it?
+@106-15 = You're the same. (= You look exactly the same.) (a woman: "igualita")
+p = estás = you are · igualito = the same (literally: little-equal)
++ No pasan los años por ti. = The years don't pass for you.
+e0 = Ten years and you're the same!
+e1 = I can't believe it, you're the same!
+@106-16 = It stays painted on you. (= It fits you perfectly.)
+p = te queda = it stays... on you · pintado = painted
++ Te queda perfecto. = It stays perfect on you.
+e0 = That dress stays painted on you!
+e1 = It stays painted on you, take it with you.
+@106-17 = You have a gift for...
+p = tienes = you have · un don = a gift · para = for
++ Naciste para... = You were born for...
+e0 = You have a gift for the cooking.
+e1 = You have a gift for explaining the things.
+@106-18 = You're the maximum. (= You're the greatest.)
+p = eres = you are · lo máximo = the maximum
++ Eres lo mejor. = You're the best.
+e0 = You helped me with the move. You're the maximum.
+e1 = You're the maximum, I don't know what I would make without you.
+@106-19 = What good eye you have.
+p = qué buen ojo = what good eye · tienes = you have
++ Tienes muy buen ojo. = You have very good eye.
+e0 = You chose the paintings? What good eye you have.
+e1 = What good eye you have for the clothes.
+@106-20 = You're a love. (= You're a sweetheart.)
+p = eres = you are · un amor = a love
++ Eres un sol. = You're a sun.
+e0 = You saved me food? You're a love.
+e1 = Thanks for everything, you're a love.
+D0 = Hello! Pass. What does it seem to you the apartment?
+D1 = It enchants me! You have very good taste.
+D2 = Oh, thanks. The plants, them look after I.
+D3 = One notices that you put a lot of affection to it. And that lamp? Where did you buy it?
+D4 = Of a market of fleas. It painted I.
+D5 = In serious? It came out very good for you. You're a crack.
+D6 = It's not for so much. But thanks.
+D7 = I say it in serious. And that dress, how well it stays on you!
+D8 = Oh, thanks, you make me the day.
+D9 = Hear, and your Spanish has improved very, very much.
+D10 = You believe? Still I put myself nervous. (= I still get nervous.)
+D11 = Well today you made it very well. You speak very pretty.
+
+## 107 v2
+@107-01 = I don't believe you nothing! (= I don't believe you at all!)
+p = no te creo = I don't believe you · nada = nothing (= at all)
++ ¡Sí, cómo no! = Yes, how not! (= Yeah, sure!; sarcastic)
+e0 = That you ran ten kilometers? I don't believe you nothing!
+e1 = I don't believe you nothing! Show me the photo.
+@107-02 = Yes, clear, and I'm astronaut.
+p = sí, claro = yes, clear · y yo soy = and I am · astronauta = astronaut
++ Sí, y yo soy el papa. = Yes, and I'm the Pope.
+e0 = That you raised yourself at the five? Yes, clear, and I'm astronaut.
+e1 = You cooked this? Yes, clear, and I'm astronaut.
+@107-03 = Look who talks! (= Look who's talking!)
+p = mira = look · quién habla = who talks
+- ¡Habló el que nunca...! = Spoke the one who never...! | You finish it with what they do.
+e0 = I arrive late? Look who talks!
+e1 = Look who talks! You ate the double.
+@107-04 = I'm taking you the hair. (= I'm pulling your leg.)
+p = te estoy tomando = I'm taking (of you) · el pelo = the hair
++ Es broma. = It's a joke.
+e0 = Calm, I'm taking you the hair.
+e1 = Haha, no, I'm taking you the hair.
+c = I'm teasing you. ("vacilar")
+@107-05 = Don't sting yourself. (= Don't get annoyed.)
+p = no te piques = don't sting yourself (= don't get touchy)
++ No te enojes. = Don't anger yourself. (= Don't get angry.)
+e0 = It was a joke, don't sting yourself.
+e1 = Don't sting yourself, because you started.
+@107-06 = How exaggerated! (= You're so dramatic!; to a woman: "exagerada")
+p = qué = how · exagerado = exaggerated
+- ¡No es para tanto! = It's not for so much! | About the thing, not the person.
+e0 = You're going to die yourself for a mosquito? How exaggerated!
+e1 = How exaggerated! Only they were five minutes.
+@107-07 = You went past! (= You went too far! / also: that was amazing)
+p = te pasaste = you went past
+- ¡Qué bárbaro! = How barbarous! (= Wow!) | Amazement, not "you went too far".
+e0 = Haha, you went past with that joke!
+e1 = You told that to the boss? You went past!
+@107-08 = There goes one for you. (= Here's one for you.)
+p = ahí = there · te va = goes... for you · una = one
++ Te cuento uno. = I tell you one.
+e0 = You want jokes? There goes one for you.
+e1 = Good, there goes one for you: why...?
+@107-09 = Already you would want! (= You wish!)
+p = ya = already · quisieras = you would want
++ ¡Sueña! = Dream!
+e0 = That I have you fear? Already you would want!
+e1 = That you beat me in the chess? Already you would want!
+@107-10 = That happens to you for...
+p = eso = that · te pasa = happens to you · por = for
+- Te lo dije. = I told it to you. | Doesn't name the cause.
+e0 = That happens to you for not carrying umbrella.
+e1 = That happens to you for eating so fast.
+@107-11 = You're going to pay it to me! (= You're going to pay for this!)
+p = me la vas a pagar = you're going to pay it to me
++ ¡Esta me la cobro! = This one I charge for myself! (= I'll get you back!)
+e0 = You hid my keys? You're going to pay it to me!
+e1 = Haha, you beat me. You're going to pay it to me!
+@107-12 = And that, with what does one eat it? (= And what's that supposed to be?)
+p = y eso = and that · con qué = with what · se come = does one eat (it)
++ ¿Y eso qué es? = And that, what is it?
+e0 = A "brunch"? And that, with what does one eat it?
+e1 = Mindfulness? And that, with what does one eat it?
+@107-13 = You're of good ones today. (= You're in a good mood today.)
+p = estás = you are · de buenas = of good ones (= in a good mood) · hoy = today
++ Andas muy contento hoy. = You go around very happy today. | To a woman: "contenta".
+e0 = And that smile? You're of good ones today.
+e1 = You're of good ones today, what happened?
+@107-14 = I don't believe you! (= No way!)
+p = no te creo = I don't believe you
++ ¡No puede ser! = It can't be! (= No way!)
+x ¡No puede ser!
+e0 = Did you win yourself the raffle? I don't believe you!
+e1 = I don't believe you! In serious he told you that?
+cpr = Lie! (= No way!; "embuste")
+cdr = Lie! (= No way!)
+@107-15 = Already, already, I surrender myself. (= OK, OK, I give up.)
+p = ya, ya = already, already (= OK, OK) · me rindo = I surrender myself
++ Está bien, tú ganas. = It's fine, you win.
+e0 = Already, already, I surrender myself. You win.
+e1 = Already, already, I surrender myself, you have reason.
+@107-16 = Don't make yourself. (= Don't play dumb.)
+p = no te hagas = don't make yourself (= don't pretend)
++ No te hagas el loco. = Don't make yourself the crazy one. (= Don't act like you don't know.) | To a woman: "la loca".
+e0 = Don't make yourself, (= don't play dumb) you ate the cake.
+e1 = Don't make yourself, because I saw you.
+@107-17 = Now everything has sense. (= Now it all makes sense.)
+p = ahora = now · todo = everything · tiene sentido = has sense (= makes sense)
++ Ahora entiendo todo. = Now I understand everything.
+e0 = For that you invited me? Now everything has sense!
+e1 = Ah, now everything has sense: you wanted that I help you.
+@107-18 = You and your ideas.
+p = tú = you · y tus ideas = and your ideas
++ ¡Qué ocurrencias! = What occurrences! (= The things you come up with!)
+e0 = Camping in January? You and your ideas.
+e1 = You and your ideas, haha.
+@107-19 = You're going to remember yourself of me. (= You'll see I was right.)
+p = te vas a acordar = you're going to remember yourself · de mí = of me
++ Luego no digas que no te avisé. = Later don't say that I didn't let you know.
+e0 = That restaurant is bad; you're going to remember yourself of me.
+e1 = Don't carry sandals. You're going to remember yourself of me.
+@107-20 = Not even of joke. (= Not even as a joke; no way.)
+p = ni = not even · de chiste = of joke
++ Ni loco. = Not even crazy. (= No way.) | A woman says "Ni loca".
+e0 = To jump in parachute? Not even of joke.
+e1 = Not even of joke do I eat that.
+c = Not even crazy! (= No way!)
+D0 = Yesterday I ran ten kilometers before of the breakfast.
+D1 = Yes, clear, and I'm astronaut. I don't believe you nothing!
+D2 = It's true! Good... they were two.
+D3 = How exaggerated!
+D4 = Look who talks! You said that you spoke five languages.
+D5 = And it's certain: Spanish, English, and... sarcasm.
+D6 = Haha, you went past.
+D7 = Hear, did you wet yourself? (= get wet) That happens to you for not carrying umbrella.
+D8 = You're going to pay it to me!
+D9 = Don't sting yourself. I'm taking you the hair. (= pulling your leg)
+D10 = Tomorrow I beat you in the billiards.
+D11 = Already you would want!
+D12 = Already, already, I surrender myself. But you invite.
+
+## 108 v2
+@108-01 = Of what team are you? (= What team do you support?)
+p = de qué equipo = of what team · eres = are you
+x ¿A qué equipo le vas? (Mexico)
+e0 = Hear, of what team are you?
+e1 = Of what team are you? I am of the América.
+@108-02 = I'm fan of...
+p = soy = I am · hincha de = fan of
+x Le voy al... (Mexico)
+e0 = I'm fan of Boca since small.
+e1 = I'm fan of the Nacional, like my dad.
+c = {"all":"I'm fanatic of... (= a fan of...)"}
+@108-03 = Did you reach to see the game? (= Did you get to see the game?)
+p = alcanzaste = did you reach (manage) · a ver = to see · el partido = the game
++ ¿Viste el partido? = Did you see the game?
+e0 = Did you reach to see the game of last night? What big goal!
+e1 = Did you reach to see the game? I couldn't believe it.
+c = Did you see the game? ("juego" = game)
+@108-04 = How did they stay? (= What was the score?)
+p = cómo = how · quedaron = did they stay
++ ¿Cuánto quedó? = How much did it stay? (= What was the score?)
++ ¿Cómo terminó? = How did it end?
+e0 = I didn't see it. How did they stay?
+e1 = How did they stay? Did we win?
+@108-05 = They stayed tied.
+p = quedaron = they stayed · empatados = tied
++ Empataron. = They tied.
+e0 = They stayed tied, one to one.
+e1 = To the end they stayed tied in the last minute.
+@108-06 = What big goal! (= What a great goal!)
+p = qué = what · golazo = big goal
++ ¡Golazo! = Big goal!
+e0 = From half field! What big goal!
+e1 = Did you see the one of Messi? What big goal!
+c = {"all":"What home run! (baseball is bigger in PR/DR)"}
+@108-07 = The referee was blind.
+p = el árbitro = the referee · estaba = was · ciego = blind
+- ¡Robo! = Robbery! | Says the result was stolen.
+- ¡Nos robaron! = They robbed us! | Says the result was stolen.
+x ¡Robo! / ¡Nos robaron!
+e0 = That was penalty. The referee was blind.
+e1 = The referee was blind; he didn't see the hand.
+@108-08 = They played fatal. (= terribly)
+p = jugaron = they played · fatal = fatal (= terribly)
++ Jugaron pésimo. = They played awful.
+e0 = We lost three to zero. They played fatal.
+e1 = They played fatal in the second time. (= second half)
+@108-09 = They deserved to win.
+p = merecían = they deserved · ganar = to win
++ Se lo merecían. = They deserved it.
+e0 = They lost, but they deserved to win.
+e1 = One must accept it: they deserved to win.
+@108-10 = Where are we going to see it?
+p = dónde = where · lo vamos a ver = are we going to see it
++ ¿Dónde lo vemos? = Where do we see it?
+e0 = The classic (= derby) is the Sunday. Where are we going to see it?
+e1 = Where are we going to see it, in your house or in a bar?
+@108-11 = We're going to pass to the final.
+p = vamos a pasar = we're going to pass · a la final = to the final
+- Este año sí. = This year yes. (= This is our year.) | General hope, no final named.
+e0 = I have faith: we're going to pass to the final.
+e1 = If we win today, we're going to pass to the final.
+@108-12 = I don't know much of soccer, but...
+p = no sé = I don't know · mucho de = much of · fútbol = soccer · pero = but
++ No soy muy futbolero, pero... = I'm not very soccer-ish, but... | A woman says "futbolera".
+e0 = I don't know much of soccer, but that goal was incredible.
+e1 = I don't know much of soccer, but who plays today?
+@108-13 = Who goes winning? (= Who's winning?)
+p = quién = who · va ganando = goes winning
++ ¿Cómo van? = How do they go? (= What's the score?)
+e0 = Who goes winning? How much do they go?
+e1 = I finish of arriving. (= I just arrived.) Who goes winning?
+@108-14 = Let's go, let's go! (= Come on, come on!)
+p = vamos = let's go (= come on)
++ ¡Dale, dale! = Give it, give it! (= Come on!) | PR and DR.
+x ¡Dale, dale! (Southern Cone)
+e0 = Let's go, let's go, because one can!
+e1 = Let's go, let's go! One goal more!
+c = Give it, give it! (= Come on, come on!)
+@108-15 = Today wasn't our day.
+p = hoy = today · no fue = wasn't · nuestro día = our day
+- Ya vendrán tiempos mejores. = Already better times will come. | Looks ahead, not back.
+e0 = Good, today wasn't our day. The next.
+e1 = Today wasn't our day, but the team fought.
+@108-16 = It was a big game. (= a great game)
+p = fue = it was · un partidazo = a big game
++ ¡Qué partido! = What game!
+e0 = Did you see it? It was a big game.
+e1 = We lost, but it was a big game.
+@108-17 = They put us a goal in the last minute.
+p = nos metieron = they put us · un gol = a goal · en el último minuto = in the last minute
+- Nos empataron al final. = They tied us to the end. | A tie, not a loss.
+e0 = We were going winning and they put us a goal in the last minute.
+e1 = They put us a goal in the last minute, what rage.
+@108-18 = They went themselves to penalties.
+p = se fueron = they went themselves · a penales = to penalties
++ Lo definieron en penales. = They defined it in penalties.
+e0 = They stayed one to one and they went themselves to penalties.
+e1 = They went themselves to penalties and won the visitor.
+@108-19 = That player is in streak. (= on a streak)
+p = ese jugador = that player · está = is · en racha = in streak
++ Anda inspirado. = He walks inspired. (= He's on fire.)
+e0 = That player is in streak: three goals in two games.
+e1 = Don't take him out, that player is in streak.
+@108-20 = Yes one can! (= Yes, we can!)
+p = sí = yes · se puede = one can
+- ¡Olé, olé, olé! = Olé, olé, olé! | A general cheer, no meaning.
+e0 = Let's go, team! Yes one can!
+e1 = All the stadium was shouting: yes one can!
+D0 = Did you see the game of last night?
+D1 = I didn't see it. How did they stay?
+D2 = They stayed tied, two to two. But what big goal the last one!
+D3 = I don't know much of soccer, but I saw the video. What big goal!
+D4 = And you, of what team are you?
+D5 = Here still of none. And you?
+D6 = I'm fan of the Atlético since child. Yesterday they played fatal.
+D7 = But they tied, no?
+D8 = Yes, but they deserved to lose. And the referee was blind.
+D9 = Haha. And when is the next one?
+D10 = The Sunday, the semifinal. If we win, we're going to pass to the final.
+D11 = Then the Sunday I am of the Atlético. Where can I see it?
+D12 = In whatever bar of the center. Let's go, let's go!
+
+## 109 v2
+@109-01 = I send you an audio. (= I'll send you a voice note.)
+p = te mando = I send you · un audio = an audio (a voice note)
++ Te dejo una nota de voz. = I leave you a note of voice.
+e0 = It's long of explaining, I send you an audio.
+e1 = Right now-ish I send you an audio with the details.
+@109-02 = Pardon for the audio so long.
+p = perdón = pardon · por el audio = for the audio · tan largo = so long
++ Perdón, me extendí. = Pardon, I extended myself. (= went on too long)
+e0 = Good, that's all. Pardon for the audio so long.
+e1 = Pardon for the audio so long, haha.
+@109-03 = I can't listen to audios now.
+p = no puedo = I can't · escuchar = listen to · audios = audios (voice notes) · ahora = now
+- ¿Me lo escribes? = Do you write it to me? | Asks them to type, doesn't say why.
+e0 = I'm in a meeting; I can't listen to audios now.
+e1 = I can't listen to audios now, do you write to me?
+@109-04 = I left you in seen, pardon. (= I left you on read.)
+p = te dejé = I left you · en visto = in seen · perdón = pardon
++ Se me pasó contestarte. = It passed itself on me to answer you. (= I forgot to answer.)
+e0 = I left you in seen, pardon, I was driving.
+e1 = Oops, I left you in seen, pardon.
+@109-05 = There goes to you the location. (= Here's the location.)
+p = ahí te va = there goes to you · la ubicación = the location
++ Te comparto la ubicación. = I share to you the location.
+e0 = We're in the café. There goes to you the location.
+e1 = There goes to you the location of the restaurant.
+@109-06 = Already did you arrive? (= Are you there yet? / Did you get home?)
+p = ya = already · llegaste = did you arrive
++ ¿Llegaste bien? = Did you arrive well?
+e0 = Hear, already did you arrive? Let me know.
+e1 = Already did you arrive? I stayed myself worried.
+@109-07 = Already I go going out. (= I'm heading out now.)
+p = ya = already · voy saliendo = I go going out
++ Ya salgo. = Already I leave.
+e0 = Already I go going out, I arrive in twenty.
+e1 = Pardon the delay, already I go going out.
+@109-08 = I'm to five minutes. (= I'm five minutes away.)
+p = estoy = I am · a cinco minutos = to five minutes
+- Ya casi llego. = Already I almost arrive. | No time given.
+e0 = I'm to five minutes, ask for something.
+e1 = Already almost, I'm to five minutes.
+@109-09 = Do you have WhatsApp?
+p = tienes = do you have · WhatsApp = WhatsApp
+- ¿Me pasas tu número? = Do you pass me your number? | Asks for the number.
+e0 = Do you have WhatsApp? Like this I add you to the group.
+e1 = Do you have WhatsApp? I write to you for there.
+@109-10 = I add you to the group.
+p = te agrego = I add you · al grupo = to the group
++ Te meto al grupo. = I put you to the group.
+e0 = I add you to the group of the party.
+e1 = Pass me your number and I add you to the group.
+@109-11 = It discharged itself on me the cellphone. (= My phone died.)
+p = se me descargó = it discharged itself on me · el celular = the cellphone
++ Me quedé sin batería. = I stayed myself without battery.
+e0 = Pardon, it discharged itself on me the cellphone.
+e1 = I didn't answer you because it discharged itself on me the cellphone.
+@109-12 = Do you hear me? It cuts itself. (= You're cutting out.)
+p = me escuchas = do you hear me · se corta = it cuts itself
+- Se te corta la voz. = It cuts itself on you the voice. | Says it's their side.
+e0 = Do you hear me? It cuts itself a lot.
+e1 = Hello? Do you hear me? It cuts itself.
+@109-13 = I call you in a while. (= I'll call you in a bit.)
+p = te llamo = I call you · en un rato = in a while
++ Luego te llamo. = Later I call you.
+e0 = Now I can't, I call you in a while.
+e1 = I call you in a while and we talk it.
+c = I call you right now-ish. ("ahorita" in PR/DR often means right away)
+@109-14 = It didn't arrive to me your message.
+p = no me llegó = didn't arrive to me · tu mensaje = your message
++ No me apareció nada. = It didn't appear to me nothing.
+e0 = You wrote to me? It didn't arrive to me your message.
+e1 = How strange, it didn't arrive to me your message.
+@109-15 = Any thing, you write to me. (= If anything comes up, write me.)
+p = cualquier cosa = any thing · me escribes = you write to me
++ Ahí me avisas. = There you let me know.
+e0 = Good, any thing, you write to me.
+e1 = Any thing, you write to me, go?
+@109-16 = Right now-ish I answer you.
+p = ahorita = right-now-ish (= in a bit) · te contesto = I answer you
++ Al rato te escribo. = To the while I write to you.
+e0 = I'm driving, right now-ish I answer you.
+e1 = Right now-ish I answer you, I'm in a meeting.
+@109-17 = Send me an audio, because I can't read.
+p = mándame = send me · un audio = an audio · que no puedo leer = because I can't read (literally: that I can't read)
++ Mejor un audio. = Better an audio.
+e0 = I go walking; send me an audio, because I can't read.
+e1 = Send me an audio, because I can't read in the bus.
+@109-18 = I send you the capture. (= the screenshot)
+p = te mando = I send you · la captura = the capture (screenshot)
+x Te paso el pantallazo. (Colombia)
+e0 = Wait, I send you the capture.
+e1 = I send you the capture of the schedule.
+@109-19 = It went itself on me the message to another chat. (= I sent it to the wrong chat.)
+p = se me fue = it went itself on me · el mensaje = the message · a otro chat = to another chat
++ Me equivoqué de chat. = I mistook myself of chat.
+e0 = Pardon, it went itself on me the message to another chat.
+e1 = Ignore that, it went itself on me the message to another chat.
+@109-20 = Already I saw your message, now I review it. (= I saw your message, I'll check it now.)
+p = ya vi = already I saw · tu mensaje = your message · ahora = now · lo reviso = I review it
++ Lo veo y te aviso. = I see it and I let you know.
+e0 = Already I saw your message, now I review it with calm.
+e1 = Already I saw your message, now I review it and I tell you.
+c = Already I saw your message, in a bit I check it. ("chequear" = to check; "ahorita" = in a bit)
+D0 = Hello! Pardon, I left you in seen, I was driving.
+D1 = Hear, tomorrow is the dinner in house of Pao. I add you to the group.
+D2 = And there goes to you the location. Pardon for the audio so long.
+D3 = Thanks! I can't listen to audios now, I'm in class. Do you write me the hour?
+D4 = At the 8. 👍
+D5 = Already I go going out. I'm to five minutes.
+D6 = Perfect, we wait you.
+D7 = Nico? Do you hear me? It cuts itself.
+D8 = Yes, I hear you. Where are you?
+D9 = Outside. I believe that it didn't arrive to me your message with the number of apartment.
+D10 = It's the 4B. Already I go down.
+D11 = Already I arrived to house! Thanks for everything.
+D12 = How good! Any thing, you write to me.
+
+## 110 v2
+@110-01 = How many years do you have? (= How old are you?)
+p = cuántos años = how many years · tienes = do you have
++ ¿Y tú cuántos años tienes? = And you, how many years do you have?
+e0 = Hello! How many years do you have?
+e1 = How many years do you have? Five? How big!
+c = {"all":"How many years you have? (PR/DR keep \"tú\" before the verb)"}
+@110-02 = How big you are!
+p = qué grande = how big · estás = you are
++ ¡Cómo has crecido! = How you have grown!
+e0 = Hello, Sofi! How big you are!
+e1 = How big you are! Already almost you reach me.
+@110-03 = In what grade do you go? (= What grade are you in?)
+p = en qué grado = in what grade · vas = do you go
++ ¿En qué año estás? = In what year are you?
+e0 = Already do you go to the school? In what grade do you go?
+e1 = In what grade do you go? Third?
+c = In what grade are you?
+@110-04 = Which is your toy favorite?
+p = cuál es = which is · tu juguete = your toy · favorito = favorite
+- ¿Con qué te gusta jugar? = With what does it please you to play? | Open, not just one toy.
+e0 = Which is your toy favorite? Do you show it to me?
+e1 = Let's see, which is your toy favorite?
+@110-05 = Do you show me?
+p = me enseñas = do you show me (teach me)
++ ¿Me lo muestras? = Do you show it to me?
+e0 = You made a drawing? Do you show me?
+e1 = You know to make that trick? Do you show me?
+@110-06 = Very good, champion! (to a girl: "campeona")
+p = muy bien = very good · campeón = champion
++ ¡Bravo! = Bravo!
+e0 = You achieved it! Very good, champion!
+e1 = Very good, champion! Another time.
+@110-07 = Do we play to something?
+p = jugamos = do we play · a algo = to something
+- ¿Qué quieres jugar? = What do you want to play? | Lets the child choose.
+e0 = While we wait, do we play to something?
+e1 = Do we play to something? To the hidden ones? (= hide-and-seek)
+@110-08 = It touches you. (= It's your turn.)
+p = te toca = it touches you (= it's your turn)
++ Es tu turno. = It's your turn.
+e0 = Already threw I. It touches you.
+e1 = It touches you, what card are you going to take out?
+@110-09 = With care, because you're going to fall yourself. (= Careful, you'll fall.)
+p = con cuidado = with care · que = because (literally: that) · te vas a caer = you're going to fall yourself
++ ¡Cuidado! = Care! (= Careful!)
+e0 = Slowly! With care, because you're going to fall yourself.
+e1 = With care, because you're going to fall yourself of the chair.
+@110-10 = Did you hurt yourself?
+p = te lastimaste = did you hurt yourself
+- ¿Te duele? = Does it hurt you? | Asks about pain now.
+e0 = Oh! Did you hurt yourself? Let's see.
+e1 = Did you hurt yourself? Already it passed, already it passed.
+c = Did you give yourself? (= Did you bump yourself?)
+@110-11 = Already it passed, already it passed. (= There, there.)
+p = ya pasó = already it passed
+- Sana, sana, colita de rana. = Heal, heal, little tail of frog. | A rhyme to soothe a small hurt.
+e0 = Already it passed, already it passed, it was nothing.
+e1 = Come here. Already it passed, already it passed.
+@110-12 = Do you want that I read you a story?
+p = quieres que = do you want that · te lea = I read you · un cuento = a story
++ ¿Te leo un cuento? = Do I read you a story?
+e0 = Before of sleeping, do you want that I read you a story?
+e1 = Do you want that I read you a story? Choose one.
+@110-13 = One must share.
+p = hay que = one must · compartir = share
+- Túrnense. = Take turns yourselves. | Turns, not sharing at once.
+e0 = The two want it. One must share.
+e1 = One must share; first you and then your brother.
+@110-14 = Behave yourself well.
+p = pórtate = behave yourself · bien = well
+- Hazle caso a tu mamá. = Make to her case to your mom. (= Listen to your mom.) | Names who to obey.
+e0 = I go myself. Behave yourself well, yes?
+e1 = Behave yourself well with your grandmother.
+@110-15 = Crash those five! (= High five!)
+p = choca = crash (bump) · esos cinco = those five
++ ¡Choca la mano! = Crash the hand!
+e0 = You won! Crash those five!
+e1 = We made it! Crash those five!
+@110-16 = Who taught you that?
+p = quién = who · te enseñó = taught you · eso = that
++ ¿Dónde aprendiste eso? = Where did you learn that?
+e0 = What word so elegant! Who taught you that?
+e1 = You know to count in English? Who taught you that?
+@110-17 = At the one, at the two and at the three. (= One, two, three!)
+p = a la una = at the one · a las dos = at the two · y a las tres = and at the three
+- ¡En sus marcas, listos, fuera! = In your marks, ready, out! (= On your marks, get set, go!) | The race start.
+e0 = Ready: at the one, at the two and at the three.
+e1 = We jump together: at the one, at the two and at the three.
+@110-18 = Tell me what you made today in the school.
+p = cuéntame = tell me · qué hiciste = what you made · hoy = today · en la escuela = in the school
+- ¿Qué aprendiste hoy? = What did you learn today? | Asks about learning only.
+e0 = Tell me what you made today in the school. Did you play?
+e1 = Let's see, tell me what you made today in the school.
+@110-19 = I beat you!
+p = te gané = I beat you (I won you)
++ ¡Gané yo! = Won I! (= I won!)
+e0 = I beat you! Good, the next you win.
+e1 = I beat you! Another race?
+@110-20 = Do you help me, please?
+p = me ayudas = do you help me · por fa = please (short for "por favor")
++ ¿Me echas la mano? = Do you throw me the hand? (= give me a hand)
+e0 = Do you help me, please, to put the table?
+e1 = Do you help me, please? You are more fast.
+D0 = Look, Tomás, he is my friend Chris. (= this is my friend)
+D1 = Hello, Tomás! How many years do you have?
+D2 = Six.
+D3 = Six! How big you are! In what grade do you go?
+D4 = In first. I made a drawing of a dinosaur.
+D5 = In serious? Do you show me?
+D6 = Look! It's a T-rex.
+D7 = How pretty! Very good, champion! Do we play to something?
+D8 = Yes! To the ball.
+D9 = With care, because you're going to fall yourself... Oops! Did you hurt yourself?
+D10 = A little bit...
+D11 = Already it passed, already it passed. Do we continue? It touches you.
+D12 = Goal!
+D13 = Crash those five!

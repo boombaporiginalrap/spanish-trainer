@@ -1,0 +1,1150 @@
+## 31 v2
+@31-01 = I raise myself at the... (= I get up at...)
+p = me levanto = I raise myself (= get up) · a las = at (o'clock)
+- Me despierto a las... = I wake myself at the... | Waking up, not getting out of bed.
+e0 = I raise myself at the six, although I don't want.
+e1 = Between week I raise myself at the seven. (= On weekdays)
+@31-02 = The first that I make is...
+p = lo primero = the first · que hago = that I make · es = is
+- Antes que nada... = Before that nothing... (= First of all...) | Introduces any first point, not your routine.
+e0 = The first that I make is to take myself a coffee.
+e1 = The first that I make is to review the cellphone, I know, it's a bad habit.
+@31-03 = Normally...
+p = normalmente = normally
++ Por lo general... = For the general... (= Generally...)
+e0 = Normally I eat in the office.
+e1 = Normally I go out to walk after of dining.
+@31-04 = Between week... (= During the week...)
+p = entre = between · semana = week
++ De lunes a viernes... = From Monday to Friday...
+e0 = Between week almost I don't see to my friends.
+e1 = Between week I lay myself down early. (= I go to bed early)
+@31-05 = I go out of the house at the...
+p = salgo de = I go out of · la casa = the house · a las = at
++ Salgo de casa a las... = I go out of house at the...
+e0 = I go out of the house at the seven and half.
+e1 = If I go out of the house at the eight, I arrive late.
+@31-06 = I arrive to the work like at the... (= I get to work around...)
+p = llego = I arrive · al trabajo = to the work · como a las = like at the
+- Entro a trabajar a las... = I enter to work at the... | When work starts, not when you arrive.
+e0 = I arrive to the work like at the nine.
+e1 = With the traffic, I arrive to the work like at the nine and half.
+@31-07 = At the hour of the lunch... (= At lunchtime...)
+p = a la hora = at the hour · del almuerzo = of the lunch
+x A la hora de la comida... (México)
+e0 = At the hour of the lunch I go out to walk.
+e1 = At the hour of the lunch almost always I eat with my coworkers.
+@31-08 = For the afternoons... (= In the afternoons...)
+p = por las tardes = for the afternoons
++ En las tardes... = In the afternoons...
+e0 = For the afternoons I carry to my daughter to swimming.
+e1 = For the afternoons I work from house.
+@31-09 = Already in the night... (= Then at night...)
+p = ya = already (= then) · en la noche = in the night
++ Por la noche... = For the night... (= At night...)
+e0 = Already in the night I see a series and I sleep myself.
+e1 = Already in the night I'm dead.
+@31-10 = I lay myself down late. (= I go to bed late.)
+p = me acuesto = I lay myself down (= I go to bed) · tarde = late
++ Me duermo tarde. = I sleep myself late. (= I fall asleep late.)
+e0 = I lay myself down late because it's my only while free.
+e1 = Always I lay myself down late, although I try to change it.
+@31-11 = Almost never...
+p = casi = almost · nunca = never
++ Muy pocas veces... = Very few times...
+e0 = Almost never I have breakfast.
+e1 = Almost never I go out between week.
+@31-12 = It falls to me... (= It's my turn to...)
+p = me toca = it falls to me (literally: it touches me)
++ Me corresponde... = It corresponds to me...
+e0 = The Mondays it falls to me to carry to the children.
+e1 = Today it falls to me to cook.
+@31-13 = All the days it's the same.
+p = todos los días = all the days (= every day) · es lo mismo = it's the same
++ Es la misma rutina. = It's the same routine.
+e0 = House, work, house. All the days it's the same.
+e1 = All the days it's the same; I need vacations.
+@31-14 = It doesn't give me time of... (= I don't have time to...)
+p = no me da = it doesn't give me · tiempo = time · de = of
++ No alcanzo a... = I don't reach to... (= I don't manage to...)
++ No tengo tiempo de... = I don't have time of...
+e0 = It doesn't give me time of having breakfast in house.
+e1 = Between week it doesn't give me time of going to the gym.
+@31-15 = The end of week is another story.
+p = el fin de semana = the end of week · es otra historia = is another story
+- Los sábados es otra cosa. = The Saturdays is another thing. | Only Saturdays.
+e0 = Between week I raise myself early, but the end of week is another story.
+e1 = The end of week is another story: I don't put alarm.
+@31-16 = I start up the day with...
+p = arranco = I start up · el día = the day · con = with
++ Empiezo el día con... = I begin the day with...
+e0 = I start up the day with a coffee and ten minutes of silence.
+e1 = I start up the day with a walk.
+@31-17 = I go against clock. (= I'm racing the clock.)
+p = voy = I go · contra reloj = against clock
++ Ando a las carreras. = I go around at the races. (= I'm in a rush.)
+e0 = In the mornings always I go against clock.
+e1 = Today I go against clock; I have three meetings.
+@31-18 = I give myself a little time for...
+p = me doy = I give myself · un tiempito = a little time · para = for
++ Me hago un espacio para... = I make myself a space for...
+e0 = In the afternoon I give myself a little time for reading.
+e1 = Although I be busy, I give myself a little time for making exercise.
+@31-19 = For the..., already I'm worn out. (a woman says "rendida")
+p = para las = for the · ya estoy = already I am · rendido = worn out (literally: surrendered)
++ A las... ya no doy más. = At the... already I don't give more. (= I'm done.)
+e0 = For the nine, already I'm worn out.
+e1 = For the ten of the night, already I'm worn out.
+@31-20 = I have everything timed.
+p = tengo = I have · todo = everything · cronometrado = timed (with a stopwatch)
++ Lo tengo todo calculado. = I have it all calculated.
+e0 = With the children, I have everything timed.
+e1 = I have everything timed: if I delay myself five minutes, I arrive late.
+D0 = How is a normal day for you?
+D1 = Between week I raise myself at the six. The first that I make is to take out to the dog.
+D2 = How early! And do you have breakfast?
+D3 = Almost never. It doesn't give me time of having breakfast.
+D4 = At what hour do you go out?
+D5 = I go out of the house at the seven and I arrive to the work like at the eight.
+D6 = And at the hour of the lunch?
+D7 = At the hour of the lunch normally I eat something quick in the office.
+D8 = And for the afternoons?
+D9 = For the afternoons it falls to me to pick up to my brother from the school. Already in the night, I cook and I see a series.
+D10 = It sounds tiring.
+D11 = Yes, and I lay myself down late. All the days it's the same, but the end of week is another story.
+
+## 32 v2
+@32-01 = I have thought... (= I have it in mind to...)
+p = tengo = I have · pensado = thought
++ Pienso... = I think... (= I plan to...)
++ Estoy planeando... = I'm planning...
+e0 = I have thought to go to see my dads in December.
+e1 = I have thought to change of career the next year.
+@32-02 = The idea is...
+p = la idea = the idea · es = is
++ El plan es... = The plan is...
+e0 = The idea is to go out the Friday early.
+e1 = The idea is to save a little and then travel.
+@32-03 = I think to stay myself... (= I plan to stay...)
+p = pienso = I think (= I plan) · quedarme = to stay (myself)
++ Me voy a quedar... = I'm going to stay myself...
++ Estoy pensando quedarme... = I'm thinking to stay myself...
+e0 = I think to stay myself two weeks in San Juan.
+e1 = I think to stay myself in house all the end of week.
+@32-04 = If everything comes out well...
+p = si = if · todo = everything · sale bien = comes out well
+- Si Dios quiere... = If God wants... (= God willing...) | Depends on God, not on things going well.
+e0 = If everything comes out well, we move ourselves in March.
+e1 = If everything comes out well, I finish the thesis this year.
+@32-05 = Still I don't have nothing planned.
+p = todavía = still · no tengo nada = I don't have nothing · planeado = planned
++ No tengo planes todavía. = I don't have plans still.
+e0 = For Christmas? Still I don't have nothing planned.
+e1 = Still I don't have nothing planned for the summer.
+@32-06 = I'm thinking in...
+p = estoy pensando = I'm thinking · en = in
+- Le estoy dando vueltas a la idea de... = To it I'm giving turns to the idea of... | Still undecided and doubtful.
+e0 = I'm thinking in taking a course of cooking.
+e1 = I'm thinking in going myself to live to the beach.
+@32-07 = Already I have the tickets.
+p = ya = already · tengo = I have · los boletos = the tickets
++ Ya compré los boletos. = Already I bought the tickets.
+e0 = Already I have the tickets for the concert!
+e1 = Already I have the tickets; we go out the 15.
+c = Already I have the tickets. (pasajes = tickets)
+@32-08 = I want to take advantage for...
+p = quiero = I want · aprovechar = to take advantage · para = for
++ Voy a aprovechar para... = I'm going to take advantage for...
+e0 = I go to Santo Domingo for work and I want to take advantage for seeing to my cousin.
+e1 = I want to take advantage for reading in the vacations.
+@32-09 = What plans do you have?
+p = qué planes = what plans · tienes = do you have
++ ¿Qué vas a hacer? = What are you going to do?
+e0 = What plans do you have for the end of week?
+e1 = Already you finished the career. What plans do you have?
+@32-10 = Let's see what comes out. (= We'll see what happens.)
+p = a ver = let's see · qué sale = what comes out
++ Ya veremos. = Already we'll see.
+e0 = I don't have a fixed itinerary. Let's see what comes out.
+e1 = I sent the résumé; let's see what comes out.
+@32-11 = For end of year... (= By the end of the year...)
+p = para = for (= by) · fin de año = end of year
++ Antes de que acabe el año... = Before of that the year end...
+e0 = For end of year I want to have my own apartment.
+e1 = For end of year already we're going to be married.
+@32-12 = I have many desires of... (= I really want to...)
+p = tengo = I have · muchas ganas = many desires · de = of
++ Me muero de ganas de... = I die myself of desires of...
+e0 = I have many desires of knowing to your family.
+e1 = I have many desires of that the vacations arrive.
+@32-13 = We're going to leave it for after.
+p = lo vamos a dejar = we're going to leave it · para después = for after
++ Lo vamos a posponer. = We're going to postpone it.
+e0 = The trip to Europe we're going to leave it for after.
+e1 = The of the house we're going to leave it for after.
+@32-14 = I'm organizing myself for...
+p = me estoy organizando = I'm organizing myself · para = for
++ Estoy preparando todo para... = I'm preparing everything for...
+e0 = I'm organizing myself for moving myself the month that comes.
+e1 = I'm organizing myself for taking some days free.
+@32-15 = Hopefully it gives itself. (= I hope it happens.)
+p = ojalá = hopefully · se dé = it gives itself (= it happens)
++ Ojalá salga. = Hopefully it comes out.
+e0 = They offered me a position in Puerto Rico. Hopefully it gives itself.
+e1 = We want to go together to Samaná; hopefully it gives itself.
+@32-16 = If God wants... (= God willing...)
+p = si = if · Dios = God · quiere = wants
+x Primero Dios... (Mexico, Central America)
+e0 = If God wants, the year that comes I marry myself. (= God willing, next year I'm getting married.)
+e1 = We see each other in December, if God wants.
+@32-17 = I have several things in mind.
+p = tengo = I have · varias cosas = several things · en mente = in mind
++ Tengo algunas ideas. = I have some ideas.
+e0 = Still I don't decide, but I have several things in mind.
+e1 = For the vacations I have several things in mind.
+@32-18 = I'm seeing if...
+p = estoy viendo = I'm seeing · si = if
++ Estoy averiguando si... = I'm finding out if...
+e0 = I'm seeing if I can take myself a week free.
+e1 = I'm seeing if it reaches me for the trip. (= if I have enough money)
+@32-19 = I have it in the sight. (= I have it in my sights.)
+p = lo tengo = I have it · en la mira = in the sight
++ Le tengo el ojo puesto. = To it I have the eye put.
+e0 = There's a course in San Juan; I have it in the sight.
+e1 = That apartment I have it in the sight.
+@32-20 = We're going to see how the things arrange themselves.
+p = vamos a ver = we're going to see · cómo = how · se acomodan = arrange themselves · las cosas = the things
++ Según cómo se den las cosas. = According to how the things give themselves. (= Depending on how things go.)
+e0 = Perhaps I move myself, but we're going to see how the things arrange themselves.
+e1 = We're going to see how the things arrange themselves in the work.
+D0 = What plans do you have for the vacations?
+D1 = I have thought to go to the Dominican Republic. Already I have the tickets.
+D2 = How good! How much time?
+D3 = I think to stay myself three weeks. The idea is to start in Santo Domingo and go up to Puerto Plata.
+D4 = And are you going to go to the coast?
+D5 = Still I don't have nothing planned for the coast. Let's see what comes out.
+D6 = My cousin lives in Puerto Plata, for certain.
+D7 = Perfect! I want to take advantage for taking classes of merengue.
+D8 = I have many desires of going with you, but I can't.
+D9 = And you? You were thinking in moving yourself, no?
+D10 = Yes, I'm thinking in going myself to Santiago. If everything comes out well, for end of year already I'm there.
+D11 = Hopefully it gives itself!
+
+## 33 v2
+@33-01 = One time...
+p = una vez = one time
++ En una ocasión... = In an occasion...
+e0 = One time I stayed myself locked in an elevator two hours.
+e1 = One time I knew to an actor famous in a plane. (= met)
+@33-02 = I remember myself of that...
+p = me acuerdo de que = I remember myself of that
++ Recuerdo que... = I recall that...
+e0 = I remember myself of that in my childhood there wasn't internet.
+e1 = I remember myself of that that day it was raining very much.
+@33-03 = When I was more young...
+p = cuando era = when I was · más joven = more young
++ De joven... = Of young... (= As a young person...)
+e0 = When I was more young, I went out all the nights.
+e1 = When I was more young, I wanted to be actress.
+@33-04 = Never am I going to forget myself of...
+p = nunca = never · me voy a olvidar = am I going to forget myself · de = of
++ Nunca voy a olvidar... = Never am I going to forget...
+e0 = Never am I going to forget myself of my first trip alone.
+e1 = Never am I going to forget myself of the face that he put.
+@33-05 = Something very curious happened to me.
+p = me pasó = happened to me · algo = something · muy curioso = very curious
++ Me pasó algo rarísimo. = Something very strange happened to me.
+e0 = Something very curious happened to me in the metro.
+e1 = Yesterday something very curious happened to me: I found my wallet of it makes ten years. (= from ten years ago)
+@33-06 = It was an experience incredible.
+p = fue = it was · una experiencia = an experience · increíble = incredible
+- Fue algo inolvidable. = It was something unforgettable. | Stresses memory, not how good it was.
+e0 = Living in Brazil was an experience incredible.
+e1 = It was an experience incredible, I would repeat it a thousand times.
+@33-07 = In that era... (= At that time...)
+p = en esa época = in that era
++ En aquel entonces... = In that then... (= Back then...)
+e0 = In that era we didn't have cellphones.
+e1 = In that era I lived with three friends in an apartment tiny.
+@33-08 = Some time have you...? (= Have you ever...?)
+p = alguna vez = some time (= ever) · has = have you
++ ¿Nunca has...? = Never have you...?
+e0 = Some time have you seen an aurora borealis?
+e1 = Some time have you eaten insects?
+@33-09 = It makes years... (= Years ago...)
+p = hace = it makes (= ago) · años = years
++ Hace tiempo... = It makes time... (= A while ago...)
+e0 = It makes years I worked in a hotel. (= Years ago)
+e1 = It makes years that I don't go to the beach. (= I haven't been in years.)
+@33-10 = Already I have done it before.
+p = ya = already · lo he hecho = I have done it · antes = before
++ No es la primera vez. = It's not the first time.
+e0 = Don't worry, already I have done it before.
+e1 = Already I have done it before, I know how it works.
+@33-11 = It was the first time that...
+p = fue = it was · la primera vez = the first time · que = that
+e0 = It was the first time that I saw the sea.
+e1 = It was the first time that I traveled without my dads.
+@33-12 = I don't repent myself of nothing. (= I don't regret anything.)
+p = no me arrepiento = I don't repent myself · de nada = of nothing
++ No me arrepiento. = I don't repent myself.
+e0 = It was a madness, but I don't repent myself of nothing.
+e1 = I don't repent myself of nothing of what I did.
+@33-13 = It was a whole adventure. (= quite an adventure)
+p = fue = it was · toda una aventura = a whole adventure
++ Fue toda una odisea. = It was a whole odyssey.
+e0 = Crossing the Andes in bus was a whole adventure.
+e1 = Moving ourselves with three children was a whole adventure.
+@33-14 = If I could return back...
+p = si = if · pudiera = I could · volver atrás = return back
+- Si volviera a empezar... = If I returned to start... | Starting over, not going back in time.
+e0 = If I could return back, I would study another thing.
+e1 = If I could return back, I would travel more.
+@33-15 = What times those. (= Those were the days.)
+p = qué tiempos = what times · aquellos = those
++ Qué tiempos. = What times.
+e0 = We played in the street until the night. What times those.
+e1 = What times those, when we didn't have worries.
+@33-16 = It brings me very good memories.
+p = me trae = it brings me · muy buenos recuerdos = very good memories
++ Me recuerda tiempos muy bonitos. = It reminds me times very pretty.
+e0 = This song brings me very good memories.
+e1 = That town brings me very good memories.
+@33-17 = Not even do you imagine yourself what happened to me.
+p = ni = not even · te imaginas = you imagine · lo que me pasó = what happened to me
++ No vas a creer lo que me pasó. = You're not going to believe what happened to me.
+e0 = Not even do you imagine yourself what happened to me in the airport.
+e1 = Hear! Not even do you imagine yourself what happened to me yesterday.
+@33-18 = Of that already it rained a lot. (= That was ages ago.)
+p = de eso = of (since) that · ya llovió = already it rained · mucho = a lot
++ Eso fue hace siglos. = That was, it makes centuries. (= That was ages ago.)
+e0 = My first job? Phew, of that already it rained a lot.
+e1 = Of that already it rained a lot; not even do I remember myself well.
+@33-19 = I learned the lesson.
+p = aprendí = I learned · la lección = the lesson
++ Me sirvió de lección. = It served me of lesson.
+e0 = I lost the flight one time and I learned the lesson. (= missed the flight)
+e1 = Never more do I lend money; I learned the lesson.
+@33-20 = There everything changed. (= That's when everything changed.)
+p = ahí = there · cambió = changed · todo = everything
+x Fue un parteaguas. (Mexico)
+e0 = I knew to my wife in that trip. There everything changed. (= met)
+e1 = They offered me the job in San Juan, and there everything changed.
+D0 = Some time have you traveled without plan?
+D1 = Yes, one time I went myself to the Dominican Republic with only a backpack.
+D2 = In seriousness? When?
+D3 = It makes years, when I was more young. (= Years ago) It was the first time that I traveled alone.
+D4 = And how did it go for you?
+D5 = It was a whole adventure. I remember myself of that the first day I lost the bus. (= missed the bus)
+D6 = Haha, and what did you do?
+D7 = Something very curious happened to me: a sir carried me in his pickup full of hens.
+D8 = In that era there wasn't GPS, true?
+D9 = Nothing. Maps of paper. Never am I going to forget myself of that trip. It was an experience incredible.
+D10 = And would you return to do it?
+D11 = Already I have done it before, so yes. I don't repent myself of nothing. What times those.
+
+## 34 v2
+@34-01 = My goal is...
+p = mi meta = my goal · es = is
++ Mi objetivo es... = My objective is...
+e0 = My goal is to speak Spanish with fluidity in two years.
+e1 = My goal is to run a marathon before of the fifty.
+@34-02 = Some day it would please me...
+p = algún día = some day · me gustaría = it would please me
++ Un día quiero... = One day I want to...
+e0 = Some day it would please me to live next to the sea.
+e1 = Some day it would please me to write a book.
+@34-03 = I see myself...
+p = me veo = I see myself
++ Me imagino... = I imagine myself...
+e0 = In five years I see myself living in the countryside.
+e1 = I don't see myself working in an office all the life.
+@34-04 = My dream is...
+p = mi sueño = my dream · es = is
++ Sueño con... = I dream with... (= I dream of...)
+e0 = My dream is to open my own restaurant.
+e1 = My dream is to cross South America in motorcycle.
+@34-05 = I'm working for...
+p = estoy trabajando = I'm working · para = for
++ Me estoy preparando para... = I'm preparing myself for...
+e0 = I'm working for obtaining a promotion.
+e1 = I'm working for saving the of the house.
+@34-06 = I proposed to myself... (= I resolved to...)
+p = me propuse = I proposed to myself
++ Me puse como meta... = I put myself as a goal...
+e0 = This year I proposed to myself to read a book to the month.
+e1 = I proposed to myself to leave the sugar.
+@34-07 = Step to step. (= Step by step.)
+p = paso = step · a = to · paso = step
++ Poco a poco. = Little to little.
+e0 = It's not easy, but I go step to step.
+e1 = Step to step one arrives far.
+@34-08 = Before of completing the... (= Before turning...)
+p = antes de = before of · cumplir = completing (= turning, age) · los = the
++ Antes de los... = Before of the...
+e0 = Before of completing the forty I want to live in another country.
+e1 = I want to learn to swim before of completing the thirty.
+@34-09 = I have it very clear. (= I'm very sure about it.)
+p = lo tengo = I have it · muy claro = very clear
++ Lo tengo clarísimo. = I have it super clear.
+e0 = I want to be teacher; I have it very clear.
+e1 = I have it very clear: I'm not going to return.
+@34-10 = I want to arrive to... (= I want to get to...)
+p = quiero = I want · llegar a = to arrive to
++ Mi idea es llegar a... = My idea is to arrive to...
+e0 = I want to arrive to be director of my area. (= become director)
+e1 = I want to arrive to an advanced level of Spanish.
+@34-11 = To long term... (= In the long term...)
+p = a largo plazo = to long term
+- Más adelante... = More ahead... (= Later on...) | Just later, not necessarily long-term.
+e0 = To long term, I want to have my own company.
+e1 = Now no, but to long term it would please me to have children.
+@34-12 = It would enchant me to be able to... (= I'd love to be able to...)
+p = me encantaría = it would enchant me · poder = to be able
+- Ojalá pudiera... = Hopefully I could... (= I wish I could...) | Suggests you can't.
+e0 = It would enchant me to be able to work from whatever part.
+e1 = It would enchant me to be able to help more to my dads.
+@34-13 = I don't lose the hope.
+p = no pierdo = I don't lose · la esperanza = the hope
++ Todavía tengo fe. = Still I have faith.
+e0 = Still they don't accept me, but I don't lose the hope.
+e1 = I don't lose the hope of returning to see her.
+@34-14 = I'm going to make all the possible. (= everything possible)
+p = voy a hacer = I'm going to make · todo lo posible = all the possible
++ Voy a dar lo mejor de mí. = I'm going to give the best of me.
++ Voy a hacer todo lo que pueda. = I'm going to make all that I can.
+e0 = I'm going to make all the possible for entering to that university.
+e1 = I don't promise you nothing, but I'm going to make all the possible.
+@34-15 = And you, where do you see yourself in some years?
+p = y tú = and you · dónde = where · te ves = do you see yourself · en unos años = in some years
+- ¿Y tú qué metas tienes? = And you, what goals do you have? | Goals, not where you'll be.
+e0 = Those are my plans. And you, where do you see yourself in some years?
+e1 = And you, where do you see yourself in some years? Here?
+@34-16 = It would please me to arrive to master...
+p = me gustaría = it would please me · llegar a = to arrive to · dominar = master
++ Quiero llegar a manejar bien... = I want to arrive to handle well...
+e0 = It would please me to arrive to master the Spanish.
+e1 = It would please me to arrive to master the guitar.
+@34-17 = I want to leave footprint. (= leave a mark)
+p = quiero = I want · dejar = to leave · huella = footprint
++ Quiero hacer una diferencia. = I want to make a difference.
+e0 = Not only do I want to earn money; I want to leave footprint.
+e1 = In my job I want to leave footprint.
+@34-18 = I'm betting for... (= I'm betting on...)
+p = estoy apostando = I'm betting · por = for (= on)
++ Le estoy apostando a... = I'm betting to... (= I'm betting on...)
+e0 = I'm betting for the photography.
+e1 = This year I'm betting for my own business.
+@34-19 = Already it's hour of that... (= It's about time that...)
+p = ya es hora = already it's hour · de que = that
++ Ya me toca... = Already it falls to me...
+e0 = Already it's hour of that I learn to drive.
+e1 = Already it's hour of that I finish the thesis.
+@34-20 = Cost what it cost. (= Whatever it takes.)
+p = cueste = cost · lo que cueste = what it cost
+- Pase lo que pase. = Happen what happen. (= Whatever happens.) | About events, not effort.
+e0 = I'm going to finish the career, cost what it cost.
+e1 = Cost what it cost, I'm going to live there.
+D0 = And you, where do you see yourself in some years?
+D1 = My goal is to move myself to Latin America. I have it very clear.
+D2 = And what are you doing to achieve it?
+D3 = I'm working for obtaining a job remote. And this year I proposed to myself to improve my Spanish.
+D4 = One notices! And to long term?
+D5 = To long term, my dream is to have a little house in the mountain.
+D6 = How pretty. When?
+D7 = Before of completing the forty, if I can. I see myself there with a dog and a vegetable garden.
+D8 = It sounds difficult.
+D9 = Yes, but step to step. I'm going to make all the possible.
+D10 = I want to arrive to be head of my department, but they rejected me two times.
+D11 = Some day it would please me to see you there.
+D12 = Thanks. I don't lose the hope.
+
+## 35 v2
+@35-01 = I have a problem with...
+p = tengo = I have · un problema = a problem · con = with
++ Tengo un inconveniente con... = I have an inconvenience with...
+e0 = Hello, I have a problem with my bill.
+e1 = I have a problem with the faucet of the bathroom.
+@35-02 = It doesn't work.
+p = no funciona = it doesn't work (function)
++ No sirve. = It doesn't serve. (= It's no good.)
+e0 = The air conditioned doesn't work.
+e1 = Already I turned it on and turned it off, but it doesn't work.
+@35-03 = The matter is that...
+p = el asunto = the matter · es que = is that
++ El tema es que... = The subject is that... (= The thing is that...)
+e0 = The matter is that I need the document for tomorrow.
+e1 = The matter is that nobody answers me.
+@35-04 = It broke itself down... (= ... broke down.)
+p = se descompuso = it broke itself down
++ Se dañó... = It damaged itself... (= ... broke.)
+e0 = It broke itself down the washing machine another time.
+e1 = It broke itself down the car in full highway. (= in the middle of the highway)
+c = It damaged itself... (= ... broke.)
+@35-05 = I don't know what happens to it. (= I don't know what's wrong with it.)
+p = no sé = I don't know · qué le pasa = what happens to it
++ No sé qué tiene. = I don't know what it has.
+e0 = The computer is very slow and I don't know what happens to it.
+e1 = I don't know what happens to him to the dog, he doesn't want to eat.
+@35-06 = Since yesterday...
+p = desde = since · ayer = yesterday
+- Desde hace dos días... = Since it makes two days... (= For two days...) | A different length of time.
+e0 = Since yesterday I don't have internet.
+e1 = It hurts me the back since yesterday.
+@35-07 = Already I tried..., but...
+p = ya = already · intenté = I tried · pero = but
++ Ya probé..., pero... = Already I tried..., but...
+e0 = Already I tried to restart it, but it continues equal.
+e1 = Already I tried to call, but they don't answer.
+@35-08 = It's giving me problems.
+p = me está dando = it's giving me · problemas = problems
++ Me está fallando. = It's failing on me.
+e0 = The printer is giving me problems.
+e1 = The cellphone is giving me problems since the update.
+@35-09 = It forgot itself on me... (= I forgot...)
+p = se me olvidó = it forgot itself on me
++ Olvidé... = I forgot...
+e0 = It forgot itself on me the password. (= I forgot the password.)
+e1 = They forgot themselves on me the keys inside. (= I left the keys inside.)
+@35-10 = It lost itself on me... (= I lost...)
+p = se me perdió = it lost itself on me
++ Perdí... = I lost...
+e0 = It lost itself on me the wallet in the taxi. (= I lost my wallet.)
+e1 = They lost themselves on me the tickets.
+@35-11 = It broke itself on me...
+p = se me rompió = it broke itself on me
++ Se me quebró... = It cracked itself on me...
+e0 = It broke itself on me the screen of the cellphone.
+e1 = It broke itself on me a glass, pardon.
+@35-12 = It doesn't let me...
+p = no me deja = it doesn't let me
++ No puedo... = I can't...
+e0 = The application doesn't let me enter.
+e1 = The system doesn't let me pay with card.
+@35-13 = I'm in a tight spot.
+p = estoy = I am · en un aprieto = in a tight spot (literally: in a squeeze)
++ Estoy en problemas. = I'm in problems.
+e0 = I'm in a tight spot: I lost the passport and I fly tomorrow.
+e1 = Forgive me that I call you, but I'm in a tight spot.
+@35-14 = Could you throw me a hand? (= Could you lend me a hand?)
+p = me podrías = could you (to me) · echar = throw · una mano = a hand
++ ¿Me ayudas? = Do you help me?
+e0 = I don't know to use this. Could you throw me a hand?
+e1 = Could you throw me a hand with the move?
+@35-15 = It's not the first time that it happens.
+p = no es = it's not · la primera vez = the first time · que pasa = that it happens
++ Ya me pasó antes. = Already it happened to me before.
+e0 = The light went itself another time. It's not the first time that it happens.
+e1 = It's not the first time that it happens, already I'm tiring myself. (= I'm getting tired of it)
+@35-16 = I have a small inconvenience.
+p = tengo = I have · un pequeño = a small · inconveniente = inconvenience
++ Tengo un detalle con... = I have a detail with...
+e0 = Excuse me, I have a small inconvenience with my reservation.
+e1 = I have a small inconvenience: the order didn't arrive.
+@35-17 = I don't know even for where to start.
+p = no sé = I don't know · ni = even · por dónde = where (literally: through where) · empezar = to start
+- Es un lío. = It's a mess. | Describes the situation only.
+e0 = So many things happened that I don't know even for where to start.
+e1 = With this disorder, I don't know even for where to start.
+@35-18 = It complicated itself on me... (= It got complicated for me...)
+p = se me complicó = it complicated itself on me
++ Se me enredó... = It tangled itself on me...
+e0 = It complicated itself on me the procedure of the visa.
+e1 = It complicated itself on me the move for the rain.
+@35-19 = Already I don't know what more to do.
+p = ya no sé = already I don't know · qué más = what more · hacer = to do
++ Ya probé de todo. = Already I tried of everything.
+e0 = I called three times and nothing. Already I don't know what more to do.
+e1 = Already I don't know what more to do with this computer.
+@35-20 = It urges me to resolve it. (= I urgently need to sort it out.)
+p = me urge = it urges me · resolverlo = to resolve it
++ Necesito solucionarlo cuanto antes. = I need to solve it how much before. (= as soon as possible)
+e0 = Tomorrow I travel and it urges me to resolve it.
+e1 = Please, it urges me to resolve it today.
+D0 = Good afternoons, in what can I help you?
+D1 = Hello, I have a problem with the internet of my apartment.
+D2 = What happens to it exactly?
+D3 = Since yesterday it doesn't work. It connects itself and it disconnects itself.
+D4 = Already did you restart the modem?
+D5 = Already I tried to restart it, but it continues equal. I don't know what happens to it.
+D6 = And the application?
+D7 = The application doesn't let me enter. It forgot itself on me the password.
+D8 = I understand. I send you a technician the Thursday.
+D9 = The matter is that I work from house and I'm in a tight spot. Could you throw me a hand?
+D10 = Besides, it's not the first time that it happens. The month past it was giving me problems also.
+D11 = I'm going to see what I can make. Do you give me your number of client?
+
+## 36 v2
+@36-01 = Does it seem good to you the...? (= Does... work for you?)
+p = te parece = does it seem... to you · bien = good · el = the
++ ¿Qué tal el...? = How about the...?
+e0 = Does it seem good to you the Thursday at the six?
+e1 = Does it seem good to you the café of the corner?
+@36-02 = Where do we see each other? (= Where shall we meet?)
+p = dónde = where · nos vemos = do we see each other
++ ¿En dónde quedamos? = In where do we agree?
+e0 = Perfect. Where do we see each other?
+e1 = Where do we see each other, in your house or in the center?
+@36-03 = We see each other in... (= We'll meet at...)
+p = nos vemos = we see each other · en = in
++ Te veo en... = I see you in...
+e0 = We see each other in the station at the eight.
+e1 = We see each other in the park, next to the fountain.
+@36-04 = At what hour can you?
+p = a qué hora = at what hour · puedes = can you
++ ¿A qué hora te queda bien? = At what hour does it stay well to you?
+e0 = I am free all the afternoon. At what hour can you?
+e1 = At what hour can you the Saturday?
+@36-05 = Can we change it for the...?
+p = lo podemos cambiar = can we change it · para el = for the
++ ¿Lo pasamos para el...? = Do we pass it for the...?
+e0 = It arose to me something. (= Something came up.) Can we change it for the Friday?
+e1 = Can we change it for the Tuesday in the afternoon?
+@36-06 = I confirm to you tomorrow.
+p = te confirmo = I confirm to you · mañana = tomorrow
++ Mañana te digo. = Tomorrow I tell you.
+e0 = I believe that yes I can, but I confirm to you tomorrow.
+e1 = I confirm to you tomorrow at first hour. (= first thing)
+@36-07 = We agreed in seeing each other at the...
+p = quedamos en = we agreed in · vernos = seeing each other · a las = at
++ Habíamos quedado a las... = We had agreed at the...
+e0 = We agreed in seeing each other at the seven, no?
+e1 = We agreed in seeing each other at the five in front to the cinema.
+@36-08 = I wait for you in the entrance.
+p = te espero = I wait for you · en la entrada = in the entrance
+- Te espero afuera. = I wait for you outside. | Just outside, not at the entrance.
+e0 = I arrive first and I wait for you in the entrance.
+e1 = I wait for you in the entrance of the museum.
+@36-09 = If it makes itself late for me, I let you know. (= If I'm running late...)
+p = si = if · se me hace tarde = it makes itself late for me · te aviso = I let you know
++ Cualquier retraso, te aviso. = Any delay, I let you know.
++ Si voy tarde, te aviso. = If I go late, I let you know.
+e0 = I'm leaving a meeting; if it makes itself late for me, I let you know. (= if I'm running late)
+e1 = If it makes itself late for me, I let you know by message.
+@36-10 = Does it stay close to you? (= Is it close for you?)
+p = te queda = does it stay... to you · cerca = close
+- ¿Te queda lejos? = Does it stay far to you? | The opposite question.
+e0 = I thought in the center. Does it stay close to you?
+e1 = Does it stay close to you or do we look for another place?
+@36-11 = I make the reservation.
+p = yo hago = I make · la reserva = the reservation
++ Yo reservo. = I reserve.
+e0 = Calm, I make the reservation.
+e1 = I make the reservation for six people.
+@36-12 = Do I send you the location?
+p = te mando = I send you · la ubicación = the location
++ Te paso la dirección. = I pass you the address.
+e0 = It's a place a little hidden. Do I send you the location?
+e1 = Do I send you the location by WhatsApp?
+@36-13 = There we see each other. (= See you there.)
+p = ahí = there · nos vemos = we see each other
++ Allá nos vemos. = Over there we see each other.
+e0 = Perfect, at the eight. There we see each other.
+e1 = There we see each other, don't arrive late.
+@36-14 = We leave it in the Thursday, then.
+p = lo dejamos = we leave it · en el jueves = in the Thursday · entonces = then
++ Quedamos el jueves. = We stay the Thursday.
++ Entonces el jueves. = Then the Thursday.
+e0 = Good, we leave it in the Thursday, then.
+e1 = We leave it in the Thursday, then, at the same hour.
+@36-15 = How do you have the week? (= How's your week looking?)
+p = cómo = how · tienes = do you have · la semana = the week
++ ¿Qué tal tu semana? = What such your week?
+e0 = It would please me to see you. How do you have the week?
+e1 = How do you have the week? Do you have a while free the Wednesday?
+@36-16 = Let's make one thing:
+p = hagamos = let's make · una cosa = one thing
++ Te propongo algo: = I propose something to you:
+e0 = Let's make one thing: we see each other at half of road. (= halfway)
+e1 = Let's make one thing: you bring the drinks and I the food.
+@36-17 = It stays to me of passing. (= It's on my way.)
+p = me queda = it stays to me · de paso = of passing (= on the way)
++ Me queda en el camino. = It stays to me in the road.
+e0 = I pass by for you; it stays to me of passing.
+e1 = Don't worry yourself, the pharmacy stays to me of passing.
+@36-18 = We put ourselves of agreement by message.
+p = nos ponemos = we put ourselves · de acuerdo = of agreement · por mensaje = by message
++ Lo hablamos por WhatsApp. = We talk it by WhatsApp.
+e0 = For the hour, we put ourselves of agreement by message.
+e1 = Perfect, we put ourselves of agreement by message.
+@36-19 = I arrive in five.
+p = llego = I arrive · en cinco = in five
++ Ya casi llego. = Already I almost arrive. (= I'm almost there.)
+e0 = Already I go in the taxi. I arrive in five.
+e1 = I arrive in five, order for me.
+@36-20 = Done!
+p = hecho = done
+x ¡Va! (Mexico) / ¡Dale! (Southern Cone, Caribbean)
+e0 = Do we see each other at the eight? Done!
+e1 = Done! I carry the dessert.
+c = Give it! (= OK! / Deal!)
+D0 = Hear, we have to see each other for the of the gift of Ana. How do you have the week?
+D1 = Quite full. Does it seem good to you the Wednesday?
+D2 = The Wednesday I can't. Can we change it for the Thursday?
+D3 = I believe that yes, but I confirm to you tomorrow.
+D4 = Go. (= OK.) At what hour can you?
+D5 = After of the six. Where do we see each other?
+D6 = We see each other in the shopping center new. Does it stay close to you?
+D7 = More or less. Do I send you the location of a café that is to the side?
+D8 = Yes, send it to me. I make the reservation for if it's full.
+D9 = Perfect. If it makes itself late for me, I let you know.
+D10 = I wait for you in the entrance. We leave it in the Thursday, then.
+D11 = There we see each other!
+
+## 37 v2
+@37-01 = I take charge of... (= I take care of...)
+p = me encargo = I take charge · de = of
++ Soy responsable de... = I am responsible of...
+e0 = In the work I take charge of the social networks.
+e1 = In house I take charge of the purchases.
+@37-02 = It's to my charge.
+p = está = it is · a mi cargo = to my charge
++ Yo soy el responsable. = I am the responsible one. | A woman says "la responsable".
+e0 = The project is to my charge.
+e1 = All the team of sales is to my charge.
+@37-03 = It falls to me to me. (= It's my turn.)
+p = me toca = it falls to me (literally: it touches me) · a mí = to me
++ Es mi turno. = It's my turn.
+e0 = Today wash I the dishes; it falls to me to me.
+e1 = The last time you paid. Now it falls to me to me.
+@37-04 = I have a thousand things to do.
+p = tengo = I have · mil cosas = a thousand things · que hacer = to do
++ Estoy hasta el cuello. = I'm up to the neck.
+e0 = Today I can't, I have a thousand things to do.
+e1 = I have a thousand things to do before of the trip.
+@37-05 = It doesn't correspond to me. (= It's not my job.)
+p = no me corresponde = it doesn't correspond to me
++ No es mi función. = It's not my function.
+e0 = That doesn't correspond to me to me, but to human resources.
+e1 = I feel it, but it doesn't correspond to me to decide it.
+@37-06 = I make myself charge. (= I'll take care of it.)
+p = yo me hago cargo = I make myself charge
++ Déjamelo a mí. = Leave it to me.
+e0 = Don't worry yourself, I make myself charge. (= I'll take care of it.)
+e1 = I make myself charge of the children this night.
+@37-07 = Count with that. (= Count on it.)
+p = cuenta = count · con eso = with that
++ Dalo por hecho. = Give it for done. (= Consider it done.)
+e0 = —Do you send me the report today? —Count with that.
+e1 = Count with that, tomorrow you have it.
+@37-08 = It's my responsibility.
+p = es = it is · mi responsabilidad = my responsibility
++ Me hago responsable. = I make myself responsible.
+e0 = The mistake was mine; it's my responsibility.
+e1 = To look after to my mom is my responsibility.
+@37-09 = We take turns for...
+p = nos turnamos = we take turns · para = for
++ Lo hacemos por turnos. = We make it by turns.
+e0 = My siblings and I take turns for visiting to my grandmother.
+e1 = We take turns for cooking.
+@37-10 = I committed myself to...
+p = me comprometí = I committed myself · a = to
++ Prometí... = I promised...
+e0 = I committed myself to finish it before of the Friday.
+e1 = I committed myself to help in the school of my son.
+@37-11 = I can't with everything. (= I can't handle it all.)
+p = no puedo = I can't · con todo = with everything
++ Ya no doy abasto. = Already I don't give supply. (= I can't keep up anymore.)
+e0 = I need help, I can't with everything.
+e1 = Between the work and the house, I can't with everything.
+@37-12 = One must distribute the tasks.
+p = hay que = one must · repartir = distribute · las tareas = the tasks
++ Hay que dividirnos el trabajo. = One must divide ourselves the work.
+e0 = This isn't fair; one must distribute the tasks.
+e1 = One must distribute the tasks of the house.
+@37-13 = Who takes charge of...?
+p = quién = who · se encarga = takes charge · de = of
++ ¿A quién le toca...? = To whom does it fall...? (= Whose turn is it to...?)
+e0 = Who takes charge of the food for the party?
+e1 = Who takes charge of closing the office?
+@37-14 = I have it under control.
+p = lo tengo = I have it · bajo control = under control
++ Está todo controlado. = It's all controlled.
+e0 = Calm, I have it under control.
+e1 = Don't worry yourself for the wedding, I have it under control.
+@37-15 = They left me to charge of...
+p = me dejaron = they left me · a cargo de = to charge of
++ Me encargaron... = They entrusted me...
+e0 = They left me to charge of the store this end of week.
+e1 = They left me to charge of my nephew.
+@37-16 = I'm up to the neck.
+p = estoy = I am · hasta el cuello = up to the neck
++ Estoy a tope. = I'm to top. (= at full capacity)
+e0 = This week I'm up to the neck of work.
+e1 = I can't help you today; I'm up to the neck.
+@37-17 = They threw the dead one on me. (= They dumped it on me.)
+p = me echaron = they threw... on me · el muerto = the dead one
++ Me cargaron el problema. = They loaded the problem on me.
+e0 = Nobody wanted to organize the party and they threw the dead one on me.
+e1 = The error was of another, but they threw the dead one on me.
+@37-18 = It runs for my account. (= It's on me; I'll pay.)
+p = corre = it runs · por mi cuenta = for my account
+- Yo me encargo de eso. = I take charge of that. | Doing it, not paying for it.
+e0 = The dinner runs for my account.
+e1 = Don't worry yourself for the transport; it runs for my account.
+@37-19 = I don't give supply. (= I can't keep up.)
+p = no doy = I don't give · abasto = supply
++ No me alcanza el tiempo. = The time doesn't reach me. (= I don't have enough time.)
+e0 = With so many orders, I don't give supply.
+e1 = I don't give supply with the house and the work.
+@37-20 = I there don't put myself in. (= I'm staying out of that.)
+p = yo = I · ahí = there · no me meto = don't put myself in
+- Eso no me toca a mí. = That doesn't fall to me. | About duty, not staying out of a conflict.
+e0 = That is between you all; I there don't put myself in.
+e1 = I there don't put myself in, that they decide it they.
+D0 = I'm exhausted. I have a thousand things to do.
+D1 = What happened?
+D2 = My boss went herself of vacations and they left me to charge of all the team.
+D3 = Everything is to your charge?
+D4 = Yes, everything is to my charge. And in house also I take charge of the purchases and of the children.
+D5 = And your partner? Who takes charge of cooking?
+D6 = We take turns for cooking, but this week it falls to me to me.
+D7 = One must distribute the tasks better.
+D8 = I know it. I can't with everything. But I committed myself to take out the project forward.
+D9 = Look, the Saturday I make myself charge of the children.
+D10 = In seriousness? It doesn't correspond to you, but I would thank it to you very much.
+D11 = Count with that. I have it under control.
+
+## 38 v2
+@38-01 = I have the custom of... (= I have the habit of...)
+p = tengo = I have · la costumbre = the custom · de = of
++ Acostumbro... = I'm accustomed...
+e0 = I have the custom of reading before of sleeping.
+e1 = I have the custom of arriving early to everything.
+@38-02 = I usually...
+p = suelo = I usually (I tend to)
++ Por lo general... = For the general... (= Generally...)
+e0 = I usually run three times by week.
+e1 = The Sundays I usually eat with my family.
+@38-03 = Each time that...
+p = cada vez = each time · que = that
++ Siempre que... = Always that... (= Whenever...)
+e0 = Each time that I travel, I sicken. (= I get sick)
+e1 = Each time that I see that movie, I cry.
+@38-04 = It costs me... (= It's hard for me to...)
+p = me cuesta = it costs me
++ Se me hace difícil... = It makes itself difficult for me...
+e0 = It costs me a lot to raise myself early. (= It's hard for me to get up early.)
+e1 = It costs me to say that no.
+@38-05 = I'm trying of leaving of... (= I'm trying to stop...)
+p = estoy tratando = I'm trying · de dejar de = of leaving of
++ Quiero dejar de... = I want to leave of... (= I want to stop...)
+e0 = I'm trying of leaving of smoking.
+e1 = I'm trying of leaving of looking at the cellphone in the bed.
+@38-06 = It made itself custom for me. (= It became a habit for me.)
+p = se me hizo = it made itself... for me · costumbre = custom
++ Ya es una costumbre. = Already it's a custom.
+e0 = I started to walk in the pandemic and it made itself custom for me.
+e1 = Taking tea in the afternoon made itself custom for me.
+@38-07 = Since it makes a time... (= For a while now...)
+p = desde hace = since it makes... (= for...) · un tiempo = a time
++ Últimamente... = Lately...
+e0 = Since it makes a time I meditate all the mornings.
+e1 = Since it makes a time I don't eat meat.
+@38-08 = It's a vice. (= I'm addicted.)
+p = es = it is · un vicio = a vice
++ Estoy enganchado. = I'm hooked. | A woman says "enganchada".
+e0 = The coffee for me is a vice.
+e1 = That series is a vice, I can't stop.
+@38-09 = Always that I can... (= Whenever I can...)
+p = siempre que = always that (= whenever) · puedo = I can
++ Cada vez que puedo... = Each time that I can...
+e0 = Always that I can, I go walking to the work.
+e1 = Always that I can, I call to my grandmother.
+@38-10 = Already not... (= I no longer... / ... anymore)
+p = ya no = already not (= not anymore)
++ Dejé de... = I left of... (= I stopped...)
+e0 = Already I don't take coffee.
+e1 = Already I don't see the TV; only series in the cellphone.
+@38-11 = All the days without fail.
+p = todos los días = all the days · sin falta = without fail
++ Religiosamente. = Religiously.
+e0 = I make exercise all the days without fail.
+e1 = I call to my mom all the days without fail.
+@38-12 = From time in when... (= From time to time...)
+p = de vez en cuando = from time in when (= from time to time)
++ A veces... = At times...
+e0 = From time in when I give myself a pleasure. (= a treat)
+e1 = I go out to dance from time in when.
+@38-13 = I'm of those who... (a woman says "de las que")
+p = soy = I am · de los que = of those who
++ Soy de esas personas que... = I'm of those people who...
+e0 = I'm of those who arrive to the airport three hours before.
+e1 = I'm of those who read the end of the book first.
+@38-14 = I make it without thinking.
+p = lo hago = I make it · sin pensar = without thinking
++ Es automático. = It's automatic.
+e0 = I review the cellphone each five minutes; I make it without thinking.
+e1 = Already not even I give myself account, I make it without thinking.
+@38-15 = It's stronger than me.
+p = es = it is · más fuerte = stronger · que yo = than me
++ No lo puedo evitar. = I can't avoid it.
+e0 = I know that I shouldn't eat so much sweet, but it's stronger than me.
+e1 = It's stronger than me: always I buy books.
+@38-16 = It's my little ritual.
+p = es = it is · mi pequeño ritual = my little ritual
++ Es mi momento sagrado. = It's my sacred moment.
+e0 = The coffee in the balcony is my little ritual.
+e1 = Reading before of sleeping is my little ritual.
+@38-17 = I'm very of routines. (= I'm very much a routine person.)
+p = soy = I am · muy de rutinas = very of routines
++ Soy muy rutinario. = I'm very routine. | A woman says "rutinaria".
+e0 = Always I ask for the same; I'm very of routines.
+e1 = I'm very of routines, the changes don't please me.
+@38-18 = I have gone taking away from myself the custom of... (= I've been gradually breaking the habit of...)
+p = me he ido quitando = I have gone taking away from myself · la costumbre de = the custom of
++ Poco a poco estoy dejando de... = Little to little I'm leaving off...
+e0 = I have gone taking away from myself the custom of looking at the cellphone in the bed.
+e1 = I have gone taking away from myself the custom of eating late.
+@38-19 = There's no day that I don't...
+p = no hay día = there's no day · que no = that I don't
++ Todos los días, sin falta,... = All the days, without fail,...
+e0 = There's no day that I don't talk with my mom.
+e1 = There's no day that I don't go out to walk.
+@38-20 = I carry it in the blood.
+p = lo llevo = I carry it · en la sangre = in the blood
++ Me viene de familia. = It comes to me of family.
+e0 = My grandfather cooked, my dad also... I carry it in the blood.
+e1 = Dancing, I carry it in the blood.
+D0 = Always do you raise yourself so early?
+D1 = Yes, I have the custom of running before of the work. All the days without fail.
+D2 = What discipline! To me it costs me very much to raise myself.
+D3 = I started, it makes two years, and it made itself custom for me. (= two years ago)
+D4 = I am of those who turn off the alarm five times.
+D5 = Haha. And some bad habit?
+D6 = The coffee. It's a vice. And I'm trying of leaving of looking at the cellphone in the bed.
+D7 = I equal. Each time that I try it, I fail. I make it without thinking.
+D8 = And the junk food?
+D9 = Already I don't eat much. Good, from time in when some little potatoes. (= chips)
+D10 = I, always that I can, I eat chocolate.
+D11 = And you can't leave it?
+D12 = No, it's stronger than me.
+
+## 39 v2
+@39-01 = It changed very much.
+p = cambió = it changed · muchísimo = very much
++ Está muy cambiado. = It's very changed.
+e0 = The neighborhood changed very much in ten years.
+e1 = Your son changed very much! Already he's very tall.
+@39-02 = Already it's not like before. (= It's not like it used to be.)
+p = ya no es = already it's not · como antes = like before
++ Ya no es lo mismo. = Already it's not the same.
+e0 = This restaurant already isn't like before.
+e1 = The city already isn't like before; there's too much people.
+@39-03 = Each time more... (= More and more...)
+p = cada vez = each time · más = more
+e0 = Each time more people work from house.
+e1 = The prices are each time more high.
+@39-04 = Each time less... (= Fewer and fewer... / Less and less...)
+p = cada vez = each time · menos = less
+e0 = Each time less young people read the newspaper.
+e1 = I have each time less time free.
+@39-05 = Before..., now...
+p = antes = before · ahora = now
++ Antes..., en cambio ahora... = Before..., in exchange now... (= whereas now...)
+e0 = Before there was nothing here, now there's a shopping center.
+e1 = Before I went out all the nights, now I prefer to stay myself in house.
+@39-06 = It changed me the life. (= It changed my life.)
+p = me cambió = it changed me · la vida = the life
+- Me marcó para siempre. = It marked me forever. | A lasting mark, not necessarily a new life.
+e0 = Having a dog changed me the life.
+e1 = That trip changed me the life.
+@39-07 = Little to little...
+p = poco a poco = little to little
++ Paulatinamente... = Gradually...
+e0 = Little to little I went accustoming myself to the climate. (= getting used to)
+e1 = Little to little the neighborhood filled itself of cafés.
+@39-08 = From one day to another... (= From one day to the next...)
+p = de un día = from one day · para otro = to another
++ De la noche a la mañana... = From the night to the morning... (= Overnight...)
+e0 = From one day to another they closed the factory.
+e1 = From one day to another he decided to go himself to live to the abroad. (= Out of the blue, he decided to move abroad.)
+@39-09 = It put itself... (= It became...)
+p = se puso = it put itself (= it became)
++ Se volvió... = It turned itself...
+e0 = The neighborhood put itself very expensive. (= became very expensive)
+e1 = The weather put itself ugly of sudden. (= turned ugly)
+@39-10 = It's unrecognizable.
+p = está = it is · irreconocible = unrecognizable
++ No se parece en nada. = It doesn't resemble itself in nothing.
+e0 = They remodeled the square and it's unrecognizable.
+e1 = She cut herself the hair and she's unrecognizable.
+@39-11 = Already I accustomed myself. (= I got used to it.)
+p = ya = already · me acostumbré = I accustomed myself
++ Ya me adapté. = Already I adapted myself.
++ Ya me he acostumbrado. = Already I have accustomed myself.
+e0 = To the beginning I hated the cold, but already I accustomed myself.
+e1 = Already I accustomed myself to dining late.
+@39-12 = It's costing me to adapt myself. (= I'm having a hard time adapting.)
+p = me está costando = it's costing me · adaptarme = to adapt myself
++ Todavía no me acostumbro. = Still I don't accustom myself. (= I'm still not used to it.)
+e0 = It's costing me to adapt myself to the new schedule.
+e1 = It's costing me to adapt myself to living alone.
+@39-13 = It changed for good. (= It changed for the better.)
+p = cambió = it changed · para bien = for good
++ Mejoró mucho. = It improved a lot.
+e0 = Since he has that job, he changed for good.
+e1 = The company changed for good with the new director.
+@39-14 = One notices the difference.
+p = se nota = one notices · la diferencia = the difference
++ Es otra cosa. = It's another thing.
+e0 = They painted the house and one notices the difference.
+e1 = Since I make exercise one notices the difference.
+@39-15 = With the time...
+p = con = with · el tiempo = the time
++ Con los años... = With the years...
+e0 = With the time I learned to enjoy the solitude.
+e1 = With the time everything arranges itself.
+@39-16 = It gave a turn of 180 degrees.
+p = dio = it gave · un giro = a turn · de 180 grados = of 180 degrees
++ Cambió por completo. = It changed completely.
+e0 = My life gave a turn of 180 degrees when I moved myself.
+e1 = The company gave a turn of 180 degrees.
+@39-17 = Nothing to see with before. (= Nothing like before.)
+p = nada que ver = nothing to see (= nothing to do) · con antes = with before
++ No tiene nada que ver con como era. = It doesn't have nothing to see with how it was.
+e0 = The neighborhood is gorgeous, nothing to see with before.
+e1 = Now it's very calm, nothing to see with before.
+@39-18 = There was a change radical.
+p = hubo = there was · un cambio radical = a change radical
++ Cambió de raíz. = It changed from root.
+e0 = After of the pandemic, there was a change radical in the office.
+e1 = There was a change radical in his form of thinking.
+@39-19 = Already I made myself to the idea. (= I've come to terms with it.)
+p = ya = already · me hice = I made myself · a la idea = to the idea
++ Ya lo asimilé. = Already I assimilated it.
+e0 = To the beginning it hurt me, but already I made myself to the idea. (= I've come to terms with it)
+e1 = Already I made myself to the idea of living far.
+@39-20 = For good or for bad... (= For better or for worse...)
+p = para bien = for good · o para mal = or for bad
++ Nos guste o no... = That it please us or not...
+e0 = For good or for bad, already nothing is equal.
+e1 = For good or for bad, now everything is digital.
+D0 = It made how much that you weren't coming to Santo Domingo? (= How long since you'd come to Santo Domingo?)
+D1 = Ten years. It changed very much! The center is unrecognizable.
+D2 = Yes, before there weren't bike lanes, now there are for all parts.
+D3 = One notices the difference. And each time more people goes around in bike.
+D4 = And each time less cars in the center.
+D5 = It changed for good, no?
+D6 = In some things. But the neighborhood of my grandmother put itself very expensive. Already it's not like before.
+D7 = And how did it happen?
+D8 = Little to little the cafés and the hotels arrived, and from one day to another the rents went up.
+D9 = And you? You went yourself to live alone, no?
+D10 = Yes. To the beginning it was costing me to adapt myself, but already I accustomed myself.
+D11 = With the time everything arranges itself. To me living alone changed me the life.
+
+## 40 v2
+@40-01 = First you have to...
+p = primero = first · tienes que = you have to
++ Lo primero es... = The first is...
+e0 = First you have to download the application.
+e1 = First you have to wash well the rice.
+@40-02 = One time that..., ... (= Once...)
+p = una vez = one time · que = that
++ Cuando ya... = When already...
+e0 = One time that it boils the water, to it you put the pasta.
+e1 = One time that you have the account, already you can pay.
+@40-03 = The only that you have to do is...
+p = lo único = the only · que tienes que hacer = that you have to do · es = is
++ Solo tienes que... = You only have to...
+e0 = The only that you have to do is to scan the code.
+e1 = The only that you have to do is to arrive at time.
+@40-04 = One makes it like this. (= It's done like this.)
+p = se hace = one makes it · así = like this
++ Así se hace. = Like this one makes it.
+e0 = Look, one makes it like this: you fold here and then here.
+e1 = No, no, one makes it like this.
+@40-05 = It works with...
+p = funciona = it works · con = with
++ Usa... = It uses...
+e0 = It works with batteries.
+e1 = It works with a card that one recharges in the metro.
+@40-06 = Fix yourself that... (= Make sure that...)
+p = fíjate = fix yourself (= notice) · que = that
++ Asegúrate de que... = Make yourself sure of that...
+e0 = Fix yourself that the cable be well connected.
+e1 = Fix yourself that the door stay closed.
+@40-07 = Eye with... (= Watch out with...)
+p = ojo = eye (= careful) · con = with
++ Cuidado con... = Care with...
+e0 = Eye with the oven, it heats itself very much. (= careful, it gets very hot)
+e1 = Eye with the last step, it's the most delicate.
+@40-08 = It's more easy of what it seems.
+p = es más fácil = it's more easy · de lo que parece = of what it seems
++ No es tan difícil. = It's not so difficult.
+e0 = Don't scare yourself, it's more easy of what it seems.
+e1 = Making bread is more easy of what it seems.
+@40-09 = I teach you. (= I'll show you how.)
+p = te enseño = I teach you (or: I show you)
++ Te muestro. = I show you.
+e0 = You don't know how one uses it? Come, I teach you.
+e1 = I teach you how the coffee maker works.
+@40-10 = And ready. (= And that's it.)
+p = y = and · listo = ready
++ Y ya está. = And already it is. (= And it's done.)
+e0 = You give it save and ready.
+e1 = You mix everything, you put it to the oven twenty minutes and ready.
+@40-11 = One must have care of not...
+p = hay que = one must · tener cuidado = have care · de no = of not
++ Procura no... = Procure not... (= Try not to...)
+e0 = One must have care of not pressing two times.
+e1 = One must have care of not burning the garlic.
+@40-12 = If it doesn't work, try...
+p = si no funciona = if it doesn't work · prueba = try
++ Si no sale, intenta... = If it doesn't come out, try...
+e0 = If it doesn't work, try to turn it off and to turn it on another time.
+e1 = If it doesn't work, try with another password.
+@40-13 = Do you follow me?
+p = me sigues = do you follow me
++ ¿Vas bien? = Are you going well?
++ ¿Me estás siguiendo? = Are you following me?
+e0 = First this, then that. Do you follow me?
+e1 = Do you follow me or do I go more slowly?
+@40-14 = The most important is...
+p = lo más importante = the most important · es = is
++ La clave es... = The key is...
+e0 = The most important is to not open the oven before of time.
+e1 = The most important is to save the changes.
+@40-15 = Like that of simple. (= That simple.)
+p = así de = like that of (= that) · simple = simple
++ Así de fácil. = Like that of easy.
+e0 = You put the card, you dial the code and goes out the money. Like that of simple.
+e1 = Like that of simple: if you don't pay, they cut you the light.
+@40-16 = It's eaten bread. (= It's a piece of cake.)
+p = es = it is · pan comido = eaten bread
++ Es facilísimo. = It's very easy.
+e0 = Don't worry yourself, it's eaten bread.
+e1 = Installing it is eaten bread.
+cpr = That's a mamey. (= That's super easy; mamey is a tropical fruit)
+@40-17 = The trick is in...
+p = el truco = the trick · está en = is in
++ La clave está en... = The key is in...
+e0 = The trick is in not opening the oven.
+e1 = The trick is in doing it slowly.
+@40-18 = With the practice it comes out alone. (= With practice it comes naturally.)
+p = con la práctica = with the practice · sale solo = it comes out alone
++ Ya le vas a agarrar la mano. = Already you're going to grab the hand of it. (= You'll get the hang of it.)
+e0 = Calm, with the practice it comes out alone.
+e1 = To the beginning it costs, but with the practice it comes out alone.
+@40-19 = First the first. (= First things first.)
+p = primero = first · lo primero = the first
++ Empecemos por lo básico. = Let's start for the basic.
+e0 = First the first: is it connected?
+e1 = Before of configuring nothing, first the first: create an account.
+@40-20 = It doesn't have science. (= There's nothing to it.)
+p = no tiene = it doesn't have · ciencia = science
++ No tiene ningún misterio. = It doesn't have any mystery.
+e0 = Look, it doesn't have science: you press here and ready.
+e1 = Making arepas doesn't have science.
+D0 = My son, I don't know how to make a video call. (mijo = mi hijo, an affectionate "dear")
+D1 = Calm, grandma, I teach you. It's more easy of what it seems.
+D2 = Oh, let's see.
+D3 = First you have to open this application green.
+D4 = Already. And now?
+D5 = One time that you open it, you look for the name of my mom. Do you follow me?
+D6 = Yes, here it is.
+D7 = The only that you have to do is to touch the drawing of the camera. Eye with the one of the phone, that one is only voice.
+D8 = And if she doesn't answer?
+D9 = If it doesn't work, try more late. The most important is that you have internet. Fix yourself that the wifi be turned on.
+D10 = Already I see her! Like that of easy?
+D11 = You touch here and ready. Like that of simple.

@@ -1,0 +1,1145 @@
+## 41 v2
+@41-01 = I'm happy of the life. (= I'm over the moon.)
+p = estoy = I am · feliz = happy · de la vida = of the life
++ Estoy felicísimo. = I'm super happy. | A woman says "felicísima".
++ Estoy muy feliz. = I'm very happy.
+e0 = They gave me the job. I'm happy of the life!
+e1 = Since I moved myself, I'm happy of the life.
+@41-02 = What joy!
+p = qué = what · alegría = joy
++ ¡Qué felicidad! = What happiness!
+e0 = You're going to be dads! What joy!
+e1 = What joy to see you!
+@41-03 = I'm delighted. (a woman says "encantada")
+p = estoy = I am · encantado = delighted
++ Estoy fascinado. = I'm fascinated.
+e0 = I'm delighted with the new apartment.
+e1 = I'm delighted of that you come.
+@41-04 = It makes me very happy.
+p = me hace = it makes me · muy feliz = very happy
++ Me llena de alegría. = It fills me of joy.
+e0 = It makes me very happy to see you so well.
+e1 = Cooking for my family makes me very happy.
+@41-05 = How well I feel myself!
+p = qué bien = how well · me siento = I feel
++ Me siento genial. = I feel myself great.
+e0 = After of swimming, how well I feel myself!
+e1 = How well I feel myself since I sleep eight hours!
+@41-06 = I'm in the clouds. (= I'm on cloud nine.)
+p = estoy = I am · en las nubes = in the clouds
++ Estoy en el séptimo cielo. = I'm in the seventh heaven.
+e0 = Since I knew her, I'm in the clouds. (= since I met her)
+e1 = I'm in the clouds with the news.
+@41-07 = I'm of very good humor. (= I'm in a very good mood.)
+p = estoy = I am · de muy buen humor = of very good humor (= in a very good mood)
+- Me levanté de buen humor. = I raised myself of good humor. (= I got up in a good mood.) | About how you woke up.
+e0 = Today I'm of very good humor, I don't know why.
+e1 = I'm of very good humor, I invite, I!
+@41-08 = I gladden myself a lot for you! (= I'm very glad for you!)
+p = me alegro = I gladden myself · mucho = a lot · por ti = for you
++ ¡Qué bueno por ti! = How good for you!
+e0 = You marry yourself? (= You're getting married?) I gladden myself a lot for you!
+e1 = You deserve it. I gladden myself a lot for you!
+@41-09 = It's the best that has happened to me.
+p = es = it is · lo mejor = the best · que me ha pasado = that has happened to me
++ Fue lo mejor que me pasó. = It was the best that happened to me.
+e0 = My daughter is the best that has happened to me.
+e1 = Moving myself here is the best that has happened to me.
+@41-10 = I'm super excited. (a woman says "emocionadísima")
+p = estoy = I am · emocionadísimo = super excited
++ No me aguanto las ganas. = I don't endure myself the desires. (= I can't wait.)
++ Estoy muy emocionado. = I'm very excited.
+e0 = Tomorrow I go myself to Puerto Rico! I'm super excited.
+e1 = I'm super excited with the project.
+@41-11 = I can't leave of smiling. (= I can't stop smiling.)
+p = no puedo = I can't · dejar de = leave of · sonreír = smiling
+e0 = Since he called me, I can't leave of smiling.
+e1 = I can't leave of smiling, what day so pretty!
+@41-12 = I feel myself very fortunate. (a woman says "afortunada")
+p = me siento = I feel · muy afortunado = very fortunate
++ Tengo mucha suerte. = I have much luck.
+e0 = I have an incredible family; I feel myself very fortunate.
+e1 = I feel myself very fortunate of working in what pleases me.
+@41-13 = For end! (= At last!)
+p = por fin = for end
++ ¡Al fin! = To the end! (= At last!)
+e0 = For end arrived the Friday!
+e1 = For end I finished the thesis!
+@41-14 = What good news!
+p = qué = what · buena noticia = good news
++ ¡Qué notición! = What big news!
+e0 = Already did he go out of the hospital? What good news!
+e1 = What good news! One must celebrate.
+@41-15 = It was worth the pain. (= It was worth it.)
+p = valió = it was worth · la pena = the pain
++ Valió cada minuto. = It was worth each minute.
+e0 = I studied two years, but it was worth the pain.
+e1 = It was a long trip, but it was worth the pain.
+@41-16 = I don't fit of happiness. (= I'm bursting with happiness.)
+p = no quepo = I don't fit · de felicidad = of happiness
++ Estoy que reviento de alegría. = I'm that I burst of joy.
+e0 = They accepted me in the university! I don't fit of happiness.
+e1 = Since my niece was born, I don't fit of happiness.
+@41-17 = You gladdened me the day. (= You brightened my day.)
+p = me alegraste = you gladdened me · el día = the day
++ Me hiciste el día. = You made me the day. (= You made my day.)
+e0 = Thanks for the message, you gladdened me the day.
+e1 = What pretty detail! You gladdened me the day. (detalle = a thoughtful gesture)
+@41-18 = Everything is coming out of marvel. (= Everything is going wonderfully.)
+p = todo = everything · está saliendo = is coming out · de maravilla = of marvel
++ Todo va de lujo. = Everything goes of luxury. (= Everything is going great.)
+e0 = The new job, the house... everything is coming out of marvel.
+e1 = For now, everything is coming out of marvel.
+@41-19 = This, one must celebrate it!
+p = esto = this · hay que = one must · celebrarlo = celebrate it
++ ¡Hay que festejarlo! = One must celebrate it!
+e0 = They promoted you? This, one must celebrate it!
+e1 = This, one must celebrate it! I invite.
+@41-20 = Still I don't believe it to myself.
+p = todavía = still · no me lo creo = I don't believe it (for myself)
++ Siento que estoy soñando. = I feel that I'm dreaming.
+e0 = I won myself the prize! Still I don't believe it to myself.
+e1 = I live in front to the sea. Still I don't believe it to myself.
+D0 = Guess! They accepted me in the master's in San Juan.
+D1 = In seriousness? What good news! I gladden myself a lot for you!
+D2 = For end! I was carrying two years trying it.
+D3 = What joy! It was worth the pain all the effort.
+D4 = I'm happy of the life. I can't leave of smiling.
+D5 = One notices. And when do you go yourself?
+D6 = In March. I'm super excited.
+D7 = And your family, what do they say?
+D8 = They are delighted. My mom cried of joy.
+D9 = It makes me very happy to see you like that.
+D10 = I feel myself very fortunate. It's the best that has happened to me.
+D11 = Today I'm of very good humor also. Let's go to celebrate!
+
+## 42 v2
+@42-01 = I'm fed up. (a woman says "harta")
+p = estoy = I am · harto = fed up (literally: full)
++ Estoy hasta la coronilla. = I'm up to the crown. (= I've had it up to here.)
+e0 = I'm fed up of this traffic.
+e1 = I'm fed up of that nobody listens to me.
+c = I'm fed up. (Caribbean pronunciation of "harto")
+@42-02 = Already I don't endure more. (= I can't take it anymore.)
+p = ya no = already I don't · aguanto = endure · más = more
++ No soporto más. = I don't bear more.
++ Ya no puedo más. = Already I can't more.
+e0 = Already I don't endure more the noise of the construction.
+e1 = I need vacations, already I don't endure more.
+@42-03 = What rage! (= How infuriating!)
+x ¡Qué coraje!
+p = qué = what · rabia = rage
+x ¡Qué coraje! (Mexico, Caribbean)
+e0 = I lost the bus for a minute! What rage!
+e1 = What rage it gives me when they do that!
+cpr = What anger! (= How infuriating!)
+@42-04 = It takes me out of hinge. (= It drives me crazy.)
+p = me saca = it takes me out · de quicio = of hinge
+- Me pone de mal humor. = It puts me of bad humor. | Milder.
+e0 = It takes me out of hinge that she arrive late always.
+e1 = That noise takes me out of hinge.
+@42-05 = It can't be that...
+p = no puede ser = it can't be · que = that
++ Es increíble que... = It's incredible that...
+e0 = It can't be that another time there's no water.
+e1 = It can't be that it cost so much a coffee.
+@42-06 = Always it's the same.
+p = siempre = always · es lo mismo = it's the same
++ Otra vez lo mismo. = Another time the same.
+e0 = Always it's the same with this company.
+e1 = He promises and he doesn't fulfill. Always it's the same.
+@42-07 = It has me tired. (= It's wearing me out; a woman says "cansada")
+p = me tiene = it has me · cansado = tired
++ Me tiene agotado. = It has me exhausted.
++ Ya me está cansando. = Already it's tiring me.
+e0 = This job has me tired.
+e1 = So much bureaucracy has me tired.
+@42-08 = What annoyance!
+p = qué = what · fastidio = annoyance
++ ¡Qué lata! = What can! (= What a pain!)
+e0 = One must fill out another form? What annoyance!
+e1 = What annoyance, the system fell itself another time! (= crashed)
+@42-09 = This is the limit. (= This is the last straw.)
+p = esto es = this is · el colmo = the limit (the top)
++ Lo que me faltaba. = What was lacking to me. (= That's all I needed.)
+e0 = Now they charge me for the bag? This is the limit.
+e1 = This is the limit, I'm going to talk with the manager.
+@42-10 = Already I tired myself of... (= I'm tired of...)
+p = ya = already · me cansé = I tired myself · de = of
++ Estoy cansado de... = I'm tired of...
+e0 = Already I tired myself of waiting.
+e1 = Already I tired myself of being always I the one who calls.
+@42-11 = It's not fair.
+p = no es = it's not · justo = fair
++ Es injusto. = It's unfair.
+e0 = I made all the work and he carried himself the credit. It's not fair.
+e1 = It's not fair that we pay the same.
+@42-12 = Why always does it happen to me to me?
+p = por qué = why · siempre = always · me pasa = does it happen to me · a mí = to me
++ ¿Por qué a mí? = Why to me?
+e0 = It broke itself on me the umbrella. Why always does it happen to me to me?
+e1 = Why always does it happen to me to me? Another time I lost the keys!
+@42-13 = I'm that I explode. (= I'm about to explode.)
+p = estoy = I am · que exploto = that I explode
++ Estoy a punto de explotar. = I'm at point of exploding.
+e0 = Don't talk to me now, I'm that I explode.
+e1 = After of three hours in the line, I'm that I explode.
+@42-14 = It gives me a lot of anger. (= It makes me very angry.)
+p = me da = it gives me · mucho coraje = a lot of anger
++ Me da mucha rabia. = It gives me a lot of rage.
+e0 = It gives me a lot of anger that they lie.
+e1 = It gives me a lot of anger when they don't listen to me.
+@42-15 = I lost the patience.
+p = perdí = I lost · la paciencia = the patience
++ Se me acabó la paciencia. = The patience finished itself on me.
+e0 = He explained to me the same ten times and I lost the patience.
+e1 = I lost the patience and I hung up on him.
+@42-16 = Already I arrived to my limit.
+p = ya = already · llegué a = I arrived to · mi límite = my limit
++ Ya no doy más. = Already I don't give more.
++ He llegado a mi límite. = I have arrived to my limit.
+e0 = Three months like this... already I arrived to my limit.
+e1 = I feel it, but already I arrived to my limit.
+@42-17 = It's for turning oneself crazy. (= It's enough to drive you crazy.)
+p = es para = it's for · volverse loco = turning oneself crazy
++ Es desesperante. = It's maddening. (literally: it's despairing)
+e0 = Five offices for one only paper. It's for turning oneself crazy.
+e1 = This noise all the day is for turning oneself crazy.
+@42-18 = It boils me the blood. (= My blood boils.)
+p = me hierve = it boils me · la sangre = the blood
++ Me da muchísima rabia. = It gives me very much rage.
+e0 = When I see that, it boils me the blood.
+e1 = It boils me the blood that nobody make nothing.
+@42-19 = What was lacking to me! (= That's all I needed!)
+p = lo que = what · me faltaba = was lacking to me
++ ¡Nada más eso me faltaba! = Nothing more that was lacking to me!
+e0 = Now the light went itself? What was lacking to me!
+e1 = It rains and I don't bring umbrella. What was lacking to me!
+@42-20 = There's no one who endures him. (= He's unbearable. / It's unbearable.)
+p = no hay quien = there's no one who · lo aguante = endures him
++ Es insoportable. = It's unbearable.
+e0 = Since they promoted him, there's no one who endures him.
+e1 = With this heat there's no one who endures it.
+D0 = Already I don't endure more!
+D1 = What happened?
+D2 = I carry three weeks trying to change my plan of cellphone. I'm fed up.
+D3 = Another time? What annoyance!
+D4 = Each time that I call, they pass me with another person. Always it's the same.
+D5 = It takes me out of hinge when they make that.
+D6 = And today they charged me double. This is the limit.
+D7 = What rage! It's not fair.
+D8 = It can't be that a company so big work so badly.
+D9 = And what did you do?
+D10 = I lost the patience and I shouted to the agent. It gives me a lot of anger, but I felt myself bad after.
+D11 = I understand you. This has me tired to me also. Why always does it happen to us to us?
+
+## 43 v2
+@43-01 = What disappointment!
+p = qué = what · decepción = disappointment
++ ¡Qué chasco! = What letdown!
+e0 = They canceled the concert. What disappointment!
+e1 = What disappointment of movie!
+@43-02 = I expected more.
+p = esperaba = I expected · más = more
++ Me esperaba algo mejor. = I was expecting to myself something better.
+e0 = The hotel was fine, but I expected more.
+e1 = I expected more of him, the truth.
+@43-03 = I stayed myself with the desires. (= I was left wanting it.)
+p = me quedé = I stayed myself · con las ganas = with the desires
+e0 = The tickets finished themselves and I stayed myself with the desires.
+e1 = I wanted to try the dessert, but I stayed myself with the desires.
+@43-04 = What pity!
+p = qué = what · lástima = pity
++ ¡Qué pena! = What pain! (= What a shame!)
+e0 = You can't come? What pity!
+e1 = What pity that they closed that bookstore!
+@43-05 = It wasn't what I expected.
+p = no era = it wasn't · lo que = what · esperaba = I expected
++ Me lo imaginaba distinto. = I imagined it to myself different.
+e0 = The job wasn't what I expected.
+e1 = The city wasn't what I expected, but it pleased me.
+@43-06 = It gave me a lot of sadness. (= It made me very sad.)
+p = me dio = it gave me · mucha tristeza = a lot of sadness
++ Me puso muy triste. = It put me very sad.
+e0 = It gave me a lot of sadness to see the house empty.
+e1 = It gave me a lot of sadness that he didn't come.
+@43-07 = It disappointed me a little.
+p = me decepcionó = it disappointed me · un poco = a little
++ Me desilusionó un poco. = It disillusioned me a little.
+e0 = The truth, the end disappointed me a little.
+e1 = It disappointed me a little his answer.
+@43-08 = I had many expectations.
+p = tenía = I had · muchas expectativas = many expectations
++ Me hacía mucha ilusión. = It made me a lot of illusion. (= I was really looking forward to it.)
+e0 = I had many expectations with that trip.
+e1 = I had many expectations put on the project.
+@43-09 = What is one going to do to it? (= Oh well, what can you do?)
+p = qué = what · se le va a hacer = is one going to do to it
++ Así es la vida. = Like this is the life. (= That's life.)
+e0 = The flight canceled itself. What is one going to do to it? Tomorrow it will be.
+e1 = What is one going to do to it? Like that are the things.
+@43-10 = Another time it will be.
+p = otra vez = another time · será = it will be
++ La próxima será. = The next it will be.
+e0 = We didn't win, but another time it will be.
+e1 = Another time it will be, don't worry yourself.
+@43-11 = It left me a bad taste of mouth.
+p = me dejó = it left me · un mal sabor = a bad taste · de boca = of mouth
+e0 = The meeting left me a bad taste of mouth.
+e1 = The form in which everything ended left me a bad taste of mouth.
+@43-12 = I thought that it was going to be different.
+p = pensé que = I thought that · iba a ser = it was going to be · diferente = different
++ Me lo imaginaba de otra forma. = I imagined it to myself of another form.
+e0 = I thought that it was going to be different to live here.
+e1 = I thought that it was going to be different, but it's equal than the previous.
+@43-13 = What bad luck.
+p = qué = what · mala suerte = bad luck
+- Qué lástima. = What pity. | Pity, not bad luck.
+e0 = It rained the whole trip? What bad luck.
+e1 = What bad luck, exactly today it broke itself down.
+@43-14 = Nothing happens. (= It's fine. / No big deal.)
+p = no pasa = happens · nada = nothing
++ No te preocupes. = Don't worry yourself.
+e0 = —Pardon, I couldn't go. —Nothing happens.
+e1 = Nothing happens, already there will be another opportunity.
+@43-15 = It broke me the heart. (= It broke my heart.)
+p = me rompió = it broke me · el corazón = the heart
++ Me partió el alma. = It split me the soul.
+e0 = Seeing my dog sick broke me the heart.
+e1 = When he went himself, it broke me the heart.
+@43-16 = It wasn't at the height. (= It didn't live up to it.)
+p = no estuvo = it wasn't · a la altura = at the height
++ No cumplió las expectativas. = It didn't fulfill the expectations.
+e0 = The concert wasn't at the height.
+e1 = The food was fine, but it wasn't at the height of the price.
+@43-17 = It was a bucket of cold water.
+p = fue = it was · un balde = a bucket · de agua fría = of cold water
++ Fue como un baldazo de agua fría. = It was like a big bucketful of cold water.
+e0 = That they canceled the trip was a bucket of cold water.
+e1 = His answer was a bucket of cold water.
+@43-18 = I stayed myself with a bittersweet taste.
+p = me quedé = I stayed · con un sabor = with a... taste · agridulce = bittersweet
++ Tengo sentimientos encontrados. = I have found feelings. (= mixed feelings)
+e0 = We won, but I stayed myself with a bittersweet taste.
+e1 = It was pretty to say goodbye to each other, although I stayed myself with a bittersweet taste.
+@43-19 = The world came itself below on me. (= My world fell apart.)
+p = se me vino = came itself... on me · el mundo = the world · abajo = below
++ Me sentí destrozado. = I felt myself destroyed. | A woman says "destrozada".
+e0 = When they told me that no, the world came itself below on me.
+e1 = The world came itself below on me, but already I'm better.
+@43-20 = It painted better. (= It looked better.)
+p = pintaba = it painted (= it looked) · mejor = better
++ Prometía más. = It promised more.
+e0 = The movie painted better in the trailer.
+e1 = To the beginning it painted better, the truth.
+D0 = What such the trip to Tulum?
+D1 = The truth, it wasn't what I expected.
+D2 = In seriousness? What pity! What happened?
+D3 = It rained the five days. What bad luck.
+D4 = What disappointment! You had many expectations with that trip.
+D5 = Yes, I had many expectations. And the hotel... I expected more.
+D6 = And the ruins?
+D7 = They closed them for the storm. I stayed myself with the desires.
+D8 = I thought that it was going to be different in this era. (= at this time of year)
+D9 = I also. It left me a bad taste of mouth, but what is one going to do to it?
+D10 = Good, another time it will be.
+D11 = Yes. Nothing happens. The only that disappointed me a little was not seeing to the turtles.
+
+## 44 v2
+@44-01 = It worries me that...
+p = me preocupa = it worries me · que = that
++ Me inquieta que... = It unsettles me that...
+e0 = It worries me that she not be eating well.
+e1 = It worries me that we not arrive at time.
+@44-02 = I'm worried for... (a woman says "preocupada")
+p = estoy = I am · preocupado = worried · por = for
++ Me tiene preocupado... = ... has me worried.
+e0 = I'm worried for my dad, he doesn't answer.
+e1 = I'm worried for the exam of tomorrow.
+@44-03 = Are you well? (= Are you OK?)
+p = estás = are you · bien = well
++ ¿Todo bien? = All well?
+e0 = I see you pale. Are you well?
+e1 = Are you well? You carry a while quiet. (= You've been quiet for a while.)
+@44-04 = I notice you strange. (= You seem a bit off to me.)
+p = te noto = I notice you · raro = strange
++ Te veo distinto. = I see you different.
++ Te veo raro. = I see you strange.
+e0 = I notice you strange today. Did something happen?
+e1 = I notice you strange since the meeting.
+@44-05 = I have a bad presentiment. (= I have a bad feeling.)
+p = tengo = I have · un mal presentimiento = a bad presentiment
++ Me da mala espina. = It gives me bad thorn. (= Something seems off.)
+e0 = I don't know why, but I have a bad presentiment.
+e1 = I have a bad presentiment with that trip.
+@44-06 = Hopefully that it be nothing. (= I hope it's nothing.)
+p = ojalá que = hopefully · no sea nada = it be nothing
++ Esperemos que no sea nada. = Let's hope that it be nothing.
+e0 = They're going to make you studies? Hopefully that it be nothing.
+e1 = Hopefully that it be nothing serious.
+@44-07 = It gives me fear that... (= I'm afraid that...)
+p = me da miedo = it gives me fear · que = that
++ Temo que... = I fear that...
+e0 = It gives me fear that he sicken himself in the trip. (= I'm afraid he'll get sick)
+e1 = It gives me fear that she lose the job.
+@44-08 = Did something happen?
+p = pasó = did... happen · algo = something
++ ¿Qué pasó? = What happened?
+e0 = Did something happen? You have face of worry.
+e1 = You called me three times. Did something happen?
+@44-09 = It doesn't please me nothing how...
+p = no me gusta = it doesn't please me · nada = nothing · cómo = how
+- Me preocupa cómo... = It worries me how... | Worry, not dislike.
+e0 = It doesn't please me nothing how he's coughing.
+e1 = It doesn't please me nothing how he talks to you.
+@44-10 = You left me worried. (a woman says "preocupada")
+p = me dejaste = you left me · preocupado = worried
++ Me tenías preocupado. = You had me worried.
+e0 = You didn't answer me and you left me worried.
+e1 = Let me know when you arrive, because you left me worried.
+@44-11 = Have care. (= Be careful.)
+p = ten = have · cuidado = care
++ Cuidado. = Care. (= Careful.)
+e0 = Have care, the highway is wet.
+e1 = Have care with that dog.
+@44-12 = It's not for putting myself in, but... (= Not to meddle, but...)
+p = no es por = it's not for · meterme = putting myself in · pero = but
++ Perdona que me meta, pero... = Forgive that I put myself in, but...
+e0 = It's not for putting myself in, but are you sleeping well?
+e1 = It's not for putting myself in, but that boyfriend doesn't give me trust.
+@44-13 = Sure that you're well? (= Are you sure you're OK?)
+p = seguro que = sure that · estás bien = you're well
+e0 = Sure that you're well? You can tell me.
+e1 = Sure that you're well for driving?
+@44-14 = I'm with the soul in a thread. (= I'm worried sick.)
+p = estoy = I am · con el alma = with the soul · en un hilo = in a thread
++ Estoy muerto de preocupación. = I'm dead of worry. | A woman says "muerta".
+e0 = My daughter continues in the operating room and I'm with the soul in a thread.
+e1 = I'm with the soul in a thread until that she call.
+@44-15 = I don't stay myself calm until that... (a woman says "tranquila")
+p = no me quedo = I don't stay myself · tranquilo = calm · hasta que = until
+e0 = I don't stay myself calm until that you write to me.
+e1 = I don't stay myself calm until that the doctor see her.
+@44-16 = It doesn't give me good thorn. (= I don't have a good feeling about it.)
+p = no me da = it doesn't give me · buena espina = good thorn
++ Me da mala espina. = It gives me bad thorn.
+e0 = That deal doesn't give me good thorn.
+e1 = I don't know why, but it doesn't give me good thorn.
+@44-17 = It takes away from me the sleep. (= It keeps me up at night.)
+p = me quita = it takes away from me · el sueño = the sleep
++ No me deja dormir. = It doesn't let me sleep.
+e0 = The health of my dad takes away from me the sleep.
+e1 = The of the work takes away from me the sleep.
+@44-18 = Let me know in how much you know something. (= as soon as you know something)
+p = avísame = let me know · en cuanto = in how much (= as soon as) · sepas algo = you know something
++ Me cuentas apenas sepas algo. = You tell me barely you know something. (= as soon as)
+e0 = Luck with the results. Let me know in how much you know something.
+e1 = Let me know in how much you know something, at the hour that it be.
+@44-19 = Do you want that I go with you?
+p = quieres que = do you want that · vaya = I go · contigo = with you
++ ¿Te acompaño? = Do I accompany you?
+e0 = You have to go to the hospital? Do you want that I go with you?
+e1 = Do you want that I go with you? I don't have nothing to do.
+@44-20 = Hopefully everything comes out well. (= I hope everything goes well.)
+p = ojalá que = hopefully · todo = everything · salga bien = comes out well
++ Que todo salga bien. = That everything come out well.
+e0 = Tomorrow is the operation, no? Hopefully everything comes out well.
+e1 = Hopefully everything comes out well with the move.
+D0 = Hear, I notice you strange. Are you well?
+D1 = Yes, yes, all well.
+D2 = Sure that you're well? Did something happen?
+D3 = It's my mom. She's in the hospital and I'm worried for her.
+D4 = Oh, Pablo. What does she have?
+D5 = They're making her studies of the heart. It gives me fear that it be something serious.
+D6 = Hopefully that it be nothing.
+D7 = I have a bad presentiment. It doesn't please me nothing how she saw herself yesterday.
+D8 = It's not for putting myself in, but have you slept something?
+D9 = Almost nothing. I'm with the soul in a thread.
+D10 = It worries me that you sicken yourself you also. Have care to the drive.
+D11 = Thanks. I don't stay myself calm until that I talk with the doctor.
+
+## 45 v2
+@45-01 = I understand you perfectly.
+p = te entiendo = I understand you · perfectamente = perfectly
++ Sé lo que se siente. = I know what one feels. (= I know what it feels like.)
+e0 = I understand you perfectly, to me the same happened to me.
+e1 = I understand you perfectly, it's exhausting.
+@45-02 = I feel it a lot. (= I'm very sorry.)
+p = lo siento = I feel it (= I'm sorry) · mucho = a lot
++ Cuánto lo siento. = How much I feel it. (= I'm so sorry.)
+e0 = I found out myself of the of your grandfather. I feel it a lot.
+e1 = I feel it a lot, of truth.
+@45-03 = It must be very difficult.
+p = debe ser = it must be · muy difícil = very difficult
++ Me imagino lo duro que es. = I imagine myself the hard that it is.
+e0 = Looking after to your mom and working... it must be very difficult.
+e1 = It must be very difficult to be far of your children.
+@45-04 = You're not alone. (to a woman: "sola")
+p = no estás = you're not · solo = alone
++ Nos tienes a nosotros. = You have us to us.
+e0 = You're not alone, here we are all.
+e1 = What you feel is normal; you're not alone.
+@45-05 = Here I am for what you need.
+p = aquí estoy = here I am · para lo que = for what · necesites = you need
++ Para lo que necesites. = For what you need.
+e0 = Call me when you want. Here I am for what you need.
+e1 = Here I am for what you need, of day or of night.
+@45-06 = It's normal that you feel yourself like this.
+p = es normal = it's normal · que te sientas = that you feel · así = like this
++ Es lógico que te sientas así. = It's logical that you feel yourself like this.
+e0 = After of a breakup, it's normal that you feel yourself like this.
+e1 = It's normal that you feel yourself like this; it was an enormous change.
+@45-07 = I imagine myself how you feel yourself.
+p = me imagino = I imagine · cómo = how · te sientes = you feel
++ Me pongo en tu lugar. = I put myself in your place.
+e0 = I imagine myself how you feel yourself after of that news.
+e1 = I imagine myself how you feel yourself; I would be equal.
+@45-08 = What situation so difficult. (= What a difficult situation.)
+p = qué situación = what situation · tan difícil = so difficult
++ Qué momento tan duro. = What moment so hard.
+e0 = Your dads separate themselves? What situation so difficult.
+e1 = What situation so difficult, I don't know what I would do.
+@45-09 = Take yourself your time.
+p = tómate = take (for yourself) · tu tiempo = your time
++ Sin prisa. = Without hurry.
+e0 = There's no hurry, take yourself your time.
+e1 = Take yourself your time to return to the work.
+@45-10 = My most felt condolence. (= My deepest condolences.)
+p = mi más = my most · sentido = felt · pésame = condolence
+- Lo siento muchísimo. = I feel it very much. | Not specific to a death.
+e0 = I found out myself of the of your father. My most felt condolence.
+e1 = My most felt condolence to all the family.
+@45-11 = If you want to talk, here I am.
+p = si quieres = if you want · hablar = to talk · aquí estoy = here I am
++ Si necesitas desahogarte, llámame. = If you need to unburden yourself, call me.
+e0 = You don't have to tell me nothing, but if you want to talk, here I am.
+e1 = If you want to talk, here I am, yes?
+@45-12 = Don't blame yourself.
+p = no te culpes = don't blame yourself
++ No fue tu culpa. = It wasn't your fault.
+e0 = Don't blame yourself, you made all that you could.
+e1 = Don't blame yourself for something that didn't depend of you.
+@45-13 = You're going to go out forward. (= You'll get through this.)
+p = vas a = you're going to · salir adelante = go out forward
++ Esto también va a pasar. = This also is going to pass.
+e0 = You're strong. You're going to go out forward.
+e1 = You're going to go out forward, as always.
+@45-14 = Spirit! (= Hang in there!)
+p = ánimo = spirit (= courage)
++ ¡Fuerza! = Strength!
+e0 = Spirit! Already little lacks.
+e1 = Much spirit with the exam.
+@45-15 = I send you a very strong hug.
+p = te mando = I send you · un abrazo = a... hug · muy fuerte = very strong
++ Un abrazo enorme. = An enormous hug.
+e0 = I send you a very strong hug to you and to your family.
+e1 = I can't go, but I send you a very strong hug.
+@45-16 = Unburden yourself. (= Let it out.)
+p = desahógate = unburden yourself
++ Saca todo lo que tengas adentro. = Take out all that you have inside.
+e0 = Calm, unburden yourself. I listen to you.
+e1 = Unburden yourself, because for that we are.
+@45-17 = You're in all your right. (= You have every right.)
+p = estás = you are · en todo tu derecho = in all your right
++ Es completamente válido. = It's completely valid.
+e0 = Angry? You're in all your right.
+e1 = You're in all your right of feeling yourself like that.
+@45-18 = What you feel is valid.
+p = lo que = what · sientes = you feel · es válido = is valid
++ Tiene sentido que te sientas así. = It has sense that you feel yourself like this.
+e0 = Don't judge yourself; what you feel is valid.
+e1 = What you feel is valid, although others don't understand it.
+@45-19 = I don't want not even to imagine myself...
+p = no me quiero = I don't want (myself) · ni = even · imaginar = to imagine
++ Ni me lo imagino. = Not even do I imagine it to myself.
+e0 = I don't want not even to imagine myself what you lived.
+e1 = I don't want not even to imagine myself the scare that you carried yourself. (= that you got)
+@45-20 = Little to little you're going to be better.
+p = poco a poco = little to little · vas a estar = you're going to be · mejor = better
++ Con el tiempo va a doler menos. = With the time it's going to hurt less.
+e0 = It hurts now, but little to little you're going to be better.
+e1 = Give yourself time; little to little you're going to be better.
+D0 = I don't know what to do. They fired me yesterday.
+D1 = I feel it a lot, Marta. What situation so difficult.
+D2 = Twelve years in that company. I feel that everything was my fault.
+D3 = Don't blame yourself. They fired to half department.
+D4 = Already I know, but I feel myself lost.
+D5 = It's normal that you feel yourself like this. I imagine myself how you feel yourself.
+D6 = And with the children and the mortgage...
+D7 = It must be very difficult. But you're not alone.
+D8 = Thanks. I needed to hear that.
+D9 = Take yourself your time to think. I understand you perfectly; to me it happened, it makes five years. (= five years ago)
+D10 = And if you want to talk, here I am. Here I am for what you need.
+D11 = Thanks, of truth.
+D12 = You're going to go out forward. Spirit!
+
+## 46 v2
+@46-01 = Forgive me.
+p = perdóname = forgive me
++ Perdón. = Pardon. (= Sorry.)
+e0 = Forgive me, I didn't want to shout to you.
+e1 = Forgive me, I mistook myself with you.
+@46-02 = I ask you apologies. (= I apologize to you.)
+p = te pido = I ask you · disculpas = apologies
++ Te pido perdón. = I ask you forgiveness.
+e0 = I ask you apologies for what I said yesterday.
+e1 = I ask you apologies, it wasn't well.
+@46-03 = It was without wanting. (= It was an accident.)
+p = fue = it was · sin querer = without wanting (to)
++ No fue a propósito. = It wasn't to purpose.
+e0 = Oh, pardon! It was without wanting.
+e1 = I stepped on you, but it was without wanting.
+@46-04 = It wasn't my intention.
+p = no fue = it wasn't · mi intención = my intention
++ No lo hice con mala intención. = I didn't make it with bad intention.
+e0 = It wasn't my intention to offend you.
+e1 = If it bothered you, pardon; it wasn't my intention.
+@46-05 = You have reason, I passed myself. (= You're right, I went too far.)
+p = tienes razón = you have reason (= you're right) · me pasé = I passed myself
++ Me excedí. = I exceeded myself.
+e0 = You have reason, I passed myself with the comment.
+e1 = You have reason, I passed myself. It doesn't return to happen.
+@46-06 = It's not going to return to happen. (= It won't happen again.)
+p = no va a = it's not going to · volver a pasar = return to happen
++ No se repetirá. = It won't repeat itself.
+e0 = I arrived late another time, I know it. It's not going to return to happen.
+e1 = I ask you apologies. It's not going to return to happen.
+@46-07 = Forgive, what shame. (= Sorry, how embarrassing.)
+p = perdona = forgive · qué vergüenza = what shame
+- Perdona la molestia. = Forgive the bother. | For bothering someone, not for letting them down.
+e0 = Forgive, what shame, it forgot itself on me completely. (= Sorry, how embarrassing, I completely forgot.)
+e1 = Oh, forgive, what shame, I made you wait.
+@46-08 = Excuse me for...
+p = discúlpame = excuse me · por = for
++ Perdona por... = Forgive for...
+e0 = Excuse me for not answering yesterday.
+e1 = Excuse me for the confusion.
+@46-09 = I put in the leg. (= I put my foot in it.)
+p = metí = I put in · la pata = the leg (an animal's leg)
++ Me equivoqué. = I mistook myself.
+e0 = I told her the of the surprise party. I put in the leg.
+e1 = I put in the leg with my boss.
+@46-10 = It was my fault.
+p = fue = it was · mi culpa = my fault
++ La culpa es mía. = The fault is mine.
+e0 = Don't throw the fault to him, it was my fault.
+e1 = It was my fault, I didn't review the date.
+@46-11 = Do you forgive me?
+p = me perdonas = do you forgive me
+e0 = I was a fool. Do you forgive me?
+e1 = Do you forgive me? I invite you a coffee.
+@46-12 = I don't have excuse.
+p = no tengo = I don't have · excusa = excuse
++ No hay excusa. = There's no excuse.
+e0 = It forgot itself on me your birthday. I don't have excuse.
+e1 = I don't have excuse, only I ask you forgiveness.
+@46-13 = Pardon for the lateness.
+p = perdón = pardon · por la tardanza = for the lateness
++ Perdón por llegar tarde. = Pardon for arriving late.
+e0 = Pardon for the lateness, there was a lot of traffic.
+e1 = Good days to all, pardon for the lateness.
+@46-14 = How can I fix it?
+p = cómo = how · lo puedo arreglar = can I fix it
++ ¿Qué puedo hacer para compensarte? = What can I make to compensate you?
+e0 = I know that I failed you. How can I fix it?
+e1 = How can I fix it? Tell me what you need.
+@46-15 = I regret a lot what happened.
+p = lamento = I regret · mucho = a lot · lo que pasó = what happened
++ Siento mucho lo ocurrido. = I feel a lot the occurred.
+e0 = I regret a lot what happened in the meeting.
+e1 = Ma'am, I regret a lot what happened with your order.
+@46-16 = I passed myself of the line. (= I crossed the line.)
+p = me pasé = I passed myself · de la raya = of the line
++ Me excedí. = I exceeded myself.
+e0 = What I told you yesterday... I passed myself of the line. Pardon.
+e1 = I know that I passed myself of the line.
+@46-17 = I feel myself very bad for...
+p = me siento = I feel · muy mal = very bad · por = for
++ Me apena mucho lo de... = It pains me a lot the of...
+e0 = I feel myself very bad for what happened.
+e1 = I feel myself very bad for having left you planted. (= stood you up)
+@46-18 = I feel it of heart. (= I'm truly sorry.)
+p = lo siento = I feel it (= I'm sorry) · de corazón = of heart
++ Lo siento muchísimo. = I feel it very much.
+e0 = I didn't want to hurt you. I feel it of heart.
+e1 = I feel it of heart, of truth.
+@46-19 = I hope that you can forgive me.
+p = espero que = I hope that · me puedas perdonar = you can forgive me
++ Ojalá me perdones. = Hopefully you forgive me.
+e0 = I know that I failed you. I hope that you can forgive me.
+e1 = I hope that you can forgive me some day.
+@46-20 = There's no justification.
+p = no hay = there's no · justificación = justification
++ No tiene justificación. = It has no justification.
+e0 = I arrived late another time. There's no justification.
+e1 = I know that it was bad; there's no justification.
+D0 = Pardon for the lateness. Do you carry a lot waiting? (= Have you been waiting long?)
+D1 = Forty minutes, Andrés. And it's the third time.
+D2 = You have reason, I passed myself. I don't have excuse.
+D3 = And the week past you told to Ana the of my work.
+D4 = Oh, yes. I put in the leg. It was without wanting, I thought that already she knew it.
+D5 = I felt myself very bad.
+D6 = It wasn't my intention. I ask you apologies, of truth.
+D7 = It's fine...
+D8 = It was my fault. Excuse me for everything.
+D9 = Only I want that you take me in serious.
+D10 = I know it. It's not going to return to happen. How can I fix it?
+D11 = Forgive me. Do you forgive me? The dinner goes for my account.
+
+## 47 v2
+@47-01 = Don't worry yourself. (= Don't worry.)
+p = no te preocupes = don't worry (yourself)
++ Tranquilo. = Calm. (= Relax.) | To a woman: "Tranquila".
+e0 = —Pardon for arriving late. —Don't worry yourself.
+e1 = Don't worry yourself, to whomever it happens.
+@47-02 = Already it passed. (= It's over now.)
+p = ya = already · pasó = it passed
++ Eso ya quedó atrás. = That already stayed behind. (= That's behind us now.)
+e0 = Already it passed, one must not give it more turns. (= no need to go over it again)
+e1 = Already it passed, now we go forward.
+@47-03 = It's all fine. (= Everything is fine.)
+p = está = it is · todo bien = all fine
++ Todo bien. = All fine.
+e0 = Of truth, it's all fine between us.
+e1 = It's all fine, don't worry yourself.
+@47-04 = I forgive you.
+p = te perdono = I forgive you
+e0 = It hurt me a lot, but I forgive you.
+e1 = I forgive you, but I need time.
+@47-05 = Forget it.
+p = olvídalo = forget it
++ Ya olvídalo. = Already forget it. (= Just forget it.)
+e0 = Forget it, already it doesn't matter.
+e1 = —Still are you angry? —No, forget it.
+@47-06 = There's no resentment. (= No hard feelings.)
+p = no hay = there's no · rencor = resentment
++ Sin rencores. = Without resentments.
+e0 = Calm, there's no resentment.
+e1 = We argued, but there's no resentment.
+@47-07 = Erasure and new account. (= Clean slate.)
+p = borrón = erasure (a smudge rubbed out) · y = and · cuenta nueva = new account
++ Empecemos de cero. = Let's start from zero.
+e0 = Good, erasure and new account, does it seem to you?
+e1 = After of talking it, we made erasure and new account.
+@47-08 = All we mistake ourselves. (= We all make mistakes.)
+p = todos = all (of us) · nos equivocamos = we mistake ourselves
++ Errar es humano. = To err is human.
+e0 = Don't be so hard with you; all we mistake ourselves.
+e1 = All we mistake ourselves some time.
+@47-09 = I appreciate that you say it to me.
+p = agradezco = I appreciate · que me lo digas = that you say it to me
++ Gracias por ser sincero. = Thanks for being sincere. | To a woman: "sincera".
+e0 = It doesn't please me what happened, but I appreciate that you say it to me.
+e1 = I appreciate that you say it to me you and not another person.
+@47-10 = Already I'm not angry. (= I'm not angry anymore.) (a woman says "enojada")
+p = ya no = already I'm not · estoy = I am · enojado = angry
++ Ya se me pasó. = Already it passed itself on me. (= I'm over it.)
+e0 = Already I'm not angry, of truth.
+e1 = Already I'm not angry, but it hurt me.
+c = Already I'm not angry. ("bravo" = angry in PR/DR)
+@47-11 = The important is that you gave yourself account. (= that you realized)
+p = lo importante = the important · es que = is that · te diste cuenta = you gave yourself account
+e0 = The important is that you gave yourself account and you said it.
+e1 = All we fail. The important is that you gave yourself account.
+@47-12 = Already it's forgotten.
+p = ya = already · está olvidado = it's forgotten
++ Ni me acuerdo. = Not even do I remember myself.
+e0 = Don't worry yourself for the of the other day; already it's forgotten.
+e1 = Already it's forgotten, in serious.
+@47-13 = I know that you didn't make it to purpose.
+p = sé que = I know that · no lo hiciste = you didn't make it · a propósito = to purpose
++ Sé que fue sin querer. = I know that it was without wanting. (= an accident)
+e0 = I know that you didn't make it to purpose, nothing happens. (= it's fine)
+e1 = It bothered me, but I know that you didn't make it to purpose.
+@47-14 = It hurt me, but...
+p = me dolió = it hurt me · pero = but
++ Me afectó, pero... = It affected me, but...
+e0 = It hurt me, but I understand why you made it.
+e1 = It hurt me, but already I overcame it. (= I got over it)
+@47-15 = Thanks for apologizing yourself.
+p = gracias = thanks · por disculparte = for apologizing (yourself)
++ Valoro tu disculpa. = I value your apology.
+e0 = Thanks for apologizing yourself, it signifies a lot.
+e1 = I know that it's not easy. Thanks for apologizing yourself.
+@47-16 = Passed water doesn't move mill. (= Water under the bridge.)
+p = agua pasada = passed water · no mueve = doesn't move · molino = mill
++ Eso ya quedó atrás. = That already stayed behind.
+e0 = That was, it makes years. Passed water doesn't move mill. (= Water under the bridge.)
+e1 = Forget it, passed water doesn't move mill.
+@47-17 = The past, past. (= The past is the past.)
+p = lo pasado = the past (thing) · pasado = past
++ Lo que pasó, ya pasó. = What happened, already passed.
+e0 = Already we talked, and the past, past.
+e1 = The past, past. Let's start of new.
+@47-18 = Don't give it more turns. (= Stop going over it.)
+p = no le des = don't give it · más vueltas = more turns
++ Ya no pienses en eso. = Already don't think in that.
+e0 = Already I forgave you; don't give it more turns.
+e1 = Don't give it more turns, nothing serious happened.
+@47-19 = Already I overcame it. (= I'm over it.)
+p = ya = already · lo superé = I overcame it
++ Ya lo dejé atrás. = Already I left it behind.
+e0 = Calm, already I overcame it.
+e1 = It hurt me in its moment, but already I overcame it.
+@47-20 = I thank you the sincerity.
+p = te agradezco = I thank you · la sinceridad = (for) the sincerity
++ Valoro mucho que me lo digas. = I value a lot that you tell it to me.
+e0 = It wasn't easy to say it to me. I thank you the sincerity.
+e1 = I thank you the sincerity; that says a lot of you.
+D0 = Carla, I wanted to ask you forgiveness for what I said in the dinner.
+D1 = Thanks for apologizing yourself. I appreciate that you say it to me.
+D2 = It was a stupid comment. I was of bad humor.
+D3 = It hurt me, but I know that you didn't make it to purpose.
+D4 = Still are you angry?
+D5 = No, already I'm not angry. Already it passed.
+D6 = I feel myself terrible.
+D7 = Don't worry yourself. All we mistake ourselves.
+D8 = Then do you forgive me?
+D9 = I forgive you. The important is that you gave yourself account.
+D10 = Erasure and new account?
+D11 = Erasure and new account. It's all fine. There's no resentment.
+
+## 48 v2
+@48-01 = Very, very many thanks. (= Thank you so much.)
+p = muchísimas = very, very many · gracias = thanks
++ Muchas gracias. = Many thanks.
+e0 = Very many thanks for coming.
+e1 = Very many thanks for the gift!
+@48-02 = I thank it to you a lot. (= I really appreciate it.)
+p = te lo agradezco = I thank it to you · mucho = a lot
++ Te lo agradezco de corazón. = I thank it to you of heart.
+e0 = I thank it to you a lot, you saved me the day.
+e1 = Thanks for helping me with the move, I thank it to you a lot.
+@48-03 = I don't know how to thank you.
+p = no sé = I don't know · cómo = how · agradecerte = to thank you
+e0 = You looked after to my dog a month. I don't know how to thank you.
+e1 = I don't know how to thank you all that you did.
+@48-04 = You're a sun. (= You're a sweetheart.)
+p = eres = you are · un sol = a sun
++ Eres un amor. = You're a love.
+e0 = You brought me soup? You're a sun.
+e1 = Thanks for thinking in me, you're a sun.
+@48-05 = Thanks for being there.
+p = gracias = thanks · por estar = for being · ahí = there
++ Gracias por apoyarme. = Thanks for supporting me.
+e0 = It was a difficult year. Thanks for being there.
+e1 = Thanks for being there always.
+@48-06 = You saved me.
+p = me salvaste = you saved me
++ Me salvaste la vida. = You saved me the life. (= You saved my life.)
+e0 = You saved me! I didn't have charger.
+e1 = You saved me the life with that loan.
+@48-07 = How kind.
+p = qué = how · amable = kind
++ Muy amable. = Very kind.
+e0 = You kept me the place? How kind.
+e1 = How kind of your part.
+@48-08 = A thousand thanks.
+p = mil = a thousand · gracias = thanks
++ Un millón de gracias. = A million thanks.
+e0 = A thousand thanks for everything!
+e1 = A thousand thanks for letting me know.
+@48-09 = I owe you one.
+p = te debo = I owe you · una = one
++ Te debo un favor. = I owe you a favor.
+e0 = Thanks for covering me the shift. I owe you one.
+e1 = I owe you one, in serious.
+@48-10 = You didn't have for what. (= You didn't have to.)
+p = no tenías = you didn't have · por qué = for what
++ No te hubieras molestado. = You shouldn't have bothered yourself.
+e0 = A gift for me? You didn't have for what.
+e1 = Oh, you didn't have for what to bother yourself.
+@48-11 = Of nothing. (= You're welcome.)
+p = de = of · nada = nothing
++ Por nada. = For nothing. (= You're welcome.)
+e0 = —Thanks for the help. —Of nothing.
+e1 = Of nothing, for that we are.
+c = At the order. (= At your service.)
+@48-12 = With much pleasure. (= My pleasure.)
+p = con = with · mucho gusto = much pleasure
++ Con gusto. = With pleasure.
+e0 = —Thanks for carrying me. —With much pleasure.
+e1 = With much pleasure, when you want.
+@48-13 = There's no of what. (= Don't mention it.)
+p = no hay = there's no(thing) · de qué = of what (to thank)
++ No es nada. = It's nothing.
+e0 = —Thanks for the coffee. —There's no of what.
+e1 = There's no of what, it was a pleasure.
+@48-14 = Thanks to you.
+p = gracias = thanks · a ti = to you
++ Al contrario, gracias a ti. = To the contrary, thanks to you.
+e0 = —Thanks for inviting me. —Thanks to you for coming!
+e1 = No, thanks to you.
+@48-15 = I'm very grateful. (a woman says "agradecida")
+p = estoy = I am · muy = very · agradecido = grateful
+- Les estoy eternamente agradecido. = I am eternally grateful to you all. | Much stronger, to a group.
+e0 = I'm very grateful with all you all.
+e1 = I'm very grateful for the opportunity.
+@48-16 = You wouldn't have bothered yourself. (= You shouldn't have.)
+p = no te hubieras = you wouldn't have (yourself) · molestado = bothered
++ No tenías que hacerlo. = You didn't have to do it.
+e0 = Flowers! You wouldn't have bothered yourself.
+e1 = Oh, you wouldn't have bothered yourself, how lovely.
+@48-17 = It was a huge detail. (= Such a thoughtful gesture.)
+p = fue = it was · un detallazo = a huge detail (a big thoughtful gesture)
++ Fue un gesto precioso. = It was a precious gesture.
+e0 = The of the card was a huge detail. Thanks.
+e1 = That you carried me to the airport was a huge detail.
+@48-18 = I remain eternally grateful to you. (a woman says "agradecida")
+p = te quedo = I remain (to you) · eternamente = eternally · agradecido = grateful
++ Nunca voy a olvidar lo que hiciste. = Never am I going to forget what you did.
+e0 = Without your help I wouldn't have achieved it. I remain eternally grateful to you.
+e1 = I remain eternally grateful to you for everything.
+@48-19 = God pay it to you. (= May God repay you.)
+p = Dios = God · te lo pague = (may he) pay it to you
++ Que Dios te bendiga. = That God bless you. (= May God bless you.)
+e0 = Many thanks, ma'am. God pay it to you.
+e1 = God pay it to you, of truth.
+@48-20 = This doesn't forget itself on me. (= I won't forget this.)
+p = esto = this · no se me olvida = doesn't forget itself on me
+- Te lo voy a devolver. = I'm going to give it back to you. | A promise to repay, not to remember.
+e0 = Thanks for covering me. This doesn't forget itself on me.
+e1 = This doesn't forget itself on me; I owe you a big one.
+D0 = Take, I brought you this from Puerto Rico. (= Here)
+D1 = A gift for me? You didn't have for what! How kind.
+D2 = It's to thank you for looking after to my plants.
+D3 = There's no of what. It was a pleasure.
+D4 = And for picking up my mail. You saved me with the of the bank.
+D5 = With much pleasure, of truth.
+D6 = I don't know how to thank you. I owe you one.
+D7 = You don't owe me nothing. You're a sun.
+D8 = Good, I thank it to you a lot equal.
+D9 = Very many thanks for the gift! It's precious.
+D10 = Of nothing. And thanks for being there always.
+D11 = Thanks to you. I'm very grateful of having you as neighbor.
+
+## 49 v2
+@49-01 = We had an argument.
+p = tuvimos = we had · una discusión = an argument
++ Discutimos. = We argued.
+e0 = My brother and I had a strong argument.
+e1 = We had an argument for the money.
+@49-02 = We fought ourselves for...
+p = nos peleamos = we fought (with each other) · por = for
++ Discutimos por... = We argued for...
+e0 = We fought ourselves for a silliness.
+e1 = We fought ourselves for who washed the dishes.
+@49-03 = We don't put ourselves of agreement. (= We can't agree.)
+p = no nos ponemos = we don't put ourselves · de acuerdo = of agreement
++ No llegamos a un acuerdo. = We don't arrive to an agreement.
++ No podemos ponernos de acuerdo. = We can't put ourselves of agreement.
+e0 = We don't put ourselves of agreement over where to live.
+e1 = We carry hours and we don't put ourselves of agreement.
+@49-04 = One must talk it. (= We have to talk it over.)
+p = hay que = one must · hablarlo = talk it
++ Tenemos que hablar. = We have to talk.
+e0 = This isn't going to fix itself alone, one must talk it.
+e1 = One must talk it with calm.
+@49-05 = Each one has his part of reason. (= Each of you is partly right.)
+p = cada uno = each one · tiene = has · su parte = his part · de razón = of reason (= of being right)
++ Los dos tienen algo de razón. = The two have something of reason. (= Both are a bit right.)
+e0 = I listened to the two, and each one has his part of reason.
+e1 = Each one has his part of reason; one must yield.
+@49-06 = I felt myself attacked. (a woman says "atacada")
+p = me sentí = I felt (myself) · atacado = attacked
+- Me sentí juzgado. = I felt myself judged. | Judged, not attacked.
+e0 = When you said that in front of all, I felt myself attacked.
+e1 = I don't know if it was your intention, but I felt myself attacked.
+@49-07 = You don't listen to me.
+p = no me escuchas = you don't listen to me
++ No me estás oyendo. = You're not hearing me.
++ No me estás escuchando. = You're not listening to me.
+e0 = I have said it to you a thousand times, but you don't listen to me.
+e1 = That's the problem: you don't listen to me.
+@49-08 = What bothered me was...
+p = lo que = what · me molestó = bothered me · fue = was
+- Lo que me dolió fue... = What hurt me was... | Hurt, not bothered.
+e0 = What bothered me was that you didn't let me know.
+e1 = What bothered me was the tone, not what you said.
+@49-09 = Let's look for a middle point.
+p = busquemos = let's look for · un punto medio = a middle point
++ Lleguemos a un acuerdo. = Let's arrive to an agreement.
+e0 = You want beach and I mountain. Let's look for a middle point.
+e1 = Let's look for a middle point that serves to us to the two.
+@49-10 = I don't want to fight myself.
+p = no quiero = I don't want · pelear = to fight
++ No quiero discutir. = I don't want to argue.
+e0 = Look, I don't want to fight myself with you.
+e1 = I don't want to fight myself, only I want to understand.
+@49-11 = Let's calm ourselves a little.
+p = calmémonos = let's calm ourselves · un poco = a little
++ Tranquilos. = Calm. (to several people)
+e0 = Let's calm ourselves a little and we talk it tomorrow.
+e1 = Listen (you all), let's calm ourselves a little.
+@49-12 = I understand your stance.
+p = entiendo = I understand · tu postura = your stance
++ Entiendo tu posición. = I understand your position.
+e0 = I understand your stance, but I don't share it.
+e1 = I understand your stance; now listen to mine.
+@49-13 = Like this we're not going to arrive to nothing. (= We won't get anywhere like this.)
+p = así = like this · no vamos a = we're not going to · llegar a nada = arrive to nothing
++ Esto no va a ningún lado. = This doesn't go to no side. (= isn't going anywhere)
+e0 = If we continue shouting, like this we're not going to arrive to nothing.
+e1 = Like this we're not going to arrive to nothing; better let's stop.
+@49-14 = Let's make the peaces. (= Let's make peace.)
+p = hagamos = let's make · las paces = the peaces (= peace)
++ Ya no peleemos. = Already let's not fight ourselves.
+e0 = Already it was enough. Let's make the peaces.
+e1 = Let's make the peaces, yes? I miss you.
+@49-15 = Let's leave it like this.
+p = dejémoslo = let's leave it · así = like this
++ Dejemos el tema. = Let's leave the subject.
+e0 = We're not going to be of agreement. Let's leave it like this.
+e1 = Let's leave it like this for today.
+@49-16 = The things went themselves out of control.
+p = las cosas = the things · se salieron = went themselves out · de control = of control
++ Se nos fue de las manos. = It went itself on us of the hands. (= It got out of hand.)
+e0 = We started talking and the things went themselves out of control.
+e1 = The things went themselves out of control in the meeting.
+@49-17 = One must put the cards on the table.
+p = hay que = one must · poner = put · las cartas = the cards · sobre la mesa = on the table
++ Hablemos con toda franqueza. = Let's talk with all frankness.
+e0 = To solve this, one must put the cards on the table.
+e1 = One must put the cards on the table of one time. (= once and for all)
+@49-18 = We said things that we didn't feel.
+p = dijimos = we said · cosas = things · que no sentíamos = that we didn't feel
++ Se nos fue la boca. = The mouth went itself on us. (= Our mouths ran away with us.)
+e0 = We were angry and we said things that we didn't feel.
+e1 = The two of us said things that we didn't feel.
+@49-19 = It's not what you said, but how you said it.
+p = no es = it's not · lo que dijiste = what you said · sino = but (rather) · cómo lo dijiste = how you said it
+- Lo que me molestó fue el tono. = What bothered me was the tone. | Names only the tone.
+e0 = You had reason, but it's not what you said, but how you said it.
+e1 = It's not what you said, but how you said it, in front of all.
+@49-20 = We need to clarify the things. (= We need to clear things up.)
+p = necesitamos = we need · aclarar = to clarify · las cosas = the things
++ Hay que hablar claro. = One must talk clear.
+e0 = After of the of yesterday, we need to clarify the things.
+e1 = We need to clarify the things before of continuing.
+D0 = What happens to you? You're very serious. (= What's wrong?)
+D1 = I had a strong argument with Javier last night.
+D2 = Why?
+D3 = We fought ourselves for the vacations. We don't put ourselves of agreement.
+D4 = And what happened exactly?
+D5 = What bothered me was that he decided without asking me. I felt myself attacked when I told him something.
+D6 = And he, what does he say?
+D7 = That I don't listen to him. And I tell him: no, you don't listen to me.
+D8 = At the best each one has his part of reason.
+D9 = It can be. To the end I told him: let's calm ourselves a little, like this we're not going to arrive to nothing.
+D10 = One must talk it with calm. Look for (you two) a middle point.
+D11 = Yes. Today I'm going to tell him: I don't want to fight myself, let's make the peaces.
+
+## 50 v2
+@50-01 = I prefer that not... (= I'd rather you didn't...)
+p = prefiero = I prefer · que no = that not
++ Te pido que no... = I ask you that not...
+e0 = I prefer that you not talk of that with my family.
+e1 = I prefer that you not call me to the work.
+@50-02 = That doesn't seem good to me.
+p = eso = that · no me parece = doesn't seem... to me · bien = good (right)
++ No estoy de acuerdo con eso. = I'm not of agreement with that.
+e0 = You read my messages? That doesn't seem good to me.
+e1 = That doesn't seem good to me, and I say it to you with affection.
+@50-03 = I need my space.
+p = necesito = I need · mi espacio = my space
++ Necesito estar sola un rato. = I need to be alone a while. | Said by a woman; a man says "solo".
+e0 = I'm not angry, only I need my space.
+e1 = I need my space some days.
+@50-04 = I don't feel myself comfortable with that. (a woman says "cómoda")
+p = no me siento = I don't feel (myself) · cómodo = comfortable · con eso = with that
++ No me siento bien con eso. = I don't feel myself well with that.
+e0 = I don't feel myself comfortable with that, I prefer to not make it.
+e1 = Thanks, but I don't feel myself comfortable with that.
+@50-05 = Up to here I arrive. (= This is as far as I go.)
+p = hasta aquí = up to here · llego = I arrive (I go)
++ Ya no más. = Already no more.
+e0 = I helped you many times, but up to here I arrive.
+e1 = With this, up to here I arrive.
+@50-06 = This time I can't.
+p = esta vez = this time · no puedo = I can't
++ Ahora no puedo. = Now I can't.
+e0 = Always I help you, but this time I can't.
+e1 = This time I can't, I feel it.
+@50-07 = I ask you that you respect... (= I ask you to respect...)
+p = te pido = I ask you · que respetes = that you respect
++ Respeta..., por favor. = Respect..., please.
++ Te estoy pidiendo que respetes... = I'm asking you that you respect...
+e0 = I ask you that you respect my decisions.
+e1 = I ask you that you respect my schedule.
+@50-08 = It's not negotiable.
+p = no es = it's not · negociable = negotiable
++ Eso no se discute. = That, one doesn't discuss. (= That's not up for debate.)
+e0 = The Sundays are for my family. It's not negotiable.
+e1 = I feel it, but that is not negotiable.
+@50-09 = That is matter of mine. (= That's my business.)
+p = eso es = that is · asunto mío = matter of mine
++ Eso es cosa mía. = That is thing of mine.
+e0 = With whom I go out? That is matter of mine.
+e1 = Thanks for worrying yourself, but that is matter of mine.
+@50-10 = Please, don't talk to me like that.
+p = por favor = please · no me hables = don't talk to me · así = like that
+- No me grites. = Don't shout at me. | Only about volume.
+e0 = Please, don't talk to me like that, I haven't lacked to you to the respect.
+e1 = Please, don't talk to me like that in front of the children.
+@50-11 = I need that you let me know before. (= I need you to let me know first.)
+p = necesito que = I need that · me avises = you let me know · antes = before
++ Avísame con tiempo. = Let me know with time.
+e0 = If you're going to come, I need that you let me know before.
+e1 = I need that you let me know before of bringing guests.
+@50-12 = Now isn't good moment.
+p = ahora = now · no es = isn't · buen momento = good moment
++ Ahora no puedo. = Now I can't.
+e0 = Now isn't good moment, do we talk it tomorrow?
+e1 = Forgive, now isn't good moment.
+@50-13 = I love you, but...
+p = te quiero = I love you (I want you) · pero = but
++ Te aprecio, pero... = I appreciate you, but... | Less intimate.
+e0 = I love you, but I can't lend you more money.
+e1 = I love you, but I need that you respect my decision.
+@50-14 = Already I told it to you. (= I already told you.)
+p = ya = already · te lo dije = I told it to you
+- Te lo repito. = I repeat it to you. | You're saying it again now.
+e0 = Already I told it to you: I'm not going to go.
+e1 = Already I told it to you several times.
+@50-15 = I'm not going to change of opinion. (= change my mind)
+p = no voy a = I'm not going to · cambiar = change · de opinión = of opinion
++ Mi decisión está tomada. = My decision is taken.
+e0 = You can insist, but I'm not going to change of opinion.
+e1 = I thought it well and I'm not going to change of opinion.
+@50-16 = I'm going to ask you that... (= I'm going to ask you to...)
+p = te voy a pedir = I'm going to ask you · que = that
++ Por favor, te pido que... = Please, I ask you that...
+e0 = I'm going to ask you that you not call me after of the ten.
+e1 = I'm going to ask you that you lower the voice.
+@50-17 = I don't think to... (= I don't intend to...)
+p = no pienso = I don't think (= I don't intend) to
++ No tengo ninguna intención de... = I don't have any intention of...
+e0 = I don't think to work free.
+e1 = I don't think to argue another time the same.
+@50-18 = I feel it, but no. (= I'm sorry, but no.)
+p = lo siento = I feel it (= I'm sorry) · pero no = but no
++ Te agradezco, pero no. = I thank you, but no.
+e0 = Lend you the car another time? I feel it, but no.
+e1 = I feel it, but no. Already I decided it.
+@50-19 = Like this, no. (= Not like this.)
+p = así = like this · no = no
++ De esta forma, no. = Of this form, no.
+e0 = We can talk, but like this, no.
+e1 = Like this no, please. When you calm yourself, we talk it.
+@50-20 = That already is passing oneself. (= That's going too far.)
+p = eso = that · ya es = already is · pasarse = passing oneself
++ Eso es demasiado. = That is too much.
+e0 = Reading my messages... that already is passing oneself.
+e1 = A joke is fine, but that already is passing oneself.
+D0 = My daughter, and when do you marry yourself? Already you have thirty-five years. (= you're 35)
+D1 = Aunt, I love you, but that is matter of mine.
+D2 = Only I worry myself for you.
+D3 = I know it. But I prefer that you not talk of that in each meal.
+D4 = Oh, how delicate. (= how touchy)
+D5 = Please, don't talk to me like that. I don't feel myself comfortable with that.
+D6 = Good, good. (= OK, OK.) Hear, can I stay myself in your house the end of week?
+D7 = This time I can't. And I need that you let me know before, not the same day.
+D8 = But I'm your aunt!
+D9 = Already I told it to you, aunt. I ask you that you respect my space.
+D10 = And if you think it better?
+D11 = I'm not going to change of opinion. Now isn't good moment, do we talk it another day?

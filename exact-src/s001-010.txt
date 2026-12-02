@@ -1,0 +1,2 @@
+// Exact-English pass. Rule: the English says exactly what the Spanish says (tense, person, meaning).
+// Idioms: natural English first, literal words in brackets. Alternatives: + = accepted, - = related but different (shown, not accepted).

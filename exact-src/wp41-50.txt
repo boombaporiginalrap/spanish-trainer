@@ -1,0 +1,1358 @@
+## P41 v2
+@P41-01 = I call to make an appointment.
+p = llamo = I call · para hacer = to make · una cita = an appointment
++ Quisiera agendar una cita. = I would like to schedule an appointment.
++ Estoy llamando para hacer una cita. = I'm calling to make an appointment.
+e0 = Good afternoons, I call to make an appointment.
+e1 = I call to make an appointment for a cleaning dental.
+@P41-02 = What days do you have available?
+p = qué días = what days · tiene = do you have · disponibles = available
++ ¿Cuándo tiene lugar? = When do you have place? (= room)
+e0 = This week, what days do you have available?
+e1 = What days do you have available in the afternoon?
+@P41-03 = Do you have something more early?
+p = tiene = do you have · algo = something · más temprano = more early
++ ¿Hay algo antes? = Is there something before?
+e0 = Do you have something more early? I work at the ten.
+e1 = Do you have something more early this week?
+@P41-04 = It stays well for me. (= That works for me.)
+p = me queda bien = it stays well for me
++ Perfecto, ese día. = Perfect, that day.
+e0 = The Thursday at the four stays well for me.
+e1 = Yes, it stays well for me; note it down for me.
+@P41-05 = To name of...
+p = a nombre de = to name of
+- Me llamo... = I call myself... | Introduces you; may not be the booking name.
+e0 = To name of Jordan Lee.
+e1 = To name of my husband, Daniel Park.
+@P41-06 = I spell it for you.
+p = se lo deletreo = I spell it for you
++ ¿Se lo deletreo? = Do I spell it for you?
+e0 = It's a difficult surname; I spell it for you.
+e1 = I spell it for you: jota, o, erre... (= J, O, R...)
+@P41-07 = My number is...
+p = mi número = my number · es = is
++ Mi celular es... = My cellphone is...
+e0 = My number is fifty-five, twelve, thirty-four...
+e1 = My number is the same of WhatsApp.
+@P41-08 = I need to change my appointment.
+p = necesito = I need · cambiar = to change · mi cita = my appointment
++ ¿Puedo mover mi cita? = Can I move my appointment?
+e0 = I need to change my appointment of the Friday.
+e1 = I need to change my appointment; it arose to me something. (= something came up)
+@P41-09 = I would like to cancel my appointment.
+p = quisiera = I would like · cancelar = to cancel · mi cita = my appointment
+- No voy a poder ir. = I'm not going to be able to go. | Says you can't come; doesn't formally cancel.
+e0 = I would like to cancel my appointment of tomorrow.
+e1 = I would like to cancel my appointment; is there charge?
+@P41-10 = Must one leave advance? (= a deposit)
+p = hay que = must one · dejar = leave · anticipo = advance (deposit)
++ ¿Se paga algo para reservar? = Does one pay something to reserve?
+e0 = To set apart, must one leave advance?
+e1 = Must one leave advance or do I pay there?
+@P41-11 = Can you send me the confirmation?
+p = me puede mandar = can you send me · la confirmación = the confirmation
+- ¿Me llega un mensaje? = Does a message arrive to me? | Asks if one comes automatically.
+e0 = Can you send me the confirmation by WhatsApp?
+e1 = Can you send me the confirmation to the mail?
+@P41-12 = It cut itself the call. (= The call dropped.)
+p = se cortó = it cut itself · la llamada = the call
++ Se cayó la llamada. = It fell itself the call.
+e0 = Hello, pardon, it cut itself the call.
+e1 = It cut itself the call; we were scheduling an appointment.
+@P41-13 = One doesn't hear well. (= I can't hear well.)
+p = no se escucha = one doesn't hear · bien = well
++ Se oye muy mal. = One hears very badly.
+e0 = Pardon, one doesn't hear well. Do you repeat me?
+e1 = One doesn't hear well; I return to call you in a moment.
+@P41-14 = With whom do I have the pleasure? (= Who am I speaking with?)
+p = con quién = with whom · tengo = do I have · el gusto = the pleasure
+- ¿Me dice su nombre? = Do you tell me your name? | Blunter.
+e0 = Many thanks. With whom do I have the pleasure?
+e1 = With whom do I have the pleasure, for if I return to call?
+@P41-15 = What do I have to take?
+p = qué = what · tengo que = do I have to · llevar = take (bring)
++ ¿Necesito llevar algo? = Do I need to take something?
+e0 = For the appointment, what do I have to take?
+e1 = What do I have to take? Identification?
+@P41-16 = Could you communicate me with...? (= put me through to...)
+p = me podría comunicar = could you communicate me (connect me) · con = with
++ ¿Me pasa con...? = Do you pass me with...?
+e0 = Could you communicate me with the area of billing?
+e1 = Could you communicate me with the doctor Ruiz?
+@P41-17 = I wanted to confirm my appointment.
+p = quería = I wanted · confirmar = to confirm · mi cita = my appointment
++ Llamo para confirmar mi cita. = I call to confirm my appointment.
+e0 = Good afternoons, I wanted to confirm my appointment of tomorrow.
+e1 = I wanted to confirm my appointment of the ten.
+@P41-18 = Is there list of waiting? (= a waiting list)
+p = hay = is there · lista = list · de espera = of waiting
+- ¿Me avisa si se libera algo? = Do you let me know if something frees itself? | A personal favor, not a list.
+e0 = There's no place? Is there list of waiting?
+e1 = Is there list of waiting for if someone cancels?
+@P41-19 = Can you return me the call? (= call me back)
+p = me puede devolver = can you return me · la llamada = the call
++ ¿Me puede llamar después? = Can you call me after?
+e0 = If he/she isn't, can you return me the call?
+e1 = Can you return me the call to this number?
+@P41-20 = Do you attend the Saturdays? (= Are you open?)
+p = atienden = do you (all) attend · los sábados = the Saturdays
++ ¿Abren los sábados? = Do you open the Saturdays?
+e0 = I work between week. Do you attend the Saturdays?
+e1 = Do you attend the Saturdays in the morning?
+D0 = Clinic Dental Sonrisa, good afternoons.
+D1 = Good afternoons. I call to make an appointment for a cleaning.
+D2 = With pleasure. I have a space the Tuesday at the eleven.
+D3 = Do you have something more early? What days do you have available?
+D4 = The Monday at the eight.
+D5 = The Monday at the eight stays well for me.
+D6 = To name of whom?
+D7 = To name of Jordan Lee. I spell it for you: jota, o, erre, de, a, ene. (= J, O, R, D, A, N)
+D8 = Perfect. A phone?
+D9 = My number is fifty-five, forty, twelve, eighty. Must one leave advance?
+D10 = No. If you cancel with less of 24 hours, one charges.
+D11 = Understood. Can you send me the confirmation by WhatsApp?
+D12 = Clear. Arrive ten minutes before.
+D13 = Many thanks. With whom do I have the pleasure?
+H0 = Hello? / Yes? (answering the phone)
+H1 = Do you allow me a moment? (= Can you hold a moment?)
+H2 = Do you spell me your surname?
+H3 = I have a space the Tuesday at the eleven.
+H4 = I confirm to you a day before.
+H5 = Arrive ten minutes before.
+H6 = If you cancel with less of 24 hours, one charges.
+W0 = the appointment
+W1 = to schedule | Also: apartar, reservar, sacar turno
+W2 = available
+W3 = to spell
+W4 = the confirmation
+W5 = to cancel
+W6 = to reprogram (= to reschedule)
+W7 = the advance (= deposit) | Also: el abono
+W8 = to dial (= to call) | Also: llamar
+W9 = the line (= phone line)
+
+## P42 v2
+@P42-01 = Help, please!
+p = ayuda = help · por favor = please
++ ¡Auxilio! = Aid! (= Help!)
++ ¡Socorro! = Succor! (= Help!)
+x ¡Auxilio! / ¡Socorro!
+e0 = Help, please! Someone call to an ambulance!
+e1 = Help, please! My friend fell himself.
+@P42-02 = Call to an ambulance! (to several people)
+p = llamen = call (you all) · a una ambulancia = to an ambulance
++ ¡Que alguien llame a una ambulancia! = That someone call to an ambulance!
+e0 = Call to an ambulance, fast!
+e1 = Call to an ambulance; I stay myself with him.
+@P42-03 = I'm in the street..., corner with...
+p = estoy en = I'm in · la calle = the street · esquina con = corner with
++ Estoy en... entre... y... = I'm in... between... and...
+e0 = I'm in the street Eight, corner with the avenue Liberty. (= I'm on Eighth Street, at the corner of Liberty Avenue.)
+e1 = I'm in the street Sucre, corner with the avenue Bolívar.
+@P42-04 = There's a person wounded.
+p = hay = there is · una persona = a person · herida = wounded (injured)
++ Hay un herido. = There's a wounded (one).
+e0 = There was a crash and there's a person wounded.
+e1 = There's a person wounded in the floor; he doesn't move himself.
+@P42-05 = There's a fire.
+p = hay = there is · un incendio = a fire
+- Se está quemando una casa. = It's burning itself a house. | Names what's burning.
+e0 = There's a fire in the building of in front.
+e1 = There's a fire in the kitchen of a restaurant.
+@P42-06 = I don't know the address exact.
+p = no sé = I don't know · la dirección = the address · exacta = exact
+- No sé bien dónde estoy. = I don't know well where I am. | You're lost, not just missing the address.
+e0 = I don't know the address exact, but I'm in front of a bank.
+e1 = I don't know the address exact; I send you my location.
+@P42-07 = I'm in front of...
+p = estoy = I am · frente a = in front of (facing)
+- Estoy junto a... = I'm next to... | Beside, not facing.
+e0 = I'm in front of the church of the square.
+e1 = I'm in front of a pharmacy big, in the avenue.
+@P42-08 = He/She is breathing, but is unconscious.
+es Está respirando, pero está inconsciente.
+x Está respirando, pero está inconsciente.
+p = está respirando = he/she is breathing · pero = but · está inconsciente = is unconscious
++ Respira, pero está inconsciente. = He/She breathes, but is unconscious. | Also correct; a little shorter.
++ Respira, pero no responde. = He/She breathes, but doesn't respond.
+e0 = He breathes, but he's unconscious since it makes two minutes.
+e1 = Yes, he breathes, but he's unconscious.
+@P42-09 = How much does it take in arriving the ambulance? (= How long until it arrives?)
+p = cuánto tarda = how much does... take · en llegar = in arriving · la ambulancia = the ambulance
++ ¿Cuánto falta para que llegue la ambulancia? = How much is missing for that arrive the ambulance?
++ ¿Cuánto tiempo falta para que llegue la ambulancia? = How much time is missing for that arrive the ambulance?
++ ¿Cuánto tarda la ambulancia en llegar? = How much does the ambulance take in arriving?
++ ¿Cuánto tiempo hasta que llegue la ambulancia? = How much time until that arrive the ambulance?
+- ¿Ya viene la ambulancia? = Already comes the ambulance? | Yes/no; doesn't ask how long.
+e0 = How much does it take in arriving the ambulance? He's bleeding.
+e1 = Please, how much does it take in arriving the ambulance?
+@P42-10 = What do I do while they arrive?
+p = qué hago = what do I do · mientras = while · llegan = they arrive
++ ¿Qué debo hacer hasta que lleguen? = What must I do until that they arrive?
++ ¿Qué hago hasta que lleguen? = What do I do until that they arrive?
+- ¿Qué hago ahora? = What do I do now? | Just now, not until they come.
+e0 = What do I do while they arrive? Do I move him?
+e1 = I don't know first aids. What do I do while they arrive?
+@P42-11 = I speak little Spanish.
+p = hablo = I speak · poco = little · español = Spanish
++ No hablo bien español. = I don't speak well Spanish.
+e0 = Pardon, I speak little Spanish. More slowly, please.
+e1 = I speak little Spanish; is there someone that speak English?
+@P42-12 = He's drowning himself. (= He's choking / drowning; ahogarse means both)
+p = se está ahogando = he's drowning himself (= choking / drowning)
+- No puede respirar. = He can't breathe. | Any cause.
+e0 = He's drowning himself with the food! (= choking)
+e1 = He's drowning himself in the pool!
+@P42-13 = I believe that it's a heart attack.
+p = creo que = I believe that · es = it's · un infarto = a heart attack (an infarct)
++ Creo que le dio un ataque al corazón. = I believe that it gave him an attack to the heart.
+e0 = It hurts him the chest and the arm; I believe that it's a heart attack.
+e1 = I believe that it's a heart attack. He has sixty years.
+@P42-14 = My number is this, for if it cuts itself. (= in case we get cut off)
+p = mi número = my number · es este = is this · por si se corta = for if it cuts itself
++ Le dejo mi número. = I leave you my number.
+e0 = My number is this, for if it cuts itself: five, five...
+e1 = One hears badly. My number is this, for if it cuts itself.
+@P42-15 = Already they arrived, thanks.
+p = ya llegaron = already they arrived · gracias = thanks
++ Ya están aquí. = Already they're here.
+e0 = Already they arrived, thanks. I hang up.
+e1 = Already they arrived, thanks for your help.
+@P42-16 = Please, hurry yourselves. (to several people)
+p = por favor = please · apúrense = hurry yourselves
++ ¡Rápido, por favor! = Fast, please!
+e0 = Already he doesn't respond. Please, hurry yourselves.
+e1 = Please, hurry yourselves, he's bleeding a lot.
+@P42-17 = I'm sending you my location.
+p = le estoy mandando = I'm sending you · mi ubicación = my location
++ Le comparto mi ubicación. = I share to you my location.
+e0 = I don't know the address. I'm sending you my location.
+e1 = I'm sending you my location by message.
+@P42-18 = It's a boy. (= a child)
+p = es = it's · un niño = a boy (child)
+- Es una niña. = It's a girl. | For a girl.
+e0 = It's a child, of some five years.
+e1 = It's a child! He fell himself of the window.
+@P42-19 = There are more people wounded.
+p = hay = there are · más personas = more people · heridas = wounded (injured)
++ Hay varios heridos. = There are several wounded.
+e0 = It was a big crash; there are more people wounded.
+e1 = There are more people wounded in the other car.
+@P42-20 = He's losing a lot of blood.
+p = está perdiendo = he's losing · mucha sangre = a lot of blood
+- No para de sangrar. = He doesn't stop of bleeding. | About it not stopping, not the amount.
+e0 = I'm pressing on him, but he's losing a lot of blood.
+e1 = He's losing a lot of blood of the leg!
+D0 = 911, which is your emergency?
+D1 = There's a person wounded. A sir fell himself in the street. I speak little Spanish.
+D2 = It's fine. Where do you find yourself?
+D3 = I don't know the address exact. I'm in front of the church of the square.
+D4 = Between what streets?
+D5 = I'm in the street Eight, corner with the avenue Liberty. (= I'm on Eighth Street, at the corner of Liberty Avenue.)
+D6 = Does the person breathe?
+D7 = He breathes, but he's unconscious. Before, it was hurting him the chest. I believe that it's a heart attack.
+D8 = The ambulance goes on the way. Don't hang up.
+D9 = How much does it take in arriving the ambulance? What do I do while they arrive?
+D10 = Some eight minutes. Don't move him and keep the calm.
+D11 = Of agreement. My number is this, for if it cuts itself: five, five, four, two...
+D12 = Noted.
+D13 = (After) Already they arrived, thanks.
+H0 = 911, which is your emergency?
+H1 = Where do you find yourself? (= Where are you?)
+H2 = Between what streets?
+H3 = Does the person breathe?
+H4 = Don't move her. ("la persona" is feminine)
+H5 = Don't hang up.
+H6 = The ambulance goes on the way.
+H7 = Keep the calm.
+W0 = the 911 (= emergency number) | Also: 911 (PR, DR)
+W1 = the emergency
+W2 = the ambulance
+W3 = the firefighters
+W4 = the police
+W5 = wounded (= injured)
+W6 = unconscious
+W7 = the infarct (= heart attack)
+W8 = the first aids (= first aid)
+W9 = the location
+
+## P43 v2
+@P43-01 = Are you well? (= Are you OK?; usted)
+p = está = are you · bien = well
++ ¿Se encuentra bien? = Do you find yourself well?
+e0 = Ma'am, are you well? Did you hurt yourself?
+e1 = Are you well? Do you hear me?
+@P43-02 = Do you hear me?
+p = me escucha = do you hear me (listen to me)
++ ¿Me oye? = Do you hear me?
+e0 = Sir, do you hear me? Squeeze my hand.
+e1 = Do you hear me? Open the eyes.
+@P43-03 = Don't move yourself. (= Don't move; usted)
+p = no se mueva = don't move yourself
++ Quédese quieto. = Stay yourself still. | To a woman: "quieta".
+e0 = Don't move yourself; already comes the ambulance.
+e1 = Stay yourself still, don't move yourself.
+@P43-04 = Don't move him. (to several people)
+p = no lo muevan = don't (you all) move him
++ Déjenlo como está. = Leave him as he is.
+e0 = Don't move him! He can have something in the back.
+e1 = Don't move him until that arrive the ambulance.
+@P43-05 = Is someone a doctor?
+p = alguien = someone · es médico = is... a doctor
++ ¿Hay algún doctor aquí? = Is there some doctor here?
+e0 = Is someone a doctor or nurse?
+e1 = Please! Is someone a doctor?
+@P43-06 = Already comes the ambulance. (= It's on its way.)
+p = ya viene = already comes · la ambulancia = the ambulance
+- Ya llamamos a la ambulancia. = Already we called to the ambulance. | Called; doesn't say it's coming.
+e0 = Calm, already comes the ambulance.
+e1 = Already comes the ambulance; hold out a little.
+@P43-07 = Calm, here I am. (to a woman: "Tranquila")
+p = tranquilo = calm · aquí estoy = here I am
++ Calma, no se preocupe. = Calm, don't worry yourself.
+e0 = Calm, here I am. You're not alone.
+e1 = Calm, here I am; breathe slowly.
+@P43-08 = Where does it hurt you?
+p = dónde = where · le duele = does it hurt you
++ ¿Qué le duele? = What hurts you?
+e0 = Where does it hurt you? In the leg?
+e1 = Don't move yourself. Where does it hurt you?
+@P43-09 = Press here with force.
+p = presione = press · aquí = here · con fuerza = with force
++ Apriete aquí. = Squeeze here.
+e0 = Take this rag and press here with force.
+e1 = Press here with force; don't let go.
+@P43-10 = Do you have some illness? (= medical condition)
+p = tiene = do you have · alguna enfermedad = some illness
+- ¿Toma algún medicamento? = Do you take some medication? | Medicines, not illnesses.
+e0 = Do you have some illness? Diabetes, something of the heart?
+e1 = Do you have some illness or do you take some medication?
+@P43-11 = Do you want that I call to someone?
+p = quiere que = do you want that · llame = I call · a alguien = to someone
+- ¿A quién le aviso? = To whom do I let know? | Assumes you will.
+e0 = Do you want that I call to someone? To your family?
+e1 = Do you want that I call to someone? Give me the number.
+@P43-12 = I saw it all.
+p = yo lo vi = I saw it · todo = all
++ Yo fui testigo. = I was witness.
+e0 = I saw it all: the car didn't brake.
+e1 = If you need a witness, I saw it all.
+@P43-13 = The car gave itself to the flight. (= fled the scene; hit-and-run)
+p = el carro = the car · se dio = gave itself · a la fuga = to the flight (escape)
++ El carro se fue. = The car went itself. (= left)
+e0 = They ran him over and the car gave itself to the flight.
+e1 = The car gave itself to the flight; it was red. (= fled the scene)
+c = The car gave itself to the flight. ("carro")
+@P43-14 = Ran him over a car. (= A car hit him, a pedestrian.)
+p = lo atropelló = ran him over · un carro = a car
++ Lo atropellaron. = They ran him over.
+e0 = Ran him over a car when he was crossing.
+e1 = Ran him over a car, it makes five minutes.
+c = {"all":"Ran him over a car. (\"carro\")"}
+@P43-15 = Make space, please.
+p = hagan = make (you all) · espacio = space · por favor = please
++ Háganse para atrás. = Make yourselves for behind. (= Move back.)
+e0 = Make space, please; he needs air.
+e1 = Make space, please! There comes the ambulance.
+@P43-16 = Stay with me.
+p = quédese = stay · conmigo = with me
+- No se duerma. = Don't sleep yourself. (= Don't fall asleep.) | About sleeping, not staying alert.
+e0 = Sir, open the eyes. Stay with me.
+e1 = Stay with me, already they almost arrive.
+@P43-17 = Look me. (= Look at me.)
+p = míreme = look me
++ Mire aquí. = Look here.
+e0 = Look me. Do you know where you are?
+e1 = Look me, please. Breathe with me.
+@P43-18 = Can you move the fingers?
+p = puede mover = can you move · los dedos = the fingers
+- ¿Siente las piernas? = Do you feel the legs? | Feeling, not moving.
+e0 = Don't raise yourself. (= Don't get up.) Can you move the fingers?
+e1 = Can you move the fingers of the feet? (= your toes)
+@P43-19 = Don't give him water. (to several people)
+p = no le den = don't (you all) give him · agua = water
++ No le den nada de tomar. = Don't give him nothing of drinking.
+e0 = Don't give him water! Wait to the ambulance.
+e1 = Don't give him water nor food yet.
+@P43-20 = I'm going to look for help.
+p = voy a buscar = I'm going to look for · ayuda = help
++ Ya vuelvo con ayuda. = Already I return with help.
+e0 = There's no signal. I'm going to look for help; don't move yourself.
+e1 = Stay yourself with him, I'm going to look for help.
+D0 = Sir! Are you well? Do you hear me?
+D1 = Yes... it hurts me a lot.
+D2 = Don't move yourself. Where does it hurt you?
+D3 = The leg... and the head.
+D4 = (To the people) Don't move him! Is someone a doctor?
+D5 = I'm a nurse. What happened?
+D6 = Ran him over a car, and the car gave itself to the flight.
+D7 = It bleeds on him the head. Press here with force.
+D8 = Calm, here I am. Already comes the ambulance. Do you have some illness?
+D9 = I'm diabetic.
+D10 = Do you want that I call to someone?
+D11 = To my daughter, please.
+D12 = Make yourselves to one side. Did you see what happened?
+D13 = Yes, I saw it all. Make space, please.
+H0 = Did you see what happened?
+H1 = How does the person call herself? (= What is the person's name?)
+H2 = How much time was he/she unconscious?
+H3 = Make yourselves to one side. (= Step aside.)
+H4 = We take him to the hospital general.
+H5 = Are you going to accompany him?
+H6 = Do you give me your data as witness?
+W0 = the wounded (one) (= injured person)
+W1 = to run over (hit a pedestrian)
+W2 = to give oneself to the flight (= to flee the scene)
+W3 = the witness
+W4 = to bleed
+W5 = the wound
+W6 = the paramedic
+W7 = to faint
+W8 = the stretcher
+W9 = the ambulance
+
+## P44 v2
+@P44-01 = It's trembling! (= an earthquake)
+p = está temblando = it's trembling (shaking)
++ ¡Es un temblor! = It's a tremor!
++ ¡Es un sismo! = It's an earthquake!
+x ¡Es un temblor! / ¡Es un sismo!
+e0 = It's trembling! Go out! (= Earthquake! Get out!)
+e1 = Do you feel? It's trembling!
+@P44-02 = Fire!
+p = fuego = fire
++ ¡Se está quemando! = It's burning itself!
+e0 = Fire! Go out, all!
+e1 = Fire in the kitchen!
+@P44-03 = One must go out.
+p = hay que = one must · salir = go out
++ ¡Vámonos, salgan! = Let's go ourselves, go out!
+e0 = Fast, one must go out!
+e1 = One must go out by the stairs.
+@P44-04 = Don't use the elevator. (to several people)
+p = no usen = don't (you all) use · el elevador = the elevator
++ Por las escaleras, no el elevador. = By the stairs, not the elevator.
+e0 = Don't use the elevator! By the stairs.
+e1 = Don't use the elevator, can fail the light.
+@P44-05 = Where is the exit of emergency?
+p = dónde está = where is · la salida = the exit · de emergencia = of emergency
++ ¿Por dónde se sale? = By where does one go out?
+e0 = Excuse me, where is the exit of emergency?
+e1 = There's smoke. Where is the exit of emergency?
+@P44-06 = Where is the point of meeting?
+p = dónde es = where is · el punto = the point · de reunión = of meeting
++ ¿Dónde nos juntamos? = Where do we gather?
+e0 = Where is the point of meeting of this building?
+e1 = Already we went out. Where is the point of meeting?
+@P44-07 = It smells to smoke.
+p = huele = it smells · a humo = to smoke
++ Hay olor a quemado. = There's smell to burned.
+e0 = It smells to smoke in the hallway.
+e1 = Do you also feel that it smells to smoke?
+@P44-08 = Still there's people inside.
+p = todavía = still · hay gente = there's people · adentro = inside
++ Falta gente por salir. = It lacks people for going out.
+e0 = Still there's people inside, in the third floor!
+e1 = Still there's people inside; an older lady.
+@P44-09 = Is all the world well? (= Is everybody OK?)
+p = está = is · todo el mundo = all the world (= everybody) · bien = well
++ ¿Están todos bien? = Are all well?
+e0 = Is all the world well? Nobody hurt himself?
+e1 = Already it passed. Is all the world well?
+@P44-10 = Is it safe to enter again?
+p = es seguro = is it safe · volver a entrar = to enter again
++ ¿Ya podemos entrar? = Already can we enter?
+e0 = Is it safe to enter again or must one wait?
+e1 = Is it safe to enter again to the building?
+@P44-11 = There's a leak of gas.
+p = hay = there is · una fuga = a leak · de gas = of gas
++ Se está saliendo el gas. = It's going itself out the gas. (= The gas is leaking.)
+e0 = After of the tremor, there's a leak of gas in the kitchen.
+e1 = There's a leak of gas; nobody turn on nothing.
+@P44-12 = Is there alert of tsunami?
+p = hay = is there · alerta = alert · de tsunami = of tsunami
+- ¿Hay que subir a zona alta? = Must one go up to high zone? | Asks what to do.
+e0 = We're in the beach. Is there alert of tsunami?
+e1 = Is there alert of tsunami or can we stay ourselves?
+@P44-13 = It cracked itself the wall.
+p = se cuarteó = it cracked itself · la pared = the wall
++ Se agrietó la pared. = It cracked itself the wall.
+e0 = With the tremor it cracked itself the wall of the living room.
+e1 = It cracked itself the wall; is it dangerous?
+@P44-14 = We're well, don't worry yourself.
+p = estamos bien = we're well · no te preocupes = don't worry (yourself)
++ Todos estamos bien. = All we are well.
+e0 = It was a strong tremor, but we're well, don't worry yourself.
+e1 = We're well, don't worry yourself; I call you later.
+@P44-15 = They went themselves the light and the water. (= The power and water went out.)
+p = se fueron = they went themselves · la luz = the light (power) · y el agua = and the water
++ No hay luz ni agua. = There's no light nor water.
+e0 = After of the earthquake they went themselves the light and the water.
+e1 = They went themselves the light and the water in all the neighborhood.
+@P44-16 = Crouch yourselves and cover yourselves! (to several people)
+p = agáchense = crouch yourselves · y cúbranse = and cover yourselves
+- ¡Todos abajo! = All below! | No "take cover".
+e0 = Crouch yourselves and cover yourselves below of the tables!
+e1 = Don't go out now! Crouch yourselves and cover yourselves!
+@P44-17 = Grab only the essential.
+p = agarren = grab (you all) · solo = only · lo esencial = the essential
++ Lleven solo lo necesario. = Take only the necessary.
+e0 = Fast! Grab only the essential: papers and medicines.
+e1 = Grab only the essential and go out.
+@P44-18 = Are there wounded?
+p = hay = are there · heridos = wounded (injured)
++ ¿Alguien se lastimó? = Did someone hurt themselves?
+e0 = Are there wounded? Does someone need help?
+e1 = Are there wounded in the third floor?
+@P44-19 = We have to distance ourselves from the building.
+p = tenemos que = we have to · alejarnos = distance ourselves · del edificio = from the building
+- Vámonos a un lugar abierto. = Let's go ourselves to an open place. | Says where to go.
+e0 = Can fall glasses. We have to distance ourselves from the building.
+e1 = We have to distance ourselves from the building, for if there are aftershocks.
+@P44-20 = Where is there a shelter?
+p = dónde hay = where is there · un albergue = a shelter
++ ¿Dónde hay un refugio? = Where is there a refuge?
+e0 = We can't return to house. Where is there a shelter?
+e1 = Where is there a shelter for families?
+D0 = It's trembling! One must go out!
+D1 = Go out with calm; don't run.
+D2 = Don't use the elevator! Where is the exit of emergency?
+D3 = By here, the staircase of the left.
+D4 = (Outside) Where is the point of meeting?
+D5 = In the parking. Distance yourselves from the windows.
+D6 = Is all the world well?
+D7 = It lacks the lady of the 402.
+D8 = (To the firefighters) Still there's people inside! And it smells to smoke in the hallway.
+D9 = We go for there. Don't return to the building until new notice.
+D10 = I believe that there's a leak of gas also. Is it safe to enter again later?
+D11 = First we review everything. There can be aftershocks.
+D12 = (By message to her mom) It was strong, but we're well, don't worry yourself.
+D13 = Thanks to God! Call me when you can.
+H0 = Is sounding the alarm of earthquake. (= The earthquake alarm is going off.)
+H1 = Go out with calm; don't run.
+H2 = Distance yourselves from the windows.
+H3 = Cover yourselves below of a table.
+H4 = Direct yourselves to the point of meeting.
+H5 = Don't return to the building until new notice.
+H6 = There can be aftershocks.
+W0 = the tremor (= earthquake) | Also: el sismo, el terremoto (strong earthquake)
+W1 = the replica (= aftershock)
+W2 = the alarm of earthquake (= earthquake alarm)
+W3 = the fire (a blaze)
+W4 = the smoke
+W5 = the exit of emergency (= emergency exit)
+W6 = the point of meeting (= meeting point) | Also: el punto de encuentro
+W7 = to evacuate
+W8 = the extinguisher | Also: el extinguidor
+W9 = the firefighters
+W10 = the hurricane
+
+## P45 v2
+@P45-01 = Leave me in peace! (= Leave me alone!)
+p = déjeme = leave me · en paz = in peace
+- ¡Váyase! = Go yourself away! | Tells them to leave.
+e0 = Leave me in peace! It doesn't interest me.
+e1 = Already I told you that no. Leave me in peace!
+@P45-02 = Don't touch me.
+p = no me toque = don't touch me
+- ¡Suélteme! = Release me! | They're already holding you.
+e0 = Don't touch me! Release me.
+e1 = Don't touch me, please.
+@P45-03 = Is following me a man. (= A man is following me.)
+p = me está siguiendo = is following me · un hombre = a man
++ Alguien me viene siguiendo. = Someone comes following me.
+e0 = Pardon, is following me a man from the corner.
+e1 = Is following me a man. Can I stay myself here a moment?
+@P45-04 = Can I stay myself here a moment?
+p = me puedo quedar = can I stay myself · aquí = here · un momento = a moment
++ ¿Puedo esperar aquí adentro? = Can I wait here inside?
+e0 = I don't feel myself safe. Can I stay myself here a moment?
+e1 = Can I stay myself here a moment until that arrive my taxi?
+@P45-05 = Call to the police! (to several people)
+p = llamen = call (you all) · a la policía = to the police
++ ¡Que alguien llame a la policía! = That someone call to the police!
+e0 = Call to the police! He wants to rob me!
+e1 = Please, call to the police.
+@P45-06 = Help! (urgent cry; literally: succor)
+p = socorro = help (succor)
++ ¡Auxilio! = Aid! (= Help!)
+e0 = Help! Help me (you all)!
+e1 = Help! Thief!
+@P45-07 = Thief!
+p = ladrón = thief
+- ¡Me robaron! = They robbed me! | Says what happened.
+e0 = Thief! He carried for himself my bag!
+e1 = Thief! Grab him!
+@P45-08 = Take, carry with you everything. (= Here, take everything.)
+p = tome = take (= here) · llévese = carry with you · todo = everything
++ Tome lo que quiera. = Take what you want.
+e0 = Take, carry with you everything, but don't make me nothing.
+e1 = It's fine, take, carry with you everything.
+@P45-09 = I don't want problems.
+p = no quiero = I don't want · problemas = problems
+- Ya me voy. = Already I go myself. (= I'm leaving.) | Says you're leaving.
+e0 = Calm, I don't want problems.
+e1 = I don't want problems; already I go myself.
+@P45-10 = I don't feel myself safe. (a woman says "segura")
+p = no me siento = I don't feel myself · seguro = safe
+- Me da miedo. = It gives me fear. | Fear, stronger.
+e0 = I don't feel myself safe in this street; better I ask for a taxi.
+e1 = I don't feel myself safe. Do you accompany me to the corner?
+@P45-11 = Do you accompany me until the door?
+p = me acompaña = do you accompany me · hasta la puerta = until the door
++ ¿Me acompaña afuera? = Do you accompany me outside?
+e0 = It's late. Do you accompany me until the door?
+e1 = Do you accompany me until the door of the taxi, please?
+@P45-12 = That isn't the route.
+p = esa no es = that isn't · la ruta = the route
++ Por aquí no es. = By here it isn't.
+e0 = Pardon, that isn't the route. Let's go by the avenue.
+e1 = That isn't the route that says the map.
+@P45-13 = Stop here, please; I lower myself. (= I'm getting out.)
+p = pare aquí = stop here · por favor = please · me bajo = I lower myself (get off)
++ Déjeme aquí, por favor. = Leave me here, please.
+e0 = Stop here, please; I lower myself.
+e1 = No, stop here, please; I lower myself right here.
+@P45-14 = I'm sharing my location to a friend.
+p = le estoy compartiendo = I'm sharing (to him) · mi ubicación = my location · a un amigo = to a friend
+- Mi familia sabe dónde estoy. = My family knows where I am. | No live location.
+e0 = I'm sharing my location to a friend, eh?
+e1 = Already I'm sharing my location to a friend.
+@P45-15 = They wanted to scam me. (= They tried to scam me.)
+p = me quisieron = they wanted (tried) · estafar = to scam (me)
++ Me intentaron engañar. = They tried to deceive me.
+e0 = In the ATM they wanted to scam me.
+e1 = They wanted to scam me with a bill false.
+@P45-16 = They're waiting me.
+p = me están esperando = they're waiting me
+- Me espera mi pareja. = Waits me my partner. | Names who.
+e0 = No, thanks, they're waiting me.
+e1 = They're waiting me in the corner; already I go myself.
+@P45-17 = Already I called to the police.
+p = ya = already · llamé = I called · a la policía = to the police
+- La policía ya viene. = The police already comes. | Doesn't say you called.
+e0 = Distance yourself. Already I called to the police.
+e1 = Already I called to the police; they come on the way.
+@P45-18 = That sir is bothering me.
+p = ese señor = that sir · me está molestando = is bothering me
++ Ese hombre no me deja en paz. = That man doesn't leave me in peace.
+e0 = Excuse me, that sir is bothering me.
+e1 = That sir is bothering me since it makes a while.
+@P45-19 = Can you order for me a taxi of trust?
+p = me puede pedir = can you order for me · un taxi = a taxi · de confianza = of trust (trustworthy)
++ ¿Conoce un taxi seguro? = Do you know a taxi safe?
+e0 = It's late. Can you order for me a taxi of trust?
+e1 = Can you order for me a taxi of trust, of a stand?
+@P45-20 = I'm going to report him. (or: report it)
+p = lo voy a denunciar = I'm going to report him (denounce)
++ Voy a poner una denuncia. = I'm going to put a report.
+e0 = If you don't return me the money, I'm going to report you.
+e1 = I'm going to report him with the police.
+D0 = Hear, gorgeous, to where do you go so alone?
+D1 = Leave me in peace!
+D2 = Calm, I only want to talk...
+D3 = Don't touch me! I don't want problems.
+D4 = (In a shop) Pardon, is following me a man. Can I stay myself here a moment?
+D5 = Clear, pass, stay yourself here. Are you well? Do you need help?
+D6 = I'm well, thanks, but I don't feel myself safe.
+D7 = I ask for you a taxi safe. Do you want that I call to the police?
+D8 = It doesn't make lack. Do you accompany me until the door when arrive the taxi?
+D9 = Of course. Better don't walk by there of night.
+D10 = (In the taxi) Pardon, that isn't the route.
+D11 = It's that there's traffic by the avenue.
+D12 = Let's go by the avenue, please. I'm sharing my location to a friend.
+D13 = As you say.
+H0 = Are you well? Do you need help?
+H1 = Pass, stay yourself here.
+H2 = Don't resist yourself.
+H3 = Grab him!
+H4 = Already comes the patrol.
+H5 = Better don't walk by there of night.
+H6 = I ask for you a taxi safe.
+W0 = the thief
+W1 = the assault (= mugging / holdup)
+W2 = the scam
+W3 = to follow
+W4 = to harass
+W5 = the patrol (= patrol car)
+W6 = the location
+W7 = safe
+W8 = the bill false (= counterfeit bill)
+W9 = the zone (= area / neighborhood)
+
+## P46 v2
+@P46-01 = Do you have...?
+p = tiene = do you have
++ ¿Le queda...? = Does... remain to you?
+e0 = Good ones, do you have batteries?
+e1 = Do you have ice?
+@P46-02 = Give me..., please.
+p = deme = give me · por favor = please
++ Me da... = You give me...
+e0 = Give me two liters of milk, please.
+e1 = Give me a soap and some cookies, please.
+@P46-03 = Do you change me this bill?
+p = me cambia = do you change me · este billete = this bill
++ ¿Tiene cambio de...? = Do you have change of...?
+e0 = Pardon, do you change me this bill of five hundred?
+e1 = Do you change me this bill? It's for the bus.
+@P46-04 = Do I owe you something more?
+p = le debo = do I owe you · algo más = something more
++ ¿Estamos bien? = Are we well?
+e0 = Do I owe you something more or is it fine like this?
+e1 = Take. Do I owe you something more?
+@P46-05 = Do you note it down for me? (= put it on my tab)
+p = me lo apunta = do you note it down for me
++ ¿Me fía? = Do you trust me? (= give it to me on credit) | Casual.
+x ¿Me fía? (familiar)
+e0 = Today I don't bring cash. Do you note it down for me?
+e1 = Do you note it down for me and I pay you the Friday?
+@P46-06 = Is it cold?
+p = está = is it · fría = cold
++ ¿Tiene frías? = Do you have cold ones?
+e0 = A beer, please. Is it cold?
+e1 = Is cold the water?
+@P46-07 = Do you open the Sundays?
+p = abre = do you open · los domingos = the Sundays
+- ¿Hasta qué hora abre? = Until what hour do you open? | Hours, not days.
+e0 = Neighbor, do you open the Sundays?
+e1 = Do you open the Sundays or do you rest?
+@P46-08 = Do you do recharges? (= phone top-ups)
+p = hace = do you do · recargas = recharges (top-ups)
++ ¿Vende saldo? = Do you sell balance?
+e0 = Do you do recharges of Claro?
+e1 = Do you do recharges? I need a hundred pesos of balance.
+@P46-09 = A little bag, please.
+p = una bolsita = a little bag · por favor = please
++ ¿Me la pone en una bolsa? = Do you put it for me in a bag?
+e0 = A little bag, please, that I didn't bring.
+e1 = Do you give me a little bag, please?
+cdr = A little bag, please. ("fundita")
+@P46-10 = That is all.
+p = eso es = that is · todo = all
++ Nada más. = Nothing more.
+e0 = That is all, thanks.
+e1 = Nothing more the bread. That is all.
+@P46-11 = Like this it's fine, thanks. (= keep the change)
+p = así = like this · está bien = it's fine · gracias = thanks
++ Quédese con el cambio. = Stay with the change.
+e0 = They're ninety; like this it's fine, thanks.
+e1 = No, no, like this it's fine, thanks, neighbor.
+@P46-12 = Do you give me a...? (= Could I have a...?)
+p = me da = do you give me · un = a
++ ¿Tiene...? = Do you have...?
+x ¿Tiene...?
+e0 = Do you give me a water, please?
+e1 = Good ones, do you give me a bread?
+@P46-13 = To how is...? (= How much is... today?)
+p = a cómo = to how (much) · está = is
++ ¿Cuánto cuesta...? = How much does... cost?
+e0 = To how is the kilo of tomato?
+e1 = To how is the avocado today?
+@P46-14 = Good ones, neighbor. (= Hi, neighbor.)
+p = buenas = good (day) · vecino = neighbor
++ Buenas, doña... = Good ones, Doña... (= Mrs....) | With her first name.
++ Buenas, don... = Good ones, Don... (= Mr....) | With his first name.
+x Buenas, doña / don... (by name)
+e0 = Good ones, neighbor, how does it go for you?
+e1 = Good ones, neighbor! The thing of always.
+@P46-15 = The same as yesterday.
+p = lo mismo = the same · que ayer = as yesterday
+- Lo de siempre. = The (thing) of always. | Your regular order, not yesterday's.
+e0 = Good ones, neighbor. The same as yesterday, please.
+e1 = Give me the same as yesterday: bread and milk.
+@P46-16 = Do... remain to you? (= Do you have any... left?)
+p = le quedan = do (they) remain to you
++ ¿Todavía tiene...? = Still do you have...?
+e0 = Does bread remain to you? (= Do you have any bread left?)
+e1 = Do eggs remain to you or did they already finish themselves?
+@P46-17 = In a little bit I bring you the bottle.
+p = ahorita = in a little bit (literally: right-now-ish) · le traigo = I bring you · el envase = the bottle (container)
++ Le dejo el envase después. = I leave you the bottle after.
+e0 = In a little bit I bring you the bottle, I live here to the side.
+e1 = I carry with me the Coke and in a little bit I bring you the bottle.
+@P46-18 = Already I didn't even remember myself that you closed early.
+p = ya ni = already... even · me acordaba = remember myself · que cerraba temprano = that you closed early
+- Llegué justo. = I arrived just (in time). | About timing, not forgetting.
+e0 = Oof, already I didn't even remember myself that you closed early the Sundays.
+e1 = Already I didn't even remember myself that you closed early. Thanks for attending me!
+@P46-19 = It lacks me a peso, do I bring it to you to the while?
+p = me falta = it lacks me · un peso = a peso · se lo traigo = do I bring it to you · al rato = to the while (= in a bit)
+- Le quedo a deber. = I stay owing you. | No time given.
+e0 = Oh, it lacks me a peso, do I bring it to you to the while?
+e1 = It lacks me a peso, do I bring it to you to the while? I live in front.
+@P46-20 = How have you been, Doña...?
+p = cómo = how · ha estado = have you been · doña = Doña (Mrs., with first name)
+- ¿Qué tal todo, don...? = What such everything, Don...? | Casual, to a man.
+e0 = How have you been, Doña Rosa? And your grandson?
+e1 = Good ones! How have you been, Doña Mari?
+D0 = Good ones, what do I give you?
+D1 = Good ones, neighbor. The same as yesterday: the bread. And, do you have batteries double A?
+D2 = Yes, how many?
+D3 = Give me four, please. And a soda. Is it cold?
+D4 = Well cold. Something more?
+D5 = Do you do recharges?
+D6 = Yes, of what company?
+D7 = Of Movistar, of a hundred. A little bag, please. That is all.
+D8 = They're a hundred eighty-five.
+D9 = Pardon, do you change me this bill of five hundred?
+D10 = Oh, I don't have change. Don't you have more small?
+D11 = I have two hundred. Like this it's fine, thanks.
+D12 = Thanks, neighbor. That it go well for you!
+H0 = What do I give you?
+H1 = Something more?
+H2 = I don't have change.
+H3 = Don't you have more small? (a smaller bill)
+H4 = It finished itself on me. (= I ran out.)
+H5 = It arrives tomorrow.
+H6 = They're eighty-five.
+W0 = the little store (= corner store) | Also: el colmado (DR), la bodega / el colmado (PR)
+W1 = the change (= change, money)
+W2 = the bill (money)
+W3 = the coin
+W4 = the recharge (= phone top-up)
+W5 = the balance (= credit)
+W6 = the soda (the refreshment) | Also: el fresco
+W7 = the batteries
+W8 = the eggs
+W9 = the container / the returnable (= returnable bottle)
+
+## P47 v2
+@P47-01 = Which is the most ordered?
+p = cuál es = which is · el más pedido = the most ordered
+- ¿Qué me recomienda? = What do you recommend me? | Their pick, not the most popular.
+e0 = It's my first time here. Which is the most ordered?
+e1 = Everything sees itself tasty. Which is the most ordered?
+@P47-02 = Does it sting a lot? (= Is it very spicy?)
+p = pica = does it sting (is it spicy) · mucho = a lot
++ ¿Está picante? = Is it spicy?
+e0 = Does that sauce sting a lot?
+e1 = Does it sting a lot or little-bit?
+@P47-03 = With everything, please.
+p = con todo = with everything · por favor = please
++ Con todo lo que lleva. = With everything that it carries.
+e0 = Two tacos of chicken with everything, please.
+e1 = An arepa with everything, please.
+@P47-04 = Without onion, please.
+p = sin cebolla = without onion · por favor = please
+- Sin cilantro. = Without cilantro. | A different topping.
+e0 = An empanada without onion, please.
+e1 = Mine without onion, please.
+@P47-05 = For eating here.
+p = para comer = for eating · aquí = here
++ Aquí me los como. = Here I eat them myself.
+e0 = For eating here, thanks.
+e1 = Two, for eating here.
+@P47-06 = You put them for me for taking. (= Make them to go.)
+p = me los pone = you put them for me · para llevar = for taking (to go)
++ Para llevar. = For taking.
+e0 = Four tamales. You put them for me for taking, please.
+e1 = You put them for me for taking, in little bag.
+@P47-07 = Of what are they? (= What are they filled with?)
+p = de qué = of what · son = are they
++ ¿Qué tienen? = What do they have?
+e0 = Of what are the empanadas?
+e1 = And those, of what are they?
+@P47-08 = You give me another, please.
+p = me da = you give me · otro = another · por favor = please
++ Uno más, por favor. = One more, please.
+e0 = How tasty! You give me another, please.
+e1 = You give me another, please, but of cheese.
+@P47-09 = How much would everything be?
+p = cuánto = how much · sería = would... be · todo = everything
++ ¿Cuánto le debo? = How much do I owe you?
+e0 = Already I finished. How much would everything be?
+e1 = They were three tacos and a water. How much would everything be?
+@P47-10 = Do you have napkins?
+p = tiene = do you have · servilletas = napkins
++ ¿Me pasa una servilleta? = Do you pass me a napkin?
+e0 = Pardon, do you have napkins?
+e1 = Do you have napkins? I stained myself.
+@P47-11 = The sauce apart, please. (= on the side)
+p = la salsa = the sauce · aparte = apart (on the side) · por favor = please
++ La salsa por separado. = The sauce by separate.
+e0 = The sauce apart, please, that I don't hold out much.
+e1 = For taking, and the sauce apart, please.
+@P47-12 = It's very, very good. (= It's really delicious.)
+p = está = it is · buenísimo = very, very good
++ Está de rechupete. = It's of re-sucking. (= finger-licking good)
+e0 = Ma'am, it's very, very good.
+e1 = It's very, very good, tomorrow I return.
+@P47-13 = Is there line?
+p = hay = is there · fila = line
+- ¿Quién sigue? = Who follows? (= Who's next?) | Asks whose turn it is.
+e0 = Pardon, is there line or do I order direct?
+e1 = Is there line? Who is the last?
+@P47-14 = Who is the last? (= the end of the line)
+p = quién es = who is · el último = the last (one)
+- ¿Quién sigue? = Who follows? | The next to be served, not the end of the line.
+e0 = Good ones, who is the last?
+e1 = Who is the last? Ah, I go after of you.
+@P47-15 = Already they attended me, thanks. (= I've been served.)
+p = ya = already · me atendieron = they attended me · gracias = thanks
++ Ya pedí. = Already I ordered.
+e0 = No, already they attended me, thanks.
+e1 = Already they attended me, thanks, I'm waiting.
+@P47-16 = Throw on it plenty of lime. (= Put plenty of lime on it.)
+p = échele = throw on it · bastante = plenty of · limón = lime
++ Con mucho limón. = With a lot of lime.
+e0 = Throw on it plenty of lime, please.
+e1 = With sauce green and throw on it plenty of lime.
+@P47-17 = That it not sting, please. (= Make it not spicy.)
+p = que no pique = that it not sting (not be spicy) · por favor = please
++ Sin chile. = Without chili.
+e0 = That it not sting, please, I'm delicate.
+e1 = For the boy, that it not sting, please.
+@P47-18 = Do you give me a little taste?
+p = me da = do you give me · una probadita = a little taste
++ ¿Puedo probar? = Can I taste?
+e0 = Do you give me a little taste of the sauce?
+e1 = Do you give me a little taste of the one of chicharrón?
+@P47-19 = Well golden-little, please. (= Nice and crispy.)
+p = bien = well (nicely) · doradito = golden-little · por favor = please
++ Bien tostado. = Well toasted.
+e0 = A taco of suadero, well golden-little, please.
+e1 = Well golden-little, please, the bread.
+@P47-20 = Here one eats better than in any restaurant.
+p = aquí = here · se come = one eats · mejor = better · que en cualquier restaurante = than in any restaurant
+- Esto no lo encuentras en un restaurante. = This you don't find in a restaurant. | About the food being unique, not better.
+e0 = Sir, here one eats better than in any restaurant.
+e1 = Believe me, here one eats better than in any restaurant.
+D0 = Good ones! What do we give you?
+D1 = It's my first time here. Which is the most ordered?
+D2 = The ones of chicken. They're the most ordered.
+D3 = Three of chicken, with everything, please. Does the sauce red sting a lot?
+D4 = A little bit. For here or for taking?
+D5 = For eating here. And the sauce apart, please.
+D6 = In a little bit they go out.
+D7 = Do you have napkins?
+D8 = There in the table.
+D9 = Mmm, it's very, very good. You give me another, please.
+D10 = Clear! Something of drinking?
+D11 = A water of horchata. How much would everything be?
+D12 = They're ninety.
+H0 = What do we give you?
+H1 = With everything?
+H2 = For here or for taking?
+H3 = With sauce green or red?
+H4 = In a little bit it goes out.
+H5 = Who follows? (= Who's next?)
+H6 = How many are they going to be?
+W0 = the stall (= stand) | Also: el carrito
+W1 = the sauce
+W2 = spicy
+W3 = the little pastry (= small fried pastry)
+W4 = the arepa (= corn cake)
+W5 = the empanada (= turnover, filled pastry)
+W6 = the napkin
+W7 = the lime (or lemon)
+W8 = the line | Also: la cola
+W9 = the refreshment (= soft drink) | Also: la gaseosa, el fresco
+
+## P48 v2
+@P48-01 = What beers do you have?
+p = qué cervezas = what beers · tienen = do you (all) have
+- ¿Qué hay de tomar? = What is there to drink? | Any drink.
+e0 = What beers do you have of barrel? (= on tap)
+e1 = What beers do you have? Are there artisanal ones?
+@P48-02 = Another round, please.
+p = otra ronda = another round · por favor = please
++ Lo mismo otra vez. = The same another time.
+e0 = Another round, please, for the table.
+e1 = Young one! (= Waiter!) Another round, please.
+@P48-03 = This round, it invite I. (= This round is on me.)
+p = esta ronda = this round · la invito yo = it invite I (I'm paying)
++ Yo invito. = I invite.
+e0 = Keep the wallet, this round it invite I.
+e1 = This round it invite I; the next you.
+@P48-04 = Do you open an account? (= a tab)
+p = abren = do you (all) open · una cuenta = an account (a tab)
++ ¿Me deja la cuenta abierta? = Do you leave me the account open?
+e0 = Do you open an account to name of Sam?
+e1 = We're going to order several things. Do you open an account?
+@P48-05 = Is there cover?
+p = hay = is there · cover = cover (charge)
++ ¿Se paga entrada? = Does one pay entry?
+e0 = Is there cover tonight?
+e1 = Is there cover or is the entry free?
+@P48-06 = Do you dance? (= Want to dance?)
+p = bailas = do you dance
++ ¿Quieres bailar? = Do you want to dance?
+e0 = It enchants me this song. Do you dance?
+e1 = Do you dance? I don't know much, but I animate myself. (= I'm up for it)
+@P48-07 = No, thanks, I'm with someone.
+p = no, gracias = no, thanks · estoy = I am · con alguien = with someone
+- Gracias, pero no. = Thanks, but no. | No reason given.
+e0 = No, thanks, I'm with someone.
+e1 = Very kind, but no, thanks, I'm with someone.
+@P48-08 = For me, without alcohol.
+p = para mí = for me · sin alcohol = without alcohol
+- Hoy no tomo. = Today I don't drink. | Explains, doesn't order.
+e0 = For me, without alcohol, that I drive.
+e1 = A lemonade; for me, without alcohol.
+@P48-09 = Already it was enough for me.
+p = ya fue = already it was · suficiente = enough · para mí = for me
++ Ya no, gracias. = Already no, thanks.
+e0 = No, thanks, already it was enough for me.
+e1 = Already it was enough for me; tomorrow I work.
+@P48-10 = Do we go ourselves to another side? (= somewhere else)
+p = nos vamos = do we go · a otro lado = to another side
++ ¿Cambiamos de lugar? = Do we change of place?
+e0 = Here there's nobody. Do we go ourselves to another side?
+e1 = It's very full. Do we go ourselves to another side?
+@P48-11 = One doesn't hear nothing. (= You can't hear anything.)
+p = no se oye = one doesn't hear · nada = nothing
++ Está muy fuerte la música. = Is very strong the music. (= loud)
+e0 = What? One doesn't hear nothing!
+e1 = Let's go out a moment, one doesn't hear nothing.
+@P48-12 = What music do they put on?
+p = qué música = what music · ponen = do they put (play)
++ ¿Qué tipo de música hay? = What type of music is there?
+e0 = What music do they put on in that bar?
+e1 = What music do they put on today? Reggaeton?
+@P48-13 = The bill, please.
+p = la cuenta = the bill · por favor = please
++ ¿Nos cobra? = Do you charge us?
+e0 = Young one, the bill, please.
+e1 = Already we go ourselves. The bill, please.
+@P48-14 = How are you going to go yourself? (= How are you getting home?)
+p = cómo = how · te vas a ir = are you going to go (yourself)
++ ¿Cómo regresas? = How do you return?
+e0 = It's late. How are you going to go yourself? (= get home)
+e1 = How are you going to go yourself? Do we order a taxi?
+@P48-15 = I order a taxi from the app.
+p = pido = I order · un taxi = a taxi · desde la app = from the app
++ Pido un Uber. = I order an Uber.
+e0 = Don't walk; I order a taxi from the app.
+e1 = I order a taxi from the app and I leave you in your house.
+@P48-16 = A beer well cold, please. (= A really cold beer, please.)
+p = una cerveza = a beer · bien fría = well cold (= really cold) · por favor = please
++ Una de barril, por favor. = One of barrel, please. (= A draft, please.)
+x Una de barril, por favor.
+e0 = A beer well cold, please, of the national ones. (= a local one)
+e1 = For me, a beer well cold, please.
+cpr = A Medalla well cold, please. (a local beer)
+cdr = A Presidente well cold, please. (a local beer)
+@P48-17 = I'm a little dizzy. (= a little tipsy; a woman says "mareada")
+p = estoy = I am · un poco = a little · mareado = dizzy (tipsy)
++ Ya se me subió. = Already it went up on me. (= went to my head)
+e0 = Already no, I'm a little dizzy.
+e1 = Oof, I'm a little dizzy; better a water.
+@P48-18 = Do we order something to peck at? (= to snack on)
+x ¿Pedimos una botana?
+p = pedimos = do we order · algo = something · para picar = to peck at (to snack)
+e0 = I have hunger. Do we order something to peck at?
+e1 = Do we order something to peck at, some fries?
+cdr = Do we order a picadera? (= finger food to share)
+@P48-19 = This place puts itself good after of the midnight. (= gets good)
+p = este lugar = this place · se pone bueno = puts itself good · después de la medianoche = after of the midnight
+- Aquí la fiesta empieza tarde. = Here the party starts late. | General, not this place.
+e0 = We arrived early; this place puts itself good after of the midnight.
+e1 = Patience, this place puts itself good after of the midnight.
+@P48-20 = Do we share a taxi?
+p = compartimos = do we share · un taxi = a taxi
+- ¿Nos vamos juntos? = Do we go ourselves together? | Doesn't mention a taxi.
+e0 = We live close. Do we share a taxi?
+e1 = Do we share a taxi and divide?
+D0 = Good nights, what do I serve you all?
+D1 = What beers do you have of barrel?
+D2 = Clear, dark and an IPA local. Today it's two for one.
+D3 = Two IPA. And for her, without alcohol: a lemonade.
+D4 = Do I open you a tab?
+D5 = Yes, to name of Alex. This round it invite I.
+D6 = Thanks! Hear, one doesn't hear nothing here.
+D7 = Do we go ourselves to another side after?
+D8 = Yes, to the one of salsa. Do you dance?
+D9 = Very badly, but yes.
+D10 = Another round?
+D11 = No, thanks, already it was enough for me. The bill, please.
+D12 = How are you going to go yourself after?
+D13 = I order a taxi from the app.
+H0 = What do I serve you all?
+H1 = Do you allow me an identification?
+H2 = Today it's two for one.
+H3 = Do I open them for you?
+H4 = Do I open you a tab?
+H5 = Already we're going to close.
+H6 = Last round.
+W0 = the beer
+W1 = of barrel (= on tap)
+W2 = the drink (alcoholic; literally: the swallow) | Also: la copa
+W3 = something for nibbling (= something to snack on) | Also: la picadera (DR)
+W4 = the discotheque (= nightclub) | Also: la disco
+W5 = the cover (= cover charge)
+W6 = the round
+W7 = the hangover
+W8 = drunk
+W9 = the doorman (= bouncer)
+
+## P49 v2
+@P49-01 = Good afternoons, officer.
+p = buenas tardes = good afternoons · oficial = officer
+- Buenas noches, oficial. = Good nights, officer. | The evening greeting.
+e0 = Good afternoons, officer. Is there some problem?
+e1 = Good afternoons, officer, tell me.
+@P49-02 = Did I do something badly? (= Did I do something wrong?)
+p = hice = did I do · algo = something · mal = badly (wrong)
+- ¿Cuál es el problema? = Which is the problem? | Blunter.
+e0 = Pardon, did I do something badly?
+e1 = Did I do something badly, officer? I didn't give myself account. (= I didn't realize.)
+@P49-03 = Here you have my license.
+p = aquí tiene = here you have · mi licencia = my license
+- Aquí están mis papeles. = Here are my papers. | All documents, not only the license.
+e0 = Clear. Here you have my license.
+e1 = Here you have my license and the registration of the car.
+@P49-04 = It's a car rented.
+p = es = it's · un carro = a car · rentado = rented
++ Es de alquiler. = It's of rental.
+e0 = It's a car rented; here is the contract.
+e1 = It's a car rented, the papers are in the glove box.
+@P49-05 = I didn't know that here one couldn't.
+p = no sabía = I didn't know · que aquí = that here · no se podía = one couldn't
+- No vi el letrero. = I didn't see the sign. | Says you missed the sign.
+e0 = Excuse me, I didn't know that here one couldn't give turn.
+e1 = I didn't know that here one couldn't park.
+@P49-06 = I'm tourist.
+p = soy = I am · turista = (a) tourist
++ Estoy de visita. = I'm of visit.
+e0 = I'm tourist, I arrived, it makes a week. (= a week ago)
+e1 = Excuse me, I'm tourist and I don't know well the rules.
+@P49-07 = Can you explain to me the infraction? (= the violation)
+p = me puede explicar = can you explain to me · la infracción = the infraction
+- ¿Por qué me paró? = Why did you stop me? | Blunter.
+e0 = Can you explain to me the infraction, please?
+e1 = I don't understand well. Can you explain to me the infraction?
+@P49-08 = Can you give me the fine in writing? (= Can I get the ticket in writing?)
+p = me puede dar = can you give me · la multa = the fine (ticket) · por escrito = in writing
++ ¿Me da el comprobante de la multa? = Do you give me the receipt of the fine? (= Can I have the ticket slip?)
+e0 = It's fine. Can you give me the fine in writing? (= All right. Can I get the ticket in writing?)
+e1 = Can you give me the fine in writing to pay it in the bank?
+@P49-09 = Where does one pay the fine?
+p = dónde = where · se paga = does one pay · la multa = the fine
++ ¿Cómo pago la multa? = How do I pay the fine?
+e0 = Where does one pay the fine? In line?
+e1 = Where does one pay the fine and how much time do I have?
+@P49-10 = Can you tell me your name and number of badge?
+p = me puede decir = can you tell me · su nombre = your name · y número de placa = and number of badge
+- ¿Me permite ver su identificación? = Do you allow me to see your identification? | Asks to see it.
+e0 = With all respect, can you tell me your name and number of badge?
+e1 = Can you tell me your name and number of badge, please?
+@P49-11 = I want to talk with my consulate.
+p = quiero hablar = I want to talk · con mi consulado = with my consulate
+- Voy a llamar a mi embajada. = I'm going to call to my embassy. | The embassy, and you'll call.
+e0 = Excuse me, I want to talk with my consulate.
+e1 = If there's a problem, I want to talk with my consulate.
+@P49-12 = Yes, officer.
+p = sí = yes · oficial = officer
++ Sí, señor. = Yes, sir.
++ Sí, señora. = Yes, ma'am.
+x Sí, señor. / Sí, señora.
+e0 = Yes, officer. Right now.
+e1 = Yes, officer, already I park myself.
+@P49-13 = Can I lower myself from the car? (= get out of the car)
+p = me puedo bajar = can I lower myself (get out) · del carro = from the car
++ ¿Salgo del auto? = Do I go out of the auto?
+e0 = Can I lower myself from the car or do I stay here?
+e1 = Can I lower myself from the car to look for the papers?
+@P49-14 = I didn't drink nothing.
+p = no tomé = I didn't drink (take) · nada = nothing
++ No he bebido. = I haven't drunk.
+e0 = I didn't drink nothing, officer.
+e1 = I didn't drink nothing; you can make me the test.
+@P49-15 = Already can I go?
+p = ya = already · me puedo ir = can I go (myself)
+- ¿Algo más? = Something more? | Asks if they need more.
+e0 = Thanks, officer. Already can I go?
+e1 = Already can I go or do you need something more?
+@P49-16 = I prefer to pay the fine in official form.
+p = prefiero pagar = I prefer to pay · la multa = the fine · de forma oficial = in official form (officially)
++ Prefiero la multa por escrito. = I prefer the fine in writing. (= I'd rather have the ticket in writing.)
+e0 = Thanks, but I prefer to pay the fine in official form.
+e1 = I understand, officer, but I prefer to pay the fine in official form.
+@P49-17 = I bring copy of my documents.
+p = traigo = I bring · copia = copy · de mis documentos = of my documents
++ Tengo fotocopias. = I have photocopies.
+e0 = The passport is in the hotel; I bring copy of my documents.
+e1 = I bring copy of my documents, does it serve you?
+@P49-18 = Do you have to take away the car?
+p = tiene que = do you have to · llevarse = take away · el carro = the car
++ ¿Se lo lleva la grúa? = Carries it away the crane? (= Does the tow truck take it?)
+e0 = Do you have to take away the car? Already I move it.
+e1 = Please, do you have to take away the car?
+@P49-19 = I prefer to talk with my lawyer.
+p = prefiero hablar = I prefer to talk · con mi abogado = with my lawyer
++ Quiero un abogado. = I want a lawyer.
+e0 = With all respect, I prefer to talk with my lawyer.
+e1 = Before of signing nothing, I prefer to talk with my lawyer.
+@P49-20 = I didn't give myself account, of truth. (= I didn't realize.)
+p = no me di cuenta = I didn't give myself account · de verdad = of truth
+- Fue sin querer. = It was without wanting. | Says it was unintentional.
+e0 = Pardon, officer, I didn't give myself account, of truth.
+e1 = I didn't give myself account, of truth; it won't return to happen.
+D0 = Good afternoons. Edge yourself, please, and turn off the motor. (= Pull over.)
+D1 = Good afternoons, officer. Did I do something badly?
+D2 = You passed yourself the stop in the corner. Your license, please.
+D3 = Here you have my license. Excuse me, I didn't see it. I'm tourist.
+D4 = And the registration of the car?
+D5 = It's a car rented; here is the contract.
+D6 = Good. The fine is of one thousand five hundred pesos.
+D7 = I understand. Can you give me the fine in writing?
+D8 = I can give it to you, or we can arrange it here... (a hint at a bribe)
+D9 = I prefer the fine in writing, please. Where does one pay? (= Where do I pay it?)
+D10 = In line or in the bank. You have ten days.
+D11 = Very good. Thanks, officer. Already can I go?
+D12 = You can continue. Have care.
+H0 = Edge yourself, please. (= Pull over.)
+H1 = Your license and the registration of the car.
+H2 = Turn off the motor.
+H3 = Do you know why I stopped you?
+H4 = You were going to excess of speed.
+H5 = You passed yourself the stop. (or: the red light)
+H6 = Blow here. (breathalyzer)
+H7 = You can continue.
+W0 = the license (of driving)
+W1 = the registration of the car (= car registration) | Also: la registración (PR), la matrícula (DR)
+W2 = the fine | Also: la infracción
+W3 = by written (= in writing)
+W4 = the checkpoint | Also: el control
+W5 = the alcohol-meter (= breathalyzer)
+W6 = the stop / the traffic light | Also: el pare (PR)
+W7 = the excess of speed (= speeding)
+W8 = the crane (= tow truck)
+W9 = the deposit of vehicles (= impound lot)
+
+## P50 v2
+@P50-01 = I come to take out the license. (= get my license)
+p = vengo a = I come to · sacar = take out · la licencia = the license
++ Quiero tramitar la licencia. = I want to process the license.
+e0 = Good days. I come to take out the license for first time.
+e1 = I come to take out the license of driving.
+@P50-02 = Can I exchange my license foreign?
+p = puedo canjear = can I exchange · mi licencia = my license · extranjera = foreign
++ ¿Me la homologan? = Do you validate it for me?
+e0 = I have license of my country. Can I exchange my license foreign?
+e1 = Can I exchange my license foreign or do I have to do the exam?
+@P50-03 = What requirements do you ask?
+p = qué requisitos = what requirements · piden = do you (all) ask (for)
++ ¿Qué documentos necesito? = What documents do I need?
+e0 = What requirements do you ask for the license?
+e1 = What requirements do you ask? Originals and copies?
+@P50-04 = Must one take out appointment?
+p = hay que = must one · sacar = take out · cita = appointment
+- ¿Atienden sin cita? = Do you attend without appointment? | Asks about walk-ins.
+e0 = Must one take out appointment or can I make line?
+e1 = Must one take out appointment in line?
+@P50-05 = When is the exam theoretical?
+p = cuándo es = when is · el examen = the exam · teórico = theoretical
++ ¿Cuándo es la prueba escrita? = When is the test written?
+e0 = When is the exam theoretical and where?
+e1 = When is the exam theoretical? Can I do it today?
+@P50-06 = Is the exam in English?
+p = el examen = the exam · está = is · en inglés = in English
++ ¿Hay versión en inglés? = Is there version in English?
+e0 = Is the exam in English also?
+e1 = Is the exam in English or only in Spanish?
+@P50-07 = Can I do the exam practical with my car?
+p = puedo hacer = can I do · el examen práctico = the exam practical · con mi carro = with my car
+- ¿Tengo que traer carro? = Do I have to bring car? | Asks if you must.
+e0 = Can I do the exam practical with my car?
+e1 = Can I do the exam practical with my car or do you give me one?
+@P50-08 = Where do I make myself the exam of the sight? (= get the eye exam)
+p = dónde = where · me hago = do I make myself · el examen de la vista = the exam of the sight (eye exam)
+- ¿Dónde es el examen médico? = Where is the exam medical? | The whole medical check.
+e0 = Where do I make myself the exam of the sight? (= get the eye exam)
+e1 = Where do I make myself the exam of the sight? Right here?
+@P50-09 = How much does the procedure cost?
+p = cuánto cuesta = how much does... cost · el trámite = the procedure
++ ¿Cuánto es? = How much is it?
+e0 = How much does the procedure complete cost?
+e1 = How much does the procedure cost and where does one pay?
+@P50-10 = Where do I pay the rights? (= the fees)
+p = dónde = where · pago = do I pay · los derechos = the rights (fees)
+- ¿Dónde está la caja? = Where is the box? (= cashier) | Any payment desk.
+e0 = Where do I pay the rights? In the bank?
+e1 = Already I have the order. Where do I pay the rights?
+@P50-11 = For how many years is it valid?
+p = por cuántos años = for how many years · es válida = is it valid
++ ¿Cuánto dura? = How much does it last? (= How long?)
+e0 = For how many years is valid the license?
+e1 = For how many years is it valid? Three or five?
+@P50-12 = They failed me.
+p = me reprobaron = they failed me
++ No pasé. = I didn't pass.
++ Me rajaron. = They cracked me. (= flunked me) | Casual.
+x No pasé. / Me rajaron (familiar)
+e0 = They failed me in the exam practical.
+e1 = They failed me for not putting the directional.
+@P50-13 = When can I return to try it? (= try again)
+p = cuándo = when · puedo = can I · volver a intentarlo = return to try it
+- ¿Cuándo es la próxima fecha? = When is the next date? | The next scheduled test.
+e0 = They failed me. When can I return to try it?
+e1 = When can I return to try it? Must one pay another time?
+@P50-14 = Do you deliver it to me today?
+p = me la entregan = do you (all) deliver it to me · hoy = today
+- ¿Cuándo está lista? = When is it ready? | Open question.
+e0 = Already I passed. Do you deliver it to me today?
+e1 = Do you deliver it to me today or do I have to return?
+@P50-15 = I passed the exam!
+p = pasé = I passed · el examen = the exam
++ ¡Aprobé! = I approved! (= I passed!)
+e0 = I passed the exam to the first!
+e1 = I passed the exam! Already I have license.
+@P50-16 = Can I drive with my license meanwhile?
+p = puedo manejar = can I drive · con mi licencia = with my license · mientras tanto = meanwhile
+- ¿Es válida la extranjera? = Is valid the foreign one? | Only about validity.
+e0 = Can I drive with my license meanwhile?
+e1 = They give it to me in a month. Can I drive with my license meanwhile?
+@P50-17 = It expired itself on me the license.
+p = se me venció = it expired itself on me · la licencia = the license
++ Tengo la licencia vencida. = I have the license expired.
+e0 = It expired itself on me the license the month past.
+e1 = It expired itself on me the license; what do I do?
+@P50-18 = Is there guide of study for the exam?
+p = hay = is there · guía de estudio = guide of study · para el examen = for the exam
+- ¿Dónde estudio las reglas? = Where do I study the rules? | Asks where.
+e0 = Is there guide of study for the exam in line?
+e1 = Is there guide of study for the exam? In English?
+@P50-19 = I put myself very nervous in the exam practical. (a woman says "nerviosa")
+p = me puse = I put myself (I got) · muy nervioso = very nervous · en el examen práctico = in the exam practical
++ Me ganaron los nervios. = They beat me the nerves.
+e0 = I put myself very nervous in the exam practical and it turned itself off on me the car.
+e1 = I put myself very nervous in the exam practical, but I passed.
+@P50-20 = Can one do the procedure in line? (= online)
+p = se puede hacer = can one do · el trámite = the procedure · en línea = in line (online)
++ ¿Hay opción en línea? = Is there option in line?
+e0 = Can one do the procedure in line or do I have to come?
+e1 = Can one do the procedure in line for the renewal?
+D0 = Good days. What procedure do you come to do?
+D1 = I come to take out the license. Can I exchange my license foreign?
+D2 = No, here one must do the exams.
+D3 = I understand. What requirements do you ask?
+D4 = Passport, visa of resident and proof of address.
+D5 = Here they are. When is the exam theoretical? Is the exam in English?
+D6 = Today itself, and yes, there's version in English.
+D7 = How good! How much does the procedure cost?
+D8 = Eight hundred pesos. One pays in the box. (= at the cashier)
+D9 = And where do I make myself the exam of the sight?
+D10 = Pass to the module four. Read the third line, please.
+D11 = (Later) I passed the exam! Do you deliver it to me today?
+D12 = Yes, in ten minutes. Look here for the photo.
+H0 = What procedure do you come to do?
+H1 = Take a turn. (= a number)
+H2 = It lacks you the proof of address.
+H3 = Pass to the module four. (= counter)
+H4 = Look here, please. (for the photo)
+H5 = Read the third line.
+H6 = Turn on the directionals. (= turn signals)
+H7 = Park yourself here.
+W0 = the procedure (= paperwork)
+W1 = the exam theoretical (= theory test, written)
+W2 = the exam practical (= driving test)
+W3 = the proof of address (literally: of domicile)
+W4 = the directional (= turn signal) | Also: el intermitente
+W5 = the turn (= your number in line)
+W6 = in force (= valid, current)
+W7 = expired
+W8 = the payment of rights (= fee payment)
+W9 = the photograph

@@ -1,0 +1,1360 @@
+## P1 v2
+@P1-01 = I would like to make an appointment.
+p = quisiera = I would like · hacer = to make · una cita = an appointment
++ Quiero sacar una cita. = I want to take out an appointment. (= to get one)
+e0 = Good days, I would like to make an appointment for the Tuesday.
+e1 = I would like to make an appointment with the doctor Ruiz.
+@P1-02 = I have appointment at the...
+p = tengo = I have · cita = appointment · a las = at (the hour)
++ Vengo a mi cita de las... = I come to my appointment of the...
+e0 = Good days, I have appointment at the ten with the doctor Pérez.
+e1 = I have appointment at the four, but I arrived early.
+@P1-03 = It hurts me... (= My ... hurts.)
+p = me duele = it hurts me
++ Tengo dolor de... = I have pain of... (= I have a ...ache.)
+e0 = It hurts me the head since yesterday.
+e1 = It hurts me a lot the throat.
+@P1-04 = I have fever.
+p = tengo = I have · fiebre = fever
++ Tengo temperatura. = I have temperature.
+e0 = I have fever since last night.
+e1 = I believe that I have fever; I feel myself very hot.
+@P1-05 = I feel myself dizzy. (a woman says "mareada")
+p = me siento = I feel myself · mareado = dizzy
++ Tengo mareos. = I have dizzinesses. (= dizzy spells)
+e0 = When I raise myself fast, I feel myself dizzy. (= When I get up fast)
+e1 = I feel myself dizzy and with nausea.
+@P1-06 = Since it makes... days. (= For... days now.)
+p = desde hace = since it makes ... (= for ...) · días = days
++ Hace... días que... = It makes... days that... (= It's been... days that...)
+e0 = —Since when? —Since it makes three days.
+e1 = I have cough since it makes five days.
+@P1-07 = I take medication for...
+p = tomo = I take · medicamento = medication · para = for
++ Estoy tomando... para... = I'm taking... for...
+e0 = I take medication for the pressure. (= blood pressure)
+e1 = I take medication for the thyroid all the days.
+@P1-08 = Is it grave? (= Is it serious?)
+p = es = is it · grave = grave (serious)
++ ¿Es algo serio? = Is it something serious?
+e0 = Tell me the truth, doctor. Is it grave?
+e1 = Is it grave or is it only a virus?
+@P1-09 = Each how many hours do I take it? (= How many hours apart?)
+p = cada = each (every) · cuántas horas = how many hours · lo tomo = do I take it
++ ¿Cada cuánto me lo tomo? = Each how much do I take it? (= How often?)
+e0 = Each how many hours do I take it, doctor?
+e1 = And this syrup, each how many hours do I take it?
+@P1-10 = Can you give me a prescription?
+p = me puede dar = can you give me · una receta = a prescription (a recipe)
++ ¿Me hace la receta? = Do you make me the prescription?
+e0 = Can you give me a prescription for the antibiotic?
+e1 = For the pharmacy, can you give me a prescription?
+@P1-11 = Do I need to make myself analyses? (= get tests done)
+p = necesito = do I need · hacerme = to make myself · análisis = analyses (tests)
++ ¿Me tengo que hacer estudios? = Do I have to make myself studies? (= get tests)
+e0 = Do I need to make myself analyses of blood?
+e1 = Do I need to make myself analyses or with this it's enough?
+@P1-12 = I haven't been able to sleep.
+p = no he podido = I haven't been able · dormir = to sleep
+- Casi no duermo. = Almost I don't sleep. | A habit, not a recent problem.
+e0 = With the cough, I haven't been able to sleep.
+e1 = I haven't been able to sleep well in all the week.
+@P1-13 = It costs me to breathe. (= It's hard for me to breathe.)
+p = me cuesta = it costs me (= it's hard for me) · respirar = to breathe
++ Me falta el aire. = It lacks me the air. (= I'm short of breath.)
++ Me está costando respirar. = It's costing me to breathe. (right now)
+e0 = When I go up stairs, it costs me to breathe.
+e1 = It costs me to breathe for the night.
+@P1-14 = When do I have to return?
+p = cuándo = when · tengo que = do I have to · volver = return
+- ¿Cuándo es la próxima cita? = When is the next appointment? | Assumes one is already set.
+e0 = When do I have to return for the control? (= checkup)
+e1 = Perfect. When do I have to return?
+@P1-15 = Do you accept my insurance?
+p = aceptan = do you (all) accept · mi seguro = my insurance
++ ¿Trabajan con mi seguro? = Do you work with my insurance?
+e0 = Before of the consultation, do you accept my insurance?
+e1 = Do you accept my insurance medical or do I have to pay?
+cpr = Do you accept my plan medical?
+@P1-16 = I carry days feeling myself bad. (= I've been feeling bad for days.)
+p = llevo = I carry · días = days · sintiéndome mal = feeling myself bad
++ Hace días que no me siento bien. = It makes days that I don't feel myself well.
+e0 = It's not grave, but I carry days feeling myself bad.
+e1 = I carry days feeling myself bad and I don't improve.
+@P1-17 = Is there something that I can take while so much? (= meanwhile)
+p = hay algo = is there something · que pueda tomar = that I can take · mientras tanto = while so much (= meanwhile)
++ ¿Qué tomo mientras? = What do I take while?
+e0 = The results take a week. Is there something that I can take while so much?
+e1 = It hurts me a lot. Is there something that I can take while so much?
+@P1-18 = Is it contagious?
+p = es = is it · contagioso = contagious
++ ¿Se contagia? = Does it spread itself? (= Is it contagious?)
+e0 = I have children in house. Is it contagious?
+e1 = Is it contagious? Can I go to work?
+@P1-19 = I would like a second opinion.
+p = quisiera = I would like · una segunda = a second · opinión = opinion
++ Me gustaría consultarlo con otro médico. = It would please me to consult it with another doctor.
+e0 = With all respect, I would like a second opinion.
+e1 = It's an operation important; I would like a second opinion.
+@P1-20 = Can you give me a certificate for the work? (= a doctor's note)
+p = me puede dar = can you give me · una constancia = a certificate (a note) · para el trabajo = for the work
++ ¿Me da una constancia médica? = Do you give me a certificate medical?
+x ¿Me da una constancia médica? / ¿Me da una incapacidad? (Mexico, Colombia)
+e0 = I'm going to miss two days. Can you give me a certificate for the work?
+e1 = Can you give me a certificate for the work, please?
+cpr = Can you give me an excuse medical for the work?
+cdr = Can you give me a certificate medical for the work?
+D0 = Good days. Do you have appointment?
+D1 = Yes, I have appointment at the ten with the doctor Ruiz. Do you accept my insurance?
+D2 = Yes. Take seat, please.
+D3 = Pass. (= Come in.) What brings you for here?
+D4 = It hurts me a lot the throat and I have fever.
+D5 = Since when?
+D6 = Since it makes three days. I haven't been able to sleep, and at times I feel myself dizzy.
+D7 = Do you take some medication?
+D8 = I take medication for the thyroid. Is it grave?
+D9 = No, it's an infection. I'm going to prescribe you an antibiotic.
+D10 = Each how many hours do I take it? Do I need to make myself analyses?
+D11 = Each eight hours, for seven days. For now don't make lack analyses. (= aren't needed)
+D12 = Can you give me a prescription? And when do I have to return?
+D13 = Here you have. If you don't improve, return in a week.
+H0 = Do you have appointment?
+H1 = To name of whom?
+H2 = What brings you for here?
+H3 = Since when do you have the symptoms?
+H4 = Are you allergic to some medication?
+H5 = Breathe deep.
+H6 = Go up yourself to the scale, please. (= Step on the scale)
+H7 = Take yourself a pill each eight hours.
+W0 = the appointment
+W1 = the doctor's office (the room) | Also: la consulta
+W2 = the prescription (literally: the recipe)
+W3 = the symptoms
+W4 = the cough
+W5 = the pressure (= blood pressure)
+W6 = the pain
+W7 = the pill | Also: la tableta
+W8 = the insurance medical (= health insurance) | Also: el plan médico (PR)
+W9 = the room of waiting (= waiting room)
+
+## P2 v2
+@P2-01 = Do you have something for...?
+p = tiene = do you have · algo = something · para = for
++ ¿Qué tiene para...? = What do you have for...?
+e0 = Do you have something for the pain of head?
+e1 = Do you have something for the cough?
+@P2-02 = Does one need prescription?
+p = se necesita = does one need · receta = prescription
++ ¿Lo venden sin receta? = Do you sell it without prescription?
+e0 = Does one need prescription for this antibiotic?
+e1 = Does one need prescription or can you sell it to me like this?
+@P2-03 = Do you have the generic?
+p = tiene = do you have · el genérico = the generic
+- ¿Hay algo más barato? = Is there something more cheap? | Any cheaper product, not the same medicine.
+e0 = This one is very expensive. Do you have the generic?
+e1 = Do you have the generic of this medication?
+@P2-04 = How many times to the day? (= a day)
+p = cuántas veces = how many times · al día = to the day
+- ¿Cada cuánto? = Each how much? (= How often?) | Asks the interval, not the count.
+e0 = How many times to the day do I take it?
+e1 = —One pill. —How many times to the day?
+@P2-05 = With food or fasting? (= on an empty stomach)
+p = con comida = with food · o = or · en ayunas = fasting (on an empty stomach)
+- ¿Antes o después de comer? = Before or after of eating? | Asks timing, not an empty stomach.
+e0 = Do I take it with food or fasting?
+e1 = With food or fasting? I don't remember myself.
+@P2-06 = I bring this prescription.
+p = traigo = I bring · esta receta = this prescription
++ Vengo con esta receta. = I come with this prescription.
++ Traje esta receta. = I brought this prescription.
+e0 = Good afternoons, I bring this prescription of the doctor.
+e1 = I bring this prescription; do you have it complete?
+@P2-07 = Do you give me something more soft? (= milder)
+p = me da = do you give me · algo = something · más suave = more soft
++ ¿Hay algo menos fuerte? = Is there something less strong?
+e0 = That one gives me sleep. Do you give me something more soft?
+e1 = Do you give me something more soft for a child?
+@P2-08 = Does it give sleep? (= Does it make you sleepy?)
+p = da = does it give · sueño = sleep (sleepiness)
++ ¿Produce somnolencia? = Does it produce drowsiness? | Formal.
+e0 = I have to drive. Does it give sleep?
+e1 = Does this syrup give sleep?
+@P2-09 = It's for my son of... years.
+p = es para = it's for · mi hijo = my son · de ... años = of ... years
+- Es para un niño de... años. = It's for a child of... years. | Any child, not your son.
+e0 = It's for my son of five years.
+e1 = It's for my son of two years; how much do I give him?
+@P2-10 = I have a bite. (insect bite or sting)
+p = tengo = I have · una picadura = a bite (a sting)
++ Me picó un bicho. = It bit me a bug.
+e0 = I have a bite that itches me a lot.
+e1 = I have a bite of mosquito very swollen.
+@P2-11 = Can you take me the pressure? (= blood pressure)
+p = me puede tomar = can you take (for me) · la presión = the pressure
++ ¿Me mide la presión? = Do you measure me the pressure?
+e0 = Can you take me the pressure, please?
+e1 = Here can you take me the pressure?
+@P2-12 = I burned myself with the sun. (= I got sunburned.)
+p = me quemé = I burned myself · con el sol = with the sun
++ Tengo una quemadura de sol. = I have a burn of sun.
+e0 = I burned myself with the sun. What do I put on myself?
+e1 = I burned myself with the sun in the beach.
+@P2-13 = What do you recommend me for...?
+p = qué = what · me recomienda = do you recommend me · para = for
++ ¿Qué es bueno para...? = What is good for...?
+e0 = What do you recommend me for the cold?
+e1 = What do you recommend me for the pain of stomach?
+@P2-14 = I have the stomach stirred. (= My stomach is upset.)
+p = tengo = I have · el estómago = the stomach · revuelto = stirred (upset)
+- Me cayó mal la comida. = It fell bad on me the food. | Names the food as the cause.
+e0 = I ate something strange and I have the stomach stirred.
+e1 = I have the stomach stirred since last night.
+@P2-15 = Is there some pharmacy open the 24 hours?
+p = hay = is there · alguna farmacia = some pharmacy · abierta = open · las 24 horas = the 24 hours
++ ¿Hay farmacia de turno? = Is there pharmacy of turn? (= on duty)
+e0 = It's Sunday. Is there some pharmacy open the 24 hours?
+e1 = Do you know if there's some pharmacy open the 24 hours for here?
+@P2-16 = Can I take it together with...?
+p = lo puedo tomar = can I take it · junto con = together with
++ ¿Es compatible con...? = Is it compatible with...?
+e0 = Can I take it together with the pill of the pressure?
+e1 = Can I take it together with alcohol?
+@P2-17 = Each how much does one apply it? (= How often do I apply it?)
+p = cada cuánto = each how much (= how often) · se aplica = does one apply it
++ ¿Cuántas veces al día me lo pongo? = How many times to the day do I put it on myself?
+e0 = This ointment, each how much does one apply it?
+e1 = Each how much does one apply it? Before of sleeping?
+@P2-18 = Is there a box more small?
+p = hay = is there · una caja = a box · más chica = more small
+- ¿Lo venden por pieza? = Do you sell it by piece? | Asks for single pills.
+e0 = It's only for three days. Is there a box more small?
+e1 = Is there a box more small? This one is very expensive.
+@P2-19 = Does it have effects secondary? (= side effects)
+p = tiene = does it have · efectos = effects · secundarios = secondary
+- ¿Me puede caer mal? = Can it fall badly on me? | About you, not a list of effects.
+e0 = Before of taking it, does it have effects secondary?
+e1 = Does it have effects secondary? I have the stomach delicate.
+@P2-20 = Do you recommend me some supplement?
+p = me recomienda = do you recommend me · algún suplemento = some supplement
+- ¿Qué vitaminas me recomienda? = What vitamins do you recommend me? | Vitamins only.
+e0 = I go around very tired. Do you recommend me some supplement?
+e1 = Do you recommend me some supplement of vitamin D?
+D0 = Good afternoons. In what can I help you?
+D1 = I bring this prescription. It's for my son of six years.
+D2 = Let's see... We don't have it, but we have the generic.
+D3 = Perfect. How many times to the day?
+D4 = A little spoonful each eight hours.
+D5 = With food or fasting?
+D6 = After of eating.
+D7 = Does it give sleep? He goes to school.
+D8 = A little, but not much.
+D9 = Ah, and I have the stomach stirred. What do you recommend me for that?
+D10 = These pills. One doesn't need prescription.
+D11 = Thanks. Do you have something for the bites? I have a bite enormous.
+D12 = This ointment. Something more?
+H0 = Do you bring prescription?
+H1 = For whom is it?
+H2 = Do you have some allergy?
+H3 = One each eight hours.
+H4 = We don't have it, but we have the generic.
+H5 = Take it after of eating.
+H6 = Something more?
+H7 = Are you going to pay in cash or with card?
+W0 = the prescription medical
+W1 = the syrup
+W2 = the pills | Also: las tabletas, los comprimidos
+W3 = the ointment | Also: la crema, el ungüento
+W4 = the painkiller (the analgesic)
+W5 = the antibiotic
+W6 = the little cures (= adhesive bandages, Band-Aids)
+W7 = the flu
+W8 = the cold | Also: el catarro (very common in PR and DR)
+W9 = the dose
+
+## P3 v2
+@P3-01 = It hurts me a molar. (= A back tooth hurts.)
+p = me duele = it hurts me · una muela = a molar (back tooth)
++ Tengo dolor de muelas. = I have pain of molars. (= a toothache)
+e0 = It hurts me a molar since the end of week.
+e1 = It hurts me a molar when I eat something cold.
+@P3-02 = It broke itself on me a tooth. (= I broke a tooth.)
+p = se me rompió = it broke itself on me · un diente = a tooth
++ Se me partió un diente. = It split itself on me a tooth.
+e0 = It broke itself on me a tooth eating.
+e1 = It broke itself on me a tooth; can you attend me today?
+@P3-03 = I have the gums inflamed.
+p = tengo = I have · las encías = the gums · inflamadas = inflamed
++ Tengo las encías hinchadas. = I have the gums swollen.
+e0 = I have the gums inflamed since it makes a week.
+e1 = I have the gums inflamed and they hurt me.
+@P3-04 = I would like a cleaning.
+p = quisiera = I would like · una limpieza = a cleaning
++ Vengo a hacerme una limpieza. = I come to make myself a cleaning.
+e0 = I would like a cleaning; it makes a year that I don't make myself one.
+e1 = Good days, I would like a cleaning dental.
+@P3-05 = I have sensitivity to the cold.
+p = tengo = I have · sensibilidad = sensitivity · al frío = to the cold
++ Me duele con lo frío. = It hurts me with the cold.
+e0 = I have sensitivity to the cold in this side.
+e1 = I have sensitivity to the cold when I drink frozen water.
+@P3-06 = Is it going to hurt me?
+p = me va a = is it going to (me) · doler = hurt
++ ¿Duele? = Does it hurt?
+e0 = Is it going to hurt me a lot?
+e1 = Pardon, is it going to hurt me?
+@P3-07 = Can you put anesthesia on me?
+p = me puede poner = can you put... on me · anestesia = anesthesia
++ ¿Me va a anestesiar? = Are you going to anesthetize me?
+e0 = I'm very sensitive. Can you put anesthesia on me?
+e1 = Can you put anesthesia on me before of starting?
+@P3-08 = It fell itself on me a resin. (= A filling fell out.)
+p = se me cayó = it fell itself on me · una resina = a resin (a filling)
++ Se me cayó un empaste. = It fell itself on me a filling. | PR and DR.
+x Se me cayó una calza (Mexico, Colombia) / una tapadura (Chile) / un empaste (Spain).
+e0 = It fell itself on me a resin of the molar of behind.
+e1 = It fell itself on me a resin eating caramel.
+c = {"all":"It fell itself on me a filling. (\"empaste\")"}
+@P3-09 = How much does the treatment cost?
+p = cuánto = how much · cuesta = does... cost · el tratamiento = the treatment
+- ¿Me da un presupuesto? = Do you give me a budget? (= an estimate) | Asks for a written quote.
+e0 = Before of starting, how much does the treatment cost?
+e1 = How much does the treatment complete cost?
+@P3-10 = How many sessions do I need?
+p = cuántas sesiones = how many sessions · necesito = do I need
++ ¿Cuántas veces tengo que venir? = How many times do I have to come?
+e0 = How many sessions do I need for the endodontics? (= root canal)
+e1 = How many sessions do I need in total?
+@P3-11 = They bleed on me the gums. (= My gums bleed.)
+p = me sangran = they bleed on me · las encías = the gums
++ Me sangra la encía. = It bleeds on me the gum.
+e0 = They bleed on me the gums when I brush myself.
+e1 = They bleed on me the gums a little.
+@P3-12 = It hurts me to the bite. (= when I bite)
+p = me duele = it hurts me · al morder = to the bite
++ Me duele cuando mastico. = It hurts me when I chew.
+e0 = It hurts me to the bite of this side.
+e1 = It's not all the time; it hurts me to the bite.
+@P3-13 = Must one take it out?
+p = hay que = must one · sacarla = take it out
++ ¿Me la tiene que sacar? = Do you have to take it out of me?
+e0 = Must one take it out or can one save it?
+e1 = Tell me the truth, must one take it out?
+@P3-14 = It gives me fear the dentist. (= The dentist scares me.)
+p = me da miedo = it gives me fear · el dentista = the dentist
+- Me pongo muy nervioso con el dentista. = I put myself very nervous with the dentist. | Nerves, not fear; a woman says "nerviosa".
+e0 = Pardon, it gives me fear the dentist.
+e1 = Since child it gives me fear the dentist.
+@P3-15 = Can I eat after?
+p = puedo comer = can I eat · después = after
+- ¿Cuándo puedo comer? = When can I eat? | Asks when, not whether.
+e0 = Can I eat after or do I have to wait?
+e1 = Can I eat after of the cleaning?
+@P3-16 = They grind on me the teeth of night. (= I grind my teeth at night.)
+p = me rechinan = they grind on me · los dientes = the teeth · de noche = of night
+- Aprieto los dientes cuando duermo. = I squeeze the teeth when I sleep. | Clenching, not grinding.
+e0 = My partner says that they grind on me the teeth of night.
+e1 = I believe that they grind on me the teeth of night for the stress.
+@P3-17 = Can you make me a whitening?
+p = me puede hacer = can you make me · un blanqueamiento = a whitening
++ Quiero blanquearme los dientes. = I want to whiten myself the teeth.
+e0 = I have a wedding. Can you make me a whitening?
+e1 = Can you make me a whitening? How much does it cost?
+@P3-18 = It moves itself on me a tooth. (= I have a loose tooth.)
+p = se me mueve = it moves itself on me · un diente = a tooth
++ Tengo un diente flojo. = I have a tooth loose.
+e0 = Since the blow, it moves itself on me a tooth.
+e1 = It moves itself on me a tooth of below.
+@P3-19 = Must one put a crown?
+p = hay que = must one · poner = put · una corona = a crown
++ ¿Necesito una funda? = Do I need a cover? (= a cap)
+e0 = After of the endodontics, must one put a crown?
+e1 = Must one put a crown or is it enough with a resin?
+@P3-20 = It hurts me the jaw. (= My jaw hurts.)
+p = me duele = it hurts me · la mandíbula = the jaw
+- Me truena la mandíbula. = It thunders on me the jaw. (= clicks) | A noise, not pain.
+e0 = It hurts me the jaw when I open a lot the mouth.
+e1 = It hurts me the jaw in the mornings.
+D0 = Good afternoons. What happens to you?
+D1 = It hurts me a molar since it makes days. It hurts me to the bite.
+D2 = Let's see, open the mouth. Does it hurt you here?
+D3 = Ow, yes! And I have sensitivity to the cold.
+D4 = We're going to take you an X-ray.
+D5 = Pardon, it gives me fear the dentist. Must one take it out?
+D6 = No. It fell itself on you a resin and there's a cavity. One must make an endodontics.
+D7 = Is it going to hurt me? Can you put anesthesia on me?
+D8 = Clear. You're going to feel a prick and nothing more.
+D9 = How many sessions do I need? And how much does the treatment cost?
+D10 = Two sessions. In reception they give you the price.
+D11 = Can I eat after?
+D12 = Wait two hours. And we take advantage to make you a cleaning the next time: you have the gums inflamed.
+H0 = Open the mouth, please.
+H1 = Bite here.
+H2 = Rinse yourself.
+H3 = Does it hurt you here?
+H4 = You're going to feel a prick.
+H5 = Don't eat nothing in two hours.
+H6 = One must make an endodontics. (= a root canal)
+H7 = We're going to take you an X-ray.
+W0 = the molar (back tooth)
+W1 = the tooth
+W2 = the gums
+W3 = the cavity
+W4 = the cleaning
+W5 = the endodontics (= root canal)
+W6 = the X-ray (the radiography)
+W7 = the anesthesia
+W8 = the thread dental (= dental floss)
+W9 = the brush of teeth (= toothbrush)
+
+## P4 v2
+@P4-01 = It's an emergency.
+p = es = it's · una emergencia = an emergency
++ Es urgente. = It's urgent.
+e0 = Please, it's an emergency.
+e1 = It's an emergency, my dad can't breathe.
+@P4-02 = I need an ambulance.
+p = necesito = I need · una ambulancia = an ambulance
++ Manden una ambulancia. = Send (you all) an ambulance.
+e0 = I need an ambulance in the street Juárez 45.
+e1 = I need an ambulance, fast!
+@P4-03 = He/She fainted himself/herself.
+p = se desmayó = he/she fainted
++ Perdió el conocimiento. = He/She lost the knowledge. (= lost consciousness)
+e0 = My friend fainted herself in the street.
+e1 = She fainted herself and took a minute in reacting.
+@P4-04 = He/She fell himself and hit himself the head.
+p = se cayó = he/she fell · y se golpeó = and hit himself · la cabeza = the head
++ Se dio un golpe en la cabeza. = He/She gave himself a blow in the head.
+e0 = My son fell himself and hit himself the head.
+e1 = He fell himself and hit himself the head against the table.
+@P4-05 = It costs him/her to breathe. (= It's hard for him/her to breathe.)
+p = le cuesta = it costs him/her · respirar = to breathe
++ Le falta el aire. = It lacks him/her the air.
++ Le está costando respirar. = It's costing him/her to breathe. (right now)
+e0 = My dad has asthma and it costs him to breathe.
+e1 = It costs him to breathe since it makes an hour.
+@P4-06 = He/She doesn't react.
+p = no reacciona = he/she doesn't react
++ No responde. = He/She doesn't respond.
+e0 = Help! He doesn't react.
+e1 = I talk to him, but he doesn't react.
+@P4-07 = He/She is bleeding a lot.
+p = está sangrando = he/she is bleeding · mucho = a lot
++ No para de sangrar. = He/She doesn't stop of bleeding.
+e0 = He cut himself the hand and he's bleeding a lot.
+e1 = She's bleeding a lot of the nose.
+@P4-08 = I believe that it's broken.
+p = creo que = I believe that · está roto = it's broken
+- Creo que me lo fracturé. = I believe that I fractured it on myself. | Your own bone, said medically.
+e0 = I fell myself over the arm. I believe that it's broken.
+e1 = I can't move it; I believe that it's broken.
+@P4-09 = Where is urgencies? (= the emergency room)
+p = dónde está = where is · urgencias = urgencies (= the ER)
++ ¿Dónde está la sala de emergencias? = Where is the room of emergencies?
+e0 = Excuse me, where is urgencies?
+e1 = Where is urgencies? It's for a child.
+c = Where is emergencies? (= the ER; "emergencias" in PR/DR)
+@P4-10 = How much must one wait?
+p = cuánto = how much · hay que = must one · esperar = wait
++ ¿Cuánto falta? = How much is missing? (= How much longer?)
+e0 = How much must one wait more or less?
+e1 = He has a lot of pain. How much must one wait?
+@P4-11 = He/She has diabetes.
+p = tiene = he/she has · diabetes = diabetes
++ Es diabético. = He's diabetic. | For a woman: "diabética".
+e0 = My mom has diabetes; it can be the sugar.
+e1 = He has diabetes and takes insulin.
+@P4-12 = It gave him/her a pain strong in... (= He/She got a sharp pain in...)
+p = le dio = gave him/her · un dolor fuerte = a pain strong · en = in
++ Tiene un dolor muy fuerte en... = He/She has a pain very strong in... | Says it's ongoing, not that it came on suddenly.
+e0 = It gave him a pain strong in the chest. (= He got a sharp chest pain.)
+e1 = Of sudden it gave her a pain strong in the stomach.
+@P4-13 = I come with my...
+p = vengo = I come · con mi = with my
++ Vengo acompañando a mi... = I come accompanying to my...
+e0 = I come with my daughter; she cut herself the hand.
+e1 = I come with my husband, who feels himself very bad.
+@P4-14 = Are you all going to intern him? (= to admit him; for a woman: "¿La van a internar?")
+p = lo van a = are you all going to · internar = intern (admit)
++ ¿Se tiene que quedar? = Does he/she have to stay himself?
+e0 = Are you all going to intern him or can he go himself to house?
+e1 = Are you all going to intern him this night?
+@P4-15 = Can I pass to see him? (= go in to see him; for a woman: "verla")
+p = puedo pasar = can I pass · a verlo = to see him
++ ¿Puedo estar con él? = Can I be with him?
+e0 = I'm his wife. Can I pass to see him?
+e1 = Can I pass to see him a moment?
+@P4-16 = It was, it makes like half an hour. (= about half an hour ago)
+p = fue = it was · hace = it makes (= ago) · como media hora = like half an hour
++ Pasó hace unos treinta minutos. = It happened, it makes some thirty minutes. (= about thirty minutes ago)
+e0 = He fell himself in the stair; it was, it makes like half an hour.
+e1 = It was, it makes like half an hour, and it worsened.
+@P4-17 = He/She worsened of sudden.
+p = empeoró = he/she worsened · de repente = of sudden
++ Se puso peor de un momento a otro. = He/She put himself worse from one moment to another.
+e0 = He was well in the morning, but he worsened of sudden.
+e1 = She worsened of sudden and already she can't walk.
+@P4-18 = I don't know what he/she took.
+p = no sé = I don't know · qué tomó = what he/she took
++ No sé qué se tomó. = I don't know what he/she took (for himself/herself).
+e0 = I found him like this; I don't know what he took.
+e1 = I don't know what she took, but here is the bottle.
+@P4-19 = I bring the list of his/her medications.
+p = traigo = I bring · la lista = the list · de sus medicamentos = of his/her medications
++ Aquí están las medicinas que toma. = Here are the medicines that he/she takes.
++ Traje la lista de sus medicamentos. = I brought the list of his/her medications.
+e0 = I bring the list of his medications and his allergies.
+e1 = Here it is; I bring the list of his medications.
+@P4-20 = Can you inform me how he/she continues? (= how he/she is doing)
+p = me puede informar = can you inform me · cómo sigue = how he/she continues
+- ¿Cómo va mi papá? = How goes my dad? | Names the person, less formal.
+e0 = I'm his daughter. Can you inform me how he continues?
+e1 = Pardon, can you inform me how continues the patient of the bed four?
+D0 = Excuse me, where is urgencies? It's an emergency!
+D1 = Right here. What happened to him?
+D2 = I come with my dad. He fell himself and hit himself the head.
+D3 = Did he lose the knowledge? (= Did he lose consciousness?)
+D4 = Yes, he fainted himself a moment. And he's bleeding a lot.
+D5 = Is he taking some medication?
+D6 = He has diabetes and takes insulin. Now it costs him a little to breathe.
+D7 = We pass him already. Fill this form, please.
+D8 = How much must one wait?
+D9 = The doctor sees him right away. We're going to put him some points. (= stitches)
+D10 = Are you all going to intern him?
+D11 = He has to stay himself in observation some hours.
+D12 = Can I pass to see him?
+D13 = In a moment. Wait to that they call you.
+H0 = What happened to him/her? (or, to you: "What happened to you?")
+H1 = Is he/she taking some medication? (or: are you?)
+H2 = Fill this form.
+H3 = Wait to that they call you.
+H4 = He/She has to stay himself in observation. (or: you have to)
+H5 = We're going to put him/her some points. (= stitches) (or: you)
+H6 = Do you have insurance?
+H7 = Sign here, please.
+W0 = urgencies (= the emergency room) | Also: emergencias / la sala de emergencias (PR, DR)
+W1 = the ambulance
+W2 = the stretcher
+W3 = the plaster (= cast)
+W4 = the points (= stitches)
+W5 = the wound
+W6 = the serum (= IV drip)
+W7 = the fracture
+W8 = the pressure (= blood pressure)
+W9 = the discharge (from hospital) | Dar de alta = to discharge a patient
+
+## P5 v2
+@P5-01 = My dog doesn't want to eat.
+p = mi perro = my dog · no quiere = doesn't want · comer = to eat
++ Mi perro no come. = My dog doesn't eat.
+- Mi gata no quiere comer. = My (female) cat doesn't want to eat. | A (female) cat, not a dog.
+e0 = My dog doesn't want to eat since yesterday.
+e1 = My dog doesn't want to eat nor drink water.
+@P5-02 = It touches him the vaccine. (= He's due for his vaccine.)
+p = le toca = it touches him (= it's his turn for) · la vacuna = the vaccine
++ Tiene que vacunarse. = He has to vaccinate himself. (= get vaccinated)
+e0 = It touches him the vaccine of the rabies.
+e1 = I come because it touches him the vaccine annual.
+@P5-03 = He's/She's vomiting.
+p = está vomitando = he's/she's vomiting
+- Ha vomitado varias veces. = He has vomited several times. | Counts past episodes.
+e0 = He's vomiting since the morning.
+e1 = He's vomiting and has diarrhea.
+@P5-04 = He has fleas.
+p = tiene = he has · pulgas = fleas
+- Tiene garrapatas. = He has ticks. | Ticks, not fleas.
+x Tiene garrapatas (ticks).
+e0 = I believe that he has fleas; he doesn't stop of scratching himself.
+e1 = He has fleas. What do I put on him?
+@P5-05 = He scratches himself a lot.
+p = se rasca = he scratches himself · mucho = a lot
++ No para de rascarse. = He doesn't stop of scratching himself.
+e0 = He scratches himself a lot the ears.
+e1 = He scratches himself a lot, over all of night.
+@P5-06 = He limps of one paw.
+p = cojea = he limps · de una pata = of one paw
+- No apoya la pata. = He doesn't support the paw. (= won't put weight on it) | Stronger than limping.
++ Está cojeando. = He's limping.
+e0 = Since the walk, he limps of one paw.
+e1 = He limps of a back paw.
+@P5-07 = Must one sterilize her? (= Does she have to be spayed?)
+p = hay que = must one · esterilizarla = sterilize her
+- ¿Hay que castrarlo? = Must one castrate him? | For a male.
+e0 = She has six months. Must one sterilize her?
+e1 = Must one sterilize her already or can I wait?
+@P5-08 = He/She has... years. (= is... years old)
+p = tiene = he/she has · ... años = ... years
+- Va a cumplir... años. = He/She is going to complete... years. | Next birthday, not current age.
+e0 = He has eight years.
+e1 = She has two years, but she's very little.
+@P5-09 = What food do you recommend me?
+p = qué alimento = what food · me recomienda = do you recommend me
++ ¿Qué le doy de comer? = What do I give him to eat?
+e0 = He's a dog older. What food do you recommend me?
+e1 = What food do you recommend me for a cat with overweight?
+@P5-10 = He's very down. (= listless)
+p = está = he is · muy decaído = very down (decayed)
++ Está muy apagado. = He's very turned off. (= dull)
+e0 = He doesn't want to play; he's very down.
+e1 = He's very down since the vaccine.
+@P5-11 = I need the certificate to travel.
+p = necesito = I need · el certificado = the certificate · para viajar = to travel
++ Necesito los papeles para viajar con él. = I need the papers to travel with him.
+e0 = I move myself to another country. I need the certificate to travel.
+e1 = I need the certificate to travel in plane with the cat.
+@P5-12 = Can you cut him the nails?
+p = le puede cortar = can you cut him · las uñas = the nails
++ ¿Le puede recortar las uñas? = Can you trim him the nails?
+e0 = Since we are, can you cut him the nails?
+e1 = Can you cut him the nails? It gives me fear to make it.
+@P5-13 = He ate something that he shouldn't.
+p = comió = he ate · algo = something · que no debía = that he shouldn't
++ Se comió algo raro. = He ate himself something strange.
+e0 = I believe that he ate something that he shouldn't in the street.
+e1 = He ate something that he shouldn't: chocolate.
+@P5-14 = Must one leave him interned? (= in the hospital)
+p = hay que = must one · dejarlo = leave him · internado = interned (admitted)
++ ¿Se tiene que quedar aquí? = Does he have to stay himself here?
+e0 = Must one leave him interned this night?
+e1 = Must one leave him interned or do I take him with me?
+@P5-15 = Each how much do I deworm him? (= How often?)
+p = cada cuánto = each how much (= how often) · lo desparasito = do I deworm him
++ ¿Cada cuánto le doy el antiparasitario? = Each how much do I give him the antiparasitic?
++ ¿Cada cuánto debo desparasitarlo? = Each how much should I deworm him?
+e0 = Each how much do I deworm him? Each three months?
+e1 = He's puppy. Each how much do I deworm him?
+@P5-16 = He has the belly swollen.
+p = tiene = he has · la barriga = the belly · hinchada = swollen
++ Tiene el abdomen inflamado. = He has the abdomen inflamed.
+e0 = Since yesterday he has the belly swollen.
+e1 = He has the belly swollen and it hurts him if I touch it.
+@P5-17 = He's not the same of always. (= not his usual self; for a female: "la misma")
+p = no es = he's not · el mismo = the same · de siempre = of always
++ Lo noto raro. = I notice him strange.
+e0 = I don't know what he has, but he's not the same of always.
+e1 = Since the move he's not the same of always.
+@P5-18 = Does he need cone?
+p = necesita = does he need · cono = cone
++ ¿Le pongo collar isabelino? = Do I put on him collar Elizabethan?
+e0 = He licks himself the wound. Does he need cone?
+e1 = Does he need cone or with the bandage it's enough?
+@P5-19 = Must one put him to diet?
+p = hay que = must one · ponerlo = put him · a dieta = to diet
+- ¿Tiene sobrepeso? = Does he have overweight? | Asks the diagnosis, not the treatment.
+e0 = He fattened a lot. Must one put him to diet?
+e1 = Must one put him to diet or to change him the food?
+@P5-20 = How much do I owe you for the consultation?
+p = cuánto = how much · le debo = do I owe you · por la consulta = for the consultation
++ ¿Cuánto es? = How much is it?
+e0 = Many thanks, doctor. How much do I owe you for the consultation?
+e1 = How much do I owe you for the consultation and the vaccine?
+D0 = Good afternoons. How does the pet call itself?
+D1 = He calls himself Toby. He has four years.
+D2 = What happens to him?
+D3 = My dog doesn't want to eat, and he's vomiting since last night.
+D4 = Go up him to the table. (= Put him up on the table.) Is he very down?
+D5 = Yes, he's very down. I believe that he ate something that he shouldn't in the park.
+D6 = One must make him some studies. (= tests)
+D7 = Must one leave him interned?
+D8 = Let's hope that no. Is he to the day with the vaccines? (= up to date)
+D9 = It touches him the vaccine this month. Ah, and he scratches himself a lot; I believe that he has fleas.
+D10 = Yes, he has fleas. I give you a treatment.
+D11 = And each how much do I deworm him? And what food do you recommend me?
+D12 = Each three months. And for now, food soft. Return in fifteen days.
+H0 = How does the pet call itself?
+H1 = What age does he/she have?
+H2 = Is he/she to the day with the vaccines? (= up to date)
+H3 = Go up him to the table. (= Put him up on the table.)
+H4 = One must make him/her some studies. (= tests)
+H5 = Give him/her the pill with the food.
+H6 = He/She has to keep rest.
+H7 = Return in fifteen days. (= in two weeks)
+W0 = the pet
+W1 = the puppy | Also: el perrito; el gatito (kitten)
+W2 = the vaccine
+W3 = the fleas
+W4 = the ticks
+W5 = to deworm
+W6 = to sterilize (= to spay / to neuter) | Also: castrar
+W7 = the leash (the strap) | Also: la traílla, la cadena
+W8 = the food for dogs | Also: la comida de perro
+W9 = the card of vaccination (= vaccination record) | Also: el carnet de vacunas
+
+## P6 v2
+@P6-01 = I don't see well from far.
+p = no veo = I don't see · bien = well · de lejos = from far
++ Veo mal de lejos. = I see badly from far.
++ No puedo ver bien de lejos. = I can't see well from far.
+e0 = I don't see well from far, over all of night.
+e1 = Lately I don't see well from far.
+@P6-02 = It tires itself on me the sight. (= My eyes get tired.)
+p = se me cansa = it tires itself on me · la vista = the sight
++ Tengo la vista cansada. = I have the sight tired. | Can also mean age-related farsightedness.
+e0 = With the computer it tires itself on me the sight.
+e1 = It tires itself on me the sight when I read a lot.
+@P6-03 = I need lenses new. (= new glasses)
+p = necesito = I need · lentes nuevos = lenses new (glasses)
+x Necesito anteojos nuevos (Argentina) / gafas nuevas (Colombia).
+e0 = I believe that I need lenses new.
+e1 = I need lenses new; these already don't serve me.
+cpr = I need "espejuelos" new. (= glasses)
+@P6-04 = I would like to make myself an exam of the sight. (= get an eye exam)
+p = quisiera = I would like · hacerme = to make myself · un examen = an exam · de la vista = of the sight
++ Quiero que me revisen la vista. = I want that they check me the sight.
+e0 = Good days, I would like to make myself an exam of the sight. (= get an eye exam)
+e1 = I would like to make myself an exam of the sight; it makes years that I don't go.
+@P6-05 = I use lenses of contact. (= I wear contact lenses.)
+p = uso = I use (wear) · lentes de contacto = lenses of contact
+x Uso pupilentes (Mexico) / lentillas (Spain).
+e0 = I use lenses of contact all the days.
+e1 = I use lenses of contact, but they irritate me.
+@P6-06 = They broke themselves on me the lenses. (= My glasses broke.)
+p = se me rompieron = they broke themselves on me · los lentes = the lenses (= the glasses)
++ Se me quebraron los lentes. = They cracked themselves on me the lenses.
+e0 = They broke themselves on me the lenses. Can you all fix them?
+e1 = They broke themselves on me the lenses and I don't see nothing.
+cpr = They broke themselves on me the "espejuelos". (= glasses)
+@P6-07 = They burn on me the eyes. (= My eyes burn.)
+p = me arden = they burn on me · los ojos = the eyes
+- Me pican los ojos. = They itch on me the eyes. | Itching, not burning.
+e0 = They burn on me the eyes for the morning.
+e1 = They burn on me the eyes after of swimming.
+@P6-08 = I see blurry.
+p = veo = I see · borroso = blurry
++ Veo todo nublado. = I see everything cloudy.
++ Veo todo borroso. = I see everything blurry.
+e0 = Of this eye I see blurry.
+e1 = At times I see blurry when I read.
+@P6-09 = How much do they take in being ready? (= How long until they're ready?)
+p = cuánto = how much · tardan = do they take (time) · en estar listos = in being ready
+- ¿Cuándo los recojo? = When do I pick them up? | Asks the day, not the time it takes.
+e0 = How much do they take in being ready the lenses?
+e1 = How much do they take in being ready? I go myself of trip.
+@P6-10 = Do you have frames more cheap?
+p = tienen = do you (all) have · armazones = frames · más baratos = more cheap
++ ¿Tienen monturas más económicas? = Do you have mounts more economical?
+e0 = They please me, but do you have frames more cheap?
+e1 = Do you have frames more cheap than these?
+@P6-11 = Can you adjust me the lenses?
+p = me puede ajustar = can you adjust me · los lentes = the lenses (= the glasses)
++ ¿Me los puede apretar un poco? = Can you tighten them for me a little?
+e0 = They slip themselves on me. Can you adjust me the lenses?
+e1 = Can you adjust me the lenses? They're crooked.
+cpr = Can you adjust me the "espejuelos"? (= glasses)
+@P6-12 = I have the eye red.
+p = tengo = I have · el ojo = the eye · rojo = red
++ Tengo el ojo irritado. = I have the eye irritated.
+e0 = I have the eye red since yesterday.
+e1 = I have the eye red and it tears on me.
+@P6-13 = Do I need drops?
+p = necesito = do I need · gotas = drops
++ ¿Me pongo gotas? = Do I put drops on myself?
+e0 = Do I need drops or does it take itself away alone?
+e1 = For the dryness, do I need drops?
+@P6-14 = Can I drive after?
+p = puedo manejar = can I drive · después = after
++ ¿Puedo conducir después? = Can I drive after?
+e0 = They put me drops. Can I drive after?
+e1 = Can I drive after of the exam?
+cpr = Can I drive after? ("guiar" = to drive in PR)
+@P6-15 = It costs me to read from close. (= It's hard for me to read up close.)
+p = me cuesta = it costs me · leer = to read · de cerca = from close
++ No veo bien de cerca. = I don't see well from close.
+e0 = It costs me to read from close, over all the letter small.
+e1 = Since it makes a year it costs me to read from close.
+@P6-16 = I see double.
+p = veo = I see · doble = double
++ Veo las cosas dobles. = I see the things double.
++ Estoy viendo doble. = I'm seeing double. (right now)
+e0 = Since yesterday I see double when I'm tired.
+e1 = At times I see double to the drive of night.
+@P6-17 = I see flashes of light.
+p = veo = I see · destellos = flashes · de luz = of light
++ Veo lucecitas. = I see little lights.
+e0 = Of this eye I see flashes of light.
+e1 = I see flashes of light and little spots black.
+@P6-18 = The light bothers me a lot.
+p = la luz = the light · me molesta = bothers me · mucho = a lot
++ Soy muy sensible a la luz. = I'm very sensitive to the light.
+e0 = Since the infection, the light bothers me a lot.
+e1 = The light bothers me a lot, over all in the beach.
+@P6-19 = Can you give me my graduation? (= my lens prescription)
+p = me puede dar = can you give me · mi graduación = my graduation (lens strength)
++ ¿Me da la receta de los lentes? = Do you give me the prescription of the glasses?
+e0 = I want to compare prices. Can you give me my graduation?
+e1 = Can you give me my graduation noted in a sheet?
+@P6-20 = Do you have lenses with filter of light blue?
+p = tienen = do you (all) have · lentes = lenses (= glasses) · con filtro = with filter · de luz azul = of light blue
+- ¿Tienen antirreflejante? = Do you have anti-reflective? | Glare, not blue light.
+e0 = I work in computer. Do you have lenses with filter of light blue?
+e1 = Do you have lenses with filter of light blue without graduation?
+D0 = Good afternoons. In what do I help you?
+D1 = I would like to make myself an exam of the sight. I don't see well from far.
+D2 = Pass. Cover yourself the eye left and read the last line that you can.
+D3 = Mmm... I see blurry from the fourth.
+D4 = Do you use lenses?
+D5 = I use lenses of contact, but they burn on me the eyes. And it tires itself on me the sight with the computer.
+D6 = You have a little of myopia. Better like this, or like this?
+D7 = Like this. I believe that I need lenses new. Do I need drops also?
+D8 = Some drops for the dryness, yes.
+D9 = Do you have frames more cheap than these?
+D10 = Clear, in the optician's they have of everything.
+D11 = How much do they take in being ready?
+D12 = A week.
+H0 = Read the last line that you can.
+H1 = Cover yourself the eye left.
+H2 = Better like this, or like this?
+H3 = I'm going to put you some drops.
+H4 = You're going to see blurry a while.
+H5 = You have a little of myopia. (= You're a little nearsighted.)
+H6 = Your lenses are ready in a week.
+W0 = the lenses (= glasses) | Also: los espejuelos (Cuba, Puerto Rico); DR says los lentes
+W1 = the frame | Also: la montura
+W2 = the graduation (= lens prescription) | Also: la medida
+W3 = the myopia (= nearsightedness)
+W4 = the drops
+W5 = the lenses of contact (= contact lenses)
+W6 = the sight (= eyesight)
+W7 = the ophthalmologist | Also: el oculista
+W8 = the optician's (shop)
+W9 = the case (for glasses)
+
+## P7 v2
+@P7-01 = I come to make myself some analyses. (= I've come to have some tests done.)
+p = vengo a = I come to · hacerme = make myself · unos análisis = some analyses (tests)
+- Vengo a sacarme sangre. = I come to take out blood from myself. | Blood only.
+e0 = Good days, I come to make myself some analyses of blood.
+e1 = I come to make myself some analyses that asked me for the doctor.
+@P7-02 = Do I have to go fasting?
+p = tengo que = do I have to · ir = go · en ayunas = fasting (on an empty stomach)
++ ¿Tengo que estar en ayunas? = Do I have to be fasting?
+e0 = For the analysis of cholesterol, do I have to go fasting?
+e1 = Do I have to go fasting or can I have breakfast?
+@P7-03 = How many hours of fasting?
+p = cuántas horas = how many hours · de ayuno = of fasting
++ ¿Cuánto tiempo sin comer? = How much time without eating?
+e0 = How many hours of fasting do I need?
+e1 = How many hours of fasting? Eight or twelve?
+@P7-04 = I bring the order of the doctor.
+p = traigo = I bring · la orden = the order · del médico = of the doctor
++ Traigo la solicitud del doctor. = I bring the request of the doctor.
++ Traje la orden del médico. = I brought the order of the doctor.
+e0 = Here it is; I bring the order of the doctor.
+e1 = I bring the order of the doctor for these studies.
+@P7-05 = I dizzy myself when they take out blood from me. (= I get dizzy)
+p = me mareo = I dizzy myself (get dizzy) · cuando = when · me sacan sangre = they take out blood from me
+- Me desmayo con las agujas. = I faint myself with the needles. | Fainting, and needles in general.
+e0 = Pardon, I dizzy myself when they take out blood from me.
+e1 = I dizzy myself when they take out blood from me; can I lie myself down?
+@P7-06 = When are the results?
+p = cuándo = when · están = are (ready) · los resultados = the results
++ ¿Cuándo me entregan los resultados? = When do you all deliver me the results?
+e0 = When are the results?
+e1 = When are the results? I have appointment the Friday.
+@P7-07 = Do you send them to me by mail? (correo = mail or email)
+p = me los mandan = do you send them to me · por correo = by mail
+- ¿Los puedo ver en línea? = Can I see them in line? (= online) | You look them up yourself.
+e0 = Do you send them to me by mail or do I have to come?
+e1 = Do you send them to me by mail electronic?
+@P7-08 = I bring the sample.
+p = traigo = I bring · la muestra = the sample
++ Vengo a entregar la muestra. = I come to deliver the sample.
++ Traje la muestra. = I brought the sample.
+e0 = Good days, I bring the sample of urine.
+e1 = I bring the sample that they asked me for yesterday.
+@P7-09 = Where do I deliver the jar?
+p = dónde = where · entrego = do I deliver · el frasco = the jar (container)
++ ¿A quién le doy el frasco? = To whom do I give the jar?
+e0 = Excuse me, where do I deliver the jar?
+e1 = Where do I deliver the jar, here or in the window?
+@P7-10 = Covers it the insurance? (= Does the insurance cover it?)
+p = lo cubre = covers it · el seguro = the insurance
++ ¿Entra en el seguro? = Does it enter in the insurance?
+e0 = Before of making it, covers it the insurance?
+e1 = Covers it the insurance or do I pay it apart?
+@P7-11 = Do I need appointment or is it by order of arrival? (= first come, first served)
+x ¿Hay que sacar turno?
+p = necesito cita = do I need appointment · o es = or is it · por orden de llegada = by order of arrival
+e0 = For analysis of blood, do I need appointment or is it by order of arrival?
+e1 = Do I need appointment or is it by order of arrival? I want to come tomorrow.
+@P7-12 = I took coffee this morning. (= I had coffee.)
+p = tomé = I took (I drank) · café = coffee · esta mañana = this morning
+- Desayuné algo. = I breakfasted something. | Food, not just coffee.
+e0 = Pardon, I took coffee this morning. Is there problem?
+e1 = I took coffee this morning, but without sugar.
+@P7-13 = Can I take off myself the cotton?
+p = me puedo quitar = can I take off (myself) · el algodón = the cotton
++ ¿Ya me lo quito? = Already do I take it off myself?
+e0 = Can I take off myself the cotton already?
+e1 = Already passed five minutes. Can I take off myself the cotton?
+@P7-14 = What does this result signify?
+p = qué significa = what does... signify · este resultado = this result
+- ¿Esto está bien o mal? = Is this good or bad? | Only asks good or bad.
+e0 = Excuse me, what does this result signify?
+e1 = What does this result signify? It's in red.
+@P7-15 = It came out high.
+p = salió = it came out · alto = high
+- Salió bajo. = It came out low. | The opposite.
+e0 = The cholesterol came out high.
+e1 = It worries me because the sugar came out high.
+@P7-16 = I have the veins difficult.
+p = tengo = I have · las venas = the veins · difíciles = difficult
++ Me cuesta que me encuentren la vena. = It costs me that they find me the vein.
+e0 = I let you know: I have the veins difficult.
+e1 = I have the veins difficult; always they prick me two times.
+@P7-17 = Can you all send me the results to my doctor?
+p = me pueden mandar = can you all send me · los resultados = the results · a mi médico = to my doctor
++ ¿Se los pueden enviar al doctor? = Can you all send them to the doctor?
+e0 = Can you all send me the results to my doctor directly?
+e1 = Here is his email. Can you all send me the results to my doctor?
+@P7-18 = Do I need to repeat the study? (= the test)
+p = necesito = do I need · repetir = to repeat · el estudio = the study (test)
++ ¿Me lo tengo que volver a hacer? = Do I have to return to make it on myself?
+e0 = The sample came out bad. Do I need to repeat the study?
+e1 = Do I need to repeat the study fasting?
+@P7-19 = Is this inside of the normal?
+p = esto está = is this · dentro de = inside of · lo normal = the normal
++ ¿Está en rango? = Is it in range?
+e0 = It says 110. Is this inside of the normal?
+e1 = Is this inside of the normal for my age?
+@P7-20 = Already can I have breakfast?
+p = ya = already · puedo desayunar = can I have breakfast
++ ¿Ya puedo comer algo? = Already can I eat something?
+e0 = Already they took me out blood. Already can I have breakfast?
+e1 = Already can I have breakfast? I die myself of hunger.
+D0 = Good days. What studies are you going to make yourself?
+D1 = I come to make myself some analyses of blood. I bring the order of the doctor.
+D2 = Do you come fasting?
+D3 = Yes... good, I took coffee this morning. How many hours of fasting does one need?
+D4 = Eight hours, and without coffee. Better come tomorrow.
+D5 = Do I need appointment or is it by order of arrival?
+D6 = By order of arrival, from seven to ten.
+D7 = Perfect. Covers it the insurance?
+D8 = Yes, with your card.
+D9 = Ah, and I bring the sample of urine. Where do I deliver the jar?
+D10 = Right here.
+D11 = When are the results? Do you send them to me by mail?
+D12 = In three days, by mail. Ah, and if you dizzy yourself when they take out blood from you, let know to the nurse.
+D13 = Yes, I dizzy myself when they take out blood from me. Thanks for letting know.
+H0 = Do you come fasting?
+H1 = Extend the arm.
+H2 = Close the fist.
+H3 = You're going to feel a small prick.
+H4 = Press here five minutes.
+H5 = The results are in three days.
+H6 = You can pick them up here or we send them to you by mail.
+W0 = the analysis of blood (= blood test) | Also: el examen de sangre, los estudios, los laboratorios (PR)
+W1 = the sample
+W2 = fasting (on an empty stomach)
+W3 = the order medical (= doctor's order)
+W4 = the needle
+W5 = the jar (container for a sample)
+W6 = the urine
+W7 = the results
+W8 = the cholesterol
+W9 = the glucose (= blood sugar) | Also: el azúcar
+
+## P8 v2
+@P8-01 = I would like to open an account.
+p = quisiera = I would like · abrir = to open · una cuenta = an account
++ Quiero abrir una cuenta. = I want to open an account.
+e0 = Good days, I would like to open an account.
+e1 = I would like to open an account of savings.
+@P8-02 = What documents do I need?
+p = qué documentos = what documents · necesito = do I need
++ ¿Qué tengo que traer? = What do I have to bring?
+e0 = To open the account, what documents do I need?
+e1 = What documents do I need being foreigner?
+@P8-03 = I would like to make a deposit.
+p = quisiera = I would like · hacer = to make · un depósito = a deposit
++ Vengo a depositar. = I come to deposit.
+e0 = I would like to make a deposit to this account.
+e1 = I would like to make a deposit in cash.
+@P8-04 = I want to withdraw money.
+p = quiero = I want · retirar = to withdraw · dinero = money
++ Quiero sacar dinero. = I want to take out money.
+e0 = I want to withdraw money, but the ATM doesn't work.
+e1 = I want to withdraw money of my account in dollars.
+@P8-05 = The ATM swallowed itself my card.
+p = el cajero = the ATM (the teller) · se tragó = swallowed itself · mi tarjeta = my card
++ El cajero me retuvo la tarjeta. = The ATM retained me the card.
+e0 = Excuse me, the ATM swallowed itself my card.
+e1 = The ATM swallowed itself my card and I don't have cash.
+cpr = The ATH swallowed itself my card. ("ATH" = ATM in PR)
+@P8-06 = I have a charge that I don't recognize.
+p = tengo = I have · un cargo = a charge · que no reconozco = that I don't recognize
++ Hay un cobro que no hice. = There's a charge that I didn't make.
+e0 = In my state of account I have a charge that I don't recognize.
+e1 = I have a charge that I don't recognize of yesterday.
+@P8-07 = I would like to make a transfer.
+p = quisiera = I would like · hacer = to make · una transferencia = a transfer
++ Quiero transferir dinero. = I want to transfer money.
+e0 = I would like to make a transfer to another bank.
+e1 = I would like to make a transfer international.
+@P8-08 = Which is the commission? (= What's the fee?)
+p = cuál es = which is · la comisión = the commission (fee)
++ ¿Cuánto me cobran? = How much do you charge me?
+e0 = For the transfer, which is the commission?
+e1 = Which is the commission for withdrawing in another ATM?
+@P8-09 = They blocked me the card.
+p = me bloquearon = they blocked me · la tarjeta = the card
+- Mi tarjeta no pasa. = My card doesn't pass. | Doesn't say why.
+e0 = They blocked me the card and I don't know why.
+e1 = They blocked me the card for a purchase in the foreign. (= abroad)
+@P8-10 = I want to change dollars. (= exchange)
+p = quiero = I want · cambiar = to change · dólares = dollars
+- Quiero comprar pesos. = I want to buy pesos. | Names the currency you receive.
+e0 = I want to change dollars to pesos.
+e1 = I want to change dollars. Here can one?
+@P8-11 = To how much is the dollar? (= What's the exchange rate?)
+p = a cuánto = to how much · está = is · el dólar = the dollar
++ ¿Cuál es el tipo de cambio? = Which is the type of change? (= exchange rate)
+e0 = To how much is the dollar today?
+e1 = To how much is the dollar for the sale?
+@P8-12 = I need a state of account. (= a bank statement)
+p = necesito = I need · un estado de cuenta = a state of account (statement)
++ Necesito un extracto bancario. = I need an extract banking.
+e0 = I need a state of account of the last three months.
+e1 = For the procedure, I need a state of account.
+@P8-13 = It doesn't arrive to me the code. (= I'm not getting the code.)
+p = no me llega = it doesn't arrive to me · el código = the code
++ No recibo el código. = I don't receive the code.
++ No me está llegando el código. = It isn't arriving to me the code.
+e0 = I want to enter to the app, but it doesn't arrive to me the code.
+e1 = It doesn't arrive to me the code by message.
+@P8-14 = Can I make it in line? (= online)
+p = puedo hacerlo = can I make it · en línea = in line (online)
++ ¿Se puede hacer por la app? = Can one make it by the app?
+e0 = For the next, can I make it in line?
+e1 = Can I make it in line or does it have to be here?
+@P8-15 = I would like to talk with an executive.
+p = quisiera = I would like · hablar con = to talk with · un ejecutivo = an executive
++ ¿Me puede atender un asesor? = Can attend me an advisor?
+e0 = It's a subject complicated. I would like to talk with an executive.
+e1 = I would like to talk with an executive of account.
+@P8-16 = I would like to increase the limit of my card.
+p = quisiera = I would like · aumentar = to increase · el límite = the limit · de mi tarjeta = of my card
++ ¿Me pueden subir el límite? = Can you all raise me the limit?
+e0 = I'm going to travel. I would like to increase the limit of my card.
+e1 = I would like to increase the limit of my card of credit.
+@P8-17 = I need a letter of the bank.
+p = necesito = I need · una carta = a letter · del banco = of the bank
+- Necesito una constancia bancaria. = I need a certificate banking. | A formal certificate.
+e0 = For the visa, I need a letter of the bank.
+e1 = I need a letter of the bank that says that I have account here.
+@P8-18 = In how much time does it reflect itself? (= How long until it shows?)
+p = en cuánto tiempo = in how much time · se refleja = does it reflect itself (show up)
++ ¿Cuándo aparece en mi cuenta? = When does it appear in my account?
+e0 = I made the transfer. In how much time does it reflect itself?
+e1 = In how much time does it reflect itself the deposit?
+@P8-19 = I lost my card and I want to report it.
+p = perdí = I lost · mi tarjeta = my card · y quiero = and I want · reportarla = to report it
+- Quiero cancelar mi tarjeta. = I want to cancel my card. | Cancelling, not reporting a loss.
+e0 = Hello, I lost my card and I want to report it.
+e1 = I lost my card and I want to report it before of that they use it.
+@P8-20 = Can you give it to me in bills more small?
+p = me lo puede dar = can you give it to me · en billetes = in bills · más chicos = more small
++ ¿Me da cambio en billetes chicos? = Do you give me change in bills small?
+e0 = Can you give it to me in bills more small? It's for the market.
+e1 = Can you give it to me in bills more small, of hundred?
+D0 = Good days. In what can I help you?
+D1 = I would like to open an account. What documents do I need?
+D2 = Passport, residence and a proof of domicile. Do you permit me an identification?
+D3 = Here you have. Also I want to change dollars. To how much is the dollar?
+D4 = To seventeen with twenty.
+D5 = Good. And another thing: they blocked me the card of my other bank.
+D6 = For that you have to call your bank.
+D7 = I understand. After I would like to make a transfer international. Which is the commission?
+D8 = Twenty-five dollars.
+D9 = Can I make it in line?
+D10 = Yes, with the app. It's going to arrive to you a code to your cellphone.
+D11 = Perfect. Ah, and I need a state of account for migration.
+D12 = For that it's better that you talk with an executive. Pass to the window three.
+D13 = Thanks. I would like to talk with an executive, then.
+H0 = Take out a number, please.
+H1 = Do you permit me an identification?
+H2 = Your number of account, please.
+H3 = Sign here.
+H4 = Pass to the window three.
+H5 = It's going to arrive to you a code to your cellphone.
+H6 = Something more in which I can help you?
+W0 = the account
+W1 = the card of debit
+W2 = the teller automatic (= ATM) | Also: el cajero; la ATH (PR)
+W3 = the cash
+W4 = the deposit
+W5 = the withdrawal
+W6 = the transfer
+W7 = the commission (= fee)
+W8 = the type of change (= exchange rate)
+W9 = the branch
+W10 = the little window (= teller window) | Also: la caja
+
+## P9 v2
+@P9-01 = I come to renew my visa.
+p = vengo a = I come to · renovar = renew · mi visa = my visa
++ Vengo por la renovación de mi visa. = I come for the renewal of my visa.
+e0 = Good days, I come to renew my visa of student.
+e1 = I come to renew my visa; it expires the month that comes.
+@P9-02 = I have an appointment for...
+x Tengo turno para...
+p = tengo = I have · una cita = an appointment · para = for
+e0 = I have an appointment for the residence at the eleven.
+e1 = I have an appointment for picking up my card.
+@P9-03 = What documents do I have to bring?
+p = qué documentos = what documents · tengo que = do I have to · traer = bring
++ ¿Qué papeles necesito? = What papers do I need?
+e0 = For the residence, what documents do I have to bring?
+e1 = What documents do I have to bring the next time?
+@P9-04 = Here is my passport.
+p = aquí está = here is · mi pasaporte = my passport
++ Aquí tiene mi pasaporte. = Here you have my passport.
+e0 = Here is my passport and the copy.
+e1 = Here is my passport; the visa is in the page ten.
+@P9-05 = I would like to process the residence. (= apply for residency)
+p = quisiera = I would like · tramitar = to process · la residencia = the residence
++ Quiero solicitar la residencia. = I want to request the residence.
+e0 = I would like to process the residence temporary.
+e1 = I would like to process the residence for work.
+@P9-06 = How much does the procedure take? (= How long does the procedure take?)
+p = cuánto tarda = how much does... take · el trámite = the procedure
++ ¿Cuánto demora? = How much does it delay? (= How long does it take?)
+e0 = How much does the procedure take, more or less?
+e1 = How much does the procedure take? I have a trip in March.
+@P9-07 = Where does one pay?
+p = dónde = where · se paga = does one pay (is it paid)
++ ¿Dónde hago el pago? = Where do I make the payment?
+e0 = The fee of procedure, where does one pay it?
+e1 = Where does one pay, here or in the bank?
+@P9-08 = It lacks me a document.
+p = me falta = it lacks me · un documento = a document
+- No traje un papel. = I didn't bring a paper. | You forgot it; you may have it.
+e0 = It lacks me a document. Can I bring it tomorrow?
+e1 = I believe that it lacks me a document: the proof of domicile.
+@P9-09 = Do you need copies or the originals?
+p = necesitan = do you (all) need · copias = copies · o los originales = or the originals
++ ¿Traigo original y copia? = Do I bring original and copy?
+e0 = Do you need copies or the originals?
+e1 = Of the titles, do you need copies or the originals?
+@P9-10 = Does it have to be apostilled? (= certified for use abroad)
+p = tiene que estar = does it have to be · apostillado = apostilled
++ ¿Hay que apostillarlo? = Must one apostille it?
+e0 = My degree is from another country. Does it have to be apostilled?
+e1 = Does it have to be apostilled and translated?
+@P9-11 = My visa expires the...
+p = mi visa = my visa · vence = expires · el = the (date)
++ Mi visa caduca el... = My visa expires the...
+e0 = My visa expires the fifteen of April.
+e1 = My visa expires the month that comes; do I arrive at time?
+@P9-12 = In what window?
+x ¿En qué módulo?
+p = en qué = in what · ventanilla = window (literally: little window)
+e0 = Pardon, in what window?
+e1 = In what window do I deliver this?
+@P9-13 = I came the week past and they told me that...
+p = vine = I came · la semana pasada = the week past · y me dijeron que = and they told me that
++ La vez pasada me dijeron que... = The past time they told me that...
+e0 = I came the week past and they told me that this was enough.
+e1 = I came the week past and they told me that I return today.
+@P9-14 = How can I give follow-up to my procedure?
+p = cómo puedo = how can I · dar seguimiento = give follow-up · a mi trámite = to my procedure
++ ¿Dónde veo cómo va mi trámite? = Where do I see how my procedure goes?
+e0 = How can I give follow-up to my procedure? In line?
+e1 = How can I give follow-up to my procedure from house?
+@P9-15 = Can you give me a proof? (= a receipt)
+p = me puede dar = can you give me · un comprobante = a proof (receipt)
++ ¿Me da un acuse de recibo? = Do you give me an acknowledgment of receipt?
+e0 = Can you give me a proof of that I delivered everything?
+e1 = Can you give me a proof of the payment?
+@P9-16 = My procedure carries a lot of time stopped. (= has been stuck a long time)
+p = mi trámite = my procedure · lleva = carries · mucho tiempo = a lot of time · detenido = stopped
++ Mi trámite no avanza. = My procedure doesn't advance.
+e0 = My procedure carries a lot of time stopped; already passed three months.
+e1 = My procedure carries a lot of time stopped and nobody tells me nothing.
+@P9-17 = Can I go out of the country while it's in procedure?
+p = puedo salir = can I go out · del país = of the country · mientras = while · está en trámite = it's in procedure
++ ¿Puedo viajar mientras tanto? = Can I travel while so much? (= meanwhile)
+e0 = I have a wedding in my country. Can I go out of the country while it's in procedure?
+e1 = Can I go out of the country while it's in procedure, or do I lose the application?
+@P9-18 = Which is my number of file?
+x ¿Me da el número de folio?
+p = cuál es = which is · mi número = my number · de expediente = of file
+e0 = To give it follow-up, which is my number of file?
+e1 = Pardon, which is my number of file?
+@P9-19 = Can I appeal?
+p = puedo = can I · apelar = appeal
++ ¿Hay forma de impugnarlo? = Is there form of challenging it?
+e0 = They denied it to me. Can I appeal?
+e1 = Can I appeal? How much time do I have?
+@P9-20 = I come from part of my lawyer. (= on behalf of my lawyer)
+p = vengo = I come · de parte de = from part of (= on behalf of) · mi abogado = my lawyer
++ Me mandó mi abogado. = Sent me my lawyer.
+e0 = Good days, I come from part of my lawyer, the licentiate Gómez. (= attorney Gómez)
+e1 = I come from part of my lawyer to deliver these papers.
+D0 = Good days. What procedure do you come to make?
+D1 = I have an appointment for the residence. I would like to process the residence temporary.
+D2 = Your passport, please.
+D3 = Here is my passport. My visa expires the thirtieth.
+D4 = It lacks you the proof of domicile.
+D5 = I came the week past and they told me that the contract of rent was enough.
+D6 = We need a receipt of light or of water. (= an electricity or water bill)
+D7 = Then it lacks me a document. Do you need copies or the originals?
+D8 = Bring original and copy.
+D9 = And the record of birth, does it have to be apostilled?
+D10 = Yes, apostilled and translated.
+D11 = How much does the procedure take? And where does one pay?
+D12 = Some twenty days working. The payment one makes in the bank. (= You pay at the bank.)
+D13 = Can you give me a proof of that I came today?
+H0 = What procedure do you come to make?
+H1 = It lacks you the proof of domicile.
+H2 = You have to take out appointment in line. (= online)
+H3 = Bring original and copy.
+H4 = Pass to the following module. (= counter)
+H5 = Your procedure is in process.
+H6 = Return in ten days working.
+H7 = The payment one makes in the bank. (= You pay at the bank.)
+W0 = the procedure (= paperwork)
+W1 = the residence temporary (= temporary residency)
+W2 = the visa
+W3 = the proof (= receipt)
+W4 = the proof of address (literally: of domicile)
+W5 = the little window (= window / counter)
+W6 = to apostille (certify a document for use abroad)
+W7 = the days working (= business days)
+W8 = the record of birth (= birth certificate) | Also: la partida de nacimiento
+W9 = to expire (literally: to conquer / to fall due) | Also: caducar
+
+## P10 v2
+@P10-01 = I would like to send a package to...
+p = quisiera = I would like · mandar = to send · un paquete = a package · a = to
++ Quiero enviar un paquete a... = I want to send a package to...
+e0 = I would like to send a package to another country.
+e1 = I would like to send a package to Santiago.
+@P10-02 = How much does it cost to send it?
+p = cuánto cuesta = how much does it cost · mandarlo = to send it
++ ¿Cuánto sale el envío? = How much comes out the shipment?
+e0 = How much does it cost to send it by plane?
+e1 = How much does it cost to send it to Puerto Rico?
+@P10-03 = How much does it take in arriving? (= How long does it take to arrive?)
+p = cuánto tarda = how much does it take · en llegar = in arriving
++ ¿En cuántos días llega? = In how many days does it arrive?
+e0 = How much does it take in arriving to Europe?
+e1 = How much does it take in arriving the normal and the express?
+@P10-04 = Does it have number of tracking?
+p = tiene = does it have · número = number · de rastreo = of tracking
++ ¿Se puede rastrear? = Can one track it?
+e0 = Does it have number of tracking this shipment?
+e1 = Does it have number of tracking or is it the most basic?
+@P10-05 = It's fragile.
+p = es = it's · frágil = fragile
+- Se puede romper. = It can break itself. | Plainer; not the label word.
+e0 = Careful, it's fragile.
+e1 = It's fragile; can you all put it a label?
+@P10-06 = I come to pick up a package.
+p = vengo a = I come to · recoger = pick up · un paquete = a package
++ Vengo por un paquete. = I come for a package.
+e0 = I come to pick up a package to my name.
+e1 = I come to pick up a package; here is the notice.
+@P10-07 = They left me a notice.
+p = me dejaron = they left me · un aviso = a notice
++ Me dejaron una nota. = They left me a note.
+e0 = I wasn't in house and they left me a notice.
+e1 = They left me a notice to pick it up here.
+@P10-08 = Must one pay taxes? (= customs duties)
+p = hay que = must one · pagar = pay · impuestos = taxes
++ ¿Paga aduana? = Does it pay customs?
+e0 = It comes from another country. Must one pay taxes?
+e1 = Must one pay taxes if it's a gift?
+@P10-09 = Do you give me a box?
+p = me da = do you give me · una caja = a box
+- ¿Venden cajas? = Do you sell boxes? | Asks if they sell them.
+e0 = Do you give me a box medium, please?
+e1 = Do you give me a box? I didn't bring.
+@P10-10 = I want to send it certified. (= registered)
+p = lo quiero = I want... it · mandar = to send · certificado = certified
++ Lo quiero mandar registrado. = I want to send it registered.
+e0 = They're documents important; I want to send it certified.
+e1 = I want to send it certified, with acknowledgment of receipt.
+@P10-11 = What do I put in the declaration?
+p = qué pongo = what do I put · en la declaración = in the declaration
+- ¿Cómo lleno este formulario? = How do I fill this form? | Any form, not what to declare.
+e0 = It's clothes used. What do I put in the declaration?
+e1 = What do I put in the declaration of value?
+@P10-12 = My package hasn't arrived.
+p = mi paquete = my package · no ha llegado = hasn't arrived
++ No me ha llegado el envío. = It hasn't arrived to me the shipment.
+e0 = My package hasn't arrived and already passed three weeks.
+e1 = My package hasn't arrived; here is the number of tracking.
+@P10-13 = Is there something more fast?
+p = hay = is there · algo = something · más rápido = more fast
++ ¿Tienen servicio exprés? = Do you have service express?
+e0 = Ten days is a lot. Is there something more fast?
+e1 = Is there something more fast, although it be more expensive?
+@P10-14 = I would like some stamps.
+p = quisiera = I would like · unas estampillas = some stamps
++ Quisiera unos sellos. = I would like some seals. (= stamps) | PR and DR.
+x Quisiera unos timbres (Mexico) / sellos (Spain).
+e0 = I would like some stamps for these postcards.
+e1 = I would like some stamps for Europe.
+c = I would like some stamps. ("sellos")
+@P10-15 = Do you all deliver it to domicile? (= to the home)
+p = lo entregan = do you all deliver it · a domicilio = to domicile (to the home)
++ ¿Lo llevan a la casa? = Do you all carry it to the house?
+e0 = Do you all deliver it to domicile or must one pick it up?
+e1 = Do you all deliver it to domicile in all the country?
+@P10-16 = Can I insure it?
+p = lo puedo = can I (it) · asegurar = insure
++ ¿Tiene seguro el envío? = Does it have insurance the shipment?
+e0 = It's a camera. Can I insure it?
+e1 = Can I insure it for the value complete?
+@P10-17 = It has to arrive before of the...
+p = tiene que = it has to · llegar = arrive · antes del = before of the
++ Lo necesito allá para el... = I need it there for the...
+e0 = It's a gift; it has to arrive before of the twenty.
+e1 = It has to arrive before of the Friday without fail.
+@P10-18 = What things can one not send?
+p = qué cosas = what things · no se pueden = can one not · enviar = send
++ ¿Hay algo prohibido? = Is there something prohibited?
+e0 = Before of packing, what things can one not send?
+e1 = What things can one not send? Food, perfume?
+@P10-19 = It arrived to me damaged.
+p = me llegó = it arrived to me · dañado = damaged
++ Llegó roto. = It arrived broken.
+e0 = The package arrived to me damaged; the box was broken.
+e1 = It arrived to me damaged. How do I make the claim?
+@P10-20 = Can you all resend it to me to another address? (= forward it)
+p = me lo pueden = can you (it, for me) · reenviar = resend (forward) · a otra dirección = to another address
++ ¿Puedo cambiar la dirección de entrega? = Can I change the address of delivery?
+e0 = I moved myself. Can you all resend it to me to another address?
+e1 = Can you all resend it to me to another address, to my work?
+D0 = Next, please.
+D1 = Good days. I would like to send a package to Puerto Rico.
+D2 = What does it contain?
+D3 = Some cups of clay. It's fragile.
+D4 = Put it on the scale. Normal or express?
+D5 = How much does it cost to send it normal? And how much does it take in arriving?
+D6 = Four hundred pesos, some three weeks.
+D7 = Is there something more fast?
+D8 = The express arrives in five days, but it costs the double.
+D9 = It's fine, the express. Does it have number of tracking?
+D10 = Yes. Fill the form of customs.
+D11 = What do I put in the declaration? It's a gift. Must one pay taxes?
+D12 = Put "gift" and the value. If it's worth little, you don't pay.
+D13 = Perfect. Ah, and I would like some stamps for these postcards.
+H0 = What does it contain?
+H1 = Put it on the scale.
+H2 = National or international?
+H3 = Normal or express?
+H4 = Fill the form of customs.
+H5 = Here is your number of tracking.
+H6 = You need an identification to pick it up.
+W0 = the package
+W1 = the envelope
+W2 = the box
+W3 = the stamp | Also: el sello (PR, DR)
+W4 = the number of tracking (= tracking number) | Also: el número de seguimiento
+W5 = the customs
+W6 = the sender
+W7 = the recipient
+W8 = the code postal (= ZIP code)
+W9 = the shipment

@@ -1,0 +1,1142 @@
+
+## 91 v2
+@91-01 = Believe me, it's worth the pain. (= it's worth it)
+p = créeme = believe me · vale la pena = it's worth the pain (= worth it)
+- Te lo aseguro. = I assure it to you. | Doesn't say it's worth it.
+e0 = It's expensive, but believe me, it's worth the pain.
+e1 = Believe me, it's worth the pain to raise oneself early.
+@91-02 = Think it well.
+p = piénsalo = think it · bien = well
++ Piénsalo con calma. = Think it with calm.
+e0 = Don't say that no still; think it well.
+e1 = Think it well before of resigning.
+@91-03 = What do you lose with trying it?
+p = qué pierdes = what do you lose · con intentarlo = with trying it
++ No pierdes nada. = You don't lose nothing.
+e0 = Send your résumé. What do you lose with trying it?
+e1 = What do you lose with trying it? The worst is that they say that no.
+@91-04 = Imagine yourself...
+p = imagínate = imagine (to yourself)
++ Piensa en... = Think in...
+e0 = Imagine yourself waking up in front to the sea all the days.
+e1 = Imagine yourself what we could make with that money.
+@91-05 = You're not going to repent yourself. (= You won't regret it.)
+p = no te vas a = you're not going to · arrepentir = repent yourself
+- Te va a encantar. = It's going to enchant you. | A different promise.
+e0 = Come to the party; you're not going to repent yourself.
+e1 = Try it, you're not going to repent yourself.
+@91-06 = I promise you that...
+p = te prometo = I promise you · que = that
++ Te doy mi palabra de que... = I give you my word of that...
+e0 = I promise you that this time I arrive early.
+e1 = I promise you that you're not going to bore yourself.
+@91-07 = Make it for me. (= Do it for me.)
+p = hazlo = make it · por mí = for me
++ Te lo pido como favor. = I ask it to you as favor.
+e0 = Already I know that it doesn't please you, but make it for me.
+e1 = Come to the wedding, make it for me.
+@91-08 = Give it an opportunity. (= Give it a chance.)
+p = dale = give it · una oportunidad = an opportunity
++ Pruébalo. = Try it.
+e0 = Don't discard it; give it an opportunity.
+e1 = Give it an opportunity to the series, it improves a lot.
+@91-09 = Put yourself in my place.
+p = ponte = put yourself · en mi lugar = in my place
+- Piensa en cómo me siento. = Think in how I feel myself. | Only about feelings.
+e0 = Put yourself in my place: what would you make?
+e1 = Put yourself in my place for a moment.
+@91-10 = It's an opportunity unique.
+p = es = it's · una oportunidad = an opportunity · única = unique
++ No se presenta dos veces. = It doesn't present itself two times.
+e0 = A year in the abroad is an opportunity unique. (= A year abroad is a unique opportunity.)
+e1 = Accept it, it's an opportunity unique.
+@91-11 = If it's not now, when?
+p = si no es = if it's not · ahora = now · cuándo = when
++ Es ahora o nunca. = It's now or never.
+e0 = You always say "some day". If it's not now, when?
+e1 = You have thirty years and nothing ties you. If it's not now, when?
+@91-12 = Trust in me.
+p = confía = trust · en mí = in me
++ Créeme. = Believe me.
+e0 = I know what I make, trust in me.
+e1 = Trust in me, everything is going to come out well.
+@91-13 = Look the side good.
+p = mira = look · el lado bueno = the side good
++ Piensa en lo positivo. = Think in the positive.
+e0 = It's far, but look the side good: it's more cheap.
+e1 = Look the side good, you're going to learn a lot.
+@91-14 = Encourage yourself! (= Go for it!)
+p = anímate = encourage yourself (= go for it)
++ ¡Atrévete! = Dare yourself!
+e0 = Encourage yourself! It's going to be very, very good.
+e1 = Encourage yourself to sing, nobody is going to judge you.
+c = Give it, encourage yourself! ("¡Dale!" = go on)
+@91-15 = It's going to make you good. (= It'll do you good.)
+p = te va a = it's going to (to you) · hacer bien = make you good
++ Te va a sentar bien. = It's going to sit you well.
+e0 = Go out to walk, it's going to make you good.
+e1 = Resting is going to make you good.
+@91-16 = I tell it to you for your good.
+p = te lo digo = I tell it to you · por tu bien = for your good
++ Te lo estoy diciendo por tu bien. = I'm telling it to you for your good.
+- Lo digo porque me importas. = I say it because you matter to me. | About caring, not your good.
+e0 = Don't sign that. I tell it to you for your good.
+e1 = I tell it to you for your good: rest a little.
+@91-17 = What is the worst that can happen?
+p = qué es = what is · lo peor = the worst · que puede pasar = that can happen
+- ¿Qué tienes que perder? = What do you have to lose? | Similar, but about losses.
+e0 = Ask her. What is the worst that can happen?
+e1 = What is the worst that can happen? That she tell you that no?
+@91-18 = I know that you can.
+p = sé que = I know that · puedes = you can
+- Confío en ti. = I trust in you. | About trust, not ability.
+e0 = Don't surrender yourself now. I know that you can.
+e1 = I know that you can; I have seen you make it.
+@91-19 = Already you'll see that yes. (= You'll see you will.)
+p = ya verás = already you'll see · que sí = that yes
++ Vas a ver que sí. = You're going to see that yes.
+e0 = That you're not going to pass the exam? Already you'll see that yes.
+e1 = Already you'll see that yes, have patience.
+@91-20 = The opportunities don't present themselves two times.
+p = las oportunidades = the opportunities · no se presentan = don't present themselves · dos veces = two times
++ El tren pasa una sola vez. = The train passes one single time.
+e0 = Accept the job; the opportunities don't present themselves two times.
+e1 = Think it, but fast: the opportunities don't present themselves two times.
+D0 = They offered me to work a year in Puerto Rico, but I don't know.
+D1 = How that you don't know? It's an opportunity unique!
+D2 = It gives me fear to leave everything.
+D3 = Imagine yourself: the beaches, the music, El Yunque...
+D4 = It sounds pretty, but...
+D5 = Look the side good: it's only a year. What do you lose with trying it?
+D6 = And if it doesn't please me?
+D7 = Believe me, it's worth the pain. I promise you that you're not going to repent yourself.
+D8 = I have thirty-five years...
+D9 = Justly. (= Exactly.) If it's not now, when? Give it an opportunity.
+D10 = I'm going to think it.
+D11 = Think it well, but encourage yourself! It's going to make you good. Trust in me.
+
+## 92 v2
+@92-01 = And if each one yields a little?
+p = y si = and if · cada uno = each one · cede = yields · un poco = a little
++ Cedamos los dos. = Let's yield the two.
+e0 = We're not going to arrive to nothing like this. And if each one yields a little?
+e1 = And if each one yields a little and we resolve it today?
+@92-02 = Let's make a deal.
+p = hagamos = let's make · un trato = a deal
++ Te propongo un trato. = I propose to you a deal.
+e0 = Let's make a deal: I cook and you wash.
+e1 = Good, let's make a deal.
+@92-03 = I take charge of..., and you of...
+p = yo me encargo de = I take charge of · y tú de = and you of
++ Tú haces... y yo... = You make... and I...
+e0 = I take charge of the food, and you of the music.
+e1 = I take charge of the children, and you of the house.
+@92-04 = We make it by turns.
+p = lo hacemos = we make it · por turnos = by turns
++ Nos turnamos. = We turn ourselves. (= We take turns.)
+e0 = The car we share it: we make it by turns.
+e1 = To not fight, we make it by turns.
+@92-05 = I propose to you something.
+p = te propongo = I propose to you · algo = something
++ Tengo una propuesta. = I have a proposal.
+e0 = I propose to you something: we go to the beach, but only two days.
+e1 = Wait, I propose to you something.
+@92-06 = Neither so much nor so little.
+p = ni tanto = neither so much · ni tan poco = nor so little
++ Algo intermedio. = Something intermediate.
+e0 = Neither five hours nor zero: neither so much nor so little.
+e1 = Neither so much nor so little; let's look for something reasonable.
+@92-07 = Let's split the difference.
+p = partamos = let's split · la diferencia = the difference
++ Quedemos a medio camino. = Let's stay to half road. (= meet halfway)
+e0 = You say a hundred, I sixty. Let's split the difference: eighty.
+e1 = Let's split the difference and ready.
+@92-08 = This time choose I and the next you.
+p = esta vez = this time · elijo yo = choose I · y la próxima = and the next · tú = you
+- Hoy tú, mañana yo. = Today you, tomorrow I. | About favors, not choosing.
+e0 = What movie do we watch? This time choose I and the next you.
+e1 = Good, this time choose I and the next you, OK?
+@92-09 = It seems to me fair.
+p = me parece = it seems to me · justo = fair
++ Es justo. = It's fair.
+e0 = Half and half? It seems to me fair.
+e1 = It seems to me fair that pay who earns more.
+@92-10 = With one condition.
+p = con = with · una condición = one condition
+- Siempre y cuando... = Always and when... (= As long as...) | Must be followed by the condition.
+e0 = I accept, with one condition: that you help me the Saturday.
+e1 = It's fine, I go. With one condition.
+@92-11 = I can accept that if...
+p = puedo aceptar = I can accept · eso = that · si = if
++ Estoy de acuerdo si... = I'm of agreement if...
+e0 = I can accept that if you give me more time.
+e1 = I can accept that if we put it for written.
+@92-12 = Like this we win the two.
+p = así = like this · ganamos = we win · los dos = the two
++ Es bueno para ambos. = It's good for both.
+e0 = I help you with the English and you with the Spanish. Like this we win the two.
+e1 = Like this we win the two, don't you believe?
+@92-13 = We try it a month and we see.
+p = lo intentamos = we try it · un mes = a month · y vemos = and we see
++ Probemos un tiempo. = Let's try a time.
+e0 = I don't know if it work. We try it a month and we see.
+e1 = We try it a month and we see how it goes for us.
+@92-14 = I'm willing to... (a woman says "dispuesta")
+p = estoy = I am · dispuesto = willing (disposed) · a = to
+- Puedo... = I can... | Ability, not willingness.
+e0 = I'm willing to pay a little more.
+e1 = I'm willing to change of schedule.
+@92-15 = It seems to me a good point middle.
+p = me parece = it seems to me · un buen = a good · punto medio = point middle
++ Es un buen equilibrio. = It's a good balance.
+e0 = Two days in the beach and two in the city. It seems to me a good point middle.
+e1 = It seems to me a good point middle for all.
+@92-16 = Today for you, tomorrow for me.
+p = hoy por ti = today for you · mañana por mí = tomorrow for me
+- Ya me lo devolverás. = Already you'll return it to me. | Expects repayment directly.
+e0 = Clear that I cover you the shift. Today for you, tomorrow for me.
+e1 = You don't owe me nothing: today for you, tomorrow for me.
+@92-17 = I yield in this, but...
+p = cedo = I yield · en esto = in this · pero = but
++ Te doy esto, pero... = I give you this, but...
+e0 = I yield in this, but the next trip, it choose I.
+e1 = I yield in this, but with one condition.
+@92-18 = With good will, everything fixes itself.
+p = con buena voluntad = with good will · todo = everything · se arregla = fixes itself
++ Si ponemos de nuestra parte, sale. = If we put of our part, it comes out.
+e0 = Calm (you all), with good will, everything fixes itself.
+e1 = With good will, everything fixes itself, already you'll see.
+@92-19 = The important is that the two we be happy.
+p = lo importante = the important · es que = is that · los dos = the two · estemos contentos = we be happy
++ Que ninguno salga perdiendo. = That none come out losing.
+e0 = I don't want to win; the important is that the two we be happy.
+e1 = The important is that the two we be happy with the agreement.
+@92-20 = That it stay clear from the beginning. (= Let's be clear from the start.)
+p = que quede = that it stay · claro = clear · desde el principio = from the beginning
++ Dejémoslo claro desde ya. = Let's leave it clear from already.
+e0 = I pay the rent and you the services. That it stay clear from the beginning.
+e1 = That it stay clear from the beginning: nobody works the Sundays.
+D0 = I want to go to the beach in vacations.
+D1 = And I to the mountain. Always the same.
+D2 = And if each one yields a little?
+D3 = I propose to you something: one week in each place.
+D4 = We only have ten days.
+D5 = Then let's split the difference: five and five.
+D6 = It seems to me fair. With one condition: the beach first.
+D7 = I can accept that if I choose the hotel.
+D8 = Let's make a deal: you choose the hotel and I the restaurants.
+D9 = I take charge of the flights, and you of the car.
+D10 = Perfect. And the year that comes, we make it by turns: choose I.
+D11 = It seems to me a good point middle. Like this we win the two.
+
+## 93 v2
+@93-01 = If it were...
+p = si = if · fuera = it were
++ En caso de que fuera... = In case that it were...
+e0 = If it were more cheap, I would buy it.
+e1 = If it were my decision, I would close the street to the cars.
+@93-02 = Let's suppose that...
+p = supongamos = let's suppose · que = that
++ Pongamos que... = Let's put that...
+e0 = Let's suppose that tomorrow it finishes itself the oil.
+e1 = Let's suppose that you have reason. (= you're right) Then what?
+@93-03 = What would happen if...?
+p = qué pasaría = what would happen · si = if
++ ¿Y si...? = And if...?
+e0 = What would happen if all we worked four days?
+e1 = What would happen if nobody paid taxes?
+@93-04 = Let's imagine that...
+p = imaginemos = let's imagine · que = that
++ Imagina que... = Imagine that...
+e0 = Let's imagine that didn't exist the money.
+e1 = Let's imagine that you could live in whatever era.
+@93-05 = In the case hypothetical of that...
+p = en el hipotético caso = in the case hypothetical · de que = of that
++ Si llegara a pasar que... = If it arrived to happen that...
+e0 = In the case hypothetical of that he win, what would he make first?
+e1 = In the case hypothetical of that it approve itself the law...
+@93-06 = If I were in his/her place...
+p = si yo estuviera = if I were · en su lugar = in his/her place
++ En su lugar, yo... = In his/her place, I...
+e0 = If I were in his place, I would resign.
+e1 = If I were in her place, I wouldn't know what to make.
+@93-07 = Of having known it... (= Had I known...)
+p = de = of (= if) · haberlo sabido = having known it
++ Si lo hubiera sabido... = If I had known it...
+e0 = Of having known it, I wouldn't have come.
+e1 = Of having known it before, I would have let you know.
+@93-08 = If I had..., I would have...
+p = si hubiera = if I had · habría = I would have
++ Si hubiera..., hubiera... = If I had..., I had... | Very common in speech.
+e0 = If I had studied more, I would have passed.
+e1 = If I had gone out before, I would have arrived at time.
+@93-09 = Let's put for case that... (= Let's say, for example, that...)
+p = pongamos = let's put · por caso = for case · que = that
++ Por ejemplo, si... = For example, if...
+e0 = Let's put for case that they offer you the double.
+e1 = Let's put for case that it rains that day.
+@93-10 = In theory...
+p = en teoría = in theory
++ Sobre el papel... = Over the paper... (= On paper...)
+e0 = In theory, the train arrives at the eight.
+e1 = In theory it works, but one would have to try it.
+@93-11 = And if it hadn't happened?
+p = y si = and if · no hubiera pasado = it hadn't happened
+e0 = You knew to your wife for an accident. And if it hadn't happened?
+e1 = And if hadn't happened the crisis? Where would we be?
+@93-12 = Although it were so... (= Even if that were true...)
+p = aunque = although (even if) · así fuera = it were so
++ Incluso si fuera así... = Even if it were like this...
+e0 = You say that it's more cheap. Although it were so, it doesn't please me.
+e1 = Although it were so, it wouldn't change nothing.
+@93-13 = Hopefully I had... (= I wish I had...)
+p = ojalá = hopefully (I wish) · hubiera = I had
+- Me habría gustado... = It would have pleased me... | Milder regret.
+e0 = Hopefully I had learned Spanish of child.
+e1 = Hopefully I had accepted that job.
+@93-14 = It would be another story.
+p = sería = it would be · otra historia = another story
++ Sería distinto. = It would be different.
+e0 = If we had more budget, it would be another story.
+e1 = With another coach, it would be another story.
+@93-15 = In a world ideal...
+p = en un mundo = in a world · ideal = ideal
+- Lo ideal sería... = The ideal would be... | A suggestion, not an imaginary world.
+e0 = In a world ideal, all we would have house.
+e1 = In a world ideal, it wouldn't make lack this procedure.
+@93-16 = Let's make of account that... (= Let's pretend that...)
+p = hagamos de cuenta = let's make of account (= let's pretend) · que = that
++ Imagínate que... = Imagine that...
+e0 = Let's make of account that you win the lottery. What do you make?
+e1 = Let's make of account that doesn't exist internet. (= Let's pretend)
+@93-17 = Do you imagine yourself if...?
+p = te imaginas = do you imagine (to yourself) · si = if
++ Imagínate si... = Imagine yourself if...
+e0 = Do you imagine yourself if we had stayed ourselves there?
+e1 = Do you imagine yourself if we could travel in the time?
+@93-18 = In the worst of the cases...
+p = en el peor = in the worst · de los casos = of the cases
++ Si todo sale mal... = If everything comes out bad...
+e0 = In the worst of the cases, we return tomorrow.
+e1 = In the worst of the cases, you lose a little of money.
+@93-19 = If the things had been different...
+p = si las cosas = if the things · hubieran sido = had been · distintas = different
++ En otras circunstancias... = In other circumstances...
+e0 = If the things had been different, maybe we would continue together.
+e1 = If the things had been different, I would have stayed myself.
+@93-20 = If for some reason...
+p = si = if · por alguna razón = for some reason
+- Si por casualidad... = If by chance... | About chance, not a reason.
+e0 = If for some reason I don't arrive, start without me.
+e1 = If for some reason it cancels itself, I let you know.
+D0 = Today we're going to debate. Let's suppose that tomorrow disappears the money.
+D1 = What would happen if nobody had to work?
+D2 = Let's imagine that all we make what pleases us. In theory, we would be more happy.
+D3 = In a world ideal, yes. But who would clean the streets?
+D4 = Let's put for case that it make the machines.
+D5 = Although it were so, someone would have to fix the machines.
+D6 = Good point. In the case hypothetical of that it worked, what would you all make?
+D7 = If it were so, I would dedicate myself to paint.
+D8 = I would travel. Hopefully I had traveled more of young.
+D9 = If I had had money, I would have traveled I also.
+D10 = Of having known it, I would have saved. If I were in your place, I would go now.
+D11 = And if hadn't happened nothing of this? It would be another story, no?
+
+## 94 v2
+@94-01 = It doesn't convince me of the all. (= not completely)
+p = no me convence = it doesn't convince me · del todo = of the all (= completely)
+- Tengo mis dudas. = I have my doubts. | Doubt, not half-convinced.
+e0 = The idea is good, but it doesn't convince me of the all.
+e1 = It doesn't convince me of the all the price.
+@94-02 = I have my doubts.
+p = tengo = I have · mis dudas = my doubts
+- No estoy tan seguro. = I'm not so sure. | Milder.
+e0 = That he's going to fulfill? I have my doubts.
+e1 = I have my doubts over the new partner.
+@94-03 = It worries me a little...
+p = me preocupa = it worries me · un poco = a little
++ Me inquieta... = It unsettles me...
+e0 = It worries me a little the deadline.
+e1 = It worries me a little that we not have plan B.
+@94-04 = I don't know if it's good idea.
+p = no sé si = I don't know if · es = it's · buena idea = good idea
+- No lo veo claro. = I don't see it clear. | Unclear, not necessarily bad.
+e0 = To drive of night? I don't know if it's good idea.
+e1 = I don't know if it's good idea to tell it to him now.
+@94-05 = There's something that doesn't square to me. (= doesn't add up)
+p = hay algo = there's something · que no me cuadra = that doesn't square to me
++ Algo no encaja. = Something doesn't fit.
+e0 = The numbers are fine, but there's something that doesn't square to me.
+e1 = There's something that doesn't square to me in his version.
+@94-06 = I see it risky.
+p = lo veo = I see it · arriesgado = risky
++ Me parece arriesgado. = It seems to me risky.
+e0 = To invest everything there I see it risky.
+e1 = I see it risky, but it's your decision.
+@94-07 = I don't have it so clear. (= I'm not so sure.)
+p = no lo tengo = I don't have it · tan claro = so clear
++ No estoy tan convencido. = I'm not so convinced. | A woman says "convencida".
+e0 = All say that it's going to work, but I don't have it so clear.
+e1 = I don't have it so clear; there are risks.
+@94-08 = One would have to think it better.
+p = habría que = one would have to · pensarlo = think it · mejor = better
+- No nos precipitemos. = Let's not rush ourselves. | About speed, not thinking.
+e0 = Before of signing, one would have to think it better.
+e1 = One would have to think it better, there's no hurry.
+@94-09 = It sounds good in theory, but...
+p = suena bien = it sounds good · en teoría = in theory · pero = but
++ Sobre el papel está bien, pero... = Over the paper it's fine, but...
+e0 = It sounds good in theory, but who is going to pay it?
+e1 = It sounds good in theory, but in the practice it's another thing.
+@94-10 = Are we sure of that...?
+p = estamos seguros = are we sure · de que = of that
+- ¿Lo hemos comprobado? = Have we proven it? | Asks about checking, not certainty.
+e0 = Are we sure of that the client wants it like this?
+e1 = Are we sure of that it's legal?
+@94-11 = It gives me a little of fear... (= I'm a little scared to...)
+p = me da = it gives me · un poco = a little · de miedo = of fear
++ Me asusta un poco... = It scares me a little...
+e0 = It gives me a little of fear to change of job now.
+e1 = It gives me a little of fear the reaction of the clients.
+@94-12 = I don't want to be pessimistic, but...
+p = no quiero ser = I don't want to be · pesimista = pessimistic · pero = but
++ No quiero ser aguafiestas, pero... = I don't want to be water-parties, but... (= a killjoy)
+e0 = I don't want to be pessimistic, but it's going to rain.
+e1 = I don't want to be pessimistic, but the budget doesn't reach.
+@94-13 = I support it, but with reservations.
+p = lo apoyo = I support it · pero = but · con reservas = with reservations
++ Estoy de acuerdo, con matices. = I'm of agreement, with nuances.
+e0 = The plan, I support it, but with reservations.
+e1 = I support it, but with reservations; one must watch the costs.
+@94-14 = One must have care with...
+p = hay que = one must · tener cuidado = have care (be careful) · con = with
++ Ojo con... = Eye with... (= Watch out for...)
+e0 = One must have care with the deadlines.
+e1 = One must have care with what we publish.
+@94-15 = It smells to me bad.
+p = me huele = it smells to me · mal = bad
++ Me da mala espina. = It gives me bad thorn. (= a bad feeling)
+e0 = An offer so good... it smells to me bad.
+e1 = It smells to me bad that they don't want to sign nothing.
+@94-16 = I don't finish seeing it. (= I don't quite see it.)
+p = no termino = I don't finish · de verlo = seeing it
++ No me lo termino de imaginar. = I don't finish imagining it to myself.
+e0 = The idea is interesting, but I don't finish seeing it.
+e1 = I don't finish seeing it clear, the truth.
+@94-17 = I would go with feet of lead. (= I'd tread very carefully.)
+p = yo iría = I would go · con pies = with feet · de plomo = of lead
++ Yo iría con mucho cuidado. = I would go with a lot of care.
+e0 = With that business, I would go with feet of lead.
+e1 = I would go with feet of lead before of signing.
+@94-18 = It gives me thing. (= It makes me uneasy.)
+p = me da = it gives me · cosa = thing (= an uneasy feeling)
++ Me da un poco de nervios. = It gives me a little of nerves.
+e0 = I don't know, it gives me thing to lend him so much money.
+e1 = It gives me thing to leave him alone.
+@94-19 = I prefer to go to the safe.
+p = prefiero = I prefer · ir = to go · a lo seguro = to the safe (thing)
++ Prefiero no arriesgarme. = I prefer not to risk myself.
+e0 = Thanks, but I prefer to go to the safe.
+e1 = With my savings, I prefer to go to the safe.
+@94-20 = For if the flies... (= Just in case...)
+p = por si = for if · las moscas = the flies
++ Por si acaso... = For if by chance...
+e0 = I carry umbrella, for if the flies.
+e1 = For if the flies, keep a copy.
+D0 = I propose to open three stores new this year.
+D1 = It sounds good in theory, but it doesn't convince me of the all.
+D2 = Why?
+D3 = It worries me a little the budget. I see it risky.
+D4 = I don't want to be pessimistic, but the sales went down.
+D5 = The investor says that he gives us the money without interest.
+D6 = It smells to me bad. There's something that doesn't square to me.
+D7 = Are we sure of that he's an investor serious?
+D8 = I believe that yes.
+D9 = I don't have it so clear. I have my doubts.
+D10 = It gives me a little of fear to grow so fast. One would have to think it better.
+D11 = I don't know if it's good idea to open three. One yes: I support it, but with reservations. One must have care with the contracts.
+
+## 95 v2
+@95-01 = It's a contradiction.
+p = es = it's · una contradicción = a contradiction
+- Se contradice. = He/She contradicts himself/herself. | About a person, not a situation.
+e0 = He wants to save and he buys himself a car new. It's a contradiction.
+e1 = Talking of peace and selling weapons is a contradiction.
+@95-02 = It doesn't have logic.
+p = no tiene = it doesn't have · lógica = logic
++ No tiene sentido. = It doesn't have sense.
+e0 = Charging more for paying before doesn't have logic.
+e1 = That which you say doesn't have logic.
+@95-03 = He/She says one thing and makes another.
+p = dice = he/she says · una cosa = one thing · y hace = and makes · otra = another
+- Predica, pero no practica. = He preaches, but doesn't practice. | About not doing what you tell others.
+e0 = I don't believe him; he says one thing and makes another.
+e1 = The government says one thing and makes another.
+@95-04 = It's ironic that...
+p = es irónico = it's ironic · que = that
++ Qué ironía que... = What irony that...
+e0 = It's ironic that the doctor smokes.
+e1 = It's ironic that the app to relax stress me.
+@95-05 = Paradoxically...
+p = paradójicamente = paradoxically
+- Curiosamente... = Curiously... | Odd, but not contradictory.
+e0 = Paradoxically, how much more we work, less we produce.
+e1 = Paradoxically, in the city I feel more alone.
+@95-06 = It doesn't square with...
+p = no cuadra = it doesn't square · con = with
++ No coincide con... = It doesn't coincide with...
+e0 = That doesn't square with what you told me yesterday.
+e1 = His version doesn't square with the photos.
+@95-07 = How does one explain that...?
+p = cómo = how · se explica = does one explain · que = that
++ ¿Cómo es posible que...? = How is it possible that...?
+e0 = If the economy goes well, how does one explain that there are more poor ones?
+e1 = How does one explain that nobody gave himself account?
+@95-08 = He/She contradicts himself/herself.
+p = se contradice = he/she contradicts himself/herself
++ Cae en contradicción. = He/She falls in contradiction.
+e0 = First he said that yes and then that no. He contradicts himself.
+e1 = The report contradicts itself in the page ten.
+@95-09 = It's incoherent.
+p = es = it's · incoherente = incoherent
++ No es coherente. = It's not coherent.
+e0 = Defending the freedom and censoring is incoherent.
+e1 = His speech is incoherent.
+@95-10 = For more that... (= However much...)
+p = por más que = for more that (= however much)
+- Aunque... = Although... | Doesn't stress the effort.
+e0 = For more that I try it, I don't understand it.
+e1 = For more that I save, never does it reach me.
+@95-11 = The curious is that...
+p = lo curioso = the curious (thing) · es que = is that
+- Lo raro es que... = The strange is that... | Stranger, less amusing.
+e0 = The curious is that he himself proposed the idea.
+e1 = The curious is that nobody complained himself.
+@95-12 = It goes in against of...
+p = va = it goes · en contra de = against (in against of)
++ Contradice... = It contradicts...
+e0 = That rule goes in against of what we defend.
+e1 = It goes in against of the sense common.
+@95-13 = There's a tension between... and...
+p = hay = there is · una tensión = a tension · entre = between · y = and
++ Chocan... y... = They crash... and...
+e0 = There's a tension between freedom and security.
+e1 = There's a tension between growing fast and looking after the quality.
+@95-14 = The two things can be certain to the time. (= Both can be true at once.)
+p = las dos cosas = the two things · pueden ser = can be · ciertas = certain (true) · a la vez = to the time (= at once)
+- Una cosa no quita la otra. = One thing doesn't take away the other. | A set phrase, more casual.
+e0 = I love him and he bothers me. The two things can be certain to the time.
+e1 = The two things can be certain to the time: grew the economy and the poverty.
+@95-15 = It's a paradox.
+p = es = it's · una paradoja = a paradox
++ Es paradójico. = It's paradoxical.
+e0 = Having more options and being less free: it's a paradox.
+e1 = It's a paradox that we're so connected and so alone.
+@95-16 = It's the height of the irony.
+p = es = it's · el colmo = the height (the limit) · de la ironía = of the irony
+- Qué ironía. = What irony. | Milder.
+e0 = The minister of transport arrived late for the traffic. It's the height of the irony.
+e1 = It's the height of the irony: the firefighter stayed himself without water.
+@95-17 = He preaches, but he doesn't practice.
+p = predica = he preaches · pero = but · no practica = he doesn't practice
+- Haz lo que digo, no lo que hago. = Make what I say, not what I make. | Said by the hypocrite.
+e0 = He talks of saving and he buys himself a car new: he preaches, but he doesn't practice.
+e1 = My boss preaches, but he doesn't practice.
+@95-18 = It's pure double speech. (= double talk)
+p = es = it's · puro = pure · doble discurso = double speech
++ Dicen una cosa y hacen otra. = They say one thing and make another.
+e0 = They defend the medium environment and they contaminate. It's pure double speech.
+e1 = What he said in the interview is pure double speech.
+@95-19 = It's covering the sun with a finger. (= denying the obvious)
+p = es = it's · tapar = covering · el sol = the sun · con un dedo = with a finger
++ Eso es negar lo evidente. = That is denying the evident.
+e0 = Saying that there's no problem is covering the sun with a finger.
+e1 = That is covering the sun with a finger; all know it.
+@95-20 = It costs me to reconcile... with... (= It's hard for me to reconcile...)
+p = me cuesta = it costs me · conciliar = to reconcile · con = with
++ No logro encajar... con... = I don't manage to fit... with...
+e0 = It costs me to reconcile what he says with what he makes.
+e1 = It costs me to reconcile his speech with his decisions.
+D0 = My company says that it values the life family, but they send us emails at the eleven of the night.
+D1 = It's a contradiction. They say one thing and make another.
+D2 = The curious is that the director wrote a book over balance.
+D3 = It's ironic that exactly he make it!
+D4 = And paradoxically, how much more we work, worse come out the projects.
+D5 = How does one explain that they don't see it?
+D6 = For more that we tell it to them, nothing changes. The director contradicts himself all the time.
+D7 = It's incoherent. It goes in against of their own values.
+D8 = Good, there's a tension between growing fast and looking after to the people.
+D9 = Yes, but that doesn't square with their speech.
+D10 = The two things can be certain to the time: that they want to help and that they don't know how.
+D11 = It's a paradox. But like this it doesn't have logic.
+
+## 96 v2
+@96-01 = From where does that datum come out? (= Where's that figure from?)
+p = de dónde = from where · sale = come out · ese dato = that datum (figure)
++ ¿Cuál es la fuente? = Which is the source?
+e0 = The eighty percent? From where does that datum come out?
+e1 = Interesting, but from where does that datum come out?
+@96-02 = It's a source trustworthy.
+p = es = it's · una fuente = a source · confiable = trustworthy (reliable)
++ Es una fuente seria. = It's a source serious.
+e0 = The university published it; it's a source trustworthy.
+e1 = I don't know if it's a source trustworthy.
+@96-03 = One would have to verify it.
+p = habría que = one would have to · verificarlo = verify it
++ Hay que confirmarlo. = One must confirm it.
+e0 = It can be certain, but one would have to verify it.
+e1 = Before of sharing it, one would have to verify it.
+@96-04 = The sample is very small.
+p = la muestra = the sample · es = is · muy pequeña = very small
++ Son muy pocos casos. = They're very few cases.
+e0 = They interviewed twenty people; the sample is very small.
+e1 = The sample is very small for taking out conclusions.
+@96-05 = Correlation doesn't imply causality.
+p = correlación = correlation · no implica = doesn't imply · causalidad = causality
++ Que coincidan no significa que una cause la otra. = That they coincide doesn't signify that one cause the other.
+e0 = The ones that take coffee live more, but correlation doesn't imply causality.
+e1 = Eye (= careful): correlation doesn't imply causality.
+@96-06 = The data aren't conclusive.
+p = los datos = the data · no son = aren't · concluyentes = conclusive
++ No hay nada definitivo. = There's nothing definitive.
+e0 = There are signs, but the data aren't conclusive.
+e1 = The data aren't conclusive; they lack studies.
+@96-07 = One must read the letter small. (= the small print)
+p = hay que = one must · leer = read · la letra pequeña = the letter small
++ Hay que leer la letra chica. = One must read the letter little.
+e0 = The offer seems good, but one must read the letter small.
+e1 = In the contracts, one must read the letter small.
+@96-08 = That is anecdotal.
+p = eso es = that is · anecdótico = anecdotal
+- Un caso no es prueba. = One case isn't proof. | Says it directly.
+e0 = To your uncle it worked for him? That is anecdotal.
+e1 = That is anecdotal; it doesn't prove nothing.
+@96-09 = It's taken out of context.
+p = está sacado = it's taken out · de contexto = of context
+- Lo están manipulando. = They're manipulating it. | Accuses someone.
+e0 = That comment is taken out of context.
+e1 = The video is taken out of context; look the original.
+@96-10 = Who financed the study?
+p = quién = who · financió = financed · el estudio = the study
++ ¿Quién pagó la investigación? = Who paid the research?
+e0 = It says that the sugar is harmless. Who financed the study?
+e1 = Before of believing it, who financed the study?
+@96-11 = The figures don't square. (= don't add up)
+p = las cifras = the figures · no cuadran = don't square (don't add up)
++ Hay algo raro en los números. = There's something strange in the numbers.
+e0 = I reviewed the report and the figures don't square.
+e1 = The figures don't square with what they said.
+@96-12 = It's a news false. (= fake news)
+p = es = it's · una noticia = a news · falsa = false
++ Es un invento. = It's an invention.
+e0 = Don't share it, it's a news false.
+e1 = Already they denied it; it's a news false.
+@96-13 = One must contrast sources.
+p = hay que = one must · contrastar = contrast (compare) · fuentes = sources
++ Hay que comparar fuentes. = One must compare sources.
+e0 = Don't stay yourself with one only newspaper; one must contrast sources.
+e1 = Before of opining, one must contrast sources.
+@96-14 = The facts speak by themselves.
+p = los hechos = the facts · hablan = speak · por sí solos = by themselves (literally: by themselves alone)
++ Los datos lo dicen todo. = The data say it all.
+e0 = It doesn't make lack to argue; the facts speak by themselves.
+e1 = Went down the accidents a forty percent. The facts speak by themselves.
+@96-15 = To first sight...
+p = a primera vista = to first sight
+- En principio... = In principle... | About intentions, not looks.
+e0 = To first sight, it seems a good business.
+e1 = To first sight, the results are positive.
+@96-16 = The numbers don't lie.
+p = los números = the numbers · no mienten = don't lie
++ Los datos son claros. = The data are clear.
+e0 = You can say what you want, but the numbers don't lie.
+e1 = The sales went down; the numbers don't lie.
+@96-17 = One must take it with tweezers. (= with a grain of salt)
+p = hay que = one must · tomarlo = take it · con pinzas = with tweezers
++ No hay que creérselo del todo. = One must not believe it to oneself of the all.
+e0 = I read it in networks, so one must take it with tweezers.
+e1 = That study, one must take it with tweezers.
+@96-18 = One must see it with magnifying glass.
+p = hay que = one must · verlo = see it · con lupa = with magnifying glass
++ Hay que revisarlo a fondo. = One must review it to bottom.
+e0 = That contract, one must see it with magnifying glass.
+e1 = One must see it with magnifying glass before of publishing.
+@96-19 = It's a rumor without foundation.
+p = es = it's · un rumor = a rumor · sin fundamento = without foundation
++ No tiene ninguna base. = It doesn't have any base.
+e0 = That of that they're going to close is a rumor without foundation.
+e1 = Don't share it; it's a rumor without foundation.
+@96-20 = Here there's cat locked up. (= Something fishy is going on.)
+p = aquí hay = here there's · gato = cat · encerrado = locked up
++ Aquí hay algo raro. = Here there's something strange.
+e0 = So cheap and without warranty... here there's cat locked up.
+e1 = The dates don't square to me; here there's cat locked up.
+D0 = I read that the chocolate makes one thin.
+D1 = From where does that datum come out?
+D2 = Of an article in internet. It says that they tried it with thirty people.
+D3 = The sample is very small. Who financed the study?
+D4 = Mmm... a brand of chocolate.
+D5 = There it is. One must read the letter small.
+D6 = But to my cousin it worked for her.
+D7 = That is anecdotal. And correlation doesn't imply causality.
+D8 = To first sight it seemed serious.
+D9 = One would have to verify it. The data aren't conclusive and the figures don't square.
+D10 = Then it's a news false?
+D11 = Probably it's taken out of context. Always one must contrast sources. Look for a source trustworthy.
+
+## 97 v2
+@97-01 = It's not the same... than...
+p = no es = it's not · lo mismo = the same · que = than
++ Hay diferencia entre... y... = There's difference between... and...
+e0 = It's not the same to be alone than to feel oneself alone.
+e1 = It's not the same to hear than to listen.
+@97-02 = There's a difference subtle.
+p = hay = there is · una diferencia = a difference · sutil = subtle
++ Hay un matiz. = There's a nuance.
+e0 = Between shy and introverted there's a difference subtle.
+e1 = There's a difference subtle, but important.
+@97-03 = More than..., it's...
+p = más que = more than · es = it's
++ No es tanto..., sino... = It's not so much..., but...
+e0 = More than sadness, it's nostalgia.
+e1 = More than a job, it's a vocation.
+@97-04 = Not exactly.
+p = no = not · exactamente = exactly
+- No del todo. = Not of the all. (= Not entirely.) | Partly true, rather than inexact.
+e0 = —Or be that you hate him? —Not exactly.
+e1 = Not exactly; it's more complicated.
+@97-05 = In certain sense...
+p = en cierto = in certain · sentido = sense
++ De alguna manera... = Of some manner...
+e0 = In certain sense, he has reason. (= he's right)
+e1 = In certain sense, it was the best that could happen.
+@97-06 = For so saying it... (= So to speak...)
+p = por así decirlo = for so saying it (= so to speak)
++ Digamos... = Let's say...
+e0 = He's the boss, for so saying it, although he doesn't have the title.
+e1 = It was, for so saying it, a divorce friendly.
+@97-07 = There are nuances.
+p = hay = there are · matices = nuances
+- Es más complejo. = It's more complex. | Doesn't mention shades of meaning.
+e0 = It's not so simple; there are nuances.
+e1 = In politics always there are nuances.
+@97-08 = Not of the all. (= Not entirely.)
+p = no = not · del todo = of the all (= entirely)
++ No completamente. = Not completely.
+e0 = —Are you happy? —Not of the all.
+e1 = Not of the all; it lacks to me a part.
+@97-09 = Technically...
+p = técnicamente = technically
++ En sentido técnico... = In sense technical...
+e0 = Technically I didn't lie, but neither did I say everything.
+e1 = Technically, the tomato is a fruit.
+@97-10 = One thing is..., and another...
+p = una cosa es = one thing is · y otra = and another
+- No hay que confundir... con... = One must not confuse... with... | A warning, not a contrast.
+e0 = One thing is criticizing, and another insulting.
+e1 = One thing is being kind, and another letting oneself be stepped on.
+@97-11 = Rather I would say that...
+p = más bien = rather (more well) · diría que = I would say that
++ Lo describiría más bien como... = I would describe it rather as...
+e0 = He's not arrogant; rather I would say that he's insecure.
+e1 = Rather I would say that it was bad luck.
+@97-12 = I would nuance a little.
+p = matizaría = I would nuance · un poco = a little
++ Haría una precisión. = I would make a precision.
+e0 = I'm of agreement, but I would nuance a little.
+e1 = I would nuance a little what you said over the young ones.
+@97-13 = In sense strict...
+p = en sentido = in sense · estricto = strict
++ Rigurosamente... = Rigorously...
+e0 = In sense strict, it's not a crime.
+e1 = In sense strict, a spider isn't an insect.
+@97-14 = It's a question of degree.
+p = es = it's · una cuestión = a question (matter) · de grado = of degree
+- Depende de cuánto. = It depends of how much. | Plainer.
+e0 = All we lie a little; it's a question of degree.
+e1 = The difference between looking after and controlling is a question of degree.
+@97-15 = It's not neither white nor black.
+p = no es = it's not · ni blanco = neither white · ni negro = nor black
++ Hay muchos grises. = There are many grays.
+e0 = The situation is not neither white nor black.
+e1 = It's not neither white nor black; there are many grays.
+@97-16 = Spinning fine... (= Splitting hairs...)
+p = hilando = spinning (thread) · fino = fine
++ Siendo muy precisos... = Being very precise...
+e0 = Spinning fine, it's not an error but an omission.
+e1 = Spinning fine, the two words don't signify the same.
+@97-17 = In the bottom it's the same, but... (= Deep down it's the same, but...)
+p = en el fondo = in the bottom · es lo mismo = it's the same · pero = but
++ Básicamente es igual, aunque... = Basically it's equal, although...
+e0 = In the bottom it's the same, but the tone changes everything.
+e1 = In the bottom it's the same, but it doesn't feel itself equal.
+@97-18 = They resemble themselves, but they're not equal.
+p = se parecen = they resemble themselves · pero = but · no son iguales = they're not equal
++ Son parecidos, no idénticos. = They're similar, not identical.
+e0 = Shyness and introversion resemble themselves, but they're not equal.
+e1 = They resemble themselves, but they're not equal; eye with that.
+@97-19 = It borders in the...
+p = raya = it borders (it lines) · en lo = in the
++ Está al borde de lo... = It's to the edge of the...
+e0 = His perfectionism borders in the obsessive.
+e1 = That joke borders in the offensive.
+@97-20 = The difference is minimal, but important.
+p = la diferencia = the difference · es mínima = is minimal · pero importante = but important
++ Es un detalle, pero cuenta. = It's a detail, but it counts.
+e0 = "Ya" and "todavía": the difference is minimal, but important.
+e1 = The difference is minimal, but important for the contract.
+D0 = Or be, that your brother is a liar?
+D1 = Not exactly. Technically he didn't lie, but he didn't say everything.
+D2 = It's not the same to hide than to lie, no?
+D3 = There's a difference subtle. In sense strict, it's not lying.
+D4 = But in certain sense, he deceived you.
+D5 = I would nuance a little. More than deceiving me, he protected me, for so saying it.
+D6 = And are you fine with that?
+D7 = Not of the all. One thing is to protect me, and another to decide for me.
+D8 = Then you're angry.
+D9 = Rather I would say that I'm disappointed.
+D10 = It's a question of degree, I suppose.
+D11 = Exactly. There are nuances. It's not neither white nor black.
+
+## 98 v2
+@98-01 = I continue thinking that... (= I still think that...)
+p = sigo = I continue · pensando = thinking · que = that
++ Sigo creyendo que... = I continue believing that...
+e0 = I understand your arguments, but I continue thinking that it's an error.
+e1 = I continue thinking that we should wait.
+@98-02 = I maintain what I said. (= I stand by what I said.)
+p = mantengo = I maintain · lo que dije = what I said
++ No me retracto. = I don't retract myself.
+e0 = It can be that it doesn't please you, but I maintain what I said.
+e1 = I maintain what I said in the meeting.
+@98-03 = I sustain it. (= I stand by it.)
+p = lo sostengo = I sustain it (I hold it up)
++ Lo mantengo. = I maintain it.
+e0 = I said that it was dangerous, and I sustain it.
+e1 = I sustain it: it was a bad decision.
+@98-04 = I have my reasons.
+p = tengo = I have · mis razones = my reasons
++ Tengo motivos. = I have motives.
+e0 = I'm not going to go, and I have my reasons.
+e1 = I have my reasons to not trust in him.
+@98-05 = Let me explain to you why.
+p = déjame = let me · explicarte = explain to you · por qué = why
++ Te explico mis razones. = I explain to you my reasons.
+e0 = I know that it sounds strange, but let me explain to you why.
+e1 = Before of that you say that no, let me explain to you why.
+@98-06 = It's not whim.
+p = no es = it's not · capricho = whim
++ No es porque sí. = It's not because yes. (= It's not for no reason.)
+e0 = It's not whim; I thought it a lot.
+e1 = It's not whim, I have data.
+@98-07 = I base myself in...
+p = me baso = I base myself · en = in
++ Me apoyo en... = I support myself in...
++ Me estoy basando en... = I'm basing myself in...
+e0 = I base myself in my experience of twenty years.
+e1 = I base myself in the data of the last year.
+@98-08 = I understand the criticisms, but...
+p = entiendo = I understand · las críticas = the criticisms · pero = but
++ Respeto las objeciones, pero... = I respect the objections, but...
+e0 = I understand the criticisms, but the results give me the reason.
+e1 = I understand the criticisms, but I'm not going to change the plan.
+@98-09 = I don't say it because yes. (= I don't say it for no reason.)
+p = no lo digo = I don't say it · porque sí = because yes (= for no reason)
++ No lo estoy diciendo porque sí. = I'm not saying it because yes.
+- Tengo fundamentos. = I have foundations. | Formal; claims evidence directly.
+e0 = I don't say it because yes; I saw it with my eyes.
+e1 = I don't say it because yes, there are studies.
+@98-10 = I insist.
+p = insisto = I insist
+- Lo repito. = I repeat it. | Just repeating.
+e0 = I insist: one must review the contract.
+e1 = I insist, it's not good idea.
+@98-11 = The facts give me the reason. (= prove me right)
+p = los hechos = the facts · me dan = give me · la razón = the reason
+- El tiempo me dio la razón. = The time gave me the reason. | In the past, by time.
+e0 = I said that it was going to fail, and the facts give me the reason.
+e1 = I don't need to argue; the facts give me the reason.
+@98-12 = I'm willing to listen, but... (a woman says "dispuesta")
+p = estoy dispuesto = I'm willing · a escuchar = to listen · pero = but
+e0 = I'm willing to listen, but I need arguments.
+e1 = I'm willing to listen, but not to yield in this.
+@98-13 = I defend this position because...
+p = defiendo = I defend · esta postura = this position · porque = because
+- Pienso así porque... = I think like this because... | Less formal.
+e0 = I defend this position because it protects to the most vulnerable.
+e1 = I defend this position because the data back it.
+@98-14 = I can be mistaken, but... (a woman says "equivocada")
+p = puedo estar = I can be · equivocado = mistaken · pero = but
++ Quizás me equivoque, pero... = Perhaps I mistake myself, but...
+e0 = I can be mistaken, but I believe that it's an error.
+e1 = I can be mistaken, but it doesn't convince me.
+@98-15 = Until that they don't demonstrate the contrary to me... (= Until they prove me wrong...)
+p = hasta que no = until (not) · me demuestren = demonstrate... to me · lo contrario = the contrary
++ Mientras no haya pruebas... = While there aren't proofs...
+e0 = Until that they don't demonstrate the contrary to me, I continue believing it.
+e1 = Until that they don't demonstrate the contrary to me, he's innocent.
+@98-16 = I maintain myself firm. (= I stand firm.)
+p = me mantengo = I maintain myself · firme = firm
++ No me voy a echar para atrás. = I'm not going to throw myself backward.
+e0 = They have pressured me a lot, but I maintain myself firm.
+e1 = I maintain myself firm in my decision.
+@98-17 = I can back it with...
+p = lo puedo = I can (it) · respaldar = back · con = with
+- Tengo pruebas de... = I have proofs of... | Says you have proof, not that you can show it.
+e0 = It's not an opinion; I can back it with data.
+e1 = I can back it with studies recent.
+@98-18 = With arguments, not with shouts.
+p = con argumentos = with arguments · no = not · con gritos = with shouts
+- Hablemos con calma. = Let's talk with calm. | Doesn't mention arguments.
+e0 = We can argue, but with arguments, not with shouts.
+e1 = Convince me with arguments, not with shouts.
+@98-19 = I respect that you're not of agreement.
+p = respeto = I respect · que no estés = that you're not · de acuerdo = of agreement
++ Está bien que pensemos distinto. = It's fine that we think different.
+e0 = I respect that you're not of agreement, but I see it like this.
+e1 = I respect that you're not of agreement; we don't have to think equal.
+@98-20 = It's not stubbornness, it's conviction.
+p = no es = it's not · terquedad = stubbornness · es = it's · convicción = conviction
++ No es capricho, lo creo de verdad. = It's not whim, I believe it of truth.
+e0 = I have thought it a lot. It's not stubbornness, it's conviction.
+e1 = It's not stubbornness, it's conviction; I have my reasons.
+D0 = You said in the meeting that the project was going to fail. It was very hard.
+D1 = I maintain what I said. Let me explain to you why.
+D2 = Let's see.
+D3 = It's not whim. I base myself in the results of the last six months.
+D4 = But the team worked a lot.
+D5 = I understand the criticisms, but I continue thinking that the plan doesn't work.
+D6 = And if you mistake yourself?
+D7 = I can be mistaken, but I don't say it because yes. I have my reasons.
+D8 = Would you be willing to change of opinion?
+D9 = I'm willing to listen, but until that they don't demonstrate the contrary to me, I sustain it.
+D10 = You're stubborn.
+D11 = I insist. I defend this position because it matters to me the team. And the facts give me the reason.
+
+## 99 v2
+@99-01 = Inside of... years... (= Within... years...)
+p = dentro de = inside of · ... años = ... years
++ En... años... = In... years...
+e0 = Inside of ten years, almost all the cars will be electric.
+e1 = Inside of five years, I want to live in another country.
+@99-02 = The most sure is that... (= Most likely...)
+p = lo más seguro = the most sure (thing) · es que = is that
++ Seguramente... = Surely...
+e0 = The most sure is that go up the prices.
+e1 = The most sure is that they marry themselves the year that comes. (= Most likely they'll get married next year.)
+@99-03 = It's going to arrive a moment in which...
+p = va a llegar = is going to arrive · un momento = a moment · en que = in which
++ Llegará el día en que... = It will arrive the day in which...
+e0 = It's going to arrive a moment in which we don't need to drive.
+e1 = It's going to arrive a moment in which the water be a luxury.
+@99-04 = I imagine myself a future in which...
+p = me imagino = I imagine (to myself) · un futuro = a future · en el que = in which
+- Sueño con un futuro donde... = I dream with a future where... | A wish, not just a picture.
+e0 = I imagine myself a future in which we work less.
+e1 = I imagine myself a future in which the cities be green.
+@99-05 = If we continue like this...
+p = si seguimos = if we continue · así = like this
++ A este ritmo... = To this rhythm...
+e0 = If we continue like this, it isn't going to remain forest.
+e1 = If we continue like this, we're going to finish the project in June.
+@99-06 = Late or early... (= Sooner or later...)
+p = tarde = late · o temprano = or early
+- Algún día... = Some day... | Possible, not inevitable.
+e0 = Late or early one is going to know the truth. (= Sooner or later the truth will come out.)
+e1 = Late or early all we're going to work with AI.
+@99-07 = Who knows what holds for us the future.
+p = quién sabe = who knows · qué nos depara = what holds for us · el futuro = the future
+- El futuro es incierto. = The future is uncertain. | A flat statement.
+e0 = Today we're well, but who knows what holds for us the future.
+e1 = Who knows what holds for us the future; one must enjoy.
+@99-08 = It's for seeing itself. (= It remains to be seen.)
+p = está = it is · por verse = for seeing itself
++ Ya se verá. = Already one will see. (= We'll see.)
+e0 = If it's going to work? It's for seeing itself.
+e1 = It's for seeing itself if the new government fulfills.
+@99-09 = In the future there will be...
+p = en el futuro = in the future · habrá = there will be
++ Más adelante habrá... = More ahead there will be...
+e0 = In the future there will be less jobs of office.
+e1 = In the future there will be cities in the sea.
+@99-10 = For the year... (= By the year...)
+p = para = for (= by) · el año = the year
++ Hacia el año... = Toward the year...
+e0 = For the year 2050, we will be ten thousand millions. (= ten billion)
+e1 = For the year that comes already we will have house.
+@99-11 = The things are going to change a lot.
+p = las cosas = the things · van a cambiar = are going to change · mucho = a lot
++ Todo va a cambiar. = Everything is going to change.
+e0 = With the AI, the things are going to change a lot.
+e1 = The things are going to change a lot in the next years.
+@99-12 = It's difficult of predicting.
+p = es difícil = it's difficult · de predecir = of predicting
+- Nadie lo sabe. = Nobody knows it. | Stronger: no one can know.
+e0 = How will the market be? It's difficult of predicting.
+e1 = It's difficult of predicting, there are many factors.
+@99-13 = Hopefully that by then...
+p = ojalá que = hopefully that · para entonces = by then (for then)
++ Espero que para entonces... = I hope that by then...
+e0 = I retire myself in 2040. Hopefully that by then there be trains fast.
+e1 = Hopefully that by then already we have resolved this.
+@99-14 = It gives me fear to think in...
+p = me da miedo = it gives me fear · pensar en = to think in
+- Me preocupa pensar en... = It worries me to think in... | Worry, not fear.
+e0 = It gives me fear to think in the world that will inherit my children.
+e1 = It gives me fear to think in the retirement.
+@99-15 = I'm optimistic.
+p = soy = I am · optimista = optimistic
+- Tengo esperanza. = I have hope. | Hope, not a general outlook.
+e0 = There are problems, but I'm optimistic.
+e1 = I'm optimistic: the new generations are more aware.
+@99-16 = The time will say. (= Time will tell.)
+p = el tiempo = the time · dirá = will say
++ Ya se verá. = Already one will see. (= We'll see.)
+e0 = Will it be a success? The time will say.
+e1 = I believe that yes, but the time will say.
+@99-17 = It's to the turn of the corner. (= just around the corner)
+p = está = it is · a la vuelta = to the turn · de la esquina = of the corner
+- Ya casi llega. = Already it almost arrives. | Plain, no idiom.
+e0 = The Christmas is to the turn of the corner.
+e1 = The change is to the turn of the corner.
+@99-18 = It's only question of time.
+p = es = it's · solo = only · cuestión de tiempo = question of time
++ Tarde o temprano va a pasar. = Late or early it's going to happen.
+e0 = It's only question of time that go up the prices.
+e1 = They're going to achieve it; it's only question of time.
+@99-19 = We go on the road toward... (= We're heading toward...)
+p = vamos = we go · encaminados = on the road (headed) · hacia = toward
++ Vamos rumbo a... = We go course to...
+e0 = We go on the road toward cities without cars.
+e1 = If nothing changes, we go on the road toward a crisis.
+@99-20 = What comes, welcome be it.
+p = lo que venga = what comes · bienvenido sea = welcome be it
++ Estoy abierto a lo que venga. = I'm open to what comes. | A woman says "abierta".
+e0 = I don't have everything planned; what comes, welcome be it.
+e1 = New country, new life. What comes, welcome be it.
+D0 = How do you imagine yourself the world inside of twenty years?
+D1 = It's difficult of predicting. But the things are going to change a lot.
+D2 = The most sure is that we work with intelligence artificial.
+D3 = Yes. Late or early, it's going to arrive a moment in which we don't need to drive.
+D4 = I imagine myself a future in which the cities be more green.
+D5 = Hopefully. But if we continue like this, the climate is going to be a problem enormous.
+D6 = It gives me fear to think in that.
+D7 = For the year 2050, they say that there will be ten thousand millions of people.
+D8 = In the future there will be less water, also.
+D9 = It's for seeing itself. The technology advances fast.
+D10 = Hopefully that by then we have learned something.
+D11 = Who knows what holds for us the future. I'm optimistic.
+
+## 100 v2
+@100-01 = It's a concept complex.
+p = es = it's · un concepto = a concept · complejo = complex
++ Es una idea difícil. = It's an idea difficult.
+e0 = The freedom is a concept complex.
+e1 = It's a concept complex, but I'll try to explain it.
+@100-02 = Let's start from the base of that...
+p = partamos = let's start (let's depart) · de la base = from the base · de que = of that
++ Supongamos de entrada que... = Let's suppose of entry that...
+e0 = Let's start from the base of that nobody is completely free.
+e1 = Let's start from the base of that all we want the same.
+@100-03 = If we carry it to the extreme...
+p = si lo llevamos = if we carry it (take it) · al extremo = to the extreme
++ Llevado al límite... = Carried to the limit...
+e0 = If we carry it to the extreme, nobody would be responsible of nothing.
+e1 = If we carry it to the extreme, the idea turns itself absurd.
+@100-04 = In terms general...
+p = en términos = in terms · generales = general
++ En líneas generales... = In lines general... (= Broadly speaking...)
+e0 = In terms general, the idea is good.
+e1 = In terms general, the people look for security.
+@100-05 = From a perspective more broad...
+p = desde = from · una perspectiva = a perspective · más amplia = more broad
++ Viéndolo en conjunto... = Seeing it in whole...
+e0 = From a perspective more broad, it's a problem global.
+e1 = From a perspective more broad, the change is positive.
+@100-06 = It's difficult to define.
+p = es difícil = it's difficult · de definir = to define
++ No tiene una definición clara. = It doesn't have a definition clear.
+e0 = The art is difficult to define.
+e1 = The justice is difficult to define, but we recognize it.
+@100-07 = It implies that...
+p = implica = it implies · que = that
++ Supone que... = It supposes that...
+e0 = If we're equal, it implies that we deserve the same.
+e1 = That implies that one must change all the system.
+@100-08 = One must distinguish between... and...
+p = hay que = one must · distinguir = distinguish · entre = between · y = and
++ No hay que confundir... con... = One must not confuse... with...
+e0 = One must distinguish between freedom and licentiousness.
+e1 = One must distinguish between information and knowledge.
+@100-09 = Carried to the practice... (= Put into practice...)
+p = llevado = carried · a la práctica = to the practice
++ En la práctica... = In the practice...
+e0 = The idea is pretty, but carried to the practice it doesn't work.
+e1 = Carried to the practice, it signifies more taxes.
+@100-10 = In last instance... (= Ultimately...)
+p = en última instancia = in last instance
++ A fin de cuentas... = At end of accounts... (= At the end of the day...)
+e0 = In last instance, everything depends of the trust.
+e1 = In last instance, the decision is individual.
+@100-11 = It poses the question of if...
+p = plantea = it poses (raises) · la pregunta = the question · de si = of if
++ Nos lleva a preguntarnos si... = It carries us to ask ourselves if...
+e0 = The AI poses the question of if the machines can think.
+e1 = That poses the question of if we're really free.
+@100-12 = It's not so abstract as it seems.
+p = no es = it's not · tan abstracto = so abstract · como parece = as it seems
++ Es más concreto de lo que crees. = It's more concrete than what you believe.
+e0 = This subject isn't so abstract as it seems: we live it daily.
+e1 = It's not so abstract as it seems; I put you an example.
+@100-13 = The interesting is that...
+p = lo interesante = the interesting (thing) · es que = is that
+- Lo fascinante es que... = The fascinating is that... | Stronger.
+e0 = The interesting is that all the cultures have that idea.
+e1 = The interesting is that nobody questions it.
+@100-14 = Returning to the idea central...
+p = volviendo = returning · a la idea = to the idea · central = central
++ Retomando el punto principal... = Taking up again the point main...
+e0 = Returning to the idea central: what is the justice?
+e1 = Returning to the idea central, there isn't answer unique.
+@100-15 = It gives for a lot. (= There's a lot to say about it.)
+p = da = it gives · para mucho = for a lot
++ Hay mucho de qué hablar. = There's a lot of what to talk.
+e0 = Oof, that subject gives for a lot.
+e1 = The question gives for a lot; let's continue another day.
+@100-16 = Said in terms simple...
+p = dicho = said · en términos = in terms · sencillos = simple
++ En pocas palabras... = In few words...
+e0 = Said in terms simple, the money loses value.
+e1 = Said in terms simple: more demand, prices more high.
+@100-17 = To big features... (= In broad strokes...)
+p = a grandes rasgos = to big features (= in broad strokes)
++ En líneas generales... = In lines general...
+e0 = To big features, the theory says that everything is connected.
+e1 = To big features, the plan has three parts.
+@100-18 = It has many edges. (= many angles)
+p = tiene = it has · muchas aristas = many edges
++ Tiene muchos ángulos. = It has many angles.
+e0 = The migration is a subject that has many edges.
+e1 = It's not so simple; it has many edges.
+@100-19 = It's a circle vicious.
+p = es = it's · un círculo = a circle · vicioso = vicious
+- Es como el huevo y la gallina. = It's like the egg and the hen. | About which came first, not a loop that feeds itself.
+e0 = Without work there's no experience, and without experience there's no work. It's a circle vicious.
+e1 = Poverty and lack of education: it's a circle vicious difficult to break.
+@100-20 = It goes beyond of...
+p = va = it goes · más allá de = beyond (more there of)
++ Trasciende... = It transcends...
+e0 = This goes beyond of the economy.
+e1 = The problem goes beyond of the personal.
+D0 = What is the freedom, in reality?
+D1 = It's a concept complex. It's difficult to define.
+D2 = Good, let's start from the base of that being free is doing what one wants.
+D3 = If we carry it to the extreme, then nobody would have limits.
+D4 = Certain. (= True.) One must distinguish between freedom and making whatever it be.
+D5 = That implies that the freedom needs rules. The interesting is that it seems a contradiction.
+D6 = And it poses the question of if someone is completely free.
+D7 = From a perspective more broad, we depend of others always.
+D8 = But carried to the practice, all we feel when we're not free.
+D9 = Yes. It's not so abstract as it seems.
+D10 = In terms general, then what is it?
+D11 = Returning to the idea central: in last instance, it's to be able to choose. But it gives for a lot.

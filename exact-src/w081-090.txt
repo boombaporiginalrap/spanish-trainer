@@ -1,0 +1,1145 @@
+
+## 81 v2
+@81-01 = There's a lot of polarization.
+p = hay = there is · mucha = a lot of · polarización = polarization
++ La sociedad está muy dividida. = The society is very divided.
+e0 = In my country there's a lot of polarization now.
+e1 = There's a lot of polarization; nobody listens to the other.
+@81-02 = I don't identify myself with any party.
+p = no me identifico = I don't identify myself · con ningún = with any · partido = party
++ No soy de ningún partido. = I'm not of any party.
+e0 = I don't identify myself with any party; I vote for proposals.
+e1 = The truth, I don't identify myself with any party.
+@81-03 = The government should...
+p = el gobierno = the government · debería = should
++ Las autoridades tendrían que... = The authorities would have to...
+e0 = The government should invest more in health.
+e1 = The government should lower the taxes to the small businesses.
+@81-04 = It's a subject delicate.
+p = es = it's · un tema = a subject · delicado = delicate
++ Es un tema espinoso. = It's a subject thorny.
+e0 = The migration is a subject delicate.
+e1 = It's a subject delicate, one must talk it with respect.
+@81-05 = I prefer not to talk of politics.
+p = prefiero = I prefer · no hablar = not to talk · de política = of politics
++ Mejor no entremos en política. = Better let's not enter in politics.
+e0 = In the meals family I prefer not to talk of politics.
+e1 = Pardon, I prefer not to talk of politics today.
+@81-06 = The elections are in...
+p = las elecciones = the elections · son = are · en = in
++ Se vota en... = One votes in...
+e0 = The elections are in October.
+e1 = The elections are in two months and nobody knows who is going to win.
+@81-07 = One must go to vote.
+p = hay que = one must · ir = go · a votar = to vote
++ Hay que votar. = One must vote.
+e0 = Think what you think, one must go to vote. (= Whatever you think)
+e1 = One must go to vote, it's our right.
+@81-08 = There's a lot of corruption.
+p = hay = there is · mucha = a lot of · corrupción = corruption
++ La corrupción es enorme. = The corruption is enormous.
+e0 = The problem is that there's a lot of corruption.
+e1 = There's a lot of corruption in all the levels.
+@81-09 = The politicians promise a lot, but...
+p = los políticos = the politicians · prometen = promise · mucho = a lot · pero = but
+- Mucha promesa y poca acción. = Much promise and little action. | A set phrase, not a sentence you continue.
+e0 = The politicians promise a lot, but they fulfill little.
+e1 = The politicians promise a lot, but nothing changes.
+@81-10 = ... is in play. (= ... is at stake.)
+p = está = is · en juego = in play
++ Se juega... = ... one plays. (= ... is at stake)
+e0 = In these elections is in play the future of the country.
+e1 = Is in play the independence of the judges.
+@81-11 = The opposition says that...
+p = la oposición = the opposition · dice que = says that
++ Según la oposición... = According to the opposition...
+e0 = The opposition says that the reform is illegal.
+e1 = The opposition says that there was fraud.
+@81-12 = It depends of who wins.
+p = depende de = it depends of · quién gane = who wins
++ Según quién gane. = According to who wins.
+e0 = Will go down the taxes? It depends of who wins.
+e1 = It depends of who wins, everything can change.
+@81-13 = It makes lack more transparency. (= More transparency is needed.)
+p = hace falta = makes lack (= is needed) · más transparencia = more transparency
++ Falta transparencia. = It lacks transparency.
+e0 = It makes lack more transparency in the spendings public. (= More transparency is needed.)
+e1 = To recover the trust, it makes lack more transparency.
+@81-14 = It's a question ideological.
+p = es = it's · una cuestión = a question · ideológica = ideological
+- Es un tema de valores. = It's a subject of values. | Values, not ideology.
+e0 = It's not economic, it's a question ideological.
+e1 = To the end, it's a question ideological.
+@81-15 = One must inform oneself well.
+p = hay que = one must · informarse = inform oneself · bien = well
+- Hay que leer varias fuentes. = One must read several sources. | One specific method.
+e0 = Before of voting, one must inform oneself well.
+e1 = One must inform oneself well and not believe all that circulates.
+@81-16 = There's of everything in all sides. (= There's every kind everywhere.)
+p = hay = there is · de todo = of everything · en todos lados = in all sides (everywhere)
+- Ningún partido es perfecto. = No party is perfect. | Only about parties.
+e0 = I don't generalize; there's of everything in all sides.
+e1 = Politicians honest and corrupt... there's of everything in all sides.
+@81-17 = It's a subject that divides a lot.
+p = es = it's · un tema = a subject · que divide = that divides · mucho = a lot
++ Es un tema muy polémico. = It's a subject very controversial.
+e0 = The reform is a subject that divides a lot.
+e1 = Better with care; it's a subject that divides a lot.
+@81-18 = One must see beyond of the speeches.
+p = hay que = one must · ver = see · más allá de = beyond (more there of) · los discursos = the speeches
+- Hay que fijarse en los hechos. = One must fix oneself in the facts. | Points to facts, not past the speeches.
+e0 = All promise; one must see beyond of the speeches.
+e1 = One must see beyond of the speeches and fix oneself in what they make.
+@81-19 = To the end pay the ones of always. (= the same people always pay)
+p = al final = to the end · pagan = pay · los de siempre = the ones of always
++ Siempre pierden los mismos. = Always lose the same ones.
+e0 = Go up the taxes and to the end pay the ones of always.
+e1 = Win who wins, to the end pay the ones of always. (= Whoever wins)
+@81-20 = I prefer to listen to all the parts. (= all sides)
+p = prefiero = I prefer · escuchar = to listen · a todas las partes = to all the parts
++ Me gusta oír las dos versiones. = It pleases me to hear the two versions.
+e0 = Before of opining, I prefer to listen to all the parts.
+e1 = I prefer to listen to all the parts and then decide.
+D0 = Already do you know for whom you're going to vote?
+D1 = Not yet. I don't identify myself with any party.
+D2 = The elections are in three weeks.
+D3 = I know it. The politicians promise a lot, but after nothing.
+D4 = Yes, and there's a lot of corruption. But one must go to vote.
+D5 = I'm of agreement. There's a lot in play.
+D6 = For me, the government should focus itself in the education.
+D7 = The opposition says that the budget doesn't reach.
+D8 = It makes lack more transparency to know in what one spends.
+D9 = It's a subject delicate. And there's a lot of polarization.
+D10 = To the end it's a question ideological. It depends of who wins.
+D11 = For that one must inform oneself well. Good, in the dinner with my family I prefer not to talk of politics!
+
+## 82 v2
+@82-01 = Everything is very expensive.
+p = todo = everything · está = is · carísimo = very expensive
+- Todo subió muchísimo. = Everything went up very, very much. | About the increase, not the level.
+e0 = I went to the super and everything is very expensive.
+e1 = Everything is very expensive; already we don't go out to eat.
+@82-02 = The inflation is for the clouds. (= sky-high)
+p = la inflación = the inflation · está = is · por las nubes = for the clouds
++ La inflación está altísima. = The inflation is very, very high.
+e0 = The inflation is for the clouds this year.
+e1 = Nobody saves because the inflation is for the clouds.
+@82-03 = The salary doesn't reach. (= isn't enough)
+p = el sueldo = the salary · no alcanza = doesn't reach
++ No me alcanza el dinero. = It doesn't reach me the money.
+e0 = I work a lot, but the salary doesn't reach.
+e1 = With these prices, the salary doesn't reach for nothing.
+cpr = The "chavos" don't reach. (= money)
+cdr = The "cuartos" don't reach. (= money)
+@82-04 = One must tighten oneself the belt.
+p = hay que = one must · apretarse = tighten (on oneself) · el cinturón = the belt
++ Hay que recortar gastos. = One must cut expenses.
+e0 = This year one must tighten oneself the belt.
+e1 = With the crisis, one must tighten oneself the belt.
+@82-05 = The economy is stagnant.
+p = la economía = the economy · está = is · estancada = stagnant
++ La economía no crece. = The economy doesn't grow.
+e0 = The economy is stagnant since it makes two years.
+e1 = If the economy is stagnant, there isn't employment new.
+@82-06 = The dollar went up.
+p = el dólar = the dollar · subió = went up
+- Se devaluó el peso. = It devalued itself the peso. (= The peso lost value.) | The same event seen from the peso's side.
+e0 = The dollar went up again and everything made itself more expensive.
+e1 = If the dollar went up, the trip comes out more expensive.
+@82-07 = It's difficult to obtain work.
+p = está difícil = it's difficult · conseguir = to obtain · trabajo = work
++ Hay poco empleo. = There's little employment.
+e0 = It's difficult to obtain work in my area.
+e1 = For the young ones it's difficult to obtain work.
+@82-08 = One must save.
+p = hay que = one must · ahorrar = save
++ Hay que guardar algo. = One must keep something.
+e0 = For if by chance, one must save something each month.
+e1 = One must save for the retirement.
+@82-09 = The prices don't stop of going up.
+p = los precios = the prices · no paran = don't stop · de subir = of going up
++ Todo sube y sube. = Everything goes up and goes up.
+e0 = The prices don't stop of going up; the bread costs the double.
+e1 = Since January, the prices don't stop of going up.
+@82-10 = The power acquisitive has gone down. (= purchasing power)
+p = el poder = the power · adquisitivo = acquisitive (purchasing) · ha bajado = has gone down
++ El dinero rinde menos. = The money yields less.
+e0 = The power acquisitive has gone down a twenty percent.
+e1 = Although go up the salaries, the power acquisitive has gone down.
+@82-11 = We live to the day. (= day to day, paycheck to paycheck)
+p = vivimos = we live · al día = to the day
+- No nos sobra nada. = It doesn't remain over to us nothing. (= Nothing is left over for us.) | Less extreme.
+e0 = We can't save; we live to the day.
+e1 = We have two jobs and even so we live to the day.
+@82-12 = It's a good moment to invest.
+p = es = it's · un buen momento = a good moment · para invertir = to invest
++ Conviene invertir ahora. = It suits to invest now.
+e0 = They say that it's a good moment to invest in housing.
+e1 = I don't know if it's a good moment to invest.
+@82-13 = The inequality is enormous.
+p = la desigualdad = the inequality · es = is · enorme = enormous
++ Hay una brecha enorme. = There's a gap enormous.
+e0 = In the region, the inequality is enormous.
+e1 = The inequality is enormous between the north and the south of the country.
+@82-14 = It costs to arrive to end of month. (= It's hard to make it to the end of the month.)
+p = cuesta = it costs (= it's hard) · llegar = to arrive · a fin de mes = to end of month
++ No se llega a fin de mes. = One doesn't arrive to end of month.
+e0 = With two children, it costs to arrive to end of month.
+e1 = To many families it costs them to arrive to end of month.
+@82-15 = According to the economists...
+p = según = according to · los economistas = the economists
++ Los expertos dicen que... = The experts say that...
+e0 = According to the economists, the year that comes will be better.
+e1 = According to the economists, the recession already ended.
+@82-16 = The thing is hard. (= Things are tough.)
+p = la cosa = the thing · está = is · dura = hard
++ Está difícil la situación. = Is difficult the situation.
+e0 = With these prices, the thing is hard.
+e1 = The thing is hard for all.
+c = The thing is bad. (= Things are bad.)
+@82-17 = The cost of life shot itself. (= The cost of living shot up.)
+p = el costo = the cost · de vida = of life · se disparó = shot itself
+- Todo subió muchísimo. = Everything went up very, very much. | Less specific.
+e0 = In two years, the cost of life shot itself.
+e1 = The cost of life shot itself, but the salaries no.
+@82-18 = One must stretch the money.
+p = hay que = one must · estirar = stretch · el dinero = the money
++ Hay que hacer rendir el dinero. = One must make yield the money.
+e0 = With only one salary, one must stretch the money.
+e1 = One must stretch the money until end of month.
+cpr = One must stretch the "chavos". (= money)
+cdr = One must stretch the "cuartos". (= money)
+@82-19 = I'm making juggling. (= I'm juggling everything.)
+p = estoy haciendo = I'm making · malabares = juggling
+- No me alcanza para todo. = It doesn't reach me for everything. | Says it plainly.
+e0 = Between the rent and the school, I'm making juggling.
+e1 = I'm making juggling to pay everything.
+@82-20 = There's no money that reach. (= No amount of money is enough.)
+p = no hay = there's no · dinero = money · que alcance = that reach
++ Nunca alcanza. = Never does it reach.
+e0 = With this inflation, there's no money that reach.
+e1 = There's no money that reach with three children.
+D0 = I went to the market and everything is very expensive.
+D1 = Not even tell me. The prices don't stop of going up.
+D2 = The inflation is for the clouds. And the salary doesn't reach.
+D3 = In my house we live to the day. It costs to arrive to end of month.
+D4 = And on top the dollar went up.
+D5 = One must tighten oneself the belt. And your son found work?
+D6 = No. It's difficult to obtain work. The economy is stagnant.
+D7 = According to the economists, the year that comes it improves.
+D8 = That they say always. The power acquisitive has gone down very, very much.
+D9 = And the inequality is enormous.
+D10 = My brother-in-law says that it's a good moment to invest.
+D11 = With what money? Good, one must save what one can.
+
+## 83 v2
+@83-01 = It's part of our identity.
+p = es = it's · parte de = part of · nuestra identidad = our identity
++ Nos define. = It defines us.
+e0 = The tango is part of our identity.
+e1 = The food is part of our identity as people.
+@83-02 = It's a tradition very rooted. (= deep-rooted)
+p = es = it's · una tradición = a tradition · muy arraigada = very rooted
++ Es una costumbre de toda la vida. = It's a custom of all the life.
+e0 = The Day of the Dead is a tradition very rooted.
+e1 = Eating together the Sundays is a tradition very rooted here.
+@83-03 = One celebrates...
+p = se celebra = one celebrates
++ Se festeja... = One feasts... (= One celebrates...)
+e0 = One celebrates the two of November.
+e1 = One celebrates with music, food and flowers.
+@83-04 = It has a lot of influence of...
+p = tiene = it has · mucha influencia = a lot of influence · de = of
++ Está muy influido por... = It's very influenced by...
+e0 = The music Caribbean has a lot of influence of Africa.
+e1 = The cuisine Dominican has much influence of the cuisine African. (= Dominican food has a lot of African influence.)
+@83-05 = It's very representative of...
+p = es = it's · muy representativo = very representative · de = of
++ Es típico de... = It's typical of...
+e0 = The mofongo is very representative of Puerto Rico.
+e1 = This dish is very representative of the region.
+@83-06 = It's losing itself. (= It's being lost.)
+p = se está perdiendo = it's losing itself
++ Está desapareciendo. = It's disappearing.
+e0 = The language of my grandparents is losing itself.
+e1 = That custom is losing itself with the new generations.
+@83-07 = One must conserve the traditions.
+p = hay que = one must · conservar = conserve (preserve) · las tradiciones = the traditions
++ Hay que cuidar las costumbres. = One must look after the customs.
+e0 = One must conserve the traditions, but without closing oneself to the world.
+e1 = My grandmother always says that one must conserve the traditions.
+@83-08 = It's a mix of cultures.
+p = es = it's · una mezcla = a mix · de culturas = of cultures
++ Es un mestizaje. = It's a mixing (of peoples).
+e0 = The food of here is a mix of cultures.
+e1 = Latin America is a mix of cultures.
+@83-09 = It has roots Indigenous.
+p = tiene = it has · raíces = roots · indígenas = Indigenous
++ Viene de los pueblos originarios. = It comes from the original peoples.
+e0 = This festival has roots Indigenous.
+e1 = The celebration has roots Indigenous.
+@83-10 = It's of fashion. (= It's in fashion.)
+p = está = it is · de moda = of fashion
++ Se puso de moda. = It put itself of fashion. (= It became trendy.)
+e0 = The reggaeton is of fashion in all parts.
+e1 = Now it's of fashion to eat organic.
+@83-11 = It's heritage of the humanity. (= World Heritage)
+p = es = it's · patrimonio = heritage · de la humanidad = of the humanity
+- Lo declaró la UNESCO. = Declared it the UNESCO. | Says who, not what it is.
+e0 = The center historic is heritage of the humanity.
+e1 = The merengue is heritage of the humanity. (= Merengue is part of humanity's heritage.)
+@83-12 = It's something very ours.
+p = es = it's · algo = something · muy nuestro = very ours
++ Es muy de aquí. = It's very of here.
+e0 = The sobremesa (= the long chat after a meal) is something very ours.
+e1 = That way of talking is something very ours.
+@83-13 = The globalization is changing...
+p = la globalización = the globalization · está cambiando = is changing
+- Con la globalización... = With the globalization... | Just introduces the topic.
+e0 = The globalization is changing the form of eating.
+e1 = The globalization is changing the music local.
+@83-14 = Each region has its customs.
+p = cada región = each region · tiene = has · sus costumbres = its customs
++ Cada lugar es distinto. = Each place is different.
+e0 = The Dominican Republic isn't very big, but each region has its customs.
+e1 = Each region has its customs and its food.
+@83-15 = It's a pride for...
+p = es = it's · un orgullo = a pride · para = for
+- Nos llena de orgullo. = It fills us of pride. | About your feeling, not the thing.
+e0 = That writer is a pride for the country.
+e1 = The selection is a pride for all. (= the national team)
+@83-16 = One transmits it of generation in generation. (= It's passed down.)
+p = se transmite = one transmits it (passes it down) · de generación = of generation · en generación = in generation
++ Pasa de padres a hijos. = It passes from parents to children.
+e0 = The recipe, one transmits it of generation in generation.
+e1 = This dance, one transmits it of generation in generation.
+@83-17 = There isn't nothing like...
+p = no hay = there isn't · nada = nothing · como = like
++ Nada se compara con... = Nothing compares itself with...
+e0 = There isn't nothing like a Sunday in family.
+e1 = There isn't nothing like the food of your land.
+@83-18 = One mixes the old with the modern.
+p = se mezcla = one mixes · lo antiguo = the old · con lo moderno = with the modern
++ Conviven la tradición y la modernidad. = Live together the tradition and the modernity.
+e0 = In the Old San Juan one mixes the old with the modern. (= Old San Juan mixes the old with the new.)
+e1 = It enchants me how one mixes the old with the modern here.
+@83-19 = One lives it with a lot of passion.
+p = se vive = one lives it · con mucha pasión = with a lot of passion
++ La gente lo vive intensamente. = The people live it intensely.
+e0 = Here the soccer, one lives it with a lot of passion.
+e1 = The carnival, one lives it with a lot of passion.
+@83-20 = It's a treasure.
+p = es = it's · un tesoro = a treasure
++ Es una joya. = It's a jewel.
+e0 = That library is a treasure.
+e1 = The music of this region is a treasure.
+D0 = Do you know the merengue?
+D1 = A little. From where does it come?
+D2 = It comes from the Dominican Republic. It's a tradition very rooted.
+D3 = Is it very old?
+D4 = It's a mix of cultures. It has roots African and European.
+D5 = How interesting.
+D6 = For us it's part of our identity. It's something very ours.
+D7 = Now it's of fashion in all the world, no?
+D8 = Yes. And even it's heritage of the humanity. It's a pride for the country.
+D9 = And does one celebrate it the same in all parts?
+D10 = No, each region has its style. And in some cities it's losing itself. (= it's being lost)
+D11 = The globalization is changing many things.
+D12 = For that one must conserve the traditions.
+
+## 84 v2
+@84-01 = The system educational...
+p = el sistema = the system · educativo = educational
+- La educación en general... = The education in general... | Broader than the system.
+e0 = The system educational needs a reform deep.
+e1 = The system educational of my country is very rigid.
+@84-02 = The education public...
+p = la educación = the education · pública = public
+- Las escuelas públicas... = The schools public... | Only schools, not universities.
+e0 = The education public should be of quality for all.
+e1 = The education public here is free and very good.
+@84-03 = One must invest in education.
+p = hay que = one must · invertir = invest · en educación = in education
++ La educación tiene que ser prioridad. = The education has to be priority.
+e0 = If we want to change the country, one must invest in education.
+e1 = One must invest in education, not in propaganda.
+@84-04 = The teachers are badly paid.
+p = los maestros = the teachers · están = are · mal pagados = badly paid
++ Los profesores ganan poco. = The teachers earn little.
+e0 = The teachers are badly paid and they work very, very much.
+e1 = It's unfair: the teachers are badly paid.
+@84-05 = One learns more making. (= You learn more by doing.)
+p = se aprende = one learns · más = more · haciendo = making
++ La práctica enseña más. = The practice teaches more.
+e0 = The theory is fine, but one learns more making.
+e1 = With the languages, one learns more making.
+@84-06 = Memorizing doesn't serve for much.
+p = memorizar = memorizing (to memorize) · no sirve = doesn't serve · de mucho = for much
++ Aprender de memoria no basta. = To learn of memory isn't enough.
+e0 = Memorizing doesn't serve for much if you don't understand.
+e1 = In the school they made us memorize, but memorizing doesn't serve for much.
+@84-07 = Each child learns to his rhythm.
+p = cada niño = each child · aprende = learns · a su ritmo = to his rhythm
++ Cada uno tiene su ritmo. = Each one has his rhythm.
+e0 = One must not compare them; each child learns to his rhythm.
+e1 = Each child learns to his rhythm, and that one must respect it.
+@84-08 = The university is very expensive.
+p = la universidad = the university · es = is · muy cara = very expensive
++ Estudiar cuesta mucho. = Studying costs a lot.
+e0 = In many countries the university is very expensive.
+e1 = The university is very expensive and many indebt themselves.
+@84-09 = The important is to learn to think.
+p = lo importante = the important (thing) · es = is · aprender a pensar = to learn to think
++ Hay que enseñar a pensar. = One must teach to think.
+e0 = More than data, the important is to learn to think.
+e1 = The important is to learn to think for oneself.
+@84-10 = There's a lot of desertion school. (= a lot of dropouts)
+p = hay = there is · mucha = a lot of · deserción escolar = desertion school
++ Muchos chicos dejan la escuela. = Many children leave the school.
+e0 = In the zones rural there's a lot of desertion school.
+e1 = There's a lot of desertion school for the poverty.
+@84-11 = One gives too much importance to...
+p = se le da = one gives · demasiada importancia = too much importance · a = to
++ Se valora demasiado... = One values too much...
+e0 = One gives too much importance to the grades.
+e1 = One gives too much importance to the titles. (= degrees)
+@84-12 = I had a teacher that marked me.
+p = tuve = I had · un profesor = a teacher · que me marcó = that marked me
+- Una maestra me cambió la vida. = A teacher changed me the life. | Stronger.
+e0 = In the secondary I had a teacher that marked me.
+e1 = I had a teacher that marked me; for him I studied history.
+@84-13 = They make lack more... (= More... are needed.)
+p = hacen falta = make lack (= are needed) · más = more
++ Faltan... = They lack...
+e0 = They make lack more schools in the north. (= More schools are needed.)
+e1 = They make lack more teachers of math.
+@84-14 = The exams aren't everything.
+p = los exámenes = the exams · no lo son todo = aren't everything
++ Las notas no lo son todo. = The grades aren't everything.
+e0 = Don't worry yourself, the exams aren't everything.
+e1 = The exams aren't everything; also counts the creativity.
+@84-15 = The education starts in house.
+p = la educación = the education · empieza = starts · en casa = in house
+- Los valores se aprenden en casa. = The values, one learns them in house. | Only about values.
+e0 = The school helps, but the education starts in house.
+e1 = My grandmother said that the education starts in house.
+@84-16 = Not everything does one learn in the books.
+p = no todo = not everything · se aprende = does one learn · en los libros = in the books
+- La experiencia también enseña. = The experience also teaches. | Doesn't mention books.
+e0 = The university helps, but not everything does one learn in the books.
+e1 = Not everything does one learn in the books; the street also teaches.
+@84-17 = The title isn't everything. (= The degree isn't everything.)
+p = el título = the title (degree) · no lo es todo = isn't everything
++ El papel no lo es todo. = The paper isn't everything.
+e0 = He has talent; the title isn't everything.
+e1 = The title isn't everything, but it opens doors.
+@84-18 = One must foster the reading.
+p = hay que = one must · fomentar = foster (encourage) · la lectura = the reading
++ Hay que hacer que los niños lean más. = One must make that the children read more.
+e0 = From small one must foster the reading.
+e1 = One must foster the reading in the schools.
+@84-19 = I formed myself in... (= I trained at...)
+p = me formé = I formed myself (I trained) · en = in
++ Estudié en... = I studied in...
+e0 = I formed myself in the University of Puerto Rico.
+e1 = I formed myself in design, but I work in marketing.
+@84-20 = Before the education was more strict.
+p = antes = before · la educación = the education · era = was · más estricta = more strict
+- Antes los maestros eran más duros. = Before the teachers were more hard. | About teachers only.
+e0 = Before the education was more strict; now it's more participative.
+e1 = My parents say that before the education was more strict.
+D0 = My daughter hates the school. She says that she only memorizes.
+D1 = Memorizing doesn't serve for much. One learns more making.
+D2 = Exactly. The system educational is very behind.
+D3 = The important is to learn to think, not to repeat.
+D4 = And one gives too much importance to the grades.
+D5 = The exams aren't everything. Each child learns to his rhythm.
+D6 = Besides, the teachers are badly paid. They don't have time for each student.
+D7 = They make lack more teachers. (= More teachers are needed.) One must invest in education.
+D8 = And the education public is abandoned.
+D9 = In my country, the university is very expensive, and there's a lot of desertion school.
+D10 = I had a teacher that marked me. Hopefully my daughter has one like that.
+D11 = Sure that yes. And remember: the education starts in house.
+
+## 85 v2
+@85-01 = We're hooked to the cellphone.
+p = estamos = we are · enganchados = hooked · al celular = to the cellphone
++ No soltamos el celular. = We don't let go the cellphone.
+e0 = Look the restaurant: we're hooked to the cellphone.
+e1 = All we are hooked to the cellphone, even my grandmother.
+@85-02 = The technology facilitates us the life. (= makes life easier)
+p = la tecnología = the technology · nos facilita = facilitates us · la vida = the life
++ La tecnología ayuda mucho. = The technology helps a lot.
+e0 = With everything, the technology facilitates us the life.
+e1 = The technology facilitates us the life, but it isolates us.
+@85-03 = It worries me the privacy.
+p = me preocupa = it worries me · la privacidad = the privacy
+- No me gusta compartir mis datos. = It doesn't please me to share my data. | About your habit, not a worry.
+e0 = I don't use that app because it worries me the privacy.
+e1 = It worries me the privacy of my children in internet.
+@85-04 = The intelligence artificial is going to change...
+p = la inteligencia artificial = the intelligence artificial · va a cambiar = is going to change
++ La IA va a transformar... = The AI is going to transform...
+e0 = The intelligence artificial is going to change the form of working.
+e1 = The intelligence artificial is going to change the education.
+@85-05 = I don't know to live without internet.
+p = no sé = I don't know (how) · vivir = to live · sin internet = without internet
+- Dependo de internet. = I depend of internet. | Less dramatic.
+e0 = It fell itself the wifi and I gave myself account of that I don't know to live without internet.
+e1 = I don't know to live without internet, I confess it.
+@85-06 = The networks social are a weapon of double edge.
+p = las redes sociales = the networks social · son = are · un arma = a weapon · de doble filo = of double edge
++ Tienen lo bueno y lo malo. = They have the good and the bad.
+e0 = The networks social are a weapon of double edge: they connect and they divide.
+e1 = For the young ones, the networks social are a weapon of double edge.
+@85-07 = One must know to disconnect oneself.
+p = hay que = one must · saber = know (how) · desconectarse = to disconnect oneself
+- Hay que apagar el celular a veces. = One must turn off the cellphone at times. | One specific action.
+e0 = One must know to disconnect oneself, to the less (= at least) the Sundays.
+e1 = With so much email, one must know to disconnect oneself.
+@85-08 = Each time we depend more of...
+p = cada vez = each time · dependemos = we depend · más de = more of
+- Dependemos demasiado de... = We depend too much of... | Says it's too much, not that it's growing.
+e0 = Each time we depend more of the machines.
+e1 = Each time we depend more of the GPS for everything.
+@85-09 = It updated itself and now it doesn't work.
+p = se actualizó = it updated itself · y ahora = and now · no funciona = it doesn't work
++ Desde la actualización falla. = Since the update it fails.
+e0 = My cellphone updated itself and now doesn't work the camera.
+e1 = The app updated itself and now it doesn't work.
+@85-10 = I'm not very good with the technology. (a woman says "buena")
+p = no soy = I'm not · muy bueno = very good · con la tecnología = with the technology
+- Soy malo con la computadora. = I'm bad with the computer. | Only computers.
+e0 = I'm not very good with the technology; do you help me?
+e1 = Pardon, I'm not very good with the technology.
+@85-11 = It's going to replace many jobs.
+p = va a = it's going to · reemplazar = replace · muchos trabajos = many jobs
++ Va a acabar con muchos empleos. = It's going to finish with many jobs.
+e0 = The automation is going to replace many jobs.
+e1 = They say that the AI is going to replace many jobs of office.
+@85-12 = It's more fast to make it to hand.
+p = es = it's · más rápido = more fast · hacerlo = to make it · a mano = to hand
++ A mano tardo menos. = To hand I take less.
+e0 = With this system new, it's more fast to make it to hand.
+e1 = At times it's more fast to make it to hand.
+@85-13 = Everything is in the cloud.
+p = todo = everything · está = is · en la nube = in the cloud
++ Está guardado en línea. = It's kept in line.
+e0 = Don't worry if it loses itself the cellphone; everything is in the cloud.
+e1 = Everything is in the cloud, you can see it from whatever side.
+@85-14 = There's a gap digital.
+p = hay = there is · una brecha = a gap · digital = digital
+- No todos tienen acceso. = Not all have access. | Plainer, without the term.
+e0 = Between young ones and older ones there's a gap digital.
+e1 = In the countryside there's a gap digital enormous.
+@85-15 = How did we live before without...?
+p = cómo = how · vivíamos = did we live · antes = before · sin = without
+e0 = How did we live before without cellphone?
+e1 = How did we live before without maps in the phone?
+@85-16 = I'm a little plated to the old (way). (= old-fashioned) (a woman says "chapada")
+p = soy = I am · un poco = a little · chapado a la antigua = plated to the old (way) (= old-fashioned)
++ Soy de la vieja escuela. = I'm of the old school.
+e0 = I prefer the paper; I'm a little plated to the old (way).
+e1 = I'm a little plated to the old (way) with the apps.
+@85-17 = It costs me to follow it the rhythm to... (= It's hard for me to keep up with...)
+p = me cuesta = it costs me (= it's hard for me) · seguirle el ritmo = to follow it the rhythm · a = to
+- No me da tiempo de aprender tanto. = It doesn't give me time to learn so much. | About time, not pace.
+e0 = It costs me to follow it the rhythm to so many updates.
+e1 = It costs me to follow it the rhythm to the networks.
+@85-18 = Already there's no turn back. (= There's no going back now.)
+p = ya no hay = already there's no · vuelta atrás = turn back
+- Esto llegó para quedarse. = This arrived to stay. | Says it will last, not that you can't go back.
+e0 = With the intelligence artificial, already there's no turn back.
+e1 = Everything digitized itself; already there's no turn back.
+@85-19 = One must use it with head. (= wisely)
+p = hay que = one must · usarla = use it · con cabeza = with head
++ Hay que usarla con criterio. = One must use it with judgment.
+e0 = The technology is useful, but one must use it with head.
+e1 = With the children, one must use it with head.
+@85-20 = To it I have distrust to... (= I'm wary of...)
+p = le tengo = to it I have · desconfianza = distrust · a = to (toward)
++ No me fío de... = I don't trust myself of...
+e0 = To it I have distrust to the banking in line.
+e1 = To it I have distrust to that app that asks for everything.
+D0 = Look the table of to the side: four people and nobody talks.
+D1 = We are hooked to the cellphone. I also, I confess it.
+D2 = Yesterday it fell itself the wifi and I gave myself account of that I don't know to live without internet.
+D3 = Haha. How did we live before without cellphone?
+D4 = Good, the technology facilitates us the life.
+D5 = Yes, but each time we depend more of it. And it worries me the privacy.
+D6 = The networks social are a weapon of double edge.
+D7 = And the intelligence artificial is going to change everything. It's going to replace many jobs.
+D8 = Besides, there's a gap digital. My grandmother can't even ask for an appointment medical.
+D9 = My mom equal. She says: "I'm not very good with the technology."
+D10 = And when the cellphone updates itself and after doesn't work nothing... it's more fast to make it to hand!
+D11 = Good, one must know to disconnect oneself. Do we put away the cellphones?
+
+## 86 v2
+@86-01 = What sense does it have...? (= What's the point of...?)
+p = qué sentido = what sense · tiene = does it have
++ ¿Para qué...? = For what...?
+e0 = What sense does it have to work so much if you don't enjoy?
+e1 = What sense does it have to worry oneself for what you don't control?
+@86-02 = Everything is relative.
+p = todo = everything · es = is · relativo = relative
+- Depende. = It depends. | Simpler; not a philosophical claim.
+e0 = Rich? Everything is relative.
+e1 = What is fair for you isn't for others; everything is relative.
+@86-03 = It depends of what you understand for...
+p = depende de = it depends of · lo que = what · entiendas = you understand · por = for
+- Habría que definir... = One would have to define... | Asks for a definition instead.
+e0 = If I'm happy? It depends of what you understand for happiness.
+e1 = It depends of what you understand for success.
+@86-04 = I ask myself if... (= I wonder if...)
+p = me pregunto = I ask myself · si = if
++ No dejo de preguntarme si... = I don't stop asking myself if...
+e0 = I ask myself if we're really free.
+e1 = At times I ask myself if I took the correct decision.
+@86-05 = In the bottom... (= Deep down...)
+p = en el fondo = in the bottom
++ En esencia... = In essence...
+e0 = In the bottom, all we want the same.
+e1 = In the bottom, he has fear.
+@86-06 = It's a question without answer.
+p = es = it's · una pregunta = a question · sin respuesta = without answer
+- Nadie lo sabe. = Nobody knows it. | About knowledge, not the question.
+e0 = Why do we exist? It's a question without answer.
+e1 = It's a question without answer, but it enchants me to think it.
+@86-07 = What is the happiness for you?
+p = qué es = what is · la felicidad = the happiness · para ti = for you
+- ¿Qué te hace feliz? = What makes you happy? | Asks about things, not a definition.
+e0 = Let's see, what is the happiness for you?
+e1 = What is the happiness for you? Money, love, peace?
+@86-08 = We are what we make.
+p = somos = we are · lo que hacemos = what we make
+- Los actos hablan más que las palabras. = The acts speak more than the words. | A different saying.
+e0 = It doesn't matter what you say; we are what we make.
+e1 = My grandfather said that we are what we make.
+@86-09 = There are no truths absolute.
+p = no hay = there are no · verdades = truths · absolutas = absolute
++ Nada es absoluto. = Nothing is absolute.
+e0 = In the life there are no truths absolute.
+e1 = There are no truths absolute, only points of view.
+@86-10 = Seen from outside...
+p = visto = seen · desde fuera = from outside
++ Desde afuera... = From outside...
+e0 = Seen from outside, it seems a madness.
+e1 = Seen from outside, our problems are small.
+@86-11 = The life is too short for...
+p = la vida = the life · es = is · demasiado corta = too short · para = for (to)
+- No hay tiempo para... = There's no time for... | About time, not life.
+e0 = The life is too short for being angry.
+e1 = The life is too short for drinking bad coffee.
+@86-12 = And if nothing has sense? (= And what if nothing makes sense?)
+p = y si = and if · nada = nothing · tiene sentido = has sense
+e0 = And if nothing has sense and we only invent it?
+e1 = And if nothing has sense? Would something change?
+@86-13 = One must live the present.
+p = hay que = one must · vivir = live · el presente = the present
++ Vive el momento. = Live the moment.
+e0 = The past already passed; one must live the present.
+e1 = One must live the present, without so much worry.
+@86-14 = It makes me reflect.
+p = me hace = it makes me · reflexionar = reflect
++ Me deja pensando. = It leaves me thinking.
++ Me hace pensar. = It makes me think.
+e0 = That movie makes me reflect over the death.
+e1 = What you said makes me reflect.
+@86-15 = It's a question of perspective.
+p = es = it's · una cuestión = a question (matter) · de perspectiva = of perspective
++ Depende del cristal con que se mire. = It depends of the glass with which one looks.
+e0 = Glass half full or half empty? It's a question of perspective.
+e1 = It's a question of perspective, nothing more.
+@86-16 = It gives a lot to think.
+p = da = it gives · mucho = a lot · que pensar = to think
++ Te deja pensando. = It leaves you thinking.
+e0 = What you said over the happiness gives a lot to think.
+e1 = That movie gives a lot to think.
+@86-17 = Nothing is for always. (= Nothing lasts forever.)
+p = nada es = nothing is · para siempre = for always
++ Todo pasa. = Everything passes.
+e0 = Enjoy it, because nothing is for always.
+e1 = Nothing is for always, neither the good nor the bad.
+@86-18 = It's the eternal question.
+p = es = it's · la eterna = the eternal · pregunta = question
++ Es la pregunta de siempre. = It's the question of always.
+e0 = What is the happiness? It's the eternal question.
+e1 = Destiny or free will... it's the eternal question.
+@86-19 = One never finishes knowing oneself.
+p = uno = one · nunca = never · termina de = finishes · conocerse = knowing oneself
+- Siempre se aprende algo de uno mismo. = Always one learns something of oneself. | More positive and general.
+e0 = Never I thought that I would react like that. One never finishes knowing oneself.
+e1 = One never finishes knowing oneself, don't you believe?
+@86-20 = Each who finds to it his own sense. (= Everyone finds their own meaning in it.)
+p = cada quien = each who (= each person) · le encuentra = finds to it · su propio sentido = his own sense
++ Cada uno lo interpreta a su manera. = Each one interprets it to his way.
+e0 = The life, the art... each who finds to it his own sense.
+e1 = Each who finds to it his own sense to the religion.
+D0 = What is the happiness for you?
+D1 = Oof. It depends of what you understand for happiness.
+D2 = To be in peace, I suppose.
+D3 = Then, in the bottom, the happiness is not having fear. (= deep down)
+D4 = I ask myself if someone lives like that.
+D5 = Seen from outside, my grandmother. She always said: "One must live the present."
+D6 = And what sense does it have to plan so much, then?
+D7 = Everything is relative. It's a question of perspective.
+D8 = And if nothing has sense?
+D9 = It's a question without answer. For me, we are what we make.
+D10 = It makes me reflect. There are no truths absolute, no?
+D11 = Exactly. And the life is too short for thinking it so much. Let's go for an ice cream!
+
+## 87 v2
+@87-01 = It's a problem social.
+p = es = it's · un problema = a problem · social = social
+- Es un problema de todos. = It's a problem of all. | Stresses shared responsibility.
+e0 = The loneliness of the older ones is a problem social.
+e1 = It's not fault of each family; it's a problem social.
+@87-02 = One must give it visibility to...
+p = hay que = one must · darle = give (to it) · visibilidad = visibility · a = to
++ Hay que hablar más de... = One must talk more of...
+e0 = One must give it visibility to the violence domestic.
+e1 = One must give it visibility to the diseases rare.
+@87-03 = It affects over all to... (= above all)
+p = afecta = it affects · sobre todo = over all (= above all) · a = (to)
++ Los más afectados son... = The most affected are...
+e0 = The crisis affects over all to the young ones.
+e1 = It affects over all to the women of the countryside.
+@87-04 = The people doesn't give itself account of that... (= People don't realize that...)
+p = la gente = the people · no se da cuenta = doesn't give itself account · de que = (of) that
++ Muchos no ven que... = Many don't see that...
+e0 = The people doesn't give itself account of that the plastic returns to us.
+e1 = The people doesn't give itself account of that the health mental is health.
+@87-05 = It's a question of rights.
+p = es = it's · una cuestión = a question (matter) · de derechos = of rights
+- Es un derecho. = It's a right. | Names one right.
+e0 = It's not charity, it's a question of rights.
+e1 = The access to the water is a question of rights.
+@87-06 = It lacks empathy.
+p = falta = it lacks · empatía = empathy
++ Hace falta ponerse en el lugar del otro. = It makes lack to put oneself in the place of the other.
+e0 = The problem of bottom is that it lacks empathy.
+e1 = It lacks empathy with the ones that come from outside.
+@87-07 = There's a lot of inequality of gender.
+p = hay = there is · mucha = a lot of · desigualdad = inequality · de género = of gender
+- Las mujeres siguen en desventaja. = The women continue in disadvantage. | Only about women.
+e0 = In the salaries still there's a lot of inequality of gender.
+e1 = There's a lot of inequality of gender in the politics.
+@87-08 = One must change the mentality.
+p = hay que = one must · cambiar = change · la mentalidad = the mentality
++ Hace falta un cambio cultural. = It makes lack a change cultural. (= is needed)
+e0 = The laws help, but one must change the mentality.
+e1 = One must change the mentality from the school.
+@87-09 = The things have improved, but...
+p = las cosas = the things · han mejorado = have improved · pero = but
++ Se ha avanzado, pero... = One has advanced, but... (= There's been progress, but...)
+e0 = The things have improved, but it lacks a lot.
+e1 = The things have improved, but not for all.
+@87-10 = One can't look for another side. (= You can't look the other way.)
+p = no se puede = one can't · mirar = look · para otro lado = for another side
++ No podemos ignorarlo. = We can't ignore it.
+e0 = There's people sleeping in the street; one can't look for another side.
+e1 = Before the injustice, one can't look for another side.
+@87-11 = It's responsibility of all.
+p = es = it's · responsabilidad = responsibility · de todos = of all
++ Nos toca a todos. = It touches to us to all. (= It's on all of us.)
+e0 = Looking after the neighborhood is responsibility of all.
+e1 = The safety is responsibility of all.
+@87-12 = There's a lot of discrimination.
+p = hay = there is · mucha = a lot of · discriminación = discrimination
++ Hay mucho prejuicio. = There's a lot of prejudice.
+e0 = There's a lot of discrimination against the migrants.
+e1 = Still there's a lot of discrimination in the work.
+@87-13 = The access to the housing is a problem serious.
+p = el acceso = the access · a la vivienda = to the housing · es = is · un problema serio = a problem serious
+- Es casi imposible comprar casa. = It's almost impossible to buy house. | Only about buying.
+e0 = For the young ones, the access to the housing is a problem serious.
+e1 = In the capital, the access to the housing is a problem serious.
+@87-14 = All we have to put of our part. (= do our part)
+p = todos = all · tenemos que = have to · poner = put · de nuestra parte = of our part
++ Cada uno tiene que aportar. = Each one has to contribute.
+e0 = To recycle well, all we have to put of our part.
+e1 = All we have to put of our part, not only the government.
+@87-15 = It remains a lot for doing.
+p = queda = remains · mucho = a lot · por hacer = for doing
++ Falta mucho. = It lacks a lot.
+e0 = We have advanced, but it remains a lot for doing.
+e1 = In health mental it remains a lot for doing.
+@87-16 = One must raise the voice.
+p = hay que = one must · alzar = raise · la voz = the voice
++ No hay que quedarse callado. = One must not stay oneself quiet.
+e0 = Before the injustice, one must raise the voice.
+e1 = If nobody says nothing, it doesn't change; one must raise the voice.
+@87-17 = It's only the tip of the iceberg.
+p = es = it's · solo = only · la punta = the tip · del iceberg = of the iceberg
++ Es solo una parte del problema. = It's only a part of the problem.
+e0 = What comes out in the news is only the tip of the iceberg.
+e1 = This is only the tip of the iceberg.
+@87-18 = One must not normalize...
+p = no hay que = one must not · normalizar = normalize
++ No podemos ver como normal... = We can't see as normal...
+e0 = One must not normalize the violence.
+e1 = One must not normalize working twelve hours to the day.
+@87-19 = The figures are alarming.
+p = las cifras = the figures · son = are · alarmantes = alarming
++ Los números son preocupantes. = The numbers are worrying.
+e0 = The figures are alarming: one of each three children is poor.
+e1 = The figures are alarming and they continue going up.
+@87-20 = One needs will political.
+p = se necesita = one needs · voluntad = will · política = political
+- Falta que los gobiernos se comprometan. = It lacks that the governments commit themselves. | Names governments.
+e0 = Solutions there are; one needs will political.
+e1 = To change this, one needs will political.
+D0 = Did you see the report over the people without home?
+D1 = Yes. It's a problem social enormous. It affects over all to the older ones.
+D2 = And the access to the housing is a problem serious here.
+D3 = The people doesn't give itself account of that it can happen to whomever.
+D4 = It lacks empathy. And there's a lot of discrimination.
+D5 = One must give it visibility to the subject. One can't look for another side.
+D6 = For me it's a question of rights.
+D7 = Totally. The things have improved, but it remains a lot for doing.
+D8 = And with the women happens something similar; there's a lot of inequality of gender.
+D9 = One must change the mentality, not only the laws.
+D10 = It's responsibility of all.
+D11 = Yes. All we have to put of our part. Do we inscribe ourselves as volunteers?
+
+## 88 v2
+@88-01 = According to a study...
+p = según = according to · un estudio = a study
++ Un estudio dice que... = A study says that...
+e0 = According to a study recent, sleeping little fattens.
+e1 = According to a study of Harvard, the loneliness affects the health.
+@88-02 = It's scientifically proven.
+p = está = it is · científicamente = scientifically · comprobado = proven
++ Lo dice la ciencia. = It says it the science.
+e0 = That smoking kills is scientifically proven.
+e1 = It's not an opinion; it's scientifically proven.
+@88-03 = The scientists believe that...
+p = los científicos = the scientists · creen que = believe that
++ Los expertos piensan que... = The experts think that...
+e0 = The scientists believe that there's water in that moon.
+e1 = The scientists believe that the dogs dream.
+@88-04 = Still one doesn't know. (= It's still not known.)
+p = todavía = still · no se sabe = one doesn't know
++ Aún no está claro. = Still it's not clear.
+e0 = What causes that disease? Still one doesn't know.
+e1 = Still one doesn't know why it happens.
+@88-05 = It's only a theory.
+p = es = it's · solo = only · una teoría = a theory
++ Es una hipótesis. = It's a hypothesis.
+e0 = It sounds convincing, but it's only a theory.
+e1 = For now it's only a theory, there aren't proofs.
+@88-06 = One must have a mind open.
+p = hay que = one must · tener = have · una mente abierta = a mind open
++ Hay que estar abierto a todo. = One must be open to everything.
+e0 = In science one must have a mind open.
+e1 = One must have a mind open, although it sound strange.
+@88-07 = The results were surprising.
+p = los resultados = the results · fueron = were · sorprendentes = surprising
++ Los resultados sorprendieron a todos. = The results surprised to all.
+e0 = They made the experiment and the results were surprising.
+e1 = The results were surprising, nobody expected it.
+@88-08 = There's evidence of that...
+p = hay = there is · evidencia = evidence · de que = of that
++ Los datos indican que... = The data indicate that...
+e0 = There's evidence of that the exercise protects the brain.
+e1 = There's evidence of that the diet influences in the mood.
+@88-09 = There aren't proofs of that...
+p = no hay = there aren't · pruebas = proofs · de que = of that
++ No está demostrado que... = It's not demonstrated that...
+e0 = There aren't proofs of that that supplement works.
+e1 = There aren't proofs of that the vaccines cause that.
+@88-10 = It's a great advance.
+p = es = it's · un gran = a great · avance = advance
++ Es un logro enorme. = It's an achievement enormous.
+e0 = The new vaccine is a great advance.
+e1 = It's a great advance for the medicine.
+@88-11 = The science advances very fast.
+p = la ciencia = the science · avanza = advances · muy rápido = very fast
++ La ciencia está avanzando muy rápido. = The science is advancing very fast.
+- Todo cambia muy rápido. = Everything changes very fast. | Not about science.
+e0 = What I studied already changed; the science advances very fast.
+e1 = The science advances very fast in genetics.
+@88-12 = The change climatic is real.
+p = el cambio = the change · climático = climatic · es real = is real
++ El calentamiento global es un hecho. = The warming global is a fact.
+e0 = The data don't lie: the change climatic is real.
+e1 = The change climatic is real and already we're living it.
+@88-13 = It makes lack more research. (= More research is needed.)
+p = hace falta = makes lack (= is needed) · más investigación = more research
++ Hay que seguir investigando. = One must continue researching.
+e0 = The results are promising, but it makes lack more research. (= more research is needed)
+e1 = It makes lack more research to be sure.
+@88-14 = It fascinates me the space.
+p = me fascina = it fascinates me · el espacio = the space
+- Me apasiona la astronomía. = It impassions me the astronomy. | The science, not space itself.
+e0 = Since child it fascinates me the space.
+e1 = It fascinates me the space; I watch all the documentaries.
+@88-15 = It's more complicated than what it seems.
+p = es = it's · más complicado = more complicated · de lo que parece = than what it seems
++ No es tan simple. = It's not so simple.
+e0 = Explaining the genetics is more complicated than what it seems.
+e1 = It's not only eating less; it's more complicated than what it seems.
+@88-16 = There's consensus scientific in that...
+p = hay = there is · consenso = consensus · científico = scientific · en que = in that
++ La mayoría de los científicos coincide en que... = The majority of the scientists coincides in that...
+e0 = There's consensus scientific in that the vaccines are safe.
+e1 = There's consensus scientific in that the climate is changing.
+@88-17 = Still it's in diapers. (= It's still in its infancy.)
+p = todavía = still · está = it is · en pañales = in diapers
++ Apenas está empezando. = Barely it's starting.
+e0 = That technology still is in diapers.
+e1 = The research over that still is in diapers.
+@88-18 = It's fascinating to think that...
+p = es fascinante = it's fascinating · pensar = to think · que = that
++ Me impresiona pensar que... = It impresses me to think that...
+e0 = It's fascinating to think that we see stars that already don't exist.
+e1 = It's fascinating to think that we share genes with the bananas.
+@88-19 = The science still doesn't have the last word.
+p = la ciencia = the science · todavía no tiene = still doesn't have · la última palabra = the last word
+- Todavía se está investigando. = Still one is investigating it. | Doesn't say the matter is open.
+e0 = Over the dreams, the science still doesn't have the last word.
+e1 = The science still doesn't have the last word in that subject.
+@88-20 = It revolutionized the manner of...
+p = revolucionó = it revolutionized · la manera = the manner (way) · de = of
++ Cambió por completo la forma de... = It changed for complete the form of...
+e0 = The penicillin revolutionized the manner of treating infections.
+e1 = Internet revolutionized the manner of working.
+D0 = Did you read that they found water in Mars?
+D1 = Yes! It's a great advance. It fascinates me the space.
+D2 = The scientists believe that there could be life.
+D3 = Good, still one doesn't know. For now it's only a theory.
+D4 = But there's evidence of that there were rivers.
+D5 = Yes, the results were surprising. But it makes lack more research.
+D6 = One must have a mind open.
+D7 = Clear, but there aren't proofs of that there is life still.
+D8 = The science advances very fast. According to a study, in ten years we'll know more.
+D9 = Hopefully. Although here in the Earth we have other problems. The change climatic is real.
+D10 = That is scientifically proven. But my uncle says that no.
+D11 = Convincing to the people is more complicated than what it seems.
+
+## 89 v2
+@89-01 = The people tend to...
+p = la gente = the people · tiende a = tend to
++ Solemos... = We usually...
+e0 = The people tend to believe what they want to believe.
+e1 = The people tend to avoid the conflicts.
+@89-02 = It's human.
+p = es = it's · humano = human
++ Es normal. = It's normal.
+e0 = Feeling jealousy? It's human.
+e1 = Making mistakes is human.
+@89-03 = All we have a side...
+p = todos = all · tenemos = have · un lado = a side
+- Nadie es solo... = Nobody is only... | Says it the other way round.
+e0 = All we have a side dark.
+e1 = All we have a side sensitive, although we don't show it.
+@89-04 = We're animals of customs. (= creatures of habit)
+p = somos = we are · animales = animals · de costumbres = of customs
++ Nos gusta la rutina. = It pleases us the routine.
+e0 = Always I sit myself in the same place. We're animals of customs.
+e1 = We're animals of customs; it costs us the new.
+@89-05 = Nobody is perfect.
+p = nadie = nobody · es = is · perfecto = perfect
++ Todos tenemos defectos. = All we have defects.
+e0 = He mistook himself, but nobody is perfect.
+e1 = Nobody is perfect, not even your mom.
+@89-06 = It depends of the person.
+p = depende de = it depends of · la persona = the person
++ Cada uno es distinto. = Each one is different.
+e0 = Are the introverts shy? It depends of the person.
+e1 = It depends of the person; there's of everything.
+@89-07 = He/She makes it to call the attention.
+p = lo hace = makes it · para llamar = to call · la atención = the attention
++ Quiere que lo vean. = He wants that they see him.
+e0 = The child shouts, but he makes it to call the attention.
+e1 = She publishes everything; she makes it to call the attention.
+@89-08 = By nature...
+p = por naturaleza = by nature
+- De nacimiento... = Of birth... | About birth, not character.
+e0 = By nature, we're curious.
+e1 = By nature, he doesn't trust in nobody.
+@89-09 = It costs us to change.
+p = nos cuesta = it costs us (= it's hard for us) · cambiar = to change
++ Cambiar no es fácil. = Changing isn't easy.
+e0 = We know what is healthy, but it costs us to change.
+e1 = With the age it costs us to change.
+@89-10 = We act for fear.
+p = actuamos = we act · por miedo = for fear
++ El miedo nos mueve. = The fear moves us.
+e0 = Many times we act for fear, not for conviction.
+e1 = We act for fear to stay bad. (= of looking bad)
+@89-11 = It's a mechanism of defense.
+p = es = it's · un mecanismo = a mechanism · de defensa = of defense
+- Se está protegiendo. = He's protecting himself. | About one person, plainer.
+e0 = He makes jokes when he's nervous; it's a mechanism of defense.
+e1 = The sarcasm is a mechanism of defense.
+@89-12 = We judge without knowing.
+p = juzgamos = we judge · sin conocer = without knowing
++ Prejuzgamos. = We prejudge.
+e0 = Many times we judge without knowing the story.
+e1 = We judge without knowing, and that makes harm.
+@89-13 = The people change when...
+p = la gente = the people · cambia = change · cuando = when
++ Uno cambia cuando... = One changes when...
+e0 = The people change when they suffer a loss.
+e1 = The people change when they have children.
+@89-14 = We look for the approval of the others.
+p = buscamos = we look for · la aprobación = the approval · de los demás = of the others
+- Queremos caer bien. = We want to fall well. (= to be liked) | Narrower.
+e0 = In networks social, we look for the approval of the others.
+e1 = Since children we look for the approval of the others.
+@89-15 = Each head is a world. (= Everyone thinks differently.)
+p = cada cabeza = each head · es = is · un mundo = a world
++ Cada uno es como es. = Each one is as he is.
+e0 = I don't understand his decision, but each head is a world.
+e1 = Each head is a world; one must not judge.
+@89-16 = Tell me with whom you walk and I'll tell you who you are.
+p = dime = tell me · con quién andas = with whom you walk (go around) · y te diré = and I'll tell you · quién eres = who you are
++ Uno se parece a la gente con la que anda. = One resembles oneself to the people with which one walks.
+e0 = He changed since he has those friends. Tell me with whom you walk and I'll tell you who you are.
+e1 = Already you know: tell me with whom you walk and I'll tell you who you are.
+@89-17 = The appearances deceive.
+p = las apariencias = the appearances · engañan = deceive
++ No hay que juzgar por la apariencia. = One must not judge by the appearance.
+e0 = He seems serious, but he's very, very fun. The appearances deceive.
+e1 = Don't judge him so fast; the appearances deceive.
+@89-18 = The one who owes nothing, fears nothing.
+p = el que = the one who · nada debe = owes nothing · nada teme = fears nothing
++ Si no hiciste nada, no tienes por qué preocuparte. = If you didn't make nothing, you don't have for what to worry yourself.
+e0 = Why does he put himself so nervous? (= get so nervous) The one who owes nothing, fears nothing.
+e1 = Show them everything; the one who owes nothing, fears nothing.
+@89-19 = We are more similar than what we believe.
+p = somos = we are · más parecidos = more similar · de lo que creemos = than what we believe
++ No somos tan distintos. = We're not so different.
+e0 = To the end, we are more similar than what we believe.
+e1 = Traveling I learned that we are more similar than what we believe.
+@89-20 = It's part of the nature human.
+p = es = it's · parte de = part of · la naturaleza humana = the nature human
++ Es algo muy humano. = It's something very human.
+e0 = Wanting to be accepted is part of the nature human.
+e1 = Having fear to the change is part of the nature human.
+D0 = Why do you believe that my brother always makes the contrary of what I tell him?
+D1 = At the best he makes it to call the attention.
+D2 = It can be. The people tend to rebel themselves when they feel themselves controlled.
+D3 = Exactly. It's a mechanism of defense.
+D4 = And to me it costs me not to tell him what to make. We're animals of customs.
+D5 = It costs us to change. It's human.
+D6 = But I believe that in the bottom we act for fear. (= deep down)
+D7 = And we look for the approval of the others.
+D8 = My mom says that by nature we're stubborn in the family.
+D9 = It depends of the person. And the people change when they want, not when one asks it of them.
+D10 = Good, nobody is perfect. All we have a side difficult.
+D11 = Each head is a world. And at times we judge without knowing.
+
+## 90 v2
+@90-01 = It's not well. (= It's not right.)
+p = no está = it's not · bien = well
++ Está mal. = It's bad. (= It's wrong.)
+e0 = Lying to her like that isn't well.
+e1 = It can be legal, but it isn't well.
+@90-02 = It's a question ethical.
+p = es = it's · una cuestión = a question · ética = ethical
++ Es un tema moral. = It's a subject moral.
+e0 = It's not only money; it's a question ethical.
+e1 = Using those data is a question ethical.
+@90-03 = Where is the limit?
+p = dónde está = where is · el límite = the limit
++ ¿Hasta dónde? = Until where?
+e0 = If one permits this, where is the limit?
+e1 = Joking is fine, but where is the limit?
+@90-04 = The end doesn't justify the means.
+p = el fin = the end · no justifica = doesn't justify · los medios = the means
+e0 = You wanted to help, but the end doesn't justify the means.
+e1 = For me, the end doesn't justify the means.
+@90-05 = One must be coherent. (= consistent)
+p = hay que = one must · ser = be · coherente = coherent (consistent)
+- Hay que predicar con el ejemplo. = One must preach with the example. | About showing others.
+e0 = If you defend the planet, one must be coherent.
+e1 = One must be coherent with what one preaches.
+@90-06 = You, what would you make in his/her place?
+p = tú = you · qué harías = what would you make · en su lugar = in his/her place
+- Ponte en su lugar. = Put yourself in his/her place. | An instruction, not a question.
+e0 = It's easy to judge. You, what would you make in his place?
+e1 = You, what would you make in his place, with children to feed?
+@90-07 = It's morally questionable.
+p = es = it's · moralmente = morally · cuestionable = questionable
++ Es éticamente dudoso. = It's ethically doubtful.
+e0 = The campaign is effective, but it's morally questionable.
+e1 = It's morally questionable to take advantage of oneself like that.
+@90-08 = Not everything is worth. (= Not everything goes.)
+p = no todo = not everything · vale = is worth (is allowed)
++ Hay límites. = There are limits.
+e0 = You want to win, but not everything is worth.
+e1 = In the businesses not everything is worth.
+@90-09 = The correct would be... (= The right thing would be...)
+p = lo correcto = the correct (thing) · sería = would be
++ Lo justo sería... = The fair would be...
+e0 = The correct would be to return him the money.
+e1 = The correct would be to tell him the truth.
+@90-10 = It has its implications.
+p = tiene = it has · sus implicaciones = its implications
++ Tiene consecuencias. = It has consequences.
+e0 = It seems simple, but it has its implications.
+e1 = Editing genes has its implications.
+@90-11 = It's a dilemma.
+p = es = it's · un dilema = a dilemma
+- Es una situación difícil. = It's a situation difficult. | Doesn't say both choices are bad.
+e0 = Telling the truth or protecting a friend... it's a dilemma.
+e1 = It's a dilemma; there isn't answer easy.
+@90-12 = It depends of the intentions.
+p = depende de = it depends of · las intenciones = the intentions
++ Lo que importa es la intención. = What matters is the intention.
+e0 = Is lying bad? It depends of the intentions.
+e1 = To judge it, it depends of the intentions.
+@90-13 = There's a very thin line between...
+p = hay = there is · una línea = a... line · muy delgada = very thin · entre = between
+- Es fácil confundir... = It's easy to confuse... | Plainer.
+e0 = There's a very thin line between helping and controlling.
+e1 = There's a very thin line between humor and offense.
+@90-14 = It's not illegal, but...
+p = no es = it's not · ilegal = illegal · pero = but
++ Será legal, pero... = It will be legal, but... (= It may be legal, but...)
+e0 = It's not illegal, but it's not ethical.
+e1 = It's not illegal, but I wouldn't make it.
+@90-15 = My conscience doesn't allow it to me.
+p = mi conciencia = my conscience · no me lo permite = doesn't allow it to me
++ No podría vivir con eso. = I couldn't live with that.
+e0 = They offered me more money, but my conscience doesn't allow it to me.
+e1 = I can't lie to her; my conscience doesn't allow it to me.
+@90-16 = One must preach with the example. (= lead by example)
+p = hay que = one must · predicar = preach · con el ejemplo = with the example
++ Hay que dar el ejemplo. = One must give the example.
+e0 = If you want that your children read, one must preach with the example.
+e1 = In the work, one must preach with the example.
+@90-17 = Until what point is it justifiable?
+p = hasta qué punto = until what point · es justificable = is it justifiable
+- ¿Dónde está el límite? = Where is the limit? | Asks for a line, not a justification.
+e0 = Lying to protect someone... until what point is it justifiable?
+e1 = Until what point is it justifiable to break a rule?
+@90-18 = It's in a zone gray.
+p = está = it is · en una zona = in a zone · gris = gray
++ No es ni bueno ni malo del todo. = It's neither good nor bad entirely.
+e0 = It's not illegal, but it's in a zone gray.
+e1 = That subject is in a zone gray for me.
+@90-19 = The legal isn't always the fair.
+p = lo legal = the legal (thing) · no siempre es = isn't always · lo justo = the fair (thing)
++ Que sea legal no lo hace correcto. = That it be legal doesn't make it correct.
+e0 = It can be that it be permitted, but the legal isn't always the fair.
+e1 = The legal isn't always the fair, and the history demonstrates it.
+@90-20 = I have the conscience calm. (= a clear conscience)
+p = tengo = I have · la conciencia = the conscience · tranquila = calm
++ Duermo tranquilo. = I sleep calm. | A woman says "tranquila".
+e0 = Say they what they say, I have the conscience calm. (= Whatever they say)
+e1 = I made the correct and I have the conscience calm.
+D0 = My boss wants that I change some numbers of the report.
+D1 = Is it illegal?
+D2 = It's not illegal, but it's not well.
+D3 = It's a dilemma. Why does he ask it?
+D4 = To obtain investment. He says that it's to save jobs.
+D5 = Good, it depends of the intentions...
+D6 = No. The end doesn't justify the means. It's a question ethical.
+D7 = And if you don't make it and they fire people? You, what would you make in his place?
+D8 = The correct would be to look for another solution. Not everything is worth.
+D9 = There's a very thin line between being flexible and lying. Where is the limit?
+D10 = For me, here. And one must be coherent: always I criticize the ones that make trap. (= who cheat)
+D11 = Besides, it has its implications. It's morally questionable. My conscience doesn't allow it to me.

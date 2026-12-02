@@ -1,0 +1,10 @@
+const fs=require('fs'),vm=require('vm');const dir='/home/user/spanish-trainer';
+const ctx={window:{}};vm.createContext(ctx);const run=f=>vm.runInContext(fs.readFileSync(f,'utf8'),ctx,{filename:f});
+run(dir+'/content.js');run(dir+'/places/p-meta.js');fs.readdirSync(dir+'/places').sort().filter(f=>f!=='p-meta.js').forEach(f=>run(dir+'/places/'+f));
+run(dir+'/content/freeze.js');
+const C=ctx.window.CONTENT,out=[];
+Object.keys(C.places).sort((a,b)=>a-b).forEach(k=>{const P=C.places[k];out.push('## P'+k+' '+P.title);
+  (P.hear||[]).forEach((h,i)=>out.push('H'+k+'.'+i+' '+h.es+' = '+h.en));
+  (P.words||[]).forEach((w,i)=>out.push('W'+k+'.'+i+' '+w.es+' = '+w.en+(w.regional?' ['+w.regional+']':'')));});
+out.push('## Freeze kit');(C.freeze||[]).forEach((f,i)=>out.push('F'+i+' ['+f.group+'] '+f.es+' = '+f.en+' | '+f.cue+(f.alt?' || '+f.alt:'')));
+fs.writeFileSync(process.argv[2],out.join('\n'));console.log(out.length);
