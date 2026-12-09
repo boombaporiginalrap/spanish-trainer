@@ -783,15 +783,24 @@ def run(only=None):
         for r in (only or RULES):
             r(s, T, prev)
         prev = s
-    json.dump(TAGS, open(WORK + '/tags2.json', 'w'), ensure_ascii=False)
-    json.dump(REVIEW, open(WORK + '/review2.json', 'w'), ensure_ascii=False)
+    sfx = '' if only is None else '_partial'
+    json.dump(TAGS, open(WORK + f'/tags2{sfx}.json', 'w'), ensure_ascii=False)
+    json.dump(REVIEW, open(WORK + f'/review2{sfx}.json', 'w'), ensure_ascii=False)
     c = collections.Counter(x[0] for v in TAGS.values() for x in v)
     print(n, 'lines;', sum(c.values()), 'tags;', dict(c.most_common()))
     print('review:', {k: len(v) for k, v in REVIEW.items()})
     print('stats:', dict(STATS))
 
 
-RULES = [r_subj]
+import gpron
+
+
+def r_pron(s, T, prev):
+    gpron.r_pron(s, T, prev, add, REVIEW, STATS)
+
+
+RULES = [r_subj, r_pron]
 
 if __name__ == '__main__':
-    run()
+    only = [globals()[a] for a in sys.argv[1:]] or None
+    run(only)
