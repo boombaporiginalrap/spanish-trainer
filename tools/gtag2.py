@@ -70,7 +70,7 @@ def text_span(s, T, a, b):
 
 
 # --------------------------------------------------------------------------- subjunctive
-MOTION = {'venir', 'ir', 'salir', 'bajar', 'subir', 'entrar', 'volver', 'llegar', 'acercarse', 'pasar', 'llamar', 'mandar', 'enviar', 'traer', 'llevar'}
+MOTION = {'venir', 'ir', 'salir', 'bajar', 'subir', 'entrar', 'volver', 'llegar', 'acercar', 'pasar'}
 CONJ_KEYS = sorted((k for k in R.SUBJ_CONJ if not k.endswith('_cond')), key=lambda k: -len(k.split()))
 
 WISH_KIND = {}
@@ -123,6 +123,9 @@ EXPL = {
     'que_wish': '«Que» + subjunctive on its own is a wish or a repeated request (Que te vaya bien. / Que te sientes.).',
     'quién': '«¡Quién» + past subjunctive!: a wish that can\'t come true (if only I could…).',
     'conj_always': '{v} always takes the subjunctive.',
+    'conj_purpose': '{v} (so that, in order that) expresses a purpose and always takes the subjunctive.',
+    'conj_condition': '{v} (as long as, provided that) sets a condition that must be met and takes the subjunctive.',
+    'conj_por_si': '{v} (in case) takes the indicative (por si compro algo) or the past subjunctive (por si comprara algo), never the present subjunctive.',
     'conj_future': '{v} + subjunctive: the event hasn\'t happened yet. For habits or past events it takes the indicative.',
     'conj_concessive': '{v} + subjunctive: the speaker doesn\'t know if it\'s true or treats it as already known and beside the point. With the indicative, it presents a fact as new information.',
     'como_cond': '«Como» + subjunctive at the start = if (often a warning: Como me dé plantón, se va a enterar).',
@@ -205,10 +208,13 @@ def gov_before(T, k):
             prev = tail[:end - back]
             cop = [x for x in win[:end - back] if x.isverb() and lemma_agreed(x) in ('ser', 'estar', 'parecer', 'resultar', 'quedar', 'ver', 'encontrar', 'considerar')]
             exclam = 'qué' in prev[-2:] or 'lo' in prev[-1:] and w in ('mejor', 'peor')
-            if cop or exclam or (back == 1 and end - back == 0):
+            if cop or exclam or (back == 1 and end - back == 0 and w in ('lástima', 'pena')):
                 disp = ' '.join(tail[max(0, end - back - (1 if cop or exclam else 0) - (1 if neg else 0)):end])
                 if w in JUDGE_NEG:
-                    return ('judge_neg', disp, w) if neg else None
+                    if not neg:
+                        return None
+                    ni = max(i for i, x in enumerate(tail[:end]) if x in NEG)
+                    return ('judge_neg', ' '.join(tail[ni:end]), w)
                 return ('judge', disp, w)
             break
     # locutions: (verb lemma, noun) with the verb up to 3 tokens before the noun
@@ -229,6 +235,8 @@ def gov_before(T, k):
                     if any(b in ('me', 'te', 'le', 'les', 'nos', 'os', 'se') for b in tail[ni:x]):
                         return None
                     return ('neg_opinion', ' '.join(tail[ni:end]), L)
+                if L in ('recordar', 'sentir') and (neg or (x > 0 and tail[x - 1] in ('me', 'te', 'se', 'nos', 'os'))):
+                    return None  # «no recuerdo que…», «me sentí…»: memory / perception, not a request or regret
                 if L == 'dudar' and neg:
                     return None  # «no dudo que»: PCIC lists only «dudo (de) que»
                 if L in R.SUBJ_VERBS:
@@ -248,7 +256,11 @@ def gov_before(T, k):
                     return (WISH_KIND[L], disp, L)
                 if L in R.SUBJ_NEG_VERBS and neg:
                     ni = max(i for i, w in enumerate(tail[:x + 1]) if w in NEG)
-                    return ('neg_opinion', ' '.join(tail[ni:end]), L)
+                    # the negation must bear on this verb: only clitics / auxiliaries between them
+                    if all(b in CLITICS or b in ('estoy', 'estás', 'está', 'estaba', 'puedo', 'puede', 'podía', 'llego', 'acabo', 'termino') or b in NEG
+                           for b in tail[ni + 1:x]):
+                        return ('neg_opinion', ' '.join(tail[ni:end]), L)
+                    return None
                 # 'estar seguro de que'
             break
     return None
@@ -433,7 +445,12 @@ def subj_trigger(s, T, j, prev_line):
         return ('rel_free', q(T[k].text), {'quienes': 'quien'}.get(w, w))
     if w == 'como':
         if k == cs and T[k].text[0].isupper():
-            return ('como_cond', '«Como»', 'como_cond')
+            # «Como me dé plantón, se va a enterar»: a main clause follows; «Como usted diga.» = however you like
+            pun = next((x for x in range(j + 1, len(T)) if T[x].text in (',', ';', ':', '.', '!', '?', '…', '...')), None)
+            if pun is not None and T[pun].text == ',' and pun + 2 < len(T) \
+                    and T[j].low not in ('diga', 'digas', 'digan', 'quiera', 'quieras', 'quieran', 'prefiera', 'prefieras', 'prefieran', 'vea', 'veas', 'vean', 'pueda', 'puedas', 'puedan', 'sea'):
+                return ('como_cond', '«Como»', 'como_cond')
+            return ('rel_free', '«como»', 'como')
         return ('rel_free', '«como»', 'como')
     if w == 'quién':
         if k == cs and k > 0 and T[k - 1].text == '¡' or (k == cs and k == 0):
@@ -444,6 +461,10 @@ def subj_trigger(s, T, j, prev_line):
     for c in CONJ_KEYS:
         if c.endswith(' que') and (before == c or before.endswith(' ' + c)):
             if c == 'a que':
+                # «Prefiero que me llamen a que lo devuelvan» (Func B2 «Prefiero que + subj. + a que...»)
+                pv = [t2 for t2 in T[cs:k] if t2.isverb() and lemma_agreed(t2) == 'preferir']
+                if pv:
+                    return ('wish', q(pv[0].text + ' … a que'), 'preferir')
                 mv = [lemma_agreed(t2) for t2 in T[max(cs, k - 4):k - 1] if t2.isverb()]
                 if not any(m in MOTION for m in mv):
                     continue
@@ -472,7 +493,7 @@ def subj_trigger(s, T, j, prev_line):
             Lg = gov_lemma(T[x], R.SUBJ_VERBS) or gov_lemma(T[x], R.SUBJ_NEG_VERBS)
             if Lg == 'esperar':
                 return ('expect', q(T[x].text + ' … ' + T[k - 1].text), Lg)
-            if Lg and Lg in R.SUBJ_VERBS and Lg not in ('decir', 'convencer', 'explicar'):
+            if Lg and Lg in R.SUBJ_VERBS and Lg not in ('decir', 'convencer', 'explicar', 'sentir', 'recordar'):
                 return (WISH_KIND[Lg], q(T[x].text + ' … ' + T[k - 1].text), Lg)
             if Lg and Lg in R.SUBJ_NEG_VERBS and any(T[y].low in NEG for y in range(max(0, x - 3), x)):
                 return ('neg_opinion', q('no ' + T[x].text + ' … ' + T[k - 1].text), Lg)
