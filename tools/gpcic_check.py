@@ -28,10 +28,10 @@ def find(q):
             hits.append((k, lv, sec))
     return hits
 bad = 0; cat = []
-EXTRA = {'SUBJ_NOUNS': gpcic.SUBJ_NOUNS, 'SUBJ_CLEFT': {'cleft': gpcic.SUBJ_CLEFT}, 'SUBJ_JUDGE_ANY_ADJ': {'adj': gpcic.SUBJ_JUDGE_ANY_ADJ}}
+EXTRA = {'SUBJ_NOUNS': gpcic.SUBJ_NOUNS, 'SUBJ_CLEFT': {'cleft': gpcic.SUBJ_CLEFT}, 'SUBJ_JUDGE_ANY_ADJ': {'adj': gpcic.SUBJ_JUDGE_ANY_ADJ}, 'SUBJ_LOCUTION_REF': gpcic.SUBJ_LOCUTION_REF}
 for name, d in EXTRA.items():
     for k, v in d.items():
-        lvl, ref, ex = v
+        lvl, ref, ex = v[-3:]
         if 'category member' in ex: cat.append((name, k, lvl, ex)); continue
         h = find(ex) or find(re.split(r'[(/\[]', ex)[0])
         tag = 'OK ' if h and any(x[1] == lvl for x in h) else ('LVL' if h else 'NOT')

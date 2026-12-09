@@ -111,8 +111,24 @@ SUBJ_VERBS = {
     'fijarse': ('subj-wish', 'B2', 'Gram 15.1.2', 'verbos de influencia (category member: asegurarse / fijarse de que)'),
     # duda — Func B1 2.14 «Dudo (de) que + pres. subj.»; Gram B2 7.1.1 «Dudo que [yo, él] lo haga»
     'dudar': ('subj-emo', 'B1', 'Func 2.14', 'Dudo (de) que + pres. subj.'),
+    'explicar': ('subj-emo', 'C1', 'Func 1.2', '¿Cómo se explica que se hiciera rico en tan poco tiempo?'),
     'cuestionar': ('subj-emo', 'C1', 'Func 2.14', 'Cuestiono / Pongo en duda que...'),
     'poner en duda': ('subj-emo', 'C1', 'Func 2.14', 'Cuestiono / Pongo en duda que...'),
+    # added from the PCIC Funciones lists (exact PCIC sentences)
+    'desesperar': ('subj-emo', 'B2', 'Func 3.19', 'Me desespera que no entiendas nada de lo que te digo.'),
+    'entusiasmar': ('subj-emo', 'B2', 'Func 3.2', 'Le entusiasmaba que le llevaran de paseo por las calles de Sevilla.'),
+    'oponer': ('subj-wish', 'C1', 'Func 2.5', 'No me opongo a que salgas con ese tipo de gente.'),
+    'afectar': ('subj-emo', 'C1', 'Func 3.13', 'Me afectó mucho que no hubiera tenido la confianza de decírmelo.'),
+    'irritar': ('subj-emo', 'C1', 'Func 3.17', 'Me irrita que hablen de ese tema con tanta frivolidad.'),
+    'inquietar': ('subj-emo', 'C1', 'Func 3.18', 'Me inquieta que todavía no sepamos nada a estas alturas.'),
+    'agobiar': ('subj-emo', 'C1', 'Func 3.18', 'Me agobia que no me dejes en paz ni un minuto.'),
+    'sonrojar': ('subj-emo', 'C1', 'Func 3.26', 'Me sonroja que se hable de la cultura en esos términos.'),
+    'enorgullecer': ('subj-emo', 'C1', 'Func 3.28', 'Me enorgullece que participes en un proyecto de esa envergadura.'),
+    'suplicar': ('subj-wish', 'C2', 'Func 4.5', 'Te suplico que...'),
+    'congratular': ('subj-emo', 'C2', 'Func 3.12', 'Nos congratulamos de que las partes afectadas hayan llegado a un acuerdo satisfactorio.'),
+    'reventar': ('subj-emo', 'C2', 'Func 3.17', 'Me revienta que intenten tomarme el pelo.'),
+    'ofender': ('subj-emo', 'C2', 'Func 4.21', 'Me ha ofendido que hayas dicho esas cosas delante de mi familia.'),
+    'comprometer': ('subj-wish', 'C2', 'Func 4.22', 'Me comprometo firmemente a que todo funcione de manera correcta.'),
 }
 SUBJ_VERBS = {k: v for k, v in SUBJ_VERBS.items() if v}
 
@@ -231,7 +247,7 @@ SUBJ_JUDGE_NEG = {  # only when negated: Func B1 2.x «No, no es verdad / cierto
 # Gram B1 15.1.1 «locuciones que forman predicados psicológicos con OI: Me da miedo hablar»
 SUBJ_LOCUTIONS = {
     ('dar', 'miedo'), ('dar', 'pena'), ('dar', 'lástima'), ('dar', 'vergüenza'), ('dar', 'igual'),
-    ('dar', 'pánico'), ('dar', 'terror'), ('dar', 'rabia'), ('dar', 'lo mismo'), ('dar', 'gusto'),
+    ('dar', 'pánico'), ('dar', 'terror'), ('dar', 'rabia'), ('dar', 'lo mismo'),
     ('hacer', 'ilusión'), ('hacer', 'gracia'), ('hacer', 'daño'), ('hacer', 'falta'),
     ('tener', 'miedo'), ('tener', 'ganas'),
     ('estar', 'harto'), ('estar', 'cansado'), ('estar', 'aburrido'), ('estar', 'contento'),
@@ -239,10 +255,54 @@ SUBJ_LOCUTIONS = {
     ('estar', 'de acuerdo'), ('estar', 'a favor'), ('estar', 'en contra'),
     # category members (emotion locutions): caer bien / mal que, poner contento / triste / nervioso que
     ('caer', 'bien'), ('caer', 'mal'), ('caer', 'fatal'), ('poner', 'contento'), ('poner', 'triste'),
-    ('costar', 'creer'), ('costar', 'trabajo creer'), ('poner', 'nervioso'), ('poner', 'nerviosa'), ('poner', 'contenta'),
+    ('dar', 'náuseas'), ('sacar', 'de quicio'),
+    ('sentir', 'satisfecho'), ('sentir', 'satisfechos'), ('poner', 'nervioso'), ('poner', 'nerviosa'), ('poner', 'contenta'),
 }
+# PCIC source of each locution: (level, Funciones section, exact PCIC line). Mood selection for
+# «verbos que tienen un sustantivo incorporado (dar pena, hacer falta...)»: Gram C1 15.1.2 (subjuntivo).
+SUBJ_LOCUTION_REF = {
+    ('caer', 'bien'): ('B1', 'Func 1.1', 'La (chica) morena que está hablando con Pablo me cae bien.'),
+    ('caer', 'mal'): ('B1', 'Func 3.29', 'Los nuevos vecinos me caen fatal: son muy antipáticos. (category member: caer mal)'),
+    ('caer', 'fatal'): ('B1', 'Func 3.29', 'Los nuevos vecinos me caen fatal: son muy antipáticos.'),
+    ('dar', 'igual'): ('B1', 'Func 3.6', 'Me da igual.'),
+    ('dar', 'lo mismo'): ('B2', 'Func 3.6', '(Me) da igual / lo mismo...'),
+    ('dar', 'lástima'): ('B1', 'Func 3.13', 'Me da pena / lástima...'),
+    ('dar', 'pena'): ('B1', 'Func 3.13', 'Me da pena / lástima...'),
+    ('dar', 'miedo'): ('B1', 'Func 3.18', 'Me da miedo'),
+    ('dar', 'pánico'): ('B2', 'Func 3.18', 'Me da miedo / pánico / terror que + subj.'),
+    ('dar', 'terror'): ('B2', 'Func 3.18', 'Me da miedo / pánico / terror que + subj.'),
+    ('dar', 'náuseas'): ('C1', 'Func 3.3', 'Me da náuseas que algunas personas se enriquezcan a costa del trabajo de los demás.'),
+    ('dar', 'rabia'): ('B2', 'Func 3.17', 'Me da rabia...'),
+    ('dar', 'vergüenza'): ('B1', 'Func 3.26', 'Me da vergüenza'),
+    ('estar', 'a favor'): ('B1', 'Func 2.6', '(No) estoy a favor / en contra'),
+    ('estar', 'en contra'): ('B1', 'Func 2.6', '(No) estoy a favor / en contra'),
+    ('estar', 'de acuerdo'): ('A2', 'Func 2.7', '(No) estoy de acuerdo.'),
+    ('estar', 'aburrido'): ('B1', 'Func 3.15', 'Estoy aburrido'),
+    ('estar', 'cansado'): ('A2', 'Func 3.30', 'Estoy cansado.'),
+    ('estar', 'contento'): ('A2', 'Func 3.12', 'Estoy contento.'),
+    ('estar', 'encantado'): ('B1', 'Func 3.12', 'Estoy contento / encantado...'),
+    ('estar', 'feliz'): ('B2', 'Func 3.12', 'Soy / Estoy (muy) feliz.'),
+    ('estar', 'harto'): ('B1', 'Func 3.16', 'Estoy harto / aburrido'),
+    ('estar', 'orgulloso'): ('B2', 'Func 3.28', 'Estoy orgulloso (de...)'),
+    ('estar', 'satisfecho'): ('B2', 'Func 3.12', 'Nos sentimos muy satisfechos de que hayan aprobado nuestro proyecto.'),
+    ('sentir', 'satisfecho'): ('B2', 'Func 3.12', 'Nos sentimos muy satisfechos de que hayan aprobado nuestro proyecto.'),
+    ('sentir', 'satisfechos'): ('B2', 'Func 3.12', 'Nos sentimos muy satisfechos de que hayan aprobado nuestro proyecto.'),
+    ('hacer', 'daño'): ('B2', 'Func 3.13', 'Me duele / Me hace daño / Me disgusta que + subj.'),
+    ('hacer', 'falta'): ('B2', 'Func 2.17', 'Hace falta que...'),
+    ('hacer', 'gracia'): ('C2', 'Func 4.9', 'Está bien, pero que conste que no me hace mucha gracia.'),
+    ('hacer', 'ilusión'): ('B2', 'Func 3.8', 'Me hace ilusión...'),
+    ('poner', 'contento'): ('B1', 'Func 3.12', 'Me pongo contento / de buen humor...'),
+    ('poner', 'contenta'): ('B1', 'Func 3.12', 'Me pongo contento / de buen humor...'),
+    ('poner', 'nervioso'): ('B1', 'Func 3.19', 'Me pongo nervioso / histérico...'),
+    ('poner', 'nerviosa'): ('B1', 'Func 3.19', 'Me pongo nervioso / histérico...'),
+    ('poner', 'triste'): ('B1', 'Func 3.13', 'Me pongo triste + cuando / si / al...'),
+    ('sacar', 'de quicio'): ('C1', 'Func 3.19', 'Me saca de quicio...'),
+    ('tener', 'ganas'): ('B1', 'Func 3.7', '¿Tienes ganas de / Te apetece...'),
+    ('tener', 'miedo'): ('A2', 'Func 3.18', 'Tengo miedo.'),
+}
+assert set(SUBJ_LOCUTION_REF) == SUBJ_LOCUTIONS, SUBJ_LOCUTIONS ^ set(SUBJ_LOCUTION_REF)
 # levels of the locutions above (all Func B1 except where noted)
-SUBJ_LOCUTION_LEVEL = {('hacer', 'falta'): 'B2', ('hacer', 'ilusión'): 'B2', ('dar', 'pánico'): 'B2',
+SUBJ_LOCUTION_LEVEL = {('dar', 'náuseas'): 'C1', ('sacar', 'de quicio'): 'C1', ('dar', 'lo mismo'): 'B2',('hacer', 'falta'): 'B2', ('hacer', 'ilusión'): 'B2', ('dar', 'pánico'): 'B2',
                        ('dar', 'terror'): 'B2', ('tener', 'miedo'): 'B1', ('estar', 'orgulloso'): 'B2',
                        ('estar', 'satisfecho'): 'B2', ('estar', 'feliz'): 'B2'}
 
@@ -252,6 +312,8 @@ SUBJ_LOCUTION_LEVEL = {('hacer', 'falta'): 'B2', ('hacer', 'ilusión'): 'B2', ('
 # B2 9.2.1 «Repetición de un enunciado previo en imperativo con que + presente de subjuntivo: Que te
 # vayas.»; C1 9.2.2 «Quién tuviera tus años»; B2 9.2.2 imperfecto de cortesía «Quisiera ver ese abrigo»
 SUBJ_INDEP = {
+    'que conste': ('subj-wish', 'C2', 'Func 4.9', 'Está bien, pero que conste que no me hace mucha gracia.'),
+    'dios': ('subj-wish', 'C2', 'Func 5.12', '(Que) Dios te lo pague.'),
     'que_sujeto': ('subj-emo', 'C1', 'Gram 15.1.2', 'Que dijeras eso acabó con su resistencia.'),
     'ojalá': ('subj-wish', 'B1', 'Gram 9.2.1', 'Ojalá que tengas suerte.'),
     'quizá': ('subj-emo', 'B1', 'Gram 9.2.1', 'Quizá / tal vez vaya.'),
