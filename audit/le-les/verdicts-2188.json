@@ -1,0 +1,19 @@
+{"range":[2188,2400],"fixes":[
+{"i":2212,"en":"Yes, he has fleas. To him (the dog) / to you I give a treatment. (= Yes, he has fleas. I'll give him a treatment.)","why":"vet to owner about the dog; le = the dog or the owner, nothing named (rule 2)"},
+{"i":2265,"en":"Good afternoons. How much do I put to you / to it (the car)? (= Good afternoon. How much should I put in?)","why":"gas station, customer's car, nothing named (rule 2)"},
+{"i":2268,"en":"How much do I put to you / to it (the car)? (= How much should I put in?)","why":"rule 2"},
+{"i":2266,"en":"Clear. ... It lacks to it (the car) / to you a liter of oil. (= Sure. ... It's a liter low on oil.)","why":"rule 2: was 'to it' only"},
+{"i":2270,"en":"It lacks to it (the car) / to you a liter of oil. (= It's a liter low on oil.)","why":"rule 2"},
+{"i":2269,"en":"Do I check something to you / to it (the car)? (= Should I check anything for you?)","why":"rule 2; 'review you' was wrong"},
+{"i":2267,"en":"Do you sell me a liter of oil? Of the same that you put to it (the car).","why":"customer speaking, so le can only be the car; name it"},
+{"i":2264,"en":"Where do I put to it balance, to the card? (= Where can I top up the card?)","why":"le doubles 'a la tarjeta'; literal had dropped le"},
+{"i":2273,"en":"Can you throw to it an eye, to everything? (= Can you take a look at everything?)","why":"le doubles 'a todo'; literal had dropped le"},
+{"i":2310,"en":"To you I send someone to quote. (= I'll send someone over to give you a quote.)","why":"literal said 'I send you to someone' (wrong)"},
+{"i":2318,"en":"Do you have references? To him can I call, to someone? (= Do you have references? Can I call someone?)","why":"le doubles 'a alguien'; literal had dropped le"},
+{"i":2351,"en":"Clear. To it (the cake) / to you do I put little candles? (= Sure. Should I add candles?)","why":"bakery staff to customer about the cake (rule 2)"},
+{"i":2356,"en":"To it (the cake) / to you do I put little candles? (= Should I add candles?)","why":"rule 2"},
+{"i":2366,"en":"How much do I remove from you on top? (= How much should I take off the top?)","why":"barber: hair is the customer's body, so le = the customer (rule 3); was 'from it'"},
+{"i":2369,"en":"How much do I remove from you? (= How much should I take off?)","why":"rule 3"},
+{"i":2367,"en":"Ready. Like this is it fine, or do I remove from you more? (= Done. Is this OK, or should I take more off?)","why":"rule 3"},
+{"i":2370,"en":"Like this is it fine, or do I remove from you more? (= Is this OK, or should I take more off?)","why":"rule 3"}
+],"ok_note":"all other lines in range checked and correct; 'hábiles'/'difíciles' are false matches (no clitic)"}
