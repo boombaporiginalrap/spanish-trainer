@@ -1,0 +1,99 @@
+{
+"range": [
+3600,
+3783
+],
+"fixes": [
+{
+"i": 3622,
+"en": "You have reason, the pump jammed itself. I finish to you / to it (the car) of filling in the other pump. (= You're right, the pump got stuck. I'll finish filling you up at the other pump.)",
+"why": "attendant to customer about the car: both readings (same as other gas-station lines)"
+},
+{
+"i": 3627,
+"en": "I finish to you / to it (the car) of filling in the other pump. (= I'll finish filling you up at the other pump.)",
+"why": "attendant to customer about the car: both readings (same as other gas-station lines)"
+},
+{
+"i": 3623,
+"en": "It lacks to it (the car) / to you a liter of oil. With oil, you can continue without problem. (= It's a liter low on oil. Once it has oil, you can keep going without a problem.)",
+"why": "same wording as the other gas-station line"
+},
+{
+"i": 3628,
+"en": "It lacks to it (the car) / to you a liter of oil. (= It's a liter low on oil.)",
+"why": "same wording as the other gas-station line"
+},
+{
+"i": 3624,
+"en": "If to it (the car) lacks oil, do you put me of that which this car uses? (= If it's low on oil, can you put in the right kind for this car?)",
+"why": "customer speaking: le = the car"
+},
+{
+"i": 3625,
+"en": "It's rented. If to it (the car) lacks oil, do you put me of that which this car uses? (= It's a rental. If it's low on oil, can you put in the right kind for this car?)",
+"why": "customer speaking: le = the car"
+},
+{
+"i": 3626,
+"en": "If to it (the car) lacks oil, do you put me of that which this car uses? I don't know which it is. (= If it's low on oil, can you put in the right kind for this car? I don't know which it is.)",
+"why": "customer speaking: le = the car"
+},
+{
+"i": 3632,
+"en": "(At the five) You have it ready. They're one hundred twenty. Also I changed to you / to it (the car) a disc. (= (At five) It's ready. That's a hundred and twenty. I also replaced a brake disc.)",
+"why": "mechanic to customer about the car: both readings"
+},
+{
+"i": 3634,
+"en": "Also I changed to you / to it (the car) a disc. (= I also replaced a brake disc.)",
+"why": "mechanic to customer about the car: both readings"
+},
+{
+"i": 3633,
+"en": "I change to you / to it (the car) the pads and it remains well. (= I'll change the pads and it'll be fine.)",
+"why": "same"
+},
+{
+"i": 3669,
+"en": "One removes to it (the papaya) the peel. Here you have the papaya. (= You take the skin off. Here's the papaya.)",
+"why": "le = the papaya"
+},
+{
+"i": 3671,
+"en": "One removes to it (the papaya) the peel and the seed. (= You take off the skin and the seed.)",
+"why": "le = the papaya"
+},
+{
+"i": 3679,
+"en": "Perfect. Do you clean it for me and remove to it (the fish) the head? And how do I prepare it for that it not remain dry? (= Great. Can you clean it and take the head off? And how should I cook it so it doesn't come out dry?)",
+"why": "le = the fish"
+},
+{
+"i": 3681,
+"en": "Do you clean it for me and remove to it (the fish) the head? (= Can you clean it and take the head off?)",
+"why": "le = the fish"
+},
+{
+"i": 3682,
+"en": "I don't know to do it I. Do you clean it for me and remove to it (the fish) the head? (= I don't know how to do it myself. Can you clean it and take the head off?)",
+"why": "le = the fish"
+},
+{
+"i": 3683,
+"en": "Do you clean it for me and remove to it (the fish) the head? The tail I leave it. (= Can you clean it and take the head off? You can leave the tail.)",
+"why": "le = the fish"
+},
+{
+"i": 3680,
+"en": "Can you cut it for me in pieces medium and remove to it (the meat) the fat? (= Can you cut it into medium chunks and trim the fat?)",
+"why": "le = the meat"
+},
+{
+"i": 3684,
+"en": "This weighs more than that which I asked. Can you remove from it a little? (= This weighs more than I asked for. Can you take a bit off?)",
+"why": "le = esto (the portion); no direct object 'it'"
+}
+],
+"ok_note": "rest: usted recipients, patient/child/pet, named doubled IOs"
+}

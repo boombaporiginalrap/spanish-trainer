@@ -74,7 +74,7 @@ h: [["Estos están para mañana; estos, para hoy.", "These are for tomorrow; the
  ["Subieron por la lluvia.", "They went up for the rain. (= They went up because of the rain.)"],
  ["Por dos kilos, se los dejo en tres.", "For two kilos, I leave them to you in three. (= For two kilos, I'll let you have them for three.)"],
  ["Pruebe, sin compromiso.", "Taste, without commitment. (= Try one, no obligation.)"],
- ["Se le quita la cáscara y la semilla.", "One removes it the peel and the seed. (= You take off the skin and the seed.)"],
+ ["Se le quita la cáscara y la semilla.", "One removes to it (the papaya) the peel and the seed. (= You take off the skin and the seed.)"],
  ["Tiene razón, ya la ajusto.", "You have reason, already I adjust it. (= You're right, I'll fix it.)"],
  ["Tome, una fruta de regalo.", "Take, a fruit of gift. (= Here, a piece of fruit on the house.)"]],
 w: [["el aguacate", "avocado"], ["maduro", "ripe"], ["escoger", "to pick, choose"], ["la banana", "banana", "PR and DR: el guineo (sweet banana); el plátano is the plantain."], ["la lechosa", "papaya", "PR and DR: la papaya."], ["probar", "to taste, try"], ["la cáscara", "skin, peel"], ["la balanza", "scale"], ["la canasta", "basket"], ["el cambio", "change (money)"]],
@@ -88,7 +88,7 @@ d: [["Vendedora", "¡Buenos días! ¿Qué le doy?", "Good days! What do I give y
  ["Jordan", "Trato hecho. ¿Cómo se llama esta fruta aquí? ¿Puedo probar uno antes de comprar?", "Deal made. How does this fruit call itself here? Can I taste one before of buying? (= Deal. What's this fruit called here? Can I try one before I buy?)"],
  ["Vendedora", "Es guanábana. Pruebe, sin compromiso.", "It's soursop. Taste, without commitment. (= It's soursop. Try some, no obligation.)"],
  ["Jordan", "¡Qué rica! ¿Cómo se come: con cáscara o sin cáscara? Y me llevo una papaya también, pero que no esté muy madura.", "How rich! How does it eat itself: with peel or without peel? And I take myself a papaya also, but that it not be very ripe. (= Delicious! How do you eat it: with or without the skin? And I'll take a papaya too, but not too ripe.)"],
- ["Vendedora", "Se le quita la cáscara. Aquí tiene la papaya.", "One removes it the peel. Here you have the papaya. (= You take the skin off. Here's the papaya.)"],
+ ["Vendedora", "Se le quita la cáscara. Aquí tiene la papaya.", "One removes to it (the papaya) the peel. Here you have the papaya. (= You take the skin off. Here's the papaya.)"],
  ["Jordan", "Perdón, creo que la balanza no está bien; marca de más.", "Pardon, I believe that the scale isn't well; it marks of more. (= Sorry, I think the scale is off; it's showing too much.)"],
  ["Vendedora", "Tiene razón, ya la ajusto. Tome, una fruta de regalo.", "You have reason, already I adjust it. Take, a fruit of gift. (= You're right, I'll fix it. Here, a piece of fruit on the house.)"],
  ["Jordan", "Gracias; todo se ve muy fresco. ¿Qué días vienes al mercado?", "Thanks; all looks itself very fresh. What days do you come to the market? (= Thanks; everything looks really fresh. Which days are you at the market?)", "Gracias; todo se ve muy fresco. ¿Qué días viene al mercado?"]]
