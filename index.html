@@ -139,6 +139,11 @@ label { cursor: pointer; }
 .boxes b { font-size: 14px; font-variant-numeric: tabular-nums; }
 
 .dlg { display: grid; gap: 10px; }
+.gram { margin-top: 4px; }
+.gram summary { cursor: pointer; font-size: 13px; font-weight: 600; color: var(--accent); min-height: 44px; display: flex; align-items: center; }
+.gram p { margin: 4px 0; }
+.gram a { white-space: nowrap; color: var(--accent); font-weight: 600; text-decoration: none; }
+.gram.sm summary { font-size: 12px; min-height: 36px; }
 .line { display: grid; gap: 2px; }
 .line .who { font-size: 13px; font-weight: 700; color: var(--accent); }
 .line .en { color: var(--muted); font-size: 15px; font-style: italic; }
@@ -221,6 +226,7 @@ input[type=range] { width: 100%; accent-color: var(--accent); min-height: 44px; 
 <script src="content/hwfix.js"></script>
 <script src="content/exact.js"></script>
 <script src="content/usted.js?v=dba33365"></script>
+<script src="content/gtags.js?v=7d93a4b7"></script>
 <!-- b2 -->
 <script src="b2/b2-lib.js"></script>
 <!-- B2 -->
@@ -596,9 +602,10 @@ function exprBlock(e, opts = {}) {
     <div class="row" style="flex-wrap:nowrap;align-items:flex-start">${sayBtn(d, "Play " + d)}<div class="es" data-say="${esc(d)}">${esc(d)}</div></div>
     <p><b>${esc(e.en)}</b></p>
     ${partsOf(e) ? `<p class="small parts"><span class="muted">Word by word:</span> ${partsOf(e).split(" · ").map(x => { const [a, b] = x.split(" = "); return `<span style="white-space:nowrap"><i>${esc(a)}</i>${b ? " = " + esc(b) : ""}</span>`; }).join(" · ")}</p>` : ""}
+    ${gramBox(d)}
     <p class="cue small">${esc(e.cue)}</p>
     ${caribLine(e)}
-    ${opts.compact ? "" : `<div>${e.examples.map((x, i) => { const t = displayEx(e, x), en = (e.exEn || [])[i]; return `<div class="ex">${sayBtn(t, "Play example")}<p><span data-say="${esc(t)}">${esc(t)}</span>${en ? `<br><span class="small muted">${esc(en)}</span>` : ""}</p></div>`; }).join("")}</div>`}
+    ${opts.compact ? "" : `<div>${e.examples.map((x, i) => { const t = displayEx(e, x), en = (e.exEn || [])[i]; return `<div class="ex">${sayBtn(t, "Play example")}<p><span data-say="${esc(t)}">${esc(t)}</span>${en ? `<br><span class="small muted">${esc(en)}</span>` : ""}${gramBox(t, true)}</p></div>`; }).join("")}</div>`}
     ${altList(e, e.alternatives, "Also correct (you can say these too):")}
     ${altList(e, e.related, "Related, but means something different:")}
     ${varNotes.length ? `<p class="small muted">${varNotes.join("<br>")}</p>` : ""}
@@ -750,7 +757,7 @@ function stepA(n, L, ls) {
   } else {
     body = `<div class="card"><div class="spread"><h2>Dialogue</h2><button class="ghost" data-act="toggle-en">${ui.showEn ? "Hide English" : "Show English"}</button></div>
     <p class="small muted">Tap a line to hear it.</p>
-    <div class="dlg">${L.dialogue.map(l => `<div class="line"><span class="who">${esc(l.speaker)}</span><span data-say="${esc(l.es)}">${esc(l.es)}</span>${ui.showEn ? `<span class="en">${esc(l.en)}</span>` : ""}</div>`).join("")}</div></div>
+    <div class="dlg">${L.dialogue.map(l => `<div class="line"><span class="who">${esc(l.speaker)}</span><span data-say="${esc(l.es)}">${esc(l.es)}</span>${ui.showEn ? `<span class="en">${esc(l.en)}</span>` : ""}${gramBox(l.es, true)}</div>`).join("")}</div></div>
     <button class="primary block big" data-act="finish-a" data-n="${n}">Next: Say the phrases ›</button>`;
   }
   return `${lessonHeader(n, "Step 1 · Learn")}
@@ -773,7 +780,7 @@ function caribForms(e) { const c = (C.carib || {})[e.id]; return c ? [c.both, c.
 function altList(e, list, label) {
   if (!list || !list.length) return "";
   const I = e.altInfo || {};
-  return `<div class="alts"><p class="small muted" style="margin:6px 0 2px">${label}</p>${list.map(a => { const i = I[a]; return `<div class="row" style="flex-wrap:nowrap;align-items:flex-start;gap:8px;margin:2px 0">${sayBtn(a, "Play " + a)}<span><span class="es-sm" data-say="${esc(a)}">${esc(a)}</span>${i && i.en ? `<br><span class="small">${esc(i.en)}</span>` : ""}${i && i.note ? `<br><span class="small muted">${esc(i.note)}</span>` : ""}</span></div>`; }).join("")}</div>`;
+  return `<div class="alts"><p class="small muted" style="margin:6px 0 2px">${label}</p>${list.map(a => { const i = I[a]; return `<div class="row" style="flex-wrap:nowrap;align-items:flex-start;gap:8px;margin:2px 0">${sayBtn(a, "Play " + a)}<span><span class="es-sm" data-say="${esc(a)}">${esc(a)}</span>${i && i.en ? `<br><span class="small">${esc(i.en)}</span>` : ""}${i && i.note ? `<br><span class="small muted">${esc(i.note)}</span>` : ""}${gramBox(a, true)}</span></div>`; }).join("")}</div>`;
 }
 function caribLine(e) {
   const c = (C.carib || {})[e.id]; if (!c || state.settings.accent === "neutral") return "";
@@ -1574,6 +1581,7 @@ function sayCard(u, e, k) {
   return prompt + `<div class="divider"></div>
     ${u.answer ? spVerdict(e, u.answer) + altCheckBlock(u, e, k) : ""}
     <div class="row" style="flex-wrap:nowrap;align-items:flex-start">${sayBtn(display(e), "Play again")}<div class="es" data-say="${esc(display(e))}">${esc(display(e))}</div></div>
+    ${gramBox(display(e))}
     ${caribLine(e)}
     ${altList(e, e.alternatives, "Also correct (you can say these too):")}
     ${altList(e, e.related, "Related, but means something different:")}
@@ -2064,7 +2072,7 @@ function viewPlace(n) {
     label = "What you'll hear";
     body = `<div class="card"><div class="spread"><h2>What you'll hear</h2><button class="ghost" data-act="toggle-en">${ui.showEn ? "Hide English" : "Show English"}</button></div>
       <p class="small muted">What staff and locals are likely to say to you here. Tap to listen; try to understand before you reveal the English.</p>
-      <div class="dlg">${P.hear.map(h => `<div class="ex">${sayBtn(h.es)}<div class="line" style="padding-top:8px"><span data-say="${esc(h.es)}">${esc(h.es)}</span>${ui.showEn ? `<span class="en">${esc(h.en)}</span>` : ""}</div></div>`).join("")}</div></div>`;
+      <div class="dlg">${P.hear.map(h => `<div class="ex">${sayBtn(h.es)}<div class="line" style="padding-top:8px"><span data-say="${esc(h.es)}">${esc(h.es)}</span>${ui.showEn ? `<span class="en">${esc(h.en)}</span>` : ""}${gramBox(h.es, true)}</div></div>`).join("")}</div></div>`;
   } else if (idx === np + 1) {
     label = "Key words";
     body = `<div class="card"><h2>Key words</h2><p class="small muted">Where countries use different words, the main ones are listed.</p>
@@ -2073,7 +2081,7 @@ function viewPlace(n) {
     label = "Dialogue";
     body = `<div class="card"><div class="spread"><h2>Dialogue</h2><button class="ghost" data-act="toggle-en">${ui.showEn ? "Hide English" : "Show English"}</button></div>
       <p class="small muted">Tap a line to hear it.</p>
-      <div class="dlg">${P.dialogue.map(l => `<div class="line"><span class="who">${esc(l.speaker)}</span><span data-say="${esc(l.es)}">${esc(l.es)}</span>${ui.showEn ? `<span class="en">${esc(l.en)}</span>` : ""}</div>`).join("")}</div></div>
+      <div class="dlg">${P.dialogue.map(l => `<div class="line"><span class="who">${esc(l.speaker)}</span><span data-say="${esc(l.es)}">${esc(l.es)}</span>${ui.showEn ? `<span class="en">${esc(l.en)}</span>` : ""}${gramBox(l.es, true)}</div>`).join("")}</div></div>
       <button class="primary block big" data-act="place-finish" data-n="${n}">Next: Say the phrases ›</button>`;
   }
   if (changed) save();
@@ -2092,19 +2100,19 @@ function viewPlace(n) {
 
 /* Grammar notes: short rules of thumb for questions learners ask (user notes, Nov 30 2026). */
 const NOTES = [
- { h: "«se» with no person = «one»", b: [
+ { id: "se-one", s: "se = one", h: "«se» with no person = «one»", b: [
    ["Se habla español.", "One speaks Spanish. (= Spanish is spoken here.)"],
    ["Se entrega con el tanque lleno.", "One delivers with the tank full. (= It's returned with a full tank.)"],
    ["¿Se puede pagar con tarjeta?", "Can one pay with card? (= Can I pay by card?)"]],
    t: "When «se» + verb has no clear person doing the action, read it as «one». The literal English in this app does that; natural English uses «you», «they» or the passive." },
- { h: "«le»: the person who receives or is affected", b: [
+ { id: "le-to", s: "le = to / for", h: "«le»: the person who receives or is affected", b: [
    ["Le di el dinero.", "To him/her I gave the money. (= I gave him/her the money.)"],
    ["Le di el dinero a Ana.", "To her I gave the money to Ana. (= I gave Ana the money.)"],
    ["Le gusta el café.", "To him/her pleases the coffee. (= He/She likes coffee.)"],
    ["Se le cayó el vaso.", "The glass fell itself to him/her. (= He/She dropped the glass.)"],
    ["Le dieron de alta.", "To him/her they gave of high. (= He/She was discharged.)"]],
-   t: "Rule of thumb: if English could say «to» or «for» the person, Spanish uses le (les for several people). Spanish often repeats the person: «le… a Ana» is normal, not extra. It also marks who is affected: le gusta, le duele, le falta, se le olvidó. For a person who is directly seen, called or visited, Latin America uses lo/la: lo vi, la llamé." },
- { h: "«le» when English has no «to» or «for»", b: [
+   t: "Rule of thumb: if English could say «to» or «for» the person, Spanish uses le (les for several people). Spanish often repeats the person: «le… a Ana» is normal, not extra. It also marks who is affected: le gusta, le duele, le falta, se le olvidó. For a person who is directly seen, called or visited, Latin America uses lo/la: lo vi, la llamé. With usted, «le» is also common there (le llamo, ¿en qué le puedo ayudar?): see «lo / la or le?»" },
+ { id: "le-no-to", s: "le, no «to»", h: "«le» when English has no «to» or «for»", b: [
    ["Le propongo algo.", "To you I propose something. (usted) (= I'd like to suggest something.)"],
    ["El cilantro le da color al arroz.", "The cilantro to it gives color to the rice. (= Cilantro gives the rice color.)"],
    ["Que no le dé el sol.", "That the sun not give to it. (= Keep it out of the sun.) le = the plant"],
@@ -2116,31 +2124,171 @@ const NOTES = [
    ["No se me da bien.", "It doesn't give itself well to me. (= I'm not good at it.)"],
    ["Le estoy dando vueltas.", "To it I am giving turns. (= I keep turning it over in my mind.)"]],
    t: "«le» marks whoever or whatever is affected by the action, even when English has no «to» or «for». Ask «who or what does this happen to?»: the answer is le. Six common cases: (1) usted: le = «you» (le propongo, ¿le cambio algo?). (2) A thing, not a person: le da color al arroz; que no le dé el sol (to the plant). (3) Whose body or belongings: le pisé los pies = I stepped on his feet. Spanish says «the feet» + le where English says «his feet». (4) Who gains or loses: le compré pan, eso le ahorra dinero. (5) Who experiences it, like gustar: le diagnosticaron, se te ilumina la cara, no se me da bien, se nos escapa el presente. (6) Set phrases where le is a vague «it»: darle vueltas (a algo), darle una vuelta, ¡dale!. How this app translates le: if the sentence names who or what le is, the English names it too («to it (the rice)»). In shop and service lines where nothing is named, le can be the customer or their item, so the English shows both: «¿Le cambio las tapas?» = «Shall I change the caps to you / to it (the car)?». Plurals: Latin American speakers often keep singular le when the plural comes after the verb («le doy de comer a los perros»), and switch to les when the plural comes first or le points back to plural things («a los perros les doy…»). Both are natural; the app uses les when referring back. Sources: RAE Nueva gramática §35.7g; Díaz García & Ibáñez Cerda 2019 (Mexico City corpus); PRESEEA Medellín 2022 (le 61.5% with a following plural, les 86.6% with a preceding one)." },
- { h: "Two pronouns: le + lo = se lo", b: [
+ { id: "se-lo", s: "se lo", h: "Two pronouns: le + lo = se lo", b: [
    ["Te traje unas flores. · Te las traje.", "To you I brought some flowers. · To you them I brought. (tú)"],
    ["Le traje unas flores. · Se las traje.", "To you/him I brought some flowers. · To you/him them I brought. (usted, or about someone)"]],
    t: "Before lo, la, los or las, «le» and «les» turn into «se». Use the pronoun or the noun, not both: «Se las traje» or «Le traje unas flores», never «Se las traje unas flores»." },
- { h: "cansarlo or cansarse?", b: [
+ { id: "verb-se", s: "verb + se", h: "cansarlo or cansarse? (verb, or verb + se)", b: [
    ["No lo quiero cansar.", "Not him/you I want to tire. (= I don't want to tire him / tire you out.) A woman: No la quiero cansar."],
    ["No quiero cansarme.", "I don't want to tire myself. (= I don't want to get tired.)"]],
-   t: "cansar a alguien = to tire someone (lo, la, te). cansarse = to get tired yourself, and the pronoun matches who gets tired: me canso, te cansas, se cansa. After «quiero», the one who would get tired is «I», so it's «cansarme», never «quiero cansarse»." },
- { h: "el / la, or no article?", b: [
+   t: "cansar a alguien = to tire someone (lo, la, te). cansarse = to get tired yourself, and the pronoun matches who gets tired: me canso, te cansas, se cansa. After «quiero», the one who would get tired is «I», so it's «cansarme», never «quiero cansarse». Many verbs work this way, and some change meaning with se: ir = to go, irse = to leave; quedar = to arrange to meet / to be left, quedarse = to stay; dormir = to sleep, dormirse = to fall asleep; llamar = to call, llamarse = to be named; acordar = to agree, acordarse = to remember; parecer = to seem, parecerse a = to look like; poner = to put, ponerse = to put on / to become." },
+ { id: "article", s: "article", h: "el / la, or no article?", b: [
    ["Mi tarjeta ya incluye seguro.", "My card already includes insurance. (insurance in general, as a kind)"],
    ["Mi tarjeta ya incluye el seguro.", "My card already includes the insurance. (a specific insurance, like the one the agent just offered)"],
    ["Lo entrego con el tanque lleno.", "It I deliver with the tank full. (the tank of this car)"],
    ["El seguro es caro.", "The insurance is expensive. (= Insurance is expensive.)"]],
    t: "Use el/la for a specific thing both people know (this car's tank, the insurance just mentioned). Leave it out for an unspecified amount or kind after tener, incluir, hay, necesitar, querer, buscar: tiene seguro, hay agua, necesito ayuda. Both «incluye seguro» and «incluye el seguro» are correct; they just mean slightly different things. For general statements, Spanish uses the article where English doesn't: el seguro es caro, me gusta el café." },
- { h: "ya tenía or tuvo? (imperfect or preterite)", b: [
+ { id: "imp-pret", s: "imperfect / preterite", h: "ya tenía or tuvo? (imperfect or preterite)", b: [
    ["El carro ya tenía ese rayón.", "The car already had that scratch. (it was there before; a state)"],
    ["El carro tuvo un accidente ayer.", "The car had an accident yesterday. (an event at one moment)"],
    ["Estaba lloviendo cuando llegué.", "It was raining when I arrived. (background · event)"]],
-   t: "Imperfect (tenía, estaba, había, era) = background or a state that already existed: «was / used to / was …ing». Preterite (tuvo, estuvo, hubo, fue) = something that happened and finished at a point: «happened, then…». In Latin America a finished event uses the preterite even when it's recent: ¿Ya comiste? Ya lo terminé." }
+   t: "Imperfect (tenía, estaba, había, era) = background or a state that already existed: «was / used to / was …ing». Preterite (tuvo, estuvo, hubo, fue) = something that happened and finished at a point: «happened, then…». In Latin America a finished event uses the preterite even when it's recent: ¿Ya comiste? Ya lo terminé." },
+ { id: "lo-le", s: "lo or le", h: "lo / la or le? (direct or indirect object)", b: [
+   ["¿Los puedo acompañar a comer?", "Them/you all can I accompany to eat? (= Can I join you all for lunch?) acompañar a alguien → los"],
+   ["La vi ayer. · Lo llamé.", "Her I saw yesterday. · Him I called. (ver, llamar act directly on the person)"],
+   ["Le di el dinero. · Les pregunté.", "To him/her I gave the money. · To them I asked. (dar, preguntar: to someone)"],
+   ["¿En qué le puedo ayudar?", "In what can I help you? (usted: «le» is common here, «lo / la» is the textbook form)"]],
+   t: "If the verb acts directly on the person or thing, with no «to» in Spanish (ver, llamar, acompañar, conocer, esperar, invitar, llevar, traer, comprar), use lo, la, los, las. If the person receives something or is the one it's for or to (dar, decir, preguntar, pedir, mandar, gustar), use le, les. Ask: can I put «a él / a ella» after it as «to him / to her»? Then it's le. Usted: when lo / la means «you» (usted), many speakers in Latin America use «le» instead (le acompaño, le llamo mañana, ¿en qué le puedo ayudar?). The RAE calls this «leísmo de cortesía» and notes it is widespread, even where people otherwise say lo / la. You'll see both in the app. For things, it's always lo / la. Source: RAE, Diccionario panhispánico de dudas, «leísmo»." },
+ { id: "clitic", s: "where the pronoun goes", h: "Where do pronouns go? (lo puedo hacer / puedo hacerlo)", b: [
+   ["Lo puedo hacer. · Puedo hacerlo.", "It I can do. · I can do it. (both correct)"],
+   ["Me estoy vistiendo. · Estoy vistiéndome.", "Myself I am dressing. · I am dressing myself. (both correct)"],
+   ["Dímelo. · No me lo digas.", "Tell me it. · Don't tell me it. (attached to a yes-command; before a no-command)"]],
+   t: "Object pronouns (me, te, lo, la, le, nos, se…) go before a conjugated verb: lo hago. They attach to the end of an infinitive (-ar, -er, -ir), an -ando/-iendo form, or a yes-command: hacerlo, haciéndolo, hazlo. With a verb + infinitive or verb + -ando, you choose: lo quiero ver = quiero verlo. In a no-command they go before the verb: no lo hagas. When two pronouns meet, the order is: se, then me/te/nos, then lo/la/le: se me olvidó, me lo dio, dámelo." },
+ { id: "accid", s: "se me olvidó", h: "se me olvidó: things that just happen to you", b: [
+   ["Se me olvidaron las llaves.", "Forgot themselves to me the keys. (= I forgot the keys.)"],
+   ["Se le cayó el vaso.", "Fell itself to him/her the glass. (= He/She dropped the glass.)"],
+   ["Se nos acabó la leche.", "Ran out itself to us the milk. (= We ran out of milk.)"]],
+   t: "For accidents and things you didn't mean to do, Spanish makes the thing the subject and adds se + the person it happened to (me, te, le, nos, les): se me perdió, se te cayó, se le olvidó, se nos rompió. The verb agrees with the thing: se me olvidó la llave, se me olvidaron las llaves. Saying «olvidé las llaves» is also correct, but sounds more like it's your fault." },
+ { id: "subj-wish", s: "subjunctive: wanting", h: "Subjunctive 1: wanting, asking, advising (quiero que vengas)", b: [
+   ["Quiero que vengas.", "I want that you come. (= I want you to come.)"],
+   ["Te pido que me llames.", "I ask you that you call me. (= Please call me.)"],
+   ["Es mejor que llame hoy.", "It's better that you call today."],
+   ["Ojalá llueva. · Que te vaya bien.", "Hopefully it rains. · That it goes well for you. (= Have a good one.)"]],
+   t: "When one person wants, asks, advises, allows or needs someone else to do something, the second verb goes in the subjunctive: querer que, pedir que, recomendar que, necesitar que, dejar que, es importante / mejor / necesario que, hace falta que. Same subject? Use the infinitive: quiero venir (I want to come) but quiero que vengas (I want you to come). «Ojalá» and «que» on its own (que te vaya bien, que descanses) are wishes and always take the subjunctive." },
+ { id: "subj-emo", s: "subjunctive: feeling, doubt", h: "Subjunctive 2: feelings, judgments, doubt (me alegra que estés aquí)", b: [
+   ["Me alegra que estés aquí.", "It pleases me that you are here. (= I'm glad you're here.)"],
+   ["No creo que sea tan fácil.", "I don't believe that it is so easy."],
+   ["Es posible que llegue tarde.", "It's possible that he arrives late."],
+   ["No es que no quiera, es que no puedo.", "It's not that I don't want to, it's that I can't."]],
+   t: "After a feeling or judgment about something (me alegra que, me preocupa que, me molesta que, qué bueno que, es raro / posible / una lástima que, agradezco que), the verb goes in the subjunctive, even when it's a fact. Denying or doubting also takes it: no creo que, no digo que, dudo que, no es que, puede que. Stating what you believe takes the indicative: creo que es fácil, pienso que tiene razón. Quizás and tal vez can take either; a lo mejor takes the indicative." },
+ { id: "subj-conj", s: "subjunctive: cuando, para que", h: "Subjunctive 3: after cuando, para que, aunque…", b: [
+   ["Te llamo cuando llegue.", "I call you when I arrive. (= I'll call you when I get there.) not yet → subjunctive"],
+   ["Siempre me llama cuando llega.", "He always calls me when he arrives. (a habit → indicative)"],
+   ["Te lo explico para que lo entiendas.", "I explain it to you so that you understand it."],
+   ["Aunque llueva, voy. · Aunque llueve, voy.", "Even if it rains, I'm going. · Although it's raining, I'm going."]],
+   t: "Time words (cuando, hasta que, en cuanto, apenas, mientras, después de que) take the subjunctive when the action hasn't happened yet, and the indicative for habits or past facts. Some always take it: para que, antes de que, sin que, a menos que, con tal de que, en caso de que, a que. Aunque + subjunctive = even if (unknown or it doesn't matter); aunque + indicative = although (a fact)." },
+ { id: "subj-rel", s: "subjunctive: whoever, whatever", h: "Subjunctive 4: someone who may not exist, whatever, wherever", b: [
+   ["Busco a alguien que hable inglés.", "I look for someone who speaks English. (anyone, not a specific person)"],
+   ["Conozco a alguien que habla inglés.", "I know someone who speaks English. (a real, specific person → indicative)"],
+   ["Haz lo que quieras.", "Do what you want. (= Do whatever you like.)"],
+   ["Nos vemos donde te quede mejor.", "We see each other where it suits you best. (= wherever)"]],
+   t: "When «que» describes a person or thing that isn't specific, known, or may not exist, the verb goes in the subjunctive: busco un piso que tenga luz, no hay nadie que lo sepa. With lo que, donde, como, cuando, quien it means whatever, wherever, however, whenever, whoever: lo que digas, como quieras. A repeated subjunctive means «no matter»: pase lo que pase, digan lo que digan." },
+ { id: "subj-past", s: "past subjunctive", h: "Past subjunctive: quería que vinieras", b: [
+   ["Quiero que vengas. → Quería que vinieras.", "I want you to come. → I wanted you to come."],
+   ["Me pidió que lo llamara.", "He asked me that I call him. (= He asked me to call him.)"],
+   ["Me gustaría que me ayudaras.", "I'd like you to help me."]],
+   t: "When the verb that triggers the subjunctive is in the past or the conditional (quería, pidió, me gustaría, sería mejor), the subjunctive moves to the past too: the -ra form (viniera, llamara, ayudaras). It's made from the ellos preterite: vinieron → viniera, tuvieron → tuviera, fueron → fuera. The -se form (viniese) means the same and is more common in Spain." },
+ { id: "si", s: "si + -ra", h: "If…: si tengo / si tuviera / si hubiera tenido", b: [
+   ["Si tengo tiempo, voy.", "If I have time, I go. (= I'll go.) real and possible"],
+   ["Si tuviera tiempo, iría.", "If I had time, I would go. (imaginary or unlikely now)"],
+   ["Si lo hubiera sabido, habría venido.", "If I had known it, I would have come. (past, didn't happen)"],
+   ["Me miró como si no me conociera.", "He looked at me as if he didn't know me."]],
+   t: "Three patterns. Real or likely: si + present, then present, future or a command (si llueve, no vamos). Imaginary now: si + -ra past subjunctive, then the conditional -ría (si pudiera, lo haría). Past that didn't happen: si + hubiera + -ado/-ido, then habría + -ado/-ido (in speech, hubiera also replaces habría). Never use the present subjunctive after si. «Como si» (as if) is always followed by the -ra form." },
+ { id: "cond", s: "conditional", h: "Conditional (-ría): would, could, should, polite requests", b: [
+   ["¿Podría ayudarme?", "Could you help me? (softer than ¿Puede…?)"],
+   ["Me gustaría un café. · Quisiera pagar.", "I would like a coffee. · I'd like to pay."],
+   ["Deberías descansar.", "You should rest."],
+   ["Dijo que vendría.", "He said he would come."]],
+   t: "The conditional is the infinitive + -ía endings (hablaría, comería), with the same irregular stems as the future (tendría, podría, haría, diría, querría, saldría). It means «would»: what you'd do, imagine, or guess. It softens requests and advice: podría, me gustaría, debería, ¿le importaría…? «Quisiera» (from querer) is used the same way. After a past verb of saying or thinking, it's the future seen from the past: dijo que llegaría. It can also guess about the past: serían las diez = it must have been about ten." },
+ { id: "cmd", s: "commands", h: "Commands: tú, usted, ustedes, let's, and no", b: [
+   ["Habla. · Come. · Escribe.", "Speak. · Eat. · Write. (tú, yes: same as the él/ella present)"],
+   ["Hable. · Coma. · Escriba.", "Speak. · Eat. · Write. (usted: subjunctive form)"],
+   ["No hables. · No hable.", "Don't speak. (tú / usted: always the subjunctive form)"],
+   ["Vamos. · Hagamos una pausa.", "Let's go. · Let's take a break."]],
+   t: "Affirmative tú commands look like the él/ella present (habla, come, pide), with a few short irregulars: di, haz, pon, ven, sal, ten, ve, sé. Usted and ustedes commands use the subjunctive: hable, coma, venga / hablen, coman, vengan. Every negative command uses the subjunctive: no hables, no me digas, no se preocupe. «Let's» uses the nosotros subjunctive: hablemos, hagamos (but vamos for «let's go»). Pronouns attach to yes-commands (dígame, siéntate) and go before no-commands (no me diga)." },
+ { id: "perfect", s: "he / había + -ado", h: "Perfect tenses: he comido, había comido, habré comido", b: [
+   ["¿Has probado el mole?", "Have you tried the mole? (experience)"],
+   ["Cuando llegué, ya se había ido.", "When I arrived, he had already left."],
+   ["Para el viernes ya lo habré terminado.", "By Friday I will have finished it."],
+   ["Espero que hayas llegado bien.", "I hope you have arrived well."]],
+   t: "haber + -ado/-ido: he, has, ha, hemos, han + participle = have done; había… = had done (before another past moment); habré… = will have done, or a guess about the past (ya habrá llegado = he must have arrived); habría… = would have done; haya / hubiera… = the subjunctive versions. In most of Latin America a finished action uses the preterite (¿Ya comiste?), while he + -ado is for experiences and periods still going on (¿Has ido a…?, este año he trabajado mucho). Spain uses he + -ado more for things that happened today." },
+ { id: "fut-prob", s: "future = I wonder", h: "The future to guess: ¿Qué hora será?", b: [
+   ["¿Qué hora será?", "What time will it be? (= I wonder what time it is.)"],
+   ["Estará en el tráfico.", "He will be in traffic. (= He's probably stuck in traffic.)"],
+   ["¿Qué le habrá pasado?", "What will have happened to him? (= I wonder what happened to him.)"]],
+   t: "The future can guess about now, and the future perfect can guess about the past, especially in questions: ¿Será verdad? (could it be true?), ¿No será que…? (could it be that…?), habrá salido (he must have left). The conditional does the same for the past: serían las diez (it was probably about ten)." },
+ { id: "ser-estar", s: "ser / estar", h: "ser or estar?", b: [
+   ["Es alto. · Está cansado.", "He is tall (what he's like). · He is tired (how he is now)."],
+   ["Es médica. · Es de Bogotá. · Son las tres.", "She's a doctor. · She's from Bogotá. · It's three o'clock. (always ser)"],
+   ["Está en casa. · La fiesta es en mi casa.", "He's at home (location: estar). · The party is at my house (event: ser)."],
+   ["Es aburrido. · Está aburrido.", "He's boring. · He's bored. (the meaning changes)"]],
+   t: "Ser = what someone or something is: identity, job, origin, material, time and dates, where an event takes place, and characteristics (es alto, es caro). Estar = how or where someone or something is: location, condition, mood, a result (está cerrado, está roto), and estar + -ando/-iendo. With a noun it's always ser (es un buen día). Some adjectives change meaning: listo (clever / ready), aburrido (boring / bored), rico (rich / tasty), malo (bad / sick), seguro (safe / sure), libre (free / available)." },
+ { id: "por-para", s: "por / para", h: "por or para?", b: [
+   ["Es para ti. · Estudio para aprender.", "It's for you (recipient). · I study (in order) to learn (purpose)."],
+   ["Gracias por todo. · Lo hice por ti.", "Thanks for everything (reason). · I did it for you (for your sake)."],
+   ["Para el lunes. · Por la mañana.", "By Monday (deadline). · In the morning (part of the day)."],
+   ["Lo compré por diez dólares. · Pasamos por el parque.", "I bought it for ten dollars (exchange). · We went through the park (route)."]],
+   t: "Para looks ahead: purpose (para + infinitive = in order to), recipient (para ti), destination (voy para el centro), deadline (para el lunes), opinion (para mí = in my opinion). Por looks back at the cause or the means: reason (gracias por, perdón por), exchange and price (por diez dólares, por persona), route (por el parque, por aquí), means (por teléfono), duration (por dos horas), part of the day (por la mañana), and who did it in a passive (escrito por). Fixed phrases: por favor, por fin, por eso, por supuesto, para nada." },
+ { id: "pers-a", s: "personal a", h: "Personal «a»: Visité a mi abuela", b: [
+   ["Visité a mi abuela.", "I visited (a) my grandmother."],
+   ["¿Conoces a Ana? · Busco a alguien.", "Do you know (a) Ana? · I'm looking for (a) someone."],
+   ["Busco un taxi.", "I'm looking for a taxi. (a thing: no a)"]],
+   t: "When the direct object is a specific person (or a pet), Spanish puts «a» before it: veo a Juan, llamo a mi mamá, quiero a mis hijos, no conozco a nadie. English has no word there. Things don't take it: veo la casa. With tener it's usually left out (tengo dos hermanos), but it appears for a specific person you have with you (aquí tienes a alguien)." },
+ { id: "lo-neut", s: "lo bueno, lo que", h: "lo + adjective, lo que, lo de", b: [
+   ["Lo bueno es que ya llegó.", "The good (thing) is that he already arrived."],
+   ["No entiendo lo que dices.", "I don't understand what you're saying."],
+   ["No sabes lo difícil que es.", "You don't know how difficult it is."],
+   ["¿Y lo de ayer?", "And the thing of yesterday? (= And what happened yesterday?)"]],
+   t: "«lo» with no noun turns an adjective into an idea: lo bueno (the good thing), lo mejor (the best thing), lo más importante (the most important thing). «lo que» = what / the thing that, when it's not a question (in a question: qué). «lo + adjective + que» = how: lo rápido que corre (how fast he runs). «lo de» = the matter of / the thing about. «a lo mejor» = maybe." },
+ { id: "periph", s: "verb + verb", h: "Verb + verb: ir a, acabar de, volver a, llevar…", b: [
+   ["Voy a llamar. · Acabo de llamar.", "I'm going to call. · I just called."],
+   ["Volví a llamar. · Dejé de llamar.", "I called again. · I stopped calling."],
+   ["Llevo dos horas esperando.", "I carry two hours waiting. (= I've been waiting for two hours.)"],
+   ["Sigo esperando. · Suelo llegar temprano.", "I'm still waiting. · I usually arrive early."]],
+   t: "Common pairs: ir a + infinitive = going to (future); acabar de = just did; volver a = again; dejar de = stop; empezar / ponerse a = start; terminar de = finish; tener que = have to; hay que = one has to; deber = should / must (deber de = probably); soler = usually; estar + -ando = in progress; seguir + -ando = still / keep; llevar + time + -ando = have been …ing for; ir + -ando = gradually; acabar + -ando = end up; hacer + infinitive = make someone do; dejar + infinitive = let someone do." },
+ { id: "rel", s: "el que, quien", h: "Relatives: que, quien, el que, donde, cuyo", b: [
+   ["La persona con la que hablé.", "The person with the that I spoke. (= The person I spoke with.)"],
+   ["El que llegue primero, gana.", "The one who arrives first wins."],
+   ["Es alguien en quien confío.", "It's someone in whom I trust."],
+   ["El pueblo donde nací.", "The town where I was born."]],
+   t: "«que» is the everyday link (the one English often drops: la persona que conocí). After a preposition, Spanish adds the article: con el que, de la que, en los que (or el cual, more formal), or uses quien for people. Spanish never ends a sentence with a preposition: «the person I spoke with» = la persona con la que hablé. «El / la que» with no noun = the one who. «donde» = where; «cuyo» = whose, and it agrees with the thing owned (cuya casa)." },
+ { id: "prep-inf", s: "sin + -ar", h: "Preposition + infinitive (sin pensar, al llegar)", b: [
+   ["Se fue sin decir nada.", "He left without saying anything."],
+   ["Antes de salir, llámame.", "Before leaving, call me."],
+   ["Al llegar, vi el problema.", "On arriving, I saw the problem. (= When I arrived…)"]],
+   t: "After a preposition, Spanish uses the infinitive (-ar, -er, -ir) where English uses -ing: sin pensar, antes de comer, después de cenar, en vez de quejarse, además de ser. «al + infinitive» = when / as soon as: al entrar (when I came in)." },
+ { id: "hace", s: "hace + time", h: "hace, desde hace, llevar + time", b: [
+   ["Llegué hace dos años.", "I arrived it makes two years. (= I arrived two years ago.)"],
+   ["Vivo aquí desde hace dos años.", "I live here since it makes two years. (= I've lived here for two years.)"],
+   ["Hace dos años que vivo aquí. · Llevo dos años aquí.", "It makes two years that I live here. · I carry two years here. (= I've been here for two years.)"]],
+   t: "hace + time + past verb = ago. For something still going on, Spanish uses the present where English uses «have been»: vivo aquí desde hace dos años, hace dos años que vivo aquí, llevo dos años viviendo aquí. ¿Desde cuándo…? / ¿Cuánto tiempo hace que…? ask how long." },
+ { id: "saber", s: "saber / conocer", h: "saber or conocer?", b: [
+   ["Sé dónde vive. · Sé nadar.", "I know where he lives (a fact). · I know how to swim (a skill)."],
+   ["Conozco a su hermano. · Conozco Lima.", "I know his brother. · I know Lima. (familiar with)"],
+   ["Lo conocí en 2019. · Lo supe ayer.", "I met him in 2019. · I found out yesterday."]],
+   t: "saber = know a fact or information (saber que, saber dónde, saber si) or know how to do something (saber + infinitive). conocer = know a person, place or thing, be familiar with it, or meet someone for the first time. In the preterite: conocí = I met, supe = I found out. «Saber» also means to taste: sabe a coco." },
+ { id: "comp", s: "comparisons", h: "Comparisons: más … que, tan … como, -ísimo", b: [
+   ["Es más caro que el otro.", "It's more expensive than the other."],
+   ["No es tan difícil como parece.", "It's not as difficult as it seems."],
+   ["Es mejor que nada. · Ganó más de lo que esperaba.", "It's better than nothing. · He earned more than he expected."],
+   ["Cuanto más practico, mejor hablo. · Está buenísimo.", "The more I practice, the better I speak. · It's really good."]],
+   t: "más / menos + adjective, noun or adverb + que = more / less … than. tan + adjective + como = as … as; tanto/a/os/as + noun + como = as much / many … as. Irregular: mejor, peor, mayor (older), menor (younger). Before a number use de: más de diez. Before a whole clause use de lo que: más de lo que pensaba. cuanto más…, más… = the more…, the more…. -ísimo = very: carísimo, buenísimo." }
 ];
-function viewNotes() {
-  return `<div class="topbar"><a href="#home">‹ Home</a></div>
-  <header class="stack"><span class="eyebrow">Grammar notes</span><h1>Rules of thumb</h1><p class="small muted">Short answers to questions that come up a lot. Literal English first, natural English in (= …).</p></header>
-  ${NOTES.map(n => `<details class="card"><summary style="min-height:44px;display:flex;align-items:center;cursor:pointer"><b>${esc(n.h)}</b></summary>
-    <div class="stack" style="gap:10px">${n.b.map(([es, en]) => `<div><p class="es-sm">${esc(es)}</p><p class="small muted">${esc(en)}</p></div>`).join("")}<p class="small">${esc(n.t)}</p></div></details>`).join("")}`;
+function viewNotes(open) {
+  return `<div class="topbar spread"><a href="#home">‹ Home</a>${open ? `<button class="ghost" data-act="go-back">‹ Back to the phrase</button>` : ""}</div>
+  <header class="stack"><span class="eyebrow">Grammar notes</span><h1>Rules of thumb</h1><p class="small muted">Short answers to questions that come up a lot. Literal English first, natural English in (= …). Phrases in the app that use a rule show a «Grammar» link under them.</p></header>
+  ${NOTES.map(n => `<details class="card" id="note-${n.id}"${n.id === open ? " open" : ""}><summary style="min-height:44px;display:flex;align-items:center;cursor:pointer"><b>${esc(n.h)}</b></summary>
+    <div class="stack" style="gap:10px">${n.b.map(([es, en]) => `<div><p class="es-sm" data-say="${esc(es)}">${esc(es)}</p><p class="small muted">${esc(en)}</p></div>`).join("")}<p class="small">${esc(n.t)}</p></div></details>`).join("")}`;
+}
+/* Grammar on each phrase: content/gtags.js says which note applies to an exact phrase or dialogue line, with a one-line explanation for that line. */
+const GT = C.gtags || { x: [], m: {} };
+const NOTE_BY = Object.fromEntries(NOTES.map(n => [n.id, n]));
+function gHash(s) { let a = 0x811c9dc5, c = 0x9747b28c; for (let i = 0; i < s.length; i++) { const u = s.charCodeAt(i); a = Math.imul(a ^ u, 0x01000193) >>> 0; c = Math.imul(c ^ u, 0x01000193) >>> 0; } return a.toString(16).padStart(8, "0") + c.toString(16).padStart(8, "0").slice(0, 4); }
+function gramOf(s) { const v = s && GT.m[gHash(String(s).trim())]; return v ? v.split(",").map(i => { const x = GT.x[+i] || "", k = x.indexOf("|"); return [x.slice(0, k), x.slice(k + 1)]; }).filter(([id]) => NOTE_BY[id]) : []; }
+function gramBox(s, small) {
+  const g = gramOf(s); if (!g.length) return "";
+  const labels = [...new Set(g.map(([id]) => NOTE_BY[id].s))];
+  return `<details class="gram${small ? " sm" : ""}"><summary>Grammar: ${esc(labels.join(" · "))}</summary>${g.map(([id, t]) => `<p class="small">${esc(t)} <a href="#notes-${id}">Rule ›</a></p>`).join("")}</details>`;
 }
 /* ═════════════ Render & routing ═════════════ */
 const TABS = [["home", "Home"], ["map", "Map"], ["progress", "Progress"], ["prefs", "Settings"]];
@@ -2165,6 +2313,7 @@ function route() {
   if ((m = h.match(/^place-(\d+)-x$/))) return viewExpand("place", m[1]);
   if (h === "review") return viewReview();
   if (h === "notes") return viewNotes();
+  if ((m = h.match(/^notes-([\w-]+)$/))) { const id = m[1]; setTimeout(() => { const el = document.getElementById("note-" + id); if (el) el.scrollIntoView({ block: "start" }); }, 0); return viewNotes(id); }
   if (/^(speak|kit|talk)/.test(h)) return viewHome();
   if ((m = h.match(/^(rehearse|live)-(l|p)-(\d+)$/))) { location.replace("#" + (m[2] === "p" ? "place-" : "lesson-") + m[3] + (m[1] === "live" ? "-talk" : "-reh")); return ""; }
   if (h === "mix") return viewMix();
@@ -2217,6 +2366,7 @@ const ACT = {
     ui.showEn = false; save(); render(); window.scrollTo(0, 0);
   },
   "toggle-en"() { ui.showEn = !ui.showEn; render(); },
+  "go-back"() { history.back(); },
   pnav(el) { const n = el.dataset.n, ps = PS(n), P = PLACES[n]; ps.idx = Math.max(0, Math.min(placePages(P) - 1, (ps.idx || 0) + +el.dataset.d)); ui.showEn = false; save(); render(); window.scrollTo(0, 0); },
   "place-finish"(el) { const n = el.dataset.n, ps = PS(n); ps.done = true; ps.idx = 0; markActivity(); save(); location.hash = "#place-" + n + "-say"; },
   "finish-a"(el) { const n = +el.dataset.n, ls = LS(n); ls.done.a = true; ls.idx.a = 0; markActivity(); save(); location.hash = "#lesson-" + n + "-say"; },
