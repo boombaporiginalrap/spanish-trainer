@@ -1,0 +1,34 @@
+{
+"range": [
+0,
+250
+],
+"fixes": [
+{
+"i": 22,
+"en": "To it you gave, to the nail. (= You hit the nail.)",
+"why": "le doubles al clavo; there is no direct object 'it'"
+},
+{
+"i": 171,
+"en": "To whom can I ask if it's closed? Where can I find a map?",
+"why": "le doubles a quién; no extra 'him' (same as P3004 line)"
+},
+{
+"i": 175,
+"en": "To whom can I ask?",
+"why": "le doubles a quién; no extra 'him' (same as P3004 line)"
+},
+{
+"i": 176,
+"en": "I understand. To whom can I ask?",
+"why": "le doubles a quién; no extra 'him' (same as P3004 line)"
+},
+{
+"i": 177,
+"en": "To whom can I ask for my package?",
+"why": "le doubles a quién; no extra 'him' (same as P3004 line)"
+}
+],
+"ok_note": "named doubled IOs, usted = you, idioms (darle vueltas, agarrarle el truco) keep 'it'"
+}
