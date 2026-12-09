@@ -71,7 +71,7 @@ d: [
 ],
 r: { t: "Company website: “Meet our team”", s: "",
  x: [
-  ["En Comercial del Este trabajamos doce personas, y queremos presentarles a tres de nosotros.", "In Comercial del Este work twelve people, and we want to present you to three of us. (= Twelve of us work at Comercial del Este, and we'd like to introduce three of us.)"],
+  ["En Comercial del Este trabajamos doce personas, y queremos presentarles a tres de nosotros.", "In Comercial del Este work twelve people, and we want to present to you three of us. (= Twelve of us work at Comercial del Este, and we'd like to introduce three of us.)"],
   ["Andrés Ortiz es el director de ventas y trabaja con nosotros desde hace veinte años.", "Andrés Ortiz is the director of sales and works with us since twenty years ago. (= Andrés Ortiz is the sales director and has worked with us for twenty years.)"],
   ["Es alto, tiene el pelo canoso y siempre lleva lentes.", "He's tall, he has the hair gray and always carries lenses. (= He's tall, has gray hair and always wears glasses.)"],
   ["Sus compañeros dicen que es muy tranquilo y que tiene un gran sentido del humor.", "His colleagues say that he's very calm and that he has a great sense of the humor. (= His coworkers say he's very calm and has a great sense of humor.)"],

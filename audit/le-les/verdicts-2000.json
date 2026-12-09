@@ -1,0 +1,14 @@
+{
+"range": [
+2000,
+2188
+],
+"fixes": [
+{
+"i": 2068,
+"en": "In Comercial del Este work twelve people, and we want to present to you three of us. (= Twelve of us work at Comercial del Este, and we'd like to introduce three of us.)",
+"why": "presentarles a tres de nosotros = introduce three of us to you (les = the readers)"
+}
+],
+"ok_note": "rest clear"
+}
