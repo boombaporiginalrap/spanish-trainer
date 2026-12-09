@@ -1,0 +1,8 @@
+{"range":[2620,2860],"fixes":[
+{"i":2623,"en":"If it asks minimum 91, better put to it (the car) the premium. With the regular the engine can fail in the long. (= If it says minimum 91, you'd better use premium. With regular, the engine can have problems in the long run.)","why":"attendant telling the customer what to put in the car: le = the car; name it"},
+{"i":2627,"en":"If it asks minimum 91, better put to it (the car) the premium. (= If it says minimum 91, you'd better use premium.)","why":"same"},
+{"i":2707,"en":"Perfect. To them I'm going to take photos, to the box and to the screen, before that you go. Thanks for waiting; I know that you have many deliveries. (= Great. I'll take photos of the box and the screen before you go. Thanks for waiting; I know you've got lots of deliveries.)","why":"le doubles 'a la caja y a la pantalla' (singular le, plural noun after the verb: normal speech); literal had dropped le"},
+{"i":2709,"en":"To them I'm going to take photos, to the box and to the screen, before that you go. (= I'll take photos of the box and the screen before you go.)","why":"same"},
+{"i":2710,"en":"A second more: to them I'm going to take photos, to the box and to the screen, before that you go. (= One more second: I'll take photos of the box and the screen before you go.)","why":"same"},
+{"i":2711,"en":"To them I'm going to take photos, to the box and to the screen, before that you go, with the label visible. (= I'll take photos of the box and the screen before you go, with the label showing.)","why":"same"}
+],"ok_note":"rest of range checked and correct"}
