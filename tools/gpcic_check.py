@@ -28,6 +28,15 @@ def find(q):
             hits.append((k, lv, sec))
     return hits
 bad = 0; cat = []
+EXTRA = {'SUBJ_NOUNS': gpcic.SUBJ_NOUNS, 'SUBJ_CLEFT': {'cleft': gpcic.SUBJ_CLEFT}, 'SUBJ_JUDGE_ANY_ADJ': {'adj': gpcic.SUBJ_JUDGE_ANY_ADJ}}
+for name, d in EXTRA.items():
+    for k, v in d.items():
+        lvl, ref, ex = v
+        if 'category member' in ex: cat.append((name, k, lvl, ex)); continue
+        h = find(ex) or find(re.split(r'[(/\[]', ex)[0])
+        tag = 'OK ' if h and any(x[1] == lvl for x in h) else ('LVL' if h else 'NOT')
+        if tag != 'OK ': bad += 1
+        print(f'{tag} {name}:{k} [{lvl}] {ex!r} -> {sorted(set(h))[:4]}')
 for name in ['SUBJ_VERBS', 'SUBJ_NEG_VERBS', 'SUBJ_JUDGE', 'SUBJ_JUDGE_NEG', 'SUBJ_INDEP', 'SUBJ_CONJ', 'SUBJ_REL', 'SI']:
     for k, v in getattr(gpcic, name).items():
         ex = v[-1] if name in ('SUBJ_JUDGE', 'SUBJ_JUDGE_NEG') else v[3]

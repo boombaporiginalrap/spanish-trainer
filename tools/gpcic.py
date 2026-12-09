@@ -88,9 +88,31 @@ SUBJ_VERBS = {
     'agradecer': ('subj-emo', 'B2', 'Gram 15.1.2', 'verbos de emoción o sentimiento (category member)'),
     'fastidiar': ('subj-emo', 'B2', 'Gram 15.1.2', 'verbos de emoción o sentimiento (category member)'),
     'emocionar': ('subj-emo', 'B2', 'Gram 15.1.2', 'verbos de emoción o sentimiento (category member)'),
-    'encantar_': None,
+    # disculpa — Func B2 6.x «Perdona que te interrumpa», «Disculpa que te interrumpa», «Perdone que le moleste»
+    # Gram B2 12.2.5 «El complemento es una proposición subordinada: contar con que vengas»
+    'contar': ('subj-wish', 'B2', 'Gram 12.2.5', 'contar con que vengas'),
+    'indignar': ('subj-emo', 'B2', 'Func 3.17', 'Me indigna. (emotion verb; category member with que + subj.)'),
+    'decepcionar': ('subj-emo', 'B2', 'Gram 15.1.2', 'verbos de emoción o sentimiento (category member)'),
+    'valorar': ('subj-emo', 'B2', 'Gram 15.1.2', 'verbos de emoción o sentimiento (category member: valorar que)'),
+    'respetar': ('subj-emo', 'B2', 'Gram 15.1.2', 'verbos de emoción o sentimiento (category member: respetar que)'),
+    'enojar': ('subj-emo', 'B2', 'Gram 15.1.2', 'verbos de emoción o sentimiento (category member)'),
+    'enfadar': ('subj-emo', 'B2', 'Gram 15.1.2', 'verbos de emoción o sentimiento (category member)'),
+    'frustrar': ('subj-emo', 'B2', 'Gram 15.1.2', 'verbos de emoción o sentimiento (category member)'),
+    'descartar': ('subj-emo', 'B2', 'Func 2.14', 'Dudo (de) que (category member: descartar que = rule out)'),
+    'perdonar': ('subj-emo', 'B2', 'Func 6.21', 'Perdona que te interrumpa, pero...'),
+    'disculpar': ('subj-emo', 'B2', 'Func 6.8', 'Disculpa que te interrumpa, pero (es que)...'),
+    # decir / escribir / avisar + que + subjunctive = a reported request — Gram B2 9.2.2 «Dijo que fuera
+    # (mañana / enseguida / inmediatamente)»; Func B2 4.6 «Te he dicho que + pres. subj.»
+    'decir': ('subj-wish', 'B2', 'Gram 9.2.2', 'Dijo que fuera (mañana / enseguida / inmediatamente).'),
+    'repetir': ('subj-wish', 'B2', 'Gram 9.2.2', 'reported request (category member of decir que + subj.)'),
+    'escribir': ('subj-wish', 'B2', 'Gram 9.2.2', 'reported request (category member of decir que + subj.)'),
+    'avisar': ('subj-wish', 'B2', 'Gram 9.2.2', 'reported request (category member of decir que + subj.)'),
+    'recordar': ('subj-wish', 'B2', 'Gram 9.2.2', 'reported request (category member of decir que + subj.)'),
+    'fijarse': ('subj-wish', 'B2', 'Gram 15.1.2', 'verbos de influencia (category member: asegurarse / fijarse de que)'),
     # duda — Func B1 2.14 «Dudo (de) que + pres. subj.»; Gram B2 7.1.1 «Dudo que [yo, él] lo haga»
     'dudar': ('subj-emo', 'B1', 'Func 2.14', 'Dudo (de) que + pres. subj.'),
+    'cuestionar': ('subj-emo', 'C1', 'Func 2.14', 'Cuestiono / Pongo en duda que...'),
+    'poner en duda': ('subj-emo', 'C1', 'Func 2.14', 'Cuestiono / Pongo en duda que...'),
 }
 SUBJ_VERBS = {k: v for k, v in SUBJ_VERBS.items() if v}
 
@@ -114,6 +136,8 @@ SUBJ_NEG_VERBS = {
     'imaginar': ('subj-emo', 'B2', 'Gram 15.1.2', 'verbos de percepción física y mental (notar, oír, imaginar): selección del modo en negativas'),
     'notar': ('subj-emo', 'B2', 'Gram 15.1.2', 'verbos de percepción física y mental (notar, oír, imaginar)'),
     'estar_seguro': ('subj-emo', 'B1', 'Func 2.14', 'No estoy segura de que venga el domingo.'),
+    'querer decir': ('subj-emo', 'C1', 'Gram 9.2.1', 'Verbos de comunicación, lengua o habla negados (category member)'),
+    'significar': ('subj-emo', 'C1', 'Gram 9.2.1', 'Verbos de comunicación, lengua o habla negados (category member)'),
 }
 
 # Impersonal judgments «ser / estar / parecer + adjective or noun + que». Gram B1 9.2.1
@@ -167,7 +191,32 @@ SUBJ_JUDGE = {
     'error': ('B1', 'Func 2.3', 'Ha sido / Fue / Me parece (+ cuantif.) + adj. / SN + que + pres. subj. (category member)'),
     'bien': ('B1', 'Func 2.3', '¿Te parece bien que no celebremos tu cumpleaños?'),
     'mal': ('B1', 'Func 2.4', 'Qué mal que no me ayudes.'),
-    'hora': ('B1', 'Gram 9.2.1', 'juicio valorativo (ya es hora de que)'),
+    'hora': ('B1', 'Gram 9.2.1', 'juicio valorativo (ya es hora de que) (category member)'),
+    'vale': ('B1', 'Gram 9.2.1', 'juicio valorativo (category member: más vale que = es mejor que)'),
+}
+# Any adjective that is the attribute of ser / estar / parecer / resultar before «que + subjunctive»
+# is a value judgment unless it states certainty: Gram B1 15.1.2 «Con verbos atributivos (ser, estar,
+# parecer). La selección del modo depende de valores externos al verbo… Es seguro que lo sabe. / Es
+# probable que lo sepa [valor semántico del atributo]».
+SUBJ_JUDGE_ANY_ADJ = ('B1', 'Gram 15.1.2', 'Es probable que lo sepa [valor semántico del atributo].')
+# Pseudo-cleft «lo que + verb + es que», «lo + adjective + es / sería que»: Func B2 3.x «Lo mejor sería que
+# + subj.»; Gram B1 12.2.1 «Lo que más me gusta son las vacaciones».
+SUBJ_CLEFT = ('B2', 'Func 4.18', 'Lo mejor sería que + subj.')
+# Noun + de que: Gram C1 «Completiva / sustantiva… selección de indicativo o subjuntivo: El temor a
+# perderte. / El temor de que te vayas.»
+SUBJ_NOUNS = {
+    'temor': ('C1', 'Gram 10.2', 'El temor a perderte. / El temor de que te vayas.'),
+    'miedo': ('C1', 'Gram 10.2', 'El temor de que te vayas. (category member)'),
+    'riesgo': ('C1', 'Gram 10.2', 'El temor de que te vayas. (category member)'),
+    'peligro': ('C1', 'Gram 10.2', 'El temor de que te vayas. (category member)'),
+    'posibilidad': ('C1', 'Gram 10.2', 'El temor de que te vayas. (category member)'),
+    'necesidad': ('C1', 'Gram 10.2', 'El temor de que te vayas. (category member)'),
+    'esperanza': ('C1', 'Gram 10.2', 'El temor de que te vayas. (category member)'),
+    'deseo': ('C1', 'Func 3.8', 'Mi deseo sería que mi hija viera cumplido sus sueños.'),
+    'duda': ('C1', 'Gram 10.2', 'El temor de que te vayas. (category member)'),
+    'dudas': ('C1', 'Gram 10.2', 'El temor de que te vayas. (category member)'),
+    'idea': ('C1', 'Gram 15.3.5', 'Lo hice con idea de que él lo viese.'),
+
 }
 SUBJ_JUDGE_NEG = {  # only when negated: Func B1 2.x «No, no es verdad / cierto / claro / evidente que + pres. subj.»
     'verdad': ('B1', 'Func 2.10', 'No es verdad que tenga tanto dinero.'),
@@ -188,6 +237,9 @@ SUBJ_LOCUTIONS = {
     ('estar', 'harto'), ('estar', 'cansado'), ('estar', 'aburrido'), ('estar', 'contento'),
     ('estar', 'encantado'), ('estar', 'feliz'), ('estar', 'orgulloso'), ('estar', 'satisfecho'),
     ('estar', 'de acuerdo'), ('estar', 'a favor'), ('estar', 'en contra'),
+    # category members (emotion locutions): caer bien / mal que, poner contento / triste / nervioso que
+    ('caer', 'bien'), ('caer', 'mal'), ('caer', 'fatal'), ('poner', 'contento'), ('poner', 'triste'),
+    ('costar', 'creer'), ('costar', 'trabajo creer'), ('poner', 'nervioso'), ('poner', 'nerviosa'), ('poner', 'contenta'),
 }
 # levels of the locutions above (all Func B1 except where noted)
 SUBJ_LOCUTION_LEVEL = {('hacer', 'falta'): 'B2', ('hacer', 'ilusión'): 'B2', ('dar', 'pánico'): 'B2',
@@ -200,6 +252,7 @@ SUBJ_LOCUTION_LEVEL = {('hacer', 'falta'): 'B2', ('hacer', 'ilusión'): 'B2', ('
 # B2 9.2.1 «Repetición de un enunciado previo en imperativo con que + presente de subjuntivo: Que te
 # vayas.»; C1 9.2.2 «Quién tuviera tus años»; B2 9.2.2 imperfecto de cortesía «Quisiera ver ese abrigo»
 SUBJ_INDEP = {
+    'que_sujeto': ('subj-emo', 'C1', 'Gram 15.1.2', 'Que dijeras eso acabó con su resistencia.'),
     'ojalá': ('subj-wish', 'B1', 'Gram 9.2.1', 'Ojalá que tengas suerte.'),
     'quizá': ('subj-emo', 'B1', 'Gram 9.2.1', 'Quizá / tal vez vaya.'),
     'quizás': ('subj-emo', 'B1', 'Gram 9.2.1', 'Quizá / tal vez vaya.'),
@@ -208,6 +261,12 @@ SUBJ_INDEP = {
     'no es que': ('subj-emo', 'B2', 'Func 1.3', 'No es que no queramos entregarlo, lo que pasa es que…'),
     'que': ('subj-wish', 'B1', 'Func 3.8', 'Que te vaya todo muy bien.'),
     'quién': ('subj-wish', 'C1', 'Gram 9.2.2', 'Quién tuviera tus años.'),
+    'puede ser que': ('subj-emo', 'B1', 'Func 2.16', 'Puede que tenga problemas. (category member: puede ser que)'),
+    # imperfecto de cortesía — Gram B2 9.2.2 «Imperfecto de cortesía: Qusiera ver ese abrigo.» (sic)
+    'cortesía': ('subj-past', 'B2', 'Gram 9.2.2', 'Imperfecto de cortesía'),
+    # «hubiera + participle» for «habría + participle» — Gram C2 15.3.6 «Prótasis y apódosis en
+    # pluscuamperfecto de subjuntivo: Si me hubieses llamado, hubiera ido.»
+    'hubiera_cond': ('si', 'C2', 'Gram 15.3.6', 'Si me hubieses llamado, hubiera ido.'),
 }
 
 # Adverbial conjunctions. key: the conjunction as written (lowercase). value: (note, level, ref,
@@ -261,6 +320,14 @@ SUBJ_CONJ = {
     'incluso si': ('subj-conj', 'C1', 'Gram 15.3.9', 'Incluso si / ni siquiera: preferencia por subjuntivo', 'concessive'),
     'ni siquiera si': ('subj-conj', 'C1', 'Gram 15.3.9', 'Ni siquiera si se pusiera de rodillas le perdonaría.', 'concessive'),
     'de ahí que': ('subj-conj', 'C1', 'Gram 15.3.7', 'De ahí que se niegue.', 'always'),
+    'sin que': ('subj-conj', 'C2', 'Func 4.7', 'Accedo, pero sin que sirva de precedente.', 'always'),
+    'en el supuesto de que': ('subj-conj', 'C1', 'Gram 15.3.6', 'Nexos de condición remota (category member of en caso de que)', 'always'),
+    'cuanto más': ('subj-conj', 'C2', 'Gram 15.3.8', 'Hará menos cuanto más le pidas.', 'future'),
+    'cuantos más': ('subj-conj', 'C2', 'Gram 15.3.8', 'Hará menos cuanto más le pidas. (category member)', 'future'),
+    'cuanto menos': ('subj-conj', 'C2', 'Gram 15.3.8', 'Introducidas por cuanto más / menos, con sentido de progresión', 'future'),
+    'por muy': ('subj-conj', 'B2', 'Gram 15.3.9', 'Por más, por mucho / poco (category member: por muy + adj. + que)', 'concessive'),
+    # Gram C1 9.2.1 «Efectos de la negación… en subordinadas causales: No se marcha porque esté cansado [se niega la causa]»
+    'no porque': ('subj-conj', 'C1', 'Gram 9.2.1', 'No se marcha porque esté cansado [se niega la causa].', 'always'),
     'como si': ('subj-conj', 'C1', 'Gram 15.3.3', 'Hace como si no tuviera idea.', 'always'),
     'igual que si': ('subj-conj', 'C1', 'Gram 15.3.8', 'Actúa igual que si tuviera tres años.', 'always'),
     'no bien': ('subj-conj', 'C2', 'Gram 15.3.1', 'Introducidas por no bien (con indicativo y subjuntivo)', 'future'),
