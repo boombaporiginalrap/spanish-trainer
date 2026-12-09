@@ -19,6 +19,7 @@ import gpcic as R
 WORK = gcore.WORK
 HERE = os.path.dirname(os.path.abspath(__file__))
 TAGS = collections.OrderedDict()
+STATS = collections.Counter()
 REVIEW = collections.defaultdict(list)
 
 
@@ -616,9 +617,18 @@ def r_subj(s, T, prev_line):
             votes = [t.sp_f.get('Mood') == 'Sub', bool(m and m['f'].get('Mood') == 'Sub')]
             L = lemma_agreed(t)
             only_sub = bool(L) and gcore.form_moods(t, L) == {'Sub'}
-            if (any(votes) or only_sub) and not vm:
+            if not ((any(votes) or only_sub) and not vm):
+                continue
+            moods = gcore.form_moods(t, L) if L else set()
+            if moods and 'Sub' not in moods:
+                STATS['not-subj-by-tables'] += 1   # the conjugation tables rule out the subjunctive
+                continue
+            if not (moods and moods <= {'Sub', 'Imp'} and (t.pos() in ('VERB', 'AUX') or (t.pos() is None and L))):
                 REVIEW['subj-disagree'].append([s, t.text, votes, only_sub])
-            continue
+                continue
+            # the tables allow only the subjunctive (or the identical imperative form): settled
+            STATS['subj-by-tables'] += 1
+            vm = (L, 'Sub')
         L = vm[0]
         tense = sub_tense(t, L)
         trig = subj_trigger(s, T, j, prev_line) or coordinated(T, j, found)
@@ -685,6 +695,7 @@ def run(only=None):
     c = collections.Counter(x[0] for v in TAGS.values() for x in v)
     print(n, 'lines;', sum(c.values()), 'tags;', dict(c.most_common()))
     print('review:', {k: len(v) for k, v in REVIEW.items()})
+    print('stats:', dict(STATS))
 
 
 RULES = [r_subj]

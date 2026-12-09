@@ -108,6 +108,19 @@ def _cg():
     global _CG
     if _CG is None:
         from verbecc import CompleteConjugator
+        from verbecc.core.inflectors.lang.es import inflector_es
+        # verbecc 2.1.0 crashes (IndexError) in its voseo step for some verbs, e.g. «pasar». The app has
+        # no voseo, so on that error the ending is left unmodified and 'vos' rows are dropped below.
+        cls = inflector_es.InflectorEs
+        orig = cls.modify_person_ending_if_applicable
+        if not getattr(orig, '_safe', False):
+            def safe(self, person_ending, mood, tense, tense_template, pronoun):
+                try:
+                    return orig(self, person_ending, mood, tense, tense_template, pronoun)
+                except IndexError:
+                    return person_ending
+            safe._safe = True
+            cls.modify_person_ending_if_applicable = safe
         _CG = CompleteConjugator(lang='es')
     return _CG
 
@@ -118,6 +131,9 @@ TENSE = {'presente': 'Pres', 'pretérito-imperfecto': 'Imp', 'pretérito-perfect
          'afirmativo': 'Aff', 'negativo': 'Neg'}
 PRON = ('yo ', 'tú ', 'vos ', 'él ', 'ella ', 'usted ', 'nosotros ', 'nosotras ', 'vosotros ', 'vosotras ',
         'ellos ', 'ellas ', 'ustedes ', 'no ')
+
+
+REGULAR_FIX = {'pasar': 'hablar', 'resultar': 'hablar', 'gotear': 'hablar', 'suceder': 'temer'}
 
 
 @functools.lru_cache(maxsize=None)
@@ -132,6 +148,13 @@ def conj(lemma):
         return None
     if c['verb'].get('predicted'):
         return None
+    if lemma in REGULAR_FIX:
+        # verbecc files these regular verbs under defective (3rd-person-only) templates; use its
+        # regular model verb with the stem swapped (RAE: pasar, resultar, gotear = amar; suceder = temer)
+        model = REGULAR_FIX[lemma]
+        m = conj(model)
+        mstem, stem = model[:-2], lemma[:-2]
+        return {stem + f[len(mstem):]: v for f, v in m.items() if f.startswith(mstem)}
     out = {}
     for m, tenses in c['moods'].items():
         if m not in MOOD:
@@ -150,6 +173,8 @@ def conj(lemma):
                     if ' ' in f:
                         continue
                     pr = str(r.get('pr', '')).split('.')[-1].strip("'>")
+                    if pr == 'vos' or f == 'vos':
+                        continue
                     out.setdefault(f, set()).add((MOOD[m], TENSE.get(tn, 'Pres'), str(r.get('p', '')).split('.')[-1],
                                                   str(r.get('n', '')), pr))
     # non-finite forms
