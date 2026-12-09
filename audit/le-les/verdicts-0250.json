@@ -1,0 +1,44 @@
+{
+"range": [
+250,
+600
+],
+"fixes": [
+{
+"i": 127,
+"en": "To it you gave in the nail. (= You nailed it.)",
+"why": "same rendering as L1012 «Le diste en el clavo»"
+},
+{
+"i": 128,
+"en": "With the presentation to it you gave in the nail.",
+"why": "same"
+},
+{
+"i": 129,
+"en": "To it you gave in the nail with the gift.",
+"why": "same"
+},
+{
+"i": 538,
+"en": "I would like to know if to you all remain rooms for... (= I'd like to know if you have any rooms left for...)",
+"why": "les = the hotel staff addressed (ustedes), as in the dialogue line"
+},
+{
+"i": 539,
+"en": "Good days. I would like to know if to you all remain rooms for the weekend long of May. (= Good morning. I'd like to know if you have any rooms left for the May long weekend.)",
+"why": "les = the hotel staff addressed (ustedes), as in the dialogue line"
+},
+{
+"i": 540,
+"en": "I would like to know if to you all remain rooms for two people this end of week. (= I'd like to know if you have any rooms left for two this weekend.)",
+"why": "les = the hotel staff addressed (ustedes), as in the dialogue line"
+},
+{
+"i": 553,
+"en": "It's for gifting; could one change it if it doesn't stay well on him? How much time is there? (= It's a gift; could it be exchanged if it doesn't fit? How long is there?)",
+"why": "the gift is for the brother (L1068)"
+}
+],
+"ok_note": "named doubled IOs; usted/ustedes = you; experiencers"
+}
