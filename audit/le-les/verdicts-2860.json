@@ -1,0 +1,34 @@
+{
+"range": [
+2860,
+3110
+],
+"fixes": [
+{
+"i": 3071,
+"en": "Perfect. If I have to sign something, I want to note that the box arrived damaged. Does it bother you if to it (the package) I take some photos before that you take it away? (= Great. If I have to sign something, I want to note that the box arrived damaged. Do you mind if I take a few photos before you take it away?)",
+"why": "le = the package being returned (te lo lleves); name it"
+},
+{
+"i": 3073,
+"en": "Does it bother you if to it (the package) I take some photos before that you take it away? (= Do you mind if I take a few photos before you take it away?)",
+"why": "le = the package being returned (te lo lleves); name it"
+},
+{
+"i": 3074,
+"en": "One thing more: does it bother you if to it (the package) I take some photos before that you take it away? (= One more thing: do you mind if I take a few photos before you take it away?)",
+"why": "le = the package being returned (te lo lleves); name it"
+},
+{
+"i": 3075,
+"en": "Does it bother you if to it (the package) I take some photos before that you take it away? Included the label with the number of order. (= Do you mind if I take a few photos before you take it away? Including the label with the order number.)",
+"why": "le = the package being returned (te lo lleves); name it"
+},
+{
+"i": 3078,
+"en": "Clear. If something happens, I send you an email. And to the other child also we're going to talk to him. (= Of course. If anything happens, I'll email you. And we'll talk to the other boy too.)",
+"why": "typo"
+}
+],
+"ok_note": "le/les referents named or clear: pet owner/dog body parts, recipients (usted=you), gustar/doler experiencers; hábiles = false hit"
+}
