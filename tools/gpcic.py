@@ -255,7 +255,7 @@ SUBJ_LOCUTIONS = {
     ('estar', 'de acuerdo'), ('estar', 'a favor'), ('estar', 'en contra'),
     # category members (emotion locutions): caer bien / mal que, poner contento / triste / nervioso que
     ('caer', 'bien'), ('caer', 'mal'), ('caer', 'fatal'), ('poner', 'contento'), ('poner', 'triste'),
-    ('dar', 'náuseas'), ('sacar', 'de quicio'),
+    ('dar', 'náuseas'), ('sacar', 'de quicio'), ('llamar', 'la atención'),
     ('sentir', 'satisfecho'), ('sentir', 'satisfechos'), ('poner', 'nervioso'), ('poner', 'nerviosa'), ('poner', 'contenta'),
 }
 # PCIC source of each locution: (level, Funciones section, exact PCIC line). Mood selection for
@@ -297,6 +297,7 @@ SUBJ_LOCUTION_REF = {
     ('poner', 'nerviosa'): ('B1', 'Func 3.19', 'Me pongo nervioso / histérico...'),
     ('poner', 'triste'): ('B1', 'Func 3.13', 'Me pongo triste + cuando / si / al...'),
     ('sacar', 'de quicio'): ('C1', 'Func 3.19', 'Me saca de quicio...'),
+    ('llamar', 'la atención'): ('C1', 'Func 3.2', 'Me llama la atención...'),
     ('tener', 'ganas'): ('B1', 'Func 3.7', '¿Tienes ganas de / Te apetece...'),
     ('tener', 'miedo'): ('A2', 'Func 3.18', 'Tengo miedo.'),
 }

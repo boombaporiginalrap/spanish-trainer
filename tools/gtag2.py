@@ -87,7 +87,7 @@ for v, (note, lv, ref, ex) in R.SUBJ_VERBS.items():
         else:
             WISH_KIND[v] = 'influence'
     else:
-        WISH_KIND[v] = 'explain' if v == 'explicar' else 'doubt' if v in ('dudar', 'descartar', 'cuestionar', 'poner en duda') else ('apology' if v in ('perdonar', 'disculpar') else 'emotion')
+        WISH_KIND[v] = 'empathy' if v == 'entender' else 'explain' if v == 'explicar' else 'doubt' if v in ('dudar', 'descartar', 'cuestionar', 'poner en duda') else ('apology' if v in ('perdonar', 'disculpar') else 'emotion')
 
 EXPL = {
     'wish': '{v} + que: wanting something to happen (querer, esperar, preferir, necesitar… que) takes the subjunctive.',
@@ -117,6 +117,7 @@ EXPL = {
     'no es que': '«no es que…» (it\'s not that…) takes the subjunctive.',
     'que conste': '«que conste que…» (let it be clear that…) — «que» + subjunctive on its own.',
     'dios': '«(Que) Dios te lo pague» and similar blessings: «(que)» + subjunctive expresses a wish.',
+    'empathy': '{v} + que: «entiendo que…» (I understand that… — showing empathy) takes the subjunctive.',
     'explain': '{v} + que: «¿cómo se explica que…?» (how can it be that…?) takes the subjunctive.',
     'que_sujeto': '«Que» + subjunctive at the start of a sentence, as its subject («Que dijeras eso acabó con su resistencia» = the fact that you said that…), takes the subjunctive.',
     'que_wish': '«Que» + subjunctive on its own is a wish or a repeated request (Que te vaya bien. / Que te sientes.).',
@@ -165,19 +166,25 @@ def gov_before(T, k):
     """the governing expression right before 'que' at k: returns (kind, display, lemma) or None.
     Looks at the up-to-6 tokens before que, skipping 'de', 'con', 'en', 'a' (alegrarse de que)."""
     a = max(0, k - 7)
+    for x in range(k - 1, a - 1, -1):  # stay inside the clause: «Está bien, entiendo que…»
+        if T[x].text in (',', '.', ';', ':', '!', '?', '¡', '¿', '(', ')', '—', '"', '«', '»', '…', '...'):
+            a = x + 1
+            break
     win = T[a:k]
     if not win:
         return None
     words = [t.low for t in win]
     # «no es que», «puede que»
-    if words[-2:] == ['no', 'es']:
-        return ('no es que', 'no es que', 'no es que')
+    if words[-2:] in (['no', 'es'], ['no', 'era'], ['no', 'fue']):
+        return ('no es que', ' '.join(words[-2:]) + ' que', 'no es que')
     if words[-3:] == ['no', 'es', 'tanto']:
         return ('no es que', 'no es tanto que', 'no es que')
     if words[-1:] == ['decir'] and len(words) >= 2 and words[-2] in ('quiere', 'quiso', 'quería', 'quieren', 'querrá', 'querría') and any(w in NEG for w in words):
         return ('neg_opinion', ' '.join(words[next(i for i, w in enumerate(words) if w in NEG):]), 'querer decir')
     if words[-1:] == ['puede'] and (len(words) < 2 or words[-2] not in CLITICS):
         return ('puede que', 'puede que', 'puede que')
+    if words[-1:] in (['lo'], ['el'], ['la'], ['los'], ['las']):
+        return None  # «prefiero lo que…»: a relative, not «prefiero que»
     # strip preposition introducing que
     end = len(win)
     if words[end - 1] in ('de', 'con', 'en', 'a'):
@@ -191,6 +198,10 @@ def gov_before(T, k):
             break
         w = tail[end - back]
         if w in JUDGE_ALL or w in JUDGE_NEG:
+            if any(x.isverb() for x in win[end - back + 1:end]):
+                break  # «es mejor esperar a que»: another verb governs que
+            if w == 'hora' and words[-1] != 'de':
+                break  # «a la hora que sea» is a relative; only «es hora de que»
             prev = tail[:end - back]
             cop = [x for x in win[:end - back] if x.isverb() and lemma_agreed(x) in ('ser', 'estar', 'parecer', 'resultar', 'quedar', 'ver', 'encontrar', 'considerar')]
             exclam = 'qué' in prev[-2:] or 'lo' in prev[-1:] and w in ('mejor', 'peor')
@@ -218,6 +229,8 @@ def gov_before(T, k):
                     if any(b in ('me', 'te', 'le', 'les', 'nos', 'os', 'se') for b in tail[ni:x]):
                         return None
                     return ('neg_opinion', ' '.join(tail[ni:end]), L)
+                if L == 'dudar' and neg:
+                    return None  # «no dudo que»: PCIC lists only «dudo (de) que»
                 if L in R.SUBJ_VERBS:
                     if L == 'contar' and words[-1] != 'con':
                         break
@@ -257,6 +270,19 @@ def deps(T, j):
             d = hs[0] if hs else d
         out.append(d)
     return out
+
+
+def main_after(T, j):
+    """«Que nadie me haya avisado me parece…»: an indicative / conditional verb later in the same
+    clause, not inside another subordinate clause, so the «Que…» clause is its subject"""
+    for x in range(j + 1, len(T)):
+        if T[x].text in (',', ';', ':', '.', '!', '?', '…', '—'):
+            return False
+        if T[x].low in INTRO_WORDS:
+            return False
+        if T[x].isverb() and T[x].feat('Mood') in ('Ind', 'Cnd'):
+            return True
+    return False
 
 
 def prev_line_trigger(prev):
@@ -302,11 +328,17 @@ def cleft(T, k):
         return None
     e = k - 1
     for x in range(e - 1, max(-1, e - 9), -1):
+        if T[x].text in ('.', '!', '?', ';', ':', ','):
+            return None
         if T[x].low == 'lo':
             nxt = T[x + 1]
             if nxt.low == 'que':  # «lo que me preocupa es que»: handled in subj_trigger
                 return None
+            if any(t.low == 'que' for t in T[x + 1:e]):
+                return None  # «lo único que pido es que»: handled in subj_trigger
             adj = [t for t in T[x + 1:e] if t.pos() == 'ADJ' or t.low in ('mejor', 'peor', 'mínimo', 'máximo', 'menos', 'más')]
+            if adj and adj[-1].low in CERTAIN | {'clarísimo', 'segurísimo', 'evidentísimo'}:
+                return None  # certainty («lo más seguro es que»): not a judgment
             if adj:
                 return ('cleft', ' '.join(t.low for t in T[x:k + 1]), adj[-1].low)
             return None
@@ -386,11 +418,17 @@ def subj_trigger(s, T, j, prev_line):
             return ('conj_concessive', '«incluso cuando»', 'incluso cuando')
         mode = R.SUBJ_CONJ[w][4]
         return ('conj_' + mode, q(T[k].text), w)
+    if w == 'cuanto' and k > 0 and T[k - 1].low == 'en':
+        return ('conj_future', '«en cuanto»', 'en cuanto')
     if w in ('cuanto', 'cuantos', 'cuanta', 'cuantas'):
+        if k + 1 < len(T) and T[k + 1].low in ('antes',):
+            return None
         if k + 1 < len(T) and T[k + 1].low in ('más', 'menos'):
             key = 'cuantos más' if w == 'cuantos' else ('cuanto menos' if T[k + 1].low == 'menos' else 'cuanto más')
             return ('conj_future', q(T[k].text + ' ' + T[k + 1].text), key)
         return ('rel_free', q(T[k].text), 'cuanto')
+    if w in ('quien', 'quienes') and k >= 1 and T[k - 1].low == 'hay':
+        return ('rel_unknown', q(T[k - 1].text + ' ' + T[k].text), 'quien')
     if w in ('donde', 'adonde', 'según', 'quien', 'quienes'):
         return ('rel_free', q(T[k].text), {'quienes': 'quien'}.get(w, w))
     if w == 'como':
@@ -418,7 +456,7 @@ def subj_trigger(s, T, j, prev_line):
         return ('conj_concessive', q('por muy ' + T[k - 1].low + ' que'), 'por muy')
     if k >= 1 and T[k - 1].low == 'ojalá':
         return ('ojalá', 'ojalá', 'ojalá')
-    if T[j].low in ('conste',) and j == k + 1 or (j == k + 1 and T[j].low == 'conste'):
+    if j == k + 1 and T[j].low == 'conste' and not (k >= 1 and T[k - 1].low in ('sí', 'sino', 'solo', 'sólo')):
         return ('que conste', '«que conste»', 'que conste')
     if T[k + 1].low == 'dios' and j == k + 3 and T[j].low in ('pague', 'bendiga', 'ayude', 'guarde', 'oiga', 'quiera'):
         return ('dios', '«Que Dios…»', 'dios')
@@ -444,7 +482,9 @@ def subj_trigger(s, T, j, prev_line):
         for x in range(k - 2, 0, -1):
             if T[x].text in ('.', '?', '!', ';', ':'):
                 break
-            if T[x].low == 'que' and T[x - 1].low == 'lo':
+            if T[x].low == 'que' and (T[x - 1].low == 'lo' or (x >= 2 and T[x - 2].low == 'lo' and T[x - 1].pos() == 'ADJ')):
+                if T[x - 1].low != 'lo':
+                    x -= 1
                 lo = x
                 break
         if lo is not None:
@@ -468,7 +508,7 @@ def subj_trigger(s, T, j, prev_line):
     if k == cs or (k == cs + 1 and T[cs].low in ('y', 'pues', 'bueno', 'ah', 'ay', 'pero')) \
             or (k == cs + 2 and T[cs].low in ('bueno', 'pues', 'ah', 'ay', 'oye', 'mira', 'vale', 'venga') and T[cs + 1].text == ',') \
             or (k > cs and T[k - 1].text == ',' and not any(x.isverb() for x in T[cs:k])):
-        if 'csubj' in deps(T, j):
+        if 'csubj' in deps(T, j) and main_after(T, j):
             return ('que_sujeto', '«Que»', 'que_sujeto')
         if cs > 0 and T[cs - 1].text == ':':
             return None
@@ -508,7 +548,13 @@ def subj_trigger(s, T, j, prev_line):
     if prev is not None:
         if prev.low in ('lo', 'el', 'la', 'los', 'las') and prev.pos() in ('PRON', 'DET'):
             return ('rel_free', q(prev.text + ' que'), 'lo que' if prev.low == 'lo' else 'el que')
-        relcl = any(d.startswith('acl') for d in deps(T, j))
+        dj = deps(T, j)
+        qt = T[k]
+        q_roles = [qt.sp_dep] + [x['dep'] for x in qt.st]
+        indef = prev.low in ('algo', 'alguien', 'nada', 'nadie', 'alguno', 'alguna', 'ninguno', 'ninguna')
+        # a relative «que» is the subject / object of its clause; a conjunction «que» is 'mark'
+        q_rel = any(r in ('nsubj', 'obj', 'obl', 'iobj', 'nmod', 'nsubj:pass') for r in q_roles) or indef
+        relcl = any(d.startswith('acl') for d in dj) and q_rel and not any(d in ('csubj', 'ccomp') for d in dj)
         if relcl and (prev.pos() in ('NOUN', 'PRON', 'PROPN') or prev.low in ('algo', 'alguien', 'nada', 'nadie', 'alguno', 'alguna', 'ninguno', 'ninguna')) \
                 and not (k > 1 and T[k - 2].low in ('para', 'en') and prev.low in ('nada', 'algo')):
             return ('rel_unknown', q(prev.text + ' que'), 'que')
@@ -527,7 +573,7 @@ for name in ('SUBJ_VERBS', 'SUBJ_NEG_VERBS', 'SUBJ_INDEP', 'SUBJ_CONJ', 'SUBJ_RE
 
 
 def ref_for(kind, key):
-    if kind in ('wish', 'influence', 'causative', 'emotion', 'doubt', 'apology', 'expect', 'persuade_not', 'oppose', 'commit', 'explain'):
+    if kind in ('wish', 'influence', 'causative', 'emotion', 'doubt', 'apology', 'expect', 'persuade_not', 'oppose', 'commit', 'explain', 'empathy'):
         return R.SUBJ_VERBS.get(key)
     if kind == 'neg_opinion':
         return R.SUBJ_NEG_VERBS.get(key)
@@ -631,12 +677,16 @@ def r_subj(s, T, prev_line):
             vm = (L, 'Sub')
         L = vm[0]
         tense = sub_tense(t, L)
+        if {a[2] for a in analyses(t, L) if a[1] == 'Sub'} == {'Fut'}:
+            REVIEW['subj-future'].append([s, t.text])  # «sea como fuere»: future subjunctive
+            continue
         trig = subj_trigger(s, T, j, prev_line) or coordinated(T, j, found)
         if trig:
             found[j] = trig
         if not trig:
             cs = clause_start(T, j)
-            if HUBIERA.match(t.low) and j + 1 < len(T) and T[j + 1].feat('VerbForm') == 'Part':
+            if HUBIERA.match(t.low) and j + 1 < len(T) and T[j + 1].feat('VerbForm') == 'Part' \
+                    and not (j >= 2 and T[j - 2].low == 'ni' and T[j - 1].low == 'que'):
                 trig = ('hubiera_cond', '', 'hubiera_cond')
             elif L == 'querer' and tense == 'Imp' and clause_initial(T, cs, j):
                 trig = ('cortesía', '', 'cortesía')
