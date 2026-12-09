@@ -70,7 +70,7 @@ h: [["Déjeme revisar la graduación.", "Let me check the prescription. (= Let m
  ["Sí, hay un error en la graduación de cerca.", "Yes, there's an error in the prescription of near. (= Yes, there's a mistake in the reading prescription.)"],
  ["A veces hay que esperar unos días para acostumbrarse.", "At times one must wait some days for getting used. (= Sometimes it takes a few days to get used to them.)"],
  ["Como fue error nuestro, lo cubre la garantía.", "As it was error ours, the guarantee covers it. (= Since it was our mistake, the warranty covers it.)"],
- ["Le ajusto el armazón ahora mismo.", "I adjust you the frame now same. (= I'll adjust the frame for you right now.)"],
+ ["Le ajusto el armazón ahora mismo.", "I adjust to you / to them (the glasses) the frame now same. (= I'll adjust the frame for you right now.)"],
  ["Los cristales nuevos tardan una semana.", "The lenses new delay a week. (= The new lenses take a week.)"],
  ["Puede usar estos mientras tanto.", "You can use these meanwhile. (= You can wear these in the meantime.)"],
  ["Le avisamos por mensaje.", "We let you know by message. (= We'll text you.)"]],
@@ -85,7 +85,7 @@ d: [["Óptica", "Buenos días. ¿En qué le ayudo?", "Good days. In what do I he
  ["Sam", "Si hay que cambiar los cristales, ¿lo cubre la garantía? Los pagué hace una semana; no es justo pagar otra vez.", "If one must change the lenses, does the guarantee cover it? I paid them makes a week; it isn't fair to pay another time. (= If the lenses need changing, does the warranty cover it? I paid for them a week ago; I don't think it's fair to pay again.)"],
  ["Óptica", "Como fue error nuestro, lo cubre la garantía.", "As it was error ours, the guarantee covers it. (= Since it was our mistake, the warranty covers it.)"],
  ["Sam", "Perfecto. También se me resbalan de la nariz; ¿los puedes ajustar? ¿Y cuándo van a estar listos los nuevos?", "Perfect. Also they slip to me from the nose; can you adjust them? And when are the new ones going to be ready? (= Great. They also slide down my nose; can you adjust them? And when will the new ones be ready?)", "Perfecto. También se me resbalan de la nariz; ¿los puede ajustar? ¿Y cuándo van a estar listos los nuevos?"],
- ["Óptica", "Le ajusto el armazón ahora mismo. Los cristales nuevos tardan una semana.", "I adjust you the frame now same. The lenses new delay a week. (= I'll adjust the frame for you right now. The new lenses take a week.)"],
+ ["Óptica", "Le ajusto el armazón ahora mismo. Los cristales nuevos tardan una semana.", "I adjust to you / to them (the glasses) the frame now same. The lenses new delay a week. (= I'll adjust the frame for you right now. The new lenses take a week.)"],
  ["Sam", "Mientras tanto, ¿puedo usar estos? ¿Y me avisas por mensaje cuando lleguen?", "Meanwhile, can I use these? And do you let me know by message when they arrive? (= In the meantime, can I wear these? And can you text me when they come in?)", "Mientras tanto, ¿puedo usar estos? ¿Y me avisa por mensaje cuando lleguen?"],
  ["Óptica", "Claro. Puede usar estos mientras tanto. Le avisamos por mensaje.", "Clear. You can use these meanwhile. We let you know by message. (= Of course. You can wear these in the meantime. We'll text you.)"],
  ["Sam", "Dame un recibo del cambio, por favor. Gracias por revisarlo tan rápido.", "Give me a receipt of the change, please. Thanks for reviewing it so fast. (= Please give me a receipt for the exchange. Thanks for checking it so quickly.)", "Deme un recibo del cambio, por favor. Gracias por revisarlo tan rápido."]]

@@ -1,0 +1,99 @@
+{
+"range": [
+3350,
+3600
+],
+"fixes": [
+{
+"i": 3465,
+"en": "Did you throw something in it (the drink)? (= Did you put something in it?)",
+"why": "le = the drink; name it"
+},
+{
+"i": 3466,
+"en": "Did you throw something in it (the drink)? (= Did you put something in it?)",
+"why": "le = the drink; name it"
+},
+{
+"i": 3507,
+"en": "And if it isn't much to ask, could we talk ten minutes when you read it, instead of only by written? By written, at times an «interesting» has me three days giving to it (the comment) turns. (= And if it's not too much to ask, could we talk for ten minutes once you've read it, instead of just in writing? In writing, sometimes a single \"interesting\" keeps me mulling it over for three days.)",
+"why": "dándole vueltas: le = the «interesante» comment"
+},
+{
+"i": 3509,
+"en": "By written, at times an «interesting» has me three days giving to it (the comment) turns. (= In writing, sometimes a single \"interesting\" keeps me mulling it over for three days.)",
+"why": "dándole vueltas: le = the «interesante» comment"
+},
+{
+"i": 3510,
+"en": "I say it because, by written, at times an «interesting» has me three days giving to it (the comment) turns. (= I say that because, in writing, sometimes a single \"interesting\" keeps me mulling it over for three days.)",
+"why": "dándole vueltas: le = the «interesante» comment"
+},
+{
+"i": 3511,
+"en": "By written, at times an «interesting» has me three days giving to it (the comment) turns, and almost always I imagine the worst. (= In writing, sometimes a single \"interesting\" keeps me mulling it over for three days, and I almost always imagine the worst.)",
+"why": "dándole vueltas: le = the «interesante» comment"
+},
+{
+"i": 3513,
+"en": "With that name, the truth is that the sandwich didn't have any opportunity. If you want, when we finish, the boy can greet him with calm; perhaps like this he loses to him (the dog) the fear. (= With a name like that, honestly, the sandwich never stood a chance. If you like, when we're done, the kid can say hello to him calmly; maybe that way he'll get over his fear.)",
+"why": "le = the dog, not the boy"
+},
+{
+"i": 3523,
+"en": "If you want, when we finish, the boy can greet him with calm; perhaps like this he loses to him (the dog) the fear. (= If you like, when we're done, the kid can say hello to him calmly; maybe that way he'll get over his fear.)",
+"why": "le = the dog, not the boy"
+},
+{
+"i": 3524,
+"en": "And an idea: if you want, when we finish, the boy can greet him with calm; perhaps like this he loses to him (the dog) the fear. (= And here's an idea: if you like, when we're done, the kid can say hello to him calmly; maybe that way he'll get over his fear.)",
+"why": "le = the dog, not the boy"
+},
+{
+"i": 3525,
+"en": "If you want, when we finish, the boy can greet him with calm; perhaps like this he loses to him (the dog) the fear, and of pass he forgives him (the dog) the sandwich. (= If you like, when we're done, the kid can say hello to him calmly; maybe that way he'll get over his fear, and forgive him for the sandwich while he's at it.)",
+"why": "le = the dog"
+},
+{
+"i": 3514,
+"en": "Already I know that in the park the dogs walk loose at this hour; I don't come to fight for that. What happens is that my nephew has to them a little of fear, to the dogs big. (= I know dogs are off the leash in the park at this time of day; I'm not here to argue about that. The thing is, my nephew is a bit scared of big dogs.)",
+"why": "le doubles a los perros grandes (singular le with postposed plural)"
+},
+{
+"i": 3517,
+"en": "What happens is that my nephew has to them a little of fear, to the dogs big. (= The thing is, my nephew is a bit scared of big dogs.)",
+"why": "same"
+},
+{
+"i": 3518,
+"en": "I say it above all because, what happens is that my nephew has to them a little of fear, to the dogs big. (= I mention it mainly because, the thing is, my nephew is a bit scared of big dogs.)",
+"why": "same"
+},
+{
+"i": 3519,
+"en": "What happens is that my nephew has to them a little of fear, to the dogs big, and this one, with all affection, is enormous. (= The thing is, my nephew is a bit scared of big dogs, and this one, with all due affection, is huge.)",
+"why": "same"
+},
+{
+"i": 3534,
+"en": "Material doesn't remain much, but I can put to you / to them (the pants) a hem false. Nothing is going to be noticed, I guarantee it to you. (= There isn't much fabric left, but I can put in a false hem. It won't show at all, I guarantee it.)",
+"why": "tailor to customer about the customer's pants: both readings"
+},
+{
+"i": 3537,
+"en": "Material doesn't remain much, but I can put to you / to them (the pants) a hem false. (= There isn't much fabric left, but I can put in a false hem.)",
+"why": "tailor to customer about the customer's pants: both readings"
+},
+{
+"i": 3595,
+"en": "I adjust to you / to them (the glasses) the frame now same. The lenses new delay a week. (= I'll adjust the frame for you right now. The new lenses take a week.)",
+"why": "optician to customer about the customer's glasses: both readings"
+},
+{
+"i": 3597,
+"en": "I adjust to you / to them (the glasses) the frame now same. (= I'll adjust the frame for you right now.)",
+"why": "optician to customer about the customer's glasses: both readings"
+}
+],
+"ok_note": "rest: usted recipients, body-part owners (patient/child/pet), experiencers; ponerle la correa = the dog"
+}
