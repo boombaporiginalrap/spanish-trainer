@@ -132,6 +132,7 @@ EXPL = {
     'rel_unknown': '{v}: the person or thing described is not known or may not exist, so the verb after «que» is subjunctive.',
     'rel_free': '{v} + subjunctive: whoever / whatever / wherever / however — not a specific, known one.',
     'reduplicated': '{v}: a repeated subjunctive means «no matter» (digan lo que digan = whatever they say).',
+    'si_past': '«si» + hubiera + -ado/-ido: a past condition that didn\'t happen (Si lo hubiera sabido, te habría llamado).',
     'si_unreal': '«si» + past subjunctive (-ra): an unreal or unlikely condition. «si» never takes the present subjunctive.',
     'como_si': '«como si» (as if) is always followed by the past subjunctive.',
 }
@@ -730,10 +731,13 @@ def r_subj(s, T, prev_line):
             if tense != 'Imp':
                 REVIEW['si-present-subj'].append([s, t.text])
                 continue
-            add(s, 'si', f"{q(t.text)}: {EXPL['si_unreal']}", f'si:{kind}')
+            if HUBIERA.match(t.low) and j + 1 < len(T) and T[j + 1].feat('VerbForm') == 'Part':
+                add(s, 'si', f"{q(t.text + ' ' + T[j + 1].text)}: {EXPL['si_past']}", 'si:si_past')
+            else:
+                add(s, 'si', f"{q(t.text)}: {EXPL['si_unreal']}", f'si:{kind}')
             continue
         if kind in ('como_si', 'cortesía', 'hubiera_cond'):
-            add(s, note, f"{q(t.text)}: {EXPL[kind]}", f'subj:{kind}')
+            add(s, 'si' if kind == 'como_si' else note, f"{q(t.text)}: {EXPL[kind]}", f'subj:{kind}')
             continue
         tmpl = EXPL[kind].replace('{v}', disp)
         add(s, note, f"{q(t.text)} is subjunctive. {tmpl}", f'subj:{kind}:{key}')
