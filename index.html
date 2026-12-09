@@ -457,33 +457,44 @@ const BAD_VOICE = /\b(eddy|flo|grandma|grandpa|reed|rocko|sandy|shelley|albert|b
 function loadVoices() { try { voices = speechSynthesis.getVoices().filter(v => /^es/i.test(v.lang) && !BAD_VOICE.test(v.name)); } catch (e) { voices = []; } }
 if ("speechSynthesis" in window) { loadVoices(); try { speechSynthesis.addEventListener("voiceschanged", () => { loadVoices(); if (location.hash === "#prefs") render(); }); } catch (e) {} }
 const PREF_LANGS = ["es-mx", "es-us", "es-419", "es-co", "es-ar", "es-cl", "es-pe", "es-ve"];
-function pickVoice() {
-  if (!voices.length) return null;
-  if (state.settings.voice) { const v = voices.find(v => v.voiceURI === state.settings.voice); if (v) return v; }
-  for (const p of (state.settings.accent === "neutral" ? PREF_LANGS : ["es-pr", "es-do", "es-us", ...PREF_LANGS])) { const v = voices.find(v => v.lang.replace("_", "-").toLowerCase() === p); if (v) return v; }
-  return voices.find(v => !/es[-_]es/i.test(v.lang)) || voices[0];
+// Quality first: natural/neural voices, then Google, then the old desktop voices (Microsoft Raul, Pablo…), which sound robotic.
+const vQual = v => /online|natural|neural|premium|enhanced/i.test(v.name) ? 0 : /google/i.test(v.name) ? 1 : /raul|pablo/i.test(v.name) ? 3 : 2;
+const vSpain = v => /es[-_]es/i.test(v.lang) ? 1 : 0;
+function voiceOrder() {
+  const langs = state.settings.accent === "neutral" ? PREF_LANGS : ["es-pr", "es-do", "es-us", ...PREF_LANGS];
+  const li = v => { const i = langs.indexOf(v.lang.replace("_", "-").toLowerCase()); return i < 0 ? 99 : i; };
+  const auto = voices.slice().sort((a, b) => vSpain(a) - vSpain(b) || vQual(a) - vQual(b) || li(a) - li(b));
+  const first = [state.settings.voice && voices.find(v => v.voiceURI === state.settings.voice), ui.goodVoice && voices.find(v => v.voiceURI === ui.goodVoice)].filter(Boolean);
+  return [...new Set([...first, ...auto])];
 }
+function pickVoice() { return voiceOrder()[0] || null; }
 const speechText = t => t.replace(/\s*\.\.\.\s*,?/g, ", ").replace(/—/g, " ").replace(/,\s*([?.!])/g, "$1").trim();
 let speakToken = 0;
 function speak(text) {
   const t = speechText(text), rate = state.settings.rate, my = ++speakToken;
   let settled = false;
   const fallback = why => { if (settled || my !== speakToken) return; settled = true; claudeSpeak(t, rate, why); };
-  if ("speechSynthesis" in window && !(ttsCap && ui.preferClaudeVoice)) {
+  if (!("speechSynthesis" in window) || (ttsCap && ui.preferClaudeVoice)) { fallback("no-browser-speech"); return; }
+  const synth = window.speechSynthesis, order = voiceOrder();
+  // Try each voice in turn; a voice that errors or doesn't start within 1.5 s is skipped for the next one.
+  const tryVoice = i => {
+    if (settled || my !== speakToken) return;
+    if (i >= Math.max(order.length, 1)) { ui.preferClaudeVoice = !!ttsCap; fallback("no-start"); return; }
+    let started = false, moved = false;
+    const next = () => { if (moved || started) return; moved = true; try { synth.cancel(); } catch (e) {} setTimeout(() => tryVoice(i + 1), 80); };
     try {
-      const synth = window.speechSynthesis, v = pickVoice();
-      if (synth.speaking || synth.pending) synth.cancel();
-      const u = new SpeechSynthesisUtterance(t);
+      synth.cancel(); synth.resume();
+      const u = new SpeechSynthesisUtterance(t), v = order[i];
       if (v) { u.voice = v; u.lang = v.lang; } else u.lang = "es-MX";
       u.rate = rate;
-      u.onstart = () => { settled = true; };
-      u.onerror = e => { if (e.error !== "interrupted" && e.error !== "canceled") fallback(e.error); };
-      setTimeout(() => { try { synth.resume(); synth.speak(u); } catch (e) { fallback("error"); } }, 60);
-      setTimeout(() => { if (!settled && my === speakToken) { try { synth.cancel(); } catch (e) {} ui.preferClaudeVoice = true; fallback("no-start"); } }, 1800);
-      return;
-    } catch (e) {}
-  }
-  fallback("no-browser-speech");
+      u.onstart = () => { started = true; settled = true; if (v) ui.goodVoice = v.voiceURI; };
+      u.onerror = e => { if (e.error !== "interrupted" && e.error !== "canceled") next(); };
+      u.onend = () => { if (!started) next(); };
+      setTimeout(() => { if (my === speakToken) synth.speak(u); }, 60);
+      setTimeout(() => { if (!started && my === speakToken) next(); }, 1500);
+    } catch (e) { next(); }
+  };
+  tryVoice(0);
 }
 function claudeSpeak(t, rate, why) {
   if (!ttsCap) { toast("Sound didn't play. This browser has no Spanish voice available, and Claude's voice isn't available here."); return; }
