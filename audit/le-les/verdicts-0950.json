@@ -6,8 +6,9 @@
 "fixes": [
 {
 "i": 1143,
-"en": "I hope that it pleases you all. (= I hope you like me.)",
-"why": "les guste: the food pleases you all (ustedes), not 'I please you'"
+"en": "I hope to please you all. (= I hope you like me.)",
+"why": "«Espero que les guste» means 'I hope you like it', not 'I hope you like me'; the line is meant to be 'I hope you like me' → «Espero gustarles» (applied by hand)",
+"es": "Espero gustarles."
 }
 ],
 "ok_note": "named doubled IOs, usted/ustedes = you, experiencers"
