@@ -366,7 +366,7 @@ const addDays = (s, n) => { const [y, m, d] = s.split("-").map(Number); return f
 /* ── state ── */
 const LS_KEY = "set-progress-v1";
 function defaultState() {
-  return { v: 1, settings: { newPerDay: 10, gender: "m", formality: "tu", voice: "", rate: 0.9, spTimer: 0, spAuto: true, accent: "carib" },
+  return { v: 1, settings: { newPerDay: 10, gender: "m", formality: "tu", voice: "", voiceGender: "m", rate: 0.9, spTimer: 0, spAuto: true, accent: "carib" },
     lessons: {}, places: {}, cards: {}, newLog: {}, activity: [], lastLesson: null, mixCount: 0, speak: {}, journeys: {}, story: {}, updatedAt: 0 };
 }
 function migrate(s) {
@@ -458,12 +458,15 @@ function loadVoices() { try { voices = speechSynthesis.getVoices().filter(v => /
 if ("speechSynthesis" in window) { loadVoices(); try { speechSynthesis.addEventListener("voiceschanged", () => { loadVoices(); if (location.hash === "#prefs") render(); }); } catch (e) {} }
 const PREF_LANGS = ["es-mx", "es-us", "es-419", "es-co", "es-ar", "es-cl", "es-pe", "es-ve"];
 // Quality first: natural/neural voices, then Google, then the old desktop voices (Microsoft Raul, Pablo…), which sound robotic.
-const vQual = v => /online|natural|neural|premium|enhanced/i.test(v.name) ? 0 : /google/i.test(v.name) ? 1 : /raul|pablo/i.test(v.name) ? 3 : 2;
+const vQual = v => /online|natural|neural|premium|enhanced/i.test(v.name) ? 0 : /google/i.test(v.name) ? 1 : 2;
+// Male voice names across Edge (Online Natural), Windows, Apple and Android.
+const MALE_VOICE = /\b(ra[uú]l|pablo|jorge|alonso|gonzalo|tom[aá]s|v[ií]ctor|emilio|manuel|sebasti[aá]n|lorenzo|alex|[aá]lvaro|andr[eé]s|carlos|federico|roberto|mario|rodrigo|mateo|marcelo|juan|luis|javier|diego|francisco|gerardo|liberto|cecilio|luciano|pelayo|yago|arnau|dar[ií]o|enrique|sa[uú]l|teo|male|hombre)\b/i;
+const vGender = v => !state.settings.voiceGender ? 0 : (MALE_VOICE.test(v.name) === (state.settings.voiceGender === "m")) ? 0 : 1;
 const vSpain = v => /es[-_]es/i.test(v.lang) ? 1 : 0;
 function voiceOrder() {
   const langs = state.settings.accent === "neutral" ? PREF_LANGS : ["es-pr", "es-do", "es-us", ...PREF_LANGS];
   const li = v => { const i = langs.indexOf(v.lang.replace("_", "-").toLowerCase()); return i < 0 ? 99 : i; };
-  const auto = voices.slice().sort((a, b) => vSpain(a) - vSpain(b) || vQual(a) - vQual(b) || li(a) - li(b));
+  const auto = voices.slice().sort((a, b) => vSpain(a) - vSpain(b) || vGender(a) - vGender(b) || vQual(a) - vQual(b) || li(a) - li(b));
   const first = [state.settings.voice && voices.find(v => v.voiceURI === state.settings.voice), ui.goodVoice && voices.find(v => v.voiceURI === ui.goodVoice)].filter(Boolean);
   return [...new Set([...first, ...auto])];
 }
@@ -1075,7 +1078,9 @@ function viewPrefs() {
     <div class="seg"><button class="${s.formality === "tu" ? "on" : ""}" data-act="p-set" data-k="formality" data-v="tu">Tú</button><button class="${s.formality === "usted" ? "on" : ""}" data-act="p-set" data-k="formality" data-v="usted">Usted</button></div>
     <p class="small">Example: <span class="es-sm" data-say="${esc(display(EXPR["11-05"]))}">${esc(display(EXPR["11-05"]))}</span></p></section>
   <section class="card"><h3>Voice</h3>
-    <label for="p-voice" class="small muted">Spanish voice</label><select id="p-voice">${voiceOpts}</select>
+    <div class="seg"><button class="${s.voiceGender !== "f" ? "on" : ""}" data-act="p-voicegender" data-v="m">Male voice</button><button class="${s.voiceGender === "f" ? "on" : ""}" data-act="p-voicegender" data-v="f">Female voice</button></div>
+    <p class="small muted">${(() => { const m = voices.filter(v => MALE_VOICE.test(v.name)), nat = m.filter(v => vQual(v) === 0); return s.voiceGender === "f" ? "" : nat.length ? `Male voice: ${esc(pickVoice() ? pickVoice().name : "")}` : m.length ? "This browser's only male Spanish voices are its old robotic ones. For a natural male voice, open the app in Microsoft Edge (Windows/Mac) or Safari (iPhone/Mac): Edge has free natural male voices, including Puerto Rican and Dominican ones." : "This browser has no male Spanish voice. Open the app in Microsoft Edge for natural male voices."; })()}</p>
+    <label for="p-voice" class="small muted">Specific voice (optional)</label><select id="p-voice">${voiceOpts}</select>
     <label for="p-rate" class="spread"><span>Speed</span><b class="num" id="p-rate-v">${s.rate.toFixed(2)}×</b></label>
     <input type="range" id="p-rate" min="0.6" max="1.3" step="0.05" value="${s.rate}">
     <button data-say="Depende de cómo lo mires.">Test: “Depende de cómo lo mires.”</button></section>
@@ -2417,6 +2422,7 @@ const ACT = {
   },
   "mix-stop"() { clearTimers(); ui.mix.phase = "done"; render(); },
   "mix-done"() { state.mixCount++; markActivity(); save(); ui.mix = null; toast("Saved. Here's a new prompt."); render(); },
+  "p-voicegender"(el) { state.settings.voiceGender = el.dataset.v; state.settings.voice = ""; ui.goodVoice = null; save(); render(); speak("Depende de cómo lo mires."); },
   "p-set"(el) { state.settings[el.dataset.k] = el.dataset.v; save(); render(); },
   async export() {
     const data = JSON.stringify(state, null, 1), filename = "spanish-trainer-progress-" + today() + ".json";
