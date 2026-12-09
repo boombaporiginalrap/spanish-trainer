@@ -69,7 +69,7 @@ p: [
 ],
 h: [["Su papá tiene cataratas incipientes.", "Your dad has cataracts incipient. (= Your father has early-stage cataracts.)"],
  ["Los reflejos de los faros le afectan mucho de noche.", "The glares of the headlights affect him much of night. (= Headlight glare affects him a lot at night.)"],
- ["Yo no le recomendaría manejar de noche por ahora.", "I wouldn't recommend him to drive of night for now. (= I wouldn't recommend he drive at night for now.)"],
+ ["Yo no le recomendaría manejar de noche por ahora.", "I wouldn't recommend you to drive of night for now. (= I wouldn't recommend you drive at night for now.)"],
  ["De día, con estos lentes, no hay problema.", "Of day, with these lenses, there isn't problem. (= In daylight, with these glasses, there's no problem.)"],
  ["Con la operación, la visión nocturna suele mejorar bastante.", "With the operation, the vision nocturnal tends to improve quite. (= After surgery, night vision usually improves quite a bit.)"],
  ["No es una cuestión de edad, sino del cristalino.", "It isn't a question of age, but of the lens. (= It's not about age, it's about the lens of the eye.)"],
