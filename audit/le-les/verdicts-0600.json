@@ -1,0 +1,29 @@
+{
+"range": [
+600,
+950
+],
+"fixes": [
+{
+"i": 615,
+"en": "That depends of to whom you ask. But look, I prefer not to enter in that topic today, that if not, we don't finish never. You already did you decide? (= That depends on who you ask. But look, I'd rather not get into that today, or we'll never finish. Have you decided?)",
+"why": "le doubles a quién; no extra 'him'"
+},
+{
+"i": 616,
+"en": "That depends on to whom you ask. (= That depends on who you ask.)",
+"why": "le doubles a quién; no extra 'him'"
+},
+{
+"i": 617,
+"en": "That if the economy goes well? That depends on to whom you ask. (= Is the economy doing well? That depends on who you ask.)",
+"why": "le doubles a quién; no extra 'him'"
+},
+{
+"i": 618,
+"en": "That depends on to whom you ask: in the countryside and in the city they see it very different. (= That depends on who you ask: people in the country and the city see it very differently.)",
+"why": "le doubles a quién; no extra 'him'"
+}
+],
+"ok_note": "named doubled IOs, usted/ustedes = you, experiencers, idioms"
+}
