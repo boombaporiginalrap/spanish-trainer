@@ -1,0 +1,16 @@
+{"range":[2400,2620],"fixes":[
+{"i":2505,"es":"Sí, se la pego y les cambio las tapas.","en":"Yes, it (the sole) I stick to them (the shoes) and to them I change the caps. (= Yes, I'll glue the sole back on and replace the heel tips.)","why":"'se lo' was wrong: la suela is feminine. With 'estos zapatos' now named in the line before, le/les = the shoes (rule 1); les because it refers back to plural shoes (rule 4)"},
+{"i":2506,"en":"To them (the shoes) can you take out shine also? (= Can you shine them too?)","why":"customer speaking, so les can only be the shoes; name it"},
+{"i":2508,"es":"¿Les puede cambiar las tapas?","en":"To them (the shoes) can you change the caps? (= Can you replace the heel tips?)","why":"customer speaking about a pair of shoes: le cannot be the customer; plural shoes referred to, no noun after, so les (rule 4)"},
+{"i":2509,"es":"¿Les pone tapas nuevas?","en":"To them (the shoes) do you put new caps?","why":"same as headword"},
+{"i":2510,"es":"Están gastados. ¿Les puede cambiar las tapas?","en":"They're worn out. To them (the shoes) can you change the caps?","why":"refers back to 'están gastados' (plural): les"},
+{"i":2511,"en":"To them can you change the caps, to these heels? (= Can you replace the tips on these heels?)","why":"singular le with the plural noun after the verb is normal speech (Medellín corpus 61.5%); Spanish kept, English names the referent"},
+{"i":2512,"en":"To them (the shoes) can you take out shine? (= Can you shine them?)","why":"name the referent"},
+{"i":2513,"en":"Since you're at it, to them (the shoes) can you take out shine?","why":"name the referent"},
+{"i":2514,"en":"To them (the shoes) can you take out shine? I have an interview.","why":"name the referent"},
+{"i":2517,"en":"To it (the shoe) can you put half sole? (= Can you put a half sole on it?)","why":"customer speaking: le = the shoe"},
+{"i":2518,"en":"To it (the shoe) do you change the sole?","why":"name the referent"},
+{"i":2519,"en":"Can you put to them half sole, to these boots? (= Can you put half soles on these boots?)","why":"le doubles 'a estas botas'; literal had dropped le"},
+{"i":2520,"en":"To it (the shoe) can you put half sole, or does it come out expensive?","why":"name the referent"},
+{"i":2577,"en":"I can't interpret to you the results; that your doctor does it. (= I can't interpret the results for you; your doctor does that.)","why":"'su médico' here is usted = your doctor, not 'his'"}
+],"manual":"shoe dialogue lines 9 and 13 (no le) edited by fix-shoes.py: 'estos zapatos' added, 'Quedaron como nuevos'; P56-11 parts updated","ok_note":"rest of range checked: 'a quién le...' renders as 'to whom' (le doubles quién, same referent) - accepted; other glosses correct"}

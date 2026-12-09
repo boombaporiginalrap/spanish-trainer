@@ -68,7 +68,7 @@ h: [["Lamentamos el inconveniente con su muestra.", "We lament the inconvenience
  ["La repetición no tiene ningún costo para usted.", "The repetition doesn't have no cost for you. (= There's no charge for the repeat test.)"],
  ["Pase por aquí, que lo atiendo enseguida.", "Pass by here, that I attend you right away. (= Come this way, I'll see you right now.)"],
  ["Ahora cada muestra se registra con código de barras.", "Now each sample registers itself with code of bars. (= Every sample is now logged with a barcode.)"],
- ["Yo no le puedo interpretar los resultados; eso lo hace su médico.", "I can't interpret you the results; that his doctor does it. (= I can't interpret the results for you; your doctor does that.)"],
+ ["Yo no le puedo interpretar los resultados; eso lo hace su médico.", "I can't interpret to you the results; that your doctor does it. (= I can't interpret the results for you; your doctor does that.)"],
  ["Está un poco por encima del rango de referencia.", "It's a little above of the range of reference. (= It's slightly above the reference range.)"],
  ["Se los enviamos a su médico y a su correo.", "We send them to your doctor and to your mail. (= We'll send them to your doctor and to your email.)"],
  ["Tenemos una sucursal que abre a las seis.", "We have a branch that opens at the six. (= We have a branch that opens at six.)"]],
