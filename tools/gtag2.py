@@ -738,7 +738,25 @@ def r_subj(s, T, prev_line):
         tmpl = EXPL[kind].replace('{v}', disp)
         add(s, note, f"{q(t.text)} is subjunctive. {tmpl}", f'subj:{kind}:{key}')
         if tense == 'Imp':
-            add(s, 'subj-past', f"{q(t.text)} is the past subjunctive (-ra form): the sentence is about the past, or the main verb is in the past or the conditional.", 'subj:past')
+            add(s, 'subj-past', past_note(T, j, kind), 'subj:past')
+
+
+def past_note(T, j, kind):
+    """why the -ra form (Gram B2 9.2.2): unreal wish, doubt, or a main verb in the past / conditional"""
+    w = q(T[j].text)
+    if kind in ('ojalá', 'quién', 'que_wish'):
+        return f"{w} is the past subjunctive (-ra form): with «ojalá» it makes the wish unreal or unlikely (Ojalá pudiera ayudarte), or about the past (Ojalá Ana tuviera suerte ayer)."
+    if kind == 'quizá':
+        return f"{w} is the past subjunctive (-ra form): «quizá / tal vez» + past subjunctive is doubt about the past or an unlikely possibility (Tal vez fuera ella)."
+    for x in range(j - 1, -1, -1):
+        if T[x].text in ('.', '!', '?', ';'):
+            break
+        if T[x].isverb() and T[x].feat('Mood') in ('Ind', 'Cnd') and (T[x].feat('Mood') == 'Cnd' or T[x].feat('Tense') in ('Past', 'Imp')):
+            return (f"{w} is the past subjunctive (-ra form) because the main verb {q(T[x].text)} is in the "
+                    f"{'conditional' if T[x].feat('Mood') == 'Cnd' else 'past'} (Dijo que fuera / No me gustaría que llegaras a casa antes de las nueve).")
+    if kind.startswith('conj_'):
+        return f"{w} is the past subjunctive (-ra form): it presents the situation as hypothetical or less likely (En el caso de que decidiéramos contárselo, ¿cómo reaccionaría?), or as past."
+    return f"{w} is the past subjunctive (-ra form): the event it describes is in the past."
 
 
 # --------------------------------------------------------------------------- driver
