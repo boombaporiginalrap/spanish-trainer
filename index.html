@@ -220,7 +220,7 @@ input[type=range] { width: 100%; accent-color: var(--accent); min-height: 44px; 
 <script src="content/dlgfix.js"></script>
 <script src="content/hwfix.js"></script>
 <script src="content/exact.js"></script>
-<script src="content/usted.js?v=a253a80e"></script>
+<script src="content/usted.js?v=dba33365"></script>
 <!-- b2 -->
 <script src="b2/b2-lib.js"></script>
 <!-- B2 -->
@@ -592,7 +592,7 @@ function exprBlock(e, opts = {}) {
   if (v.fem && e.femTo) { const tw = state.settings.formality === "usted" && vU && v.usted_fem ? v.usted_fem : v.fem; varNotes.push(`${e.femTo === 2 ? "About a woman" : "To a woman"}: <span class="es-sm" data-say="${esc(tw)}">${esc(tw)}</span>`); }
   else if (v.fem) { const us = state.settings.formality === "usted" && vU; varNotes.push(state.settings.gender === "f" ? `Said by a man: <i>${esc(us ? vU : e.es)}</i>` : `Said by a woman: <i>${esc(us && v.usted_fem ? v.usted_fem : v.fem)}</i>`); }
   return `<div class="card focus">
-    <div class="chips"><span class="chip fn">${esc(e.function)}</span><span class="chip ${e.tier === "B" ? "tierB" : ""}">Tier ${esc(e.tier)}${e.tierNote ? " · " + esc(e.tierNote) : ""}</span><span class="chip">${esc(e.register)}</span>${e.level === "stretch" ? '<span class="chip">Level 2</span>' : ""}</div>
+    <div class="chips"><span class="chip fn">${esc(e.function)}</span><span class="chip ${e.tier === "B" ? "tierB" : ""}">Tier ${esc(e.tier)}${e.tierNote ? " · " + esc(e.tierNote) : ""}</span><span class="chip">${esc(state.settings.formality === "usted" && display(e) !== e.es && /informal|neutral/.test(e.register || "") ? "formal (usted)" : e.register)}</span>${e.level === "stretch" ? '<span class="chip">Level 2</span>' : ""}</div>
     <div class="row" style="flex-wrap:nowrap;align-items:flex-start">${sayBtn(d, "Play " + d)}<div class="es" data-say="${esc(d)}">${esc(d)}</div></div>
     <p><b>${esc(e.en)}</b></p>
     ${partsOf(e) ? `<p class="small parts"><span class="muted">Word by word:</span> ${partsOf(e).split(" · ").map(x => { const [a, b] = x.split(" = "); return `<span style="white-space:nowrap"><i>${esc(a)}</i>${b ? " = " + esc(b) : ""}</span>`; }).join(" · ")}</p>` : ""}
