@@ -454,8 +454,7 @@ function shuffle(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { co
 let voices = [], ttsCap, dictCap = null, sampleCap = null, permCap = null;
 // Apple's Eloquence and novelty voices sound robotic and choppy; leave them out.
 const BAD_VOICE = /\b(eddy|flo|grandma|grandpa|reed|rocko|sandy|shelley|albert|bad news|bahh|bells|boing|bubbles|cellos|good news|jester|organ|superstar|trinoids|whisper|wobble|zarvox)\b/i;
-const voiceScore = v => (/premium|enhanced|mejorad|natural|neural|online/i.test(v.name) ? 4 : 0) + (/google|microsoft/i.test(v.name) ? 2 : 0) + (/paulina|juan|m[oó]nica|jorge|diego|francisco|marisol|ang[eé]lica|sabina|dalia|jorge|alvaro|elvira|raul|ra[uú]l/i.test(v.name) ? 1 : 0) + (v.localService === false ? 1 : 0);
-function loadVoices() { try { voices = speechSynthesis.getVoices().filter(v => /^es/i.test(v.lang) && !BAD_VOICE.test(v.name)).sort((a, b) => voiceScore(b) - voiceScore(a)); } catch (e) { voices = []; } }
+function loadVoices() { try { voices = speechSynthesis.getVoices().filter(v => /^es/i.test(v.lang) && !BAD_VOICE.test(v.name)); } catch (e) { voices = []; } }
 if ("speechSynthesis" in window) { loadVoices(); try { speechSynthesis.addEventListener("voiceschanged", () => { loadVoices(); if (location.hash === "#prefs") render(); }); } catch (e) {} }
 const PREF_LANGS = ["es-mx", "es-us", "es-419", "es-co", "es-ar", "es-cl", "es-pe", "es-ve"];
 function pickVoice() {
