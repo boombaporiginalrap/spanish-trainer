@@ -3179,7 +3179,8 @@ window.CONTENT.usted = {
 "Bien. Entonces te podemos cambiar.": "Bien. Entonces le podemos cambiar.",
 "Sí, pero tienes que hacer una prueba corta. El nivel tres es por la tarde, a las cinco.": "Sí, pero tiene que hacer una prueba corta. El nivel tres es por la tarde, a las cinco.",
 "No, el precio es el mismo. Te mando el horario hoy por la tarde.": "No, el precio es el mismo. Le mando el horario hoy por la tarde.",
-"Repasamos el pretérito. Si quieres, te paso mis apuntes.": "Repasamos el pretérito. Si quiere, le paso mis apuntes."
+"Repasamos el pretérito. Si quieres, te paso mis apuntes.": "Repasamos el pretérito. Si quiere, le paso mis apuntes.",
+"Oye, y cambiando de tema, ¿es verdad lo de la fusión con la otra empresa? ¿Nos van a despedir?": "Oiga, y cambiando de tema, ¿es verdad lo de la fusión con la otra empresa? ¿Nos van a despedir?"
 };
 window.CONTENT.ustedParts = {
 "1-08": "le = to you · presento = I present · a = to",
@@ -3620,5 +3621,47 @@ window.CONTENT.ustedParts = {
 "11-05F": "si = if · le soy = I am... to you · sincera = sincere",
 "25-04F": "me agarró = you grabbed me · desprevenida = unprepared",
 "29-07F": "me tiene = you have me · intrigada = intrigued",
-"1001-11": "cómo = how · llegó a = did you arrive to · lo que hace = that which you do (= what you do) · ahora = now"
+"1001-11": "cómo = how · llegó a = did you arrive to · lo que hace = that which you do (= what you do) · ahora = now",
+"P33-05": "está usando = are you using · esta máquina = this machine",
+"P44-14": "estamos bien = we're well · no se preocupe = don't worry (yourself)",
+"P48-14": "cómo = how · se va a ir = are you going to go (yourself)",
+"P51-12": "perdón = pardon · cómo se llamaba = how did you call yourself",
+"P52-12": "me presta = do you lend me · sus apuntes = your notes",
+"P53-09": "puedo = can I · acariciar a = pet to · su perro = your dog",
+"P54-05": "cómo = how · se siente = do you feel (yourself)",
+"P54-06": "se ve = you see yourself · mejor = better",
+"P54-07": "le traje = I brought you · unas flores = some flowers",
+"P54-12": "que = that (may) · se recupere = you recover (yourself) · pronto = soon",
+"P54-14": "no lo quiero = I don't want · cansar = to tire (you)",
+"P54-20": "lo importante = the important (thing) · es que = is that · está bien = you're well"
 };
+window.CONTENT.fem = Object.assign(window.CONTENT.fem || {}, {
+"¡Jordan! Por fin. ¿Qué tal el mes en la finca? Le veo más moreno.": "¡Jordan! Por fin. ¿Qué tal el mes en la finca? La veo más morena.",
+"Sam, le noto raro. ¿Pasó algo con Marcos?": "Sam, la noto rara. ¿Pasó algo con Marcos?",
+"¿Y qué le pasaba? ¿No le enseñaron de chico?": "¿Y qué le pasaba? ¿No le enseñaron de chica?",
+"Es igualito a su papá cuando se le metía algo en la cabeza.": "Es igualita a su papá cuando se le metía algo en la cabeza.",
+"Sam, me dijo su mamá que va a seguir alquilando. ¿Se volvió loco? Está tirando el dinero.": "Sam, me dijo su mamá que va a seguir alquilando. ¿Se volvió loca? Está tirando el dinero.",
+"Es igual de terco que su abuelo.": "Es igual de terca que su abuelo.",
+"Alex, qué serio está. ¿Pasó algo en el trabajo?": "Alex, qué seria está. ¿Pasó algo en el trabajo?",
+"Bueno, pero va a ser jefe. Eso es un salto enorme en su carrera.": "Bueno, pero va a ser jefa. Eso es un salto enorme en su carrera.",
+"¡Riley! Le vi atrapado con Octavio y pensé en rescatarle, pero se escapó solo. Qué arte tiene.": "¡Riley! La vi atrapada con Octavio y pensé en rescatarla, pero se escapó sola. Qué arte tiene.",
+"Oiga, perdone la pregunta, pero siempre le veo llegar a las ocho de la mañana con cara de cansado. ¿Sale de fiesta todas las noches o qué?": "Oiga, perdone la pregunta, pero siempre la veo llegar a las ocho de la mañana con cara de cansada. ¿Sale de fiesta todas las noches o qué?",
+"Tranquilo, tómese su tiempo.": "Tranquila, tómese su tiempo.",
+"Hola, bienvenido. La mensualidad cuesta cuarenta dólares y puede venir todos los días.": "Hola, bienvenida. La mensualidad cuesta cuarenta dólares y puede venir todos los días.",
+"Oiga, Robin, ¿todo bien? Le veo muy cansado esta semana.": "Oiga, Robin, ¿todo bien? La veo muy cansada esta semana.",
+"Bienvenido, Alex. Cuénteme, ¿qué le gustaría estudiar?": "Bienvenida, Alex. Cuénteme, ¿qué le gustaría estudiar?",
+"Riley, se ve cansado. ¿Está bien?": "Riley, se ve cansada. ¿Está bien?",
+"Tranquilo, todavía está a tiempo. Puede estar aquí en el depósito.": "Tranquila, todavía está a tiempo. Puede estar aquí en el depósito.",
+"Gracias, amigo. No sé qué haría sin usted.": "Gracias, amiga. No sé qué haría sin usted.",
+"Robin, le veo serio. ¿Pasó algo?": "Robin, la veo seria. ¿Pasó algo?",
+"Sam, ¿qué tal su fin de semana? Se ve muy contento.": "Sam, ¿qué tal su fin de semana? Se ve muy contenta.",
+"Jordan, ¿está bien? Se ve agotado.": "Jordan, ¿está bien? Se ve agotada.",
+"Jaja, tranquilo, no vamos a decir nada. ¿Qué le pareció hasta ahora?": "Jaja, tranquila, no vamos a decir nada. ¿Qué le pareció hasta ahora?",
+"Alex, le veo preocupado. ¿Pasó algo?": "Alex, la veo preocupada. ¿Pasó algo?",
+"Jordan, ¿qué le pasa? Está muy callado hoy.": "Jordan, ¿qué le pasa? Está muy callada hoy.",
+"Alex, ¿qué tal? Se ve muy contento hoy.": "Alex, ¿qué tal? Se ve muy contenta hoy.",
+"Gracias a usted por ser tan amable. Chao, campeón.": "Gracias a usted por ser tan amable. Chao, campeona.",
+"Hola. No, tranquilo, dígame.": "Hola. No, tranquila, dígame.",
+"Ay, cuánto lo siento… ¿Está seguro de que no se golpeó al moverlo en su casa?": "Ay, cuánto lo siento… ¿Está segura de que no se golpeó al moverlo en su casa?",
+"Hola, bienvenido. ¿En qué le ayudo?": "Hola, bienvenida. ¿En qué le ayudo?"
+});
