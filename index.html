@@ -226,7 +226,7 @@ input[type=range] { width: 100%; accent-color: var(--accent); min-height: 44px; 
 <script src="content/hwfix.js"></script>
 <script src="content/exact.js"></script>
 <script src="content/usted.js?v=dba33365"></script>
-<script src="content/gtags.js?v=89ec3fa8"></script>
+<script src="content/gtags.js?v=db172e50"></script>
 <!-- b2 -->
 <script src="b2/b2-lib.js"></script>
 <!-- B2 -->
@@ -2138,11 +2138,12 @@ const NOTES = [
    ["Lo entrego con el tanque lleno.", "It I deliver with the tank full. (the tank of this car)"],
    ["El seguro es caro.", "The insurance is expensive. (= Insurance is expensive.)"]],
    t: "Use el/la for a specific thing both people know (this car's tank, the insurance just mentioned). Leave it out for an unspecified amount or kind after tener, incluir, hay, necesitar, querer, buscar: tiene seguro, hay agua, necesito ayuda. Both «incluye seguro» and «incluye el seguro» are correct; they just mean slightly different things. For general statements, Spanish uses the article where English doesn't: el seguro es caro, me gusta el café." },
- { id: "imp-pret", s: "imperfect / preterite", h: "ya tenía or tuvo? (imperfect or preterite)", b: [
-   ["El carro ya tenía ese rayón.", "The car already had that scratch. (it was there before; a state)"],
-   ["El carro tuvo un accidente ayer.", "The car had an accident yesterday. (an event at one moment)"],
-   ["Estaba lloviendo cuando llegué.", "It was raining when I arrived. (background · event)"]],
-   t: "Imperfect (tenía, estaba, había, era) = background or a state that already existed: «was / used to / was …ing». Preterite (tuvo, estuvo, hubo, fue) = something that happened and finished at a point: «happened, then…». In Latin America a finished event uses the preterite even when it's recent: ¿Ya comiste? Ya lo terminé." },
+ { id: "imp-pret", s: "imperfect / preterite", h: "Imperfect or preterite? (era / fue, iba / fui)", b: [
+   ["Mi madre era alta. Era invierno.", "My mother was tall. It was winter. (description)"],
+   ["Iba todos los días al colegio.", "I went to school every day. (a habit)"],
+   ["Iba por la calle y me encontré con él.", "I was walking down the street and ran into him."],
+   ["Iba a salir cuando sonó el teléfono.", "I was about to go out when the phone rang."]],
+   t: "The imperfect (era, tenía, iba, estaba) describes people, things, places and the time (Mi madre era alta. Eran las cinco), says what used to happen (Iba todos los días al colegio), and gives the situation or what was going on when something happened. The preterite (fue, tuvo, me encontré) tells what happened, as a completed event (Cuando llegué, estaba afeitándose). Other uses of the imperfect: «iba a + infinitive» for something about to happen that was interrupted (Iba a salir cuando sonó el teléfono); politeness (Quería un jersey rojo); after a past verb of saying or thinking (Dijo que tenía sueño. Pensé que estabas cansado. Le dije que iba a venir); and a plan that won't happen (Pensaba ir al cine [pero no voy])." },
  { id: "lo-le", s: "lo or le", h: "lo / la or le? (direct or indirect object)", b: [
    ["¿Los puedo acompañar a comer?", "Them/you all can I accompany to eat? (= Can I join you all for lunch?) acompañar a alguien → los"],
    ["La vi ayer. · Lo llamé.", "Her I saw yesterday. · Him I called. (ver, llamar act directly on the person)"],
@@ -2195,28 +2196,29 @@ const NOTES = [
    ["Me miró como si no me conociera.", "He looked at me as if he didn't know me."]],
    t: "Three patterns. Real or likely: si + present, then present, future or a command (si llueve, no vamos). Imaginary now: si + -ra past subjunctive, then the conditional -ría (si pudiera, lo haría). Past that didn't happen: si + hubiera + -ado/-ido, then habría + -ado/-ido (in speech, hubiera also replaces habría). Never use the present subjunctive after si. «Como si» (as if) is always followed by the -ra form." },
  { id: "cond", s: "conditional", h: "Conditional (-ría): would, could, should, polite requests", b: [
-   ["¿Podría ayudarme?", "Could you help me? (softer than ¿Puede…?)"],
-   ["Me gustaría un café. · Quisiera pagar.", "I would like a coffee. · I'd like to pay."],
-   ["Deberías descansar.", "You should rest."],
+   ["¿Podría hablar contigo?", "Could I talk to you? (polite: softer than ¿Puedo…?)"],
+   ["Deberías acostarte.", "You should go to bed. (a suggestion)"],
+   ["Si pudiera, iría.", "If I could, I would go."],
    ["Dijo que vendría.", "He said he would come."]],
-   t: "The conditional is the infinitive + -ía endings (hablaría, comería), with the same irregular stems as the future (tendría, podría, haría, diría, querría, saldría). It means «would»: what you'd do, imagine, or guess. It softens requests and advice: podría, me gustaría, debería, ¿le importaría…? «Quisiera» (from querer) is used the same way. After a past verb of saying or thinking, it's the future seen from the past: dijo que llegaría. It can also guess about the past: serían las diez = it must have been about ten." },
+   t: "The conditional is the infinitive + -ía endings (hablaría, comería), with the same irregular stems as the future (tendría, podría, haría, diría, saldría). Its uses, as listed by the Instituto Cervantes (PCIC): politeness (¿Podría hablar contigo?, ¿Te importaría llevar estas cartas?); a suggestion with deber or poder (Deberías acostarte); modesty (Yo diría que eso no era así); the result of an unreal condition (Si pudiera, iría); the future seen from the past (Dijo que vendría); a guess about the past (Serían las once = it was probably about eleven); and a wish or advice with the «if» left unsaid (Me comería un helado. Yo iría al médico)." },
  { id: "cmd", s: "commands", h: "Commands: tú, usted, ustedes, let's, and no", b: [
-   ["Habla. · Come. · Escribe.", "Speak. · Eat. · Write. (tú, yes: same as the él/ella present)"],
-   ["Hable. · Coma. · Escriba.", "Speak. · Eat. · Write. (usted: subjunctive form)"],
-   ["No hables. · No hable.", "Don't speak. (tú / usted: always the subjunctive form)"],
-   ["Vamos. · Hagamos una pausa.", "Let's go. · Let's take a break."]],
-   t: "Affirmative tú commands look like the él/ella present (habla, come, pide), with a few short irregulars: di, haz, pon, ven, sal, ten, ve, sé. Usted and ustedes commands use the subjunctive: hable, coma, venga / hablen, coman, vengan. Every negative command uses the subjunctive: no hables, no me digas, no se preocupe. «Let's» uses the nosotros subjunctive: hablemos, hagamos (but vamos for «let's go»). Pronouns attach to yes-commands (dígame, siéntate) and go before no-commands (no me diga)." },
+   ["Habla. · Come. · Di. · Haz.", "Speak. · Eat. · Say. · Do. (tú)"],
+   ["Hable. · Hablen.", "Speak. (usted · ustedes: the present subjunctive form)"],
+   ["No te vayas.", "Don't go. (negative: always the present subjunctive form)"],
+   ["Mira, … · Oiga, … · Perdone, …", "Look, … · Excuse me, … · Sorry, … (fixed forms)"]],
+   t: "Affirmative tú commands use the él / ella present form (habla, come, sube), with a few short irregular ones: di, haz, pon, sal. Usted and ustedes commands use the present subjunctive form (hable, coma / hablen, coman), and so does «let's» (hablemos, comprémoselas). Every negative command uses the present subjunctive form, with the pronouns before the verb: No te vayas. Pronouns attach to the end of an affirmative command: dímelo, siéntese. Some command forms are fixed expressions that get attention, apologize or react rather than give an order: mira, oye, oiga, ¿diga? / ¿dígame? (answering the phone), perdona / perdone, venga, anda, ¡vaya!" },
  { id: "perfect", s: "he / había + -ado", h: "Perfect tenses: he comido, había comido, habré comido", b: [
-   ["¿Has probado el mole?", "Have you tried the mole? (experience)"],
-   ["Cuando llegué, ya se había ido.", "When I arrived, he had already left."],
-   ["Para el viernes ya lo habré terminado.", "By Friday I will have finished it."],
-   ["Espero que hayas llegado bien.", "I hope you have arrived well."]],
-   t: "haber + -ado/-ido: he, has, ha, hemos, han + participle = have done; había… = had done (before another past moment); habré… = will have done, or a guess about the past (ya habrá llegado = he must have arrived); habría… = would have done; haya / hubiera… = the subjunctive versions. In most of Latin America a finished action uses the preterite (¿Ya comiste?), while he + -ado is for experiences and periods still going on (¿Has ido a…?, este año he trabajado mucho). Spain uses he + -ado more for things that happened today." },
- { id: "fut-prob", s: "future = I wonder", h: "The future to guess: ¿Qué hora será?", b: [
-   ["¿Qué hora será?", "What time will it be? (= I wonder what time it is.)"],
-   ["Estará en el tráfico.", "He will be in traffic. (= He's probably stuck in traffic.)"],
-   ["¿Qué le habrá pasado?", "What will have happened to him? (= I wonder what happened to him.)"]],
-   t: "The future can guess about now, and the future perfect can guess about the past, especially in questions: ¿Será verdad? (could it be true?), ¿No será que…? (could it be that…?), habrá salido (he must have left). The conditional does the same for the past: serían las diez (it was probably about ten)." },
+   ["He estado en tu casa.", "I have been to your house."],
+   ["Cuando llegamos ya se había ido.", "When we arrived, he had already left."],
+   ["Cuando lleguemos ya se habrá ido.", "When we arrive, he will have left."],
+   ["Si hubiera podido, habría ido.", "If I had been able to, I would have gone."]],
+   t: "haber + participle (-ado / -ido). he, has, ha, hemos, han + participle = have done: something past that still counts now (hoy, este año, ya, todavía no); in much of Latin America the preterite is used here too (Hoy llegué tarde). había… = had done, before another past moment. habré… = will have done, before a future moment, or a guess about the past (Habrá tenido problemas = he has probably had problems). habría… = would have done (Si hubiera podido, habría ido). haya… and hubiera / hubiese… are the subjunctive forms (No es verdad que haya escrito esa carta); hubiera can also replace habría (Si me hubieses llamado, hubiera ido). haber + participle after a preposition: por no haber estudiado; de haberlo imaginado = if I had imagined it." },
+ { id: "fut-prob", s: "future = I wonder", h: "The future to guess: Serán las once", b: [
+   ["Serán las once.", "It will be eleven. (= It's probably about eleven.)"],
+   ["¿Estarán vacías estas cajas?", "Will these boxes be empty? (= I wonder if they're empty.)"],
+   ["Habrá tenido problemas.", "He will have had problems. (= He has probably had problems.)"],
+   ["Será muy listo, pero…", "He may be very clever, but…"]],
+   t: "The future can be a guess about now (Serán las once), especially in questions (¿Estarán vacías estas cajas?) and after «no sé + qué / quién…» (No sé quién escribirá mejor). The future perfect makes the same guess about the past (Habrá tenido problemas), and the conditional does it for a past moment (Serían las once = it was probably about eleven). «Será …, pero» grants a point before objecting (Será muy listo, pero…)." },
  { id: "ser-estar", s: "ser / estar", h: "ser or estar?", b: [
    ["Es alto. · Está cansado.", "He is tall (what he's like). · He is tired (how he is now)."],
    ["Es médica. · Es de Bogotá. · Son las tres.", "She's a doctor. · She's from Bogotá. · It's three o'clock. (always ser)"],
@@ -2243,9 +2245,9 @@ const NOTES = [
  { id: "periph", s: "verb + verb", h: "Verb + verb: ir a, acabar de, volver a, llevar…", b: [
    ["Voy a llamar. · Acabo de llamar.", "I'm going to call. · I just called."],
    ["Volví a llamar. · Dejé de llamar.", "I called again. · I stopped calling."],
-   ["Llevo dos horas esperando.", "I carry two hours waiting. (= I've been waiting for two hours.)"],
-   ["Sigo esperando. · Suelo llegar temprano.", "I'm still waiting. · I usually arrive early."]],
-   t: "Common pairs: ir a + infinitive = going to (future); acabar de = just did; volver a = again; dejar de = stop; empezar / ponerse a = start; terminar de = finish; tener que = have to; hay que = one has to; deber = should / must (deber de = probably); soler = usually; estar + -ando = in progress; seguir + -ando = still / keep; llevar + time + -ando = have been …ing for; ir + -ando = gradually; acabar + -ando = end up; hacer + infinitive = make someone do; dejar + infinitive = let someone do." },
+   ["Llevo un año trabajando en esta empresa.", "I've been working at this company for a year."],
+   ["Sigo yendo al gimnasio. · Suelo llegar temprano.", "I still go to the gym. · I usually arrive early."]],
+   t: "These verb + verb combinations (perífrasis) are the ones in the Instituto Cervantes curriculum (PCIC). + infinitive: ir a = going to; acabar de = just did; empezar / comenzar a, ponerse a = start; echar(se) a, romper a = suddenly start; volver a = again; dejar de = stop; tener que = have to; hay que = it is necessary to (no specific person); deber = must / should; deber de = must (a guess); haber de = have to (formal); soler = usually; llegar a = get to, come to; acabar por = end up; tardar en = take (time) to; venir a = roughly, more or less (Viene a ser…); estar a punto de = about to. + gerund (-ando / -iendo): estar = in progress; seguir / continuar = still, keep; llevar + time = have been …ing for; ir = gradually; venir = have been …ing up to now; andar = going around …ing; terminar / acabar = end up …ing." },
  { id: "rel", s: "el que, quien", h: "Relatives: que, quien, el que, donde, cuyo", b: [
    ["La persona con la que hablé.", "The person with the that I spoke. (= The person I spoke with.)"],
    ["El que llegue primero, gana.", "The one who arrives first wins."],
@@ -2257,11 +2259,12 @@ const NOTES = [
    ["Antes de salir, llámame.", "Before leaving, call me."],
    ["Al llegar, vi el problema.", "On arriving, I saw the problem. (= When I arrived…)"]],
    t: "After a preposition, Spanish uses the infinitive (-ar, -er, -ir) where English uses -ing: sin pensar, antes de comer, después de cenar, en vez de quejarse, además de ser. «al + infinitive» = when / as soon as: al entrar (when I came in)." },
- { id: "hace", s: "hace + time", h: "hace, desde hace, llevar + time", b: [
-   ["Llegué hace dos años.", "I arrived it makes two years. (= I arrived two years ago.)"],
-   ["Vivo aquí desde hace dos años.", "I live here since it makes two years. (= I've lived here for two years.)"],
-   ["Hace dos años que vivo aquí. · Llevo dos años aquí.", "It makes two years that I live here. · I carry two years here. (= I've been here for two years.)"]],
-   t: "hace + time + past verb = ago. For something still going on, Spanish uses the present where English uses «have been»: vivo aquí desde hace dos años, hace dos años que vivo aquí, llevo dos años viviendo aquí. ¿Desde cuándo…? / ¿Cuánto tiempo hace que…? ask how long." },
+ { id: "hace", s: "hace + time", h: "hace, desde hace, hace … que", b: [
+   ["Ha llegado hace cinco minutos.", "He arrived five minutes ago."],
+   ["Estudio español desde hace dos meses.", "I've been studying Spanish for two months."],
+   ["Hace días que nieva sin cesar.", "It's been snowing nonstop for days."],
+   ["Hace media hora que se fue.", "He left half an hour ago."]],
+   t: "hace + time with a past verb = ago (Ha llegado hace cinco minutos; Hace media hora que se fue). For something that started in the past and is still going on, Spanish uses the present where English uses «have been»: desde hace + time (Estudio español desde hace dos meses) or hace + time + que (Hace días que nieva sin cesar). llevar + time + gerund says the same: Llevo un año trabajando en esta empresa." },
  { id: "comp", s: "comparisons", h: "Comparisons: más … que, tan … como, -ísimo", b: [
    ["Es más caro que el otro.", "It's more expensive than the other."],
    ["No es tan difícil como parece.", "It's not as difficult as it seems."],

@@ -3,7 +3,7 @@ import json
 WORK = os.environ.get('GTAG_WORK', '/tmp/gtag')
 # Rules re-done with tools/gtag2.py (PCIC rulebook + spaCy/Stanza/verbecc agreement) come from tags2.json;
 # the others keep their tags from tools/gtag.py until they are ported. 'saber' is not in the PCIC: dropped.
-NEW = {'subj-wish', 'subj-emo', 'subj-conj', 'subj-rel', 'subj-past', 'si', 'lo-le', 'le-to', 'le-no-to', 'se-lo', 'clitic', 'accid'}
+NEW = {'subj-wish', 'subj-emo', 'subj-conj', 'subj-rel', 'subj-past', 'si', 'lo-le', 'le-to', 'le-no-to', 'se-lo', 'clitic', 'accid', 'perfect', 'cond', 'fut-prob', 'cmd', 'imp-pret', 'periph', 'hace'}
 DROP = {'saber'}
 OLD = json.load(open(WORK + '/tags.json'))
 NEW_T = json.load(open(WORK + '/tags2.json'))

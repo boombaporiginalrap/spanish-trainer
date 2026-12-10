@@ -177,6 +177,10 @@ def conj(lemma):
                         continue
                     out.setdefault(f, set()).add((MOOD[m], TENSE.get(tn, 'Pres'), str(r.get('p', '')).split('.')[-1],
                                                   str(r.get('n', '')), pr))
+    if lemma == 'haber' and 'hay' in out and 'ha' not in out:
+        # verbecc lists only impersonal «hay» for the 3rd person singular present; the auxiliary is «ha»
+        # (RAE: he, has, ha, hemos, han)
+        out['ha'] = set(out['hay'])
     # non-finite forms
     for m in ('infinitivo', 'gerundio', 'participo'):
         for tn, rows in c['moods'].get(m, {}).items():

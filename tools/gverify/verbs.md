@@ -1,0 +1,26 @@
+# Verb rules: verification log
+
+Port of the chips perfect, cond, fut-prob, cmd, imp-pret, periph and hace to the PCIC-based tagger (tools/gverb.py).
+Every use is tied to a PCIC item (REFS in gverb.py). A chip is shown only when spaCy and Stanza agree on the
+verb (lemma, mood, tense) and verbecc has the form. Samples of every kind were read; fixes made after reading:
+
+- verbecc's haber table lacks «ha»: half the present perfects were missed. Patched in gcore.
+- «Me hubiera gustado»: hubiera with no subjunctive trigger = conditional use (PCIC C2 «Si me hubieses llamado, hubiera ido»).
+- Future of probability: dropped questions about the future (another future verb in the line, time words, «predecir»),
+  questions with poder, «no sé si…» (PCIC example is «No sé quién escribirá mejor»).
+- «Será …, pero»: not after a question word, si or que («no sé cómo será, pero…»).
+- Conditional after a past verb of saying: que / si must follow the verb directly («algo que me gustaría» is a relative);
+  parecer removed from the verbs of saying/thinking.
+- deber / poder in the conditional: poder only = suggestion with tú; deber wording covers advice and expectation.
+- Commands: «siéntese» (reflexive se cannot go with tú), «pase lo que pase», «valga la redundancia», «mira que…» excluded.
+- Imperfect: «iba a + inf» after a past verb of saying = future from the past (PCIC B2 «Le dije que iba a venir»);
+  conato only when a preterite follows; polite «quería» only with no other past verb in the sentence, not negated,
+  not «me quería morir»; «antes de» is not a habit marker.
+- Periphrases: «echar a perder / correr» are set phrases (PCIC C2); «venir a» only finite + ser/costar/decir…
+  (approximation), not movement; «hay de» is not haber de; «ir caminando» is not gradual; non-finite «ir a» is
+  movement; causative «me pusiste a pensar» is not ponerse a; «debe ser / estar / haber» (guess or obligation) gets no chip.
+- hace: «hace … que» + imperfect gets no chip; «hace … que» + past = ago (PCIC B1 «Hace media hora que se fue»).
+
+Left without a chip (review lists): imperfect not classifiable 1,052; deber + ser/estar 26; «no te hubiera molestado» 10.
+
+Notes rewritten in index.html with PCIC examples; removed non-PCIC items (terminar de; llevar + time without a gerund).

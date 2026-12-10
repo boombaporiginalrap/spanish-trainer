@@ -799,7 +799,14 @@ def r_pron(s, T, prev):
     gpron.r_pron(s, T, prev, add, REVIEW, STATS)
 
 
-RULES = [r_subj, r_pron]
+import gverb
+
+
+def r_verbs(s, T, prev):
+    gverb.r_verbs(s, T, prev, add, REVIEW, STATS)
+
+
+RULES = [r_subj, r_pron, r_verbs]
 
 if __name__ == '__main__':
     only = [globals()[a] for a in sys.argv[1:]] or None
