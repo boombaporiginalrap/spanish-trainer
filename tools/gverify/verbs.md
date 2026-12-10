@@ -55,3 +55,19 @@ Added only what the PCIC lists: «Perdón / Perdona que te interrumpa» (Func B2
 is not in the PCIC (e.g. «me cuesta creer que», «mi consejo es que», «con que + subj.», «imaginemos que»,
 «no dudo de que» — PCIC B1 gives «No dudo que hace…» with the indicative). The 358 lines where spaCy and Stanza
 disagree on the mood also stay without a chip.
+
+## Subjunctive: parser disagreements (358 lines), settled by reading
+
+Every line where spaCy, Stanza and the verbecc tables did not agree on the subjunctive was read in context.
+Decisions are in `tools/gverify/subj_disagree.json` and used by r_subj and r_cmd.
+
+- 151 lines are real subjunctives and now go through the PCIC trigger logic
+  (e.g. «para que no se encoja», «exijo que me reubiquen», «los que vengan», «antes de que me arrepienta»).
+  Those without a PCIC trigger («depende de qué se priorice», «Me pone muy feliz que vengan») go to subj-unresolved and get no chip.
+- Negative commands («No me malinterprete», «no te creas», «no se atreva») get the PCIC B1 9.3 negative-imperative chip.
+- 207 lines are not subjunctives and get no subjunctive chip:
+  - affirmative usted imperatives with pronouns attached («dígame», «Cuídese», «tómese»)
+  - indicatives («Seguro que no se arrepiente», «reinicié», «eres»)
+  - nouns or pronouns («solares», «tuyo»)
+  - archaic «¡Habrase visto!»
+- Excluded: «Y que le duela todo…» is an indignant exclamation, not a PCIC wish use.

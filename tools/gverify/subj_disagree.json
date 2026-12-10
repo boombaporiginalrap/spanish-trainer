@@ -1,0 +1,48 @@
+{
+ "_about": "Manual decisions for the lines where spaCy, Stanza and the conjugation tables disagree on the subjunctive (REVIEW subj-disagree). Each was read in context. Forms listed under 'subjunctive' are real present/imperfect subjunctives in every line where they occur (incl. negative commands «no me malinterpretes», «no te creas», «no se atreva»); they go through the normal PCIC trigger logic. Everything else in that list was read and is NOT a subjunctive (indicative «se arrepiente», «reinicié», «eres»; nouns/pronouns «solares», «tuyo»; affirmative usted imperatives with enclitics «dígame», «Cuídese», «tómese», handled as commands; archaic «¡Habrase visto!») and gets no subjunctive chip.",
+ "subjunctive": {
+  "mientan": "mentir",
+  "mienta": "mentir",
+  "estrese": "estresar",
+  "vengan": "venir",
+  "arrepienta": "arrepentir",
+  "arrepintamos": "arrepentir",
+  "duela": "doler",
+  "priorice": "priorizar",
+  "malinterprete": "malinterpretar",
+  "malinterpretes": "malinterpretar",
+  "malinterpreten": "malinterpretar",
+  "enfríe": "enfriar",
+  "gobierne": "gobernar",
+  "vendan": "vender",
+  "venda": "vender",
+  "reubiquen": "reubicar",
+  "reversen": "reversar",
+  "encoja": "encoger",
+  "elija": "elegir",
+  "falle": "fallar",
+  "internen": "internar",
+  "sientas": "sentir",
+  "atreva": "atrever",
+  "creas": "creer",
+  "fuera": "ser"
+ },
+ "need_si_before": [
+  "fuera"
+ ],
+ "not_in": {
+  "duela": [
+   "que le duela todo",
+   "que te duela todo"
+  ]
+ },
+ "_not_in": "«¡Qué cara dura tiene! Y que le duela todo…»: an indignant exclamation (and to think that…), not one of the PCIC wish uses of «que» + subjunctive; no chip.",
+ "neg_cmd": {
+  "malinterprete": "usted",
+  "malinterpretes": "tú",
+  "malinterpreten": "ustedes",
+  "creas": "tú",
+  "atreva": "usted"
+ },
+ "_neg_cmd": "Forms the parsers disagree on that were read as negative commands at the start of a clause («No me malinterprete», «no te creas», «no se atreva»)."
+}

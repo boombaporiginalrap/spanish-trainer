@@ -660,6 +660,7 @@ def clause_initial(T, cs, j):
 
 
 COMMANDS = []  # (s, j) handed to the command rule
+DISAGREE = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'gverify', 'subj_disagree.json')))
 
 
 def coordinated(T, j, found):
@@ -699,11 +700,18 @@ def r_subj(s, T, prev_line):
                 STATS['not-subj-by-tables'] += 1   # the conjugation tables rule out the subjunctive
                 continue
             if not (moods and moods <= {'Sub', 'Imp'} and (t.pos() in ('VERB', 'AUX') or (t.pos() is None and L))):
-                REVIEW['subj-disagree'].append([s, t.text, votes, only_sub])
-                continue
-            # the tables allow only the subjunctive (or the identical imperative form): settled
-            STATS['subj-by-tables'] += 1
-            vm = (L, 'Sub')
+                # settled by reading every such line (gverify/subj_disagree.json)
+                dec = DISAGREE['subjunctive'].get(t.low)
+                if not dec or any(c in s.lower() for c in DISAGREE['not_in'].get(t.low, [])) or (t.low in DISAGREE['need_si_before'] and not any(T[y].low == 'si' for y in range(max(0, j - 3), j))):
+                    STATS['not-subj-by-reading'] += 1
+                    REVIEW['subj-disagree'].append([s, t.text, votes, only_sub])
+                    continue
+                STATS['subj-by-reading'] += 1
+                vm = (dec, 'Sub')
+            else:
+                # the tables allow only the subjunctive (or the identical imperative form): settled
+                STATS['subj-by-tables'] += 1
+                vm = (L, 'Sub')
         L = vm[0]
         tense = sub_tense(t, L)
         if {a[2] for a in analyses(t, L) if a[1] == 'Sub'} == {'Fut'}:

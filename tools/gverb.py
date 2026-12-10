@@ -3,7 +3,7 @@ verb + verb (perífrasis), hace + time.
 
 A verb form is used only when spaCy and Stanza agree on its mood (and tense) and verbecc lists the surface
 form under that mood / tense for the agreed lemma. Each template is one PCIC value (REFS)."""
-import re
+import json, os, re
 from gcore import analyses, lemma_agreed, conj, heads_agree
 
 REFS = {
@@ -293,8 +293,19 @@ def refl_se(cl, p, n):
     return bool(cl) and cl[0] == 'se' and (len(cl) == 1 or cl[1] not in ('lo', 'la', 'los', 'las')) and (p, n) not in (('3', 's'), ('3', 'p'))
 
 
+NEG_READ = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'gverify', 'subj_disagree.json')))['neg_cmd']
+
+
 def r_cmd(s, T, add, REVIEW, STATS):
     for j, t in enumerate(T):
+        if t.low in NEG_READ:
+            # parsers disagree; settled by reading (gverify/subj_disagree.json)
+            k = j - 1
+            while k >= 0 and T[k].low in CLIT:
+                k -= 1
+            if k >= 0 and T[k].low in NEG and clause_initial(T, k, OPENERS - {'que'}) and not (k > 0 and T[k - 1].low == 'que'):
+                add(s, 'cmd', f"{q(span(s, T, k, j))}: a negative command ({NEG_READ[t.low]}) always uses the present subjunctive form, with the pronouns before the verb (No te vayas).", 'cmd_neg')
+            continue
         if not t.isverb():
             continue
         low = t.low
