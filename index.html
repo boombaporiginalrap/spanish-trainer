@@ -474,8 +474,10 @@ function voiceOrder() {
   const li = v => { const i = langs.indexOf(v.lang.replace("_", "-").toLowerCase()); return i < 0 ? 99 : i; };
   // The voice gender the learner picked comes first; accent and quality only order voices of that gender.
   const auto = voices.slice().sort((a, b) => vGender(a) - vGender(b) || vSpain(a) - vSpain(b) || vQual(a) - vQual(b) || li(a) - li(b));
-  const first = [state.settings.voice && voices.find(v => v.voiceURI === state.settings.voice), ui.goodVoice && voices.find(v => v.voiceURI === ui.goodVoice)].filter(Boolean);
-  return [...new Set([...first, ...auto])];
+  const first = [state.settings.voice && voices.find(v => v.voiceURI === state.settings.voice), ui.goodVoice && voices.find(v => v.voiceURI === ui.goodVoice && !vGender(v))].filter(Boolean);
+  const uniq = [...new Set([...first, ...auto])], same = uniq.filter(v => !vGender(v));
+  // a voice of the chosen gender gets a second try before any voice of the other gender
+  return [...same, ...same.filter(v => /google/i.test(v.name)), ...uniq.filter(v => vGender(v))];
 }
 function pickVoice() { return voiceOrder()[0] || null; }
 const speechText = t => t.replace(/\s*\.\.\.\s*,?/g, ", ").replace(/—/g, " ").replace(/,\s*([?.!])/g, "$1").trim();
@@ -490,6 +492,11 @@ function speak(text) {
   const tryVoice = i => {
     if (settled || my !== speakToken) return;
     if (i >= Math.max(order.length, 1)) { ui.preferClaudeVoice = !!ttsCap; fallback("no-start"); return; }
+    const v0 = order[i];
+    if (v0 && vGender(v0) && i > 0 && !vGender(order[i - 1]) && !ui.voiceWarned) {
+      ui.voiceWarned = true;
+      toast(`The ${state.settings.voiceGender === "f" ? "female" : "male"} voice didn't start in this browser, so a ${state.settings.voiceGender === "f" ? "male" : "female"} voice is playing instead. Settings › Voice lists the voices this browser has.`);
+    }
     let started = false, moved = false;
     const next = () => { if (moved || started) return; moved = true; try { synth.cancel(); } catch (e) {} setTimeout(() => tryVoice(i + 1), 80); };
     try {
@@ -1088,6 +1095,7 @@ function viewPrefs() {
   <section class="card"><h3>Voice</h3>
     <div class="seg"><button class="${s.voiceGender !== "f" ? "on" : ""}" data-act="p-voicegender" data-v="m">Male voice</button><button class="${s.voiceGender === "f" ? "on" : ""}" data-act="p-voicegender" data-v="f">Female voice</button></div>
     <p class="small muted">${(() => { const m = voices.filter(v => MALE_VOICE.test(v.name)), nat = m.filter(v => vQual(v) === 0); if (s.voiceGender === "f") { const f = voices.filter(v => !MALE_VOICE.test(v.name)); return f.length ? `Female voice: ${esc(pickVoice() ? pickVoice().name : "")}` : "This browser has no female Spanish voice. Open the app in Microsoft Edge or Safari for natural female voices."; } return nat.length ? `Male voice: ${esc(pickVoice() ? pickVoice().name : "")}` : m.length ? "This browser's only male Spanish voices are its old robotic ones. For a natural male voice, open the app in Microsoft Edge (Windows/Mac) or Safari (iPhone/Mac): Edge has free natural male voices, including Puerto Rican and Dominican ones." : "This browser has no male Spanish voice. Open the app in Microsoft Edge for natural male voices."; })()}</p>
+    <p class="small muted">Spanish voices in this browser: ${voices.length ? voices.map(v => `${esc(v.name)} (${MALE_VOICE.test(v.name) ? "male" : "female"})`).join(" · ") : "none found"}</p>
     <label for="p-voice" class="small muted">Specific voice (optional)</label><select id="p-voice">${voiceOpts}</select>
     <label for="p-rate" class="spread"><span>Speed</span><b class="num" id="p-rate-v">${s.rate.toFixed(2)}×</b></label>
     <input type="range" id="p-rate" min="0.6" max="1.3" step="0.05" value="${s.rate}">
@@ -2566,7 +2574,7 @@ const ACT = {
   },
   "mix-stop"() { clearTimers(); ui.mix.phase = "done"; render(); },
   "mix-done"() { state.mixCount++; markActivity(); save(); ui.mix = null; toast("Saved. Here's a new prompt."); render(); },
-  "p-voicegender"(el) { state.settings.voiceGender = el.dataset.v; state.settings.voice = ""; ui.goodVoice = null; save(); render(); speak("Depende de cómo lo mires."); },
+  "p-voicegender"(el) { state.settings.voiceGender = el.dataset.v; state.settings.voice = ""; ui.goodVoice = null; ui.voiceWarned = false; save(); render(); speak("Depende de cómo lo mires."); },
   "p-set"(el) { state.settings[el.dataset.k] = el.dataset.v; save(); render(); },
   async export() {
     const data = JSON.stringify(state, null, 1), filename = "spanish-trainer-progress-" + today() + ".json";
