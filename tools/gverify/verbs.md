@@ -24,3 +24,13 @@ verb (lemma, mood, tense) and verbecc has the form. Samples of every kind were r
 Left without a chip (review lists): imperfect not classifiable 1,052; deber + ser/estar 26; «no te hubiera molestado» 10.
 
 Notes rewritten in index.html with PCIC examples; removed non-PCIC items (terminar de; llevar + time without a gerund).
+
+# ser / estar (tools/gse.py) and por / para (tools/gpp.py)
+
+Only the PCIC 12.1 copulative uses and the PCIC-listed por / para uses get chips; each template cites its item (REFS).
+Fixes after reading samples: Stanza makes ser + preposition the root, so ser de / por / para / en are matched by
+pattern; «estar en su lugar», «está en su casa» (welcome), «a medio camino», «no es por nada», «aunque sea por las
+noches», «es para tirarse de los pelos», «es conocida por», «ya no estamos para…» excluded; ser + participle only
+with an agent (por …). por / para: «por ciento» = per; agent only after a participle that is not a feeling
+(«preocupado por»); «Para mí, …» only when an opinion follows; «para el próximo inquilino» is not a time.
+Notes rewritten from the PCIC; meaning-change adjectives limited to the PCIC's listo, verde.

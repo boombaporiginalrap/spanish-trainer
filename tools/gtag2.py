@@ -800,13 +800,28 @@ def r_pron(s, T, prev):
 
 
 import gverb
+import gse
+import gpp
+import gmisc
 
 
 def r_verbs(s, T, prev):
     gverb.r_verbs(s, T, prev, add, REVIEW, STATS)
 
 
-RULES = [r_subj, r_pron, r_verbs]
+def r_se(s, T, prev):
+    gse.r_serestar(s, T, prev, add, REVIEW, STATS)
+
+
+def r_pp(s, T, prev):
+    gpp.r_porpara(s, T, prev, add, REVIEW, STATS)
+
+
+def r_misc(s, T, prev):
+    gmisc.r_misc(s, T, prev, add, REVIEW, STATS)
+
+
+RULES = [r_subj, r_pron, r_verbs, r_se, r_pp, r_misc]
 
 if __name__ == '__main__':
     only = [globals()[a] for a in sys.argv[1:]] or None
