@@ -1,2 +1,4 @@
 node_modules/
 spanish-trainer-backup.zip
+__pycache__/
+verbecc.log
