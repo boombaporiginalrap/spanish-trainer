@@ -47,6 +47,25 @@ IRR = {'mejor': 'better', 'peor': 'worse', 'mayor': 'older / bigger', 'menor': '
        'mejores': 'better', 'peores': 'worse', 'mayores': 'older / bigger', 'menores': 'younger / smaller'}
 
 
+CHANGE = {'acabar', 'terminar', 'torcer', 'abrir', 'cerrar', 'mover', 'llenar', 'vaciar', 'apagar', 'encender', 'quemar',
+          'secar', 'mojar', 'ensuciar', 'enfriar', 'calentar', 'salir', 'mejorar', 'empeorar', 'complicar', 'arreglar',
+          'resolver', 'cancelar', 'retrasar', 'atrasar', 'adelantar', 'llevar', 'convertir', 'hundir', 'derrumbar', 'caer',
+          'parar', 'detener', 'cortar', 'borrar', 'pasar', 'colgar', 'trabar', 'bloquear', 'descomponer', 'dañar', 'estropear',
+          'agotar', 'acumular', 'extender', 'reducir', 'aumentar', 'notar', 'ver', 'oír', 'escuchar'}
+
+
+SE_V = {'vender', 'alquilar', 'hablar', 'necesitar', 'buscar', 'comer', 'vivir', 'trabajar', 'decir', 'usar', 'utilizar',
+        'permitir', 'prohibir', 'aceptar', 'admitir', 'recomendar', 'ofrecer', 'pagar', 'cobrar', 'entregar', 'servir',
+        'preparar', 'escribir', 'pronunciar', 'saber', 'esperar', 'entender', 'requerir', 'exigir', 'solicitar', 'dormir',
+        'llegar', 'respirar', 'tratar', 'considerar', 'calcular', 'construir', 'cocinar', 'beber', 'tomar', 'aprender',
+        'enseñar', 'celebrar', 'acostumbrar', 'regalar', 'reservar', 'reciclar', 'cultivar', 'producir', 'fabricar'}
+
+
+def clause_cmd(T, j):
+    """«no se crea…», «siéntese»: the se belongs to a command"""
+    return T[j + 1].feat('Mood') in ('Imp', 'Sub') and (j == 0 or T[j - 1].low in ('no', ',', '.', '¡', '¿'))
+
+
 def q(w):
     return '«' + w + '»'
 
@@ -79,7 +98,7 @@ def r_misc(s, T, prev, add, REVIEW, STATS):
                         add(s, 'pers-a', f"«{span(s, T, v, k)}»: when the direct object is a person, Spanish puts «a» before it (Hoy he visto a Almudena en el cine). Things take no «a».", 'pa_pers')
             continue
         # ---------------- lo + adjective / lo de / lo que / lo + adj + que
-        if w == 'lo' and nx is not None and t.sp_pos == 'DET' and t.st and t.st[0]['upos'] == 'DET':
+        if w == 'lo' and nx is not None and not nx.isverb() and nx.low not in ('me', 'te', 'se', 'le', 'nos', 'les', 'lo', 'la') and not (j > 0 and T[j - 1].low in ('se', 'me', 'te', 'nos')):
             if nx.low == 'que':
                 add(s, 'lo-neut', f"«lo que» = what / the thing that (not in a question) (Lo que dices es una tontería).", 'lo_que')
             elif nx.low == 'de':
@@ -89,7 +108,7 @@ def r_misc(s, T, prev, add, REVIEW, STATS):
                 while k < n and (T[k].low in ('más', 'menos', 'muy', 'tan') or T[k].pos() == 'ADV' and k == j + 1 and T[k + 1:k + 2] and T[k + 1].pos() == 'ADJ'):
                     k += 1
                 if k < n and T[k].pos() in ('ADJ', 'ADV') or k < n and T[k].low in ('mejor', 'peor'):
-                    if k + 1 < n and T[k + 1].low == 'que' and T[k].low not in ('mejor', 'peor', 'mismo') and not (j > 0 and T[j - 1].low in ('a', 'por')):
+                    if k + 1 < n and T[k + 1].low == 'que' and T[k].low not in ('mejor', 'peor', 'mismo', 'único', 'máximo', 'mínimo', 'primero', 'último', 'poco', 'mucho', 'demás', 'suficiente', 'necesario', 'menos', 'más', 'normal', 'bueno', 'malo', 'importante', 'principal', 'raro', 'curioso', 'interesante', 'triste', 'peor') and not (j > 0 and T[j - 1].low in ('a', 'por')):
                         add(s, 'lo-neut', f"{q(span(s, T, j, k + 1))} … = how …: lo + adjective / adverb + que (Lo mal que cantó).", 'lo_cuanto')
                     elif not (j > 0 and T[j - 1].low in ('a', 'por', 'de')) and T[k].low not in ('mismo',):
                         add(s, 'lo-neut', f"{q(span(s, T, j, k))} = the … thing / part: lo + adjective, with no noun (lo interesante, lo mejor, lo peor).", 'lo_adj')
@@ -104,7 +123,7 @@ def r_misc(s, T, prev, add, REVIEW, STATS):
             elif w == 'que' and p in ('el', 'la', 'los', 'las') and (j == 1 or T[j - 2].text in ('.', ',', ';', '¿', '¡', ':', '—') or pp in ('y', 'pero', 'que', 'es', 'son', 'fue', 'era')) and T[j - 1].sp_pos in ('DET', 'PRON'):
                 if j + 1 < n and T[j + 1].isverb():
                     add(s, 'rel', f"{q(span(s, T, j - 1, j))} with no noun before it = the one who / the one that (El que asistió ayer a la cena fue el menos indicado).", 'rel_sin')
-            elif w in ('quien', 'quienes') and p in ('a', 'con', 'de', 'en', 'para', 'por') and j > 1 and T[j - 2].pos() in ('NOUN', 'PRON', 'PROPN'):
+            elif w in ('quien', 'quienes') and p in ('a', 'con', 'de', 'en', 'para', 'por') and j > 1 and (T[j - 2].low in PERSON_N or T[j - 2].low in ('alguien', 'nadie', 'persona', 'personas') or T[j - 2].pos() == 'PROPN'):
                 add(s, 'rel', f"{q(span(s, T, j - 1, j))}: quien refers back to a person, here after a preposition (el chico a quien saludaste).", 'rel_quien')
             elif w == 'que' and p == ',' and j > 1 and T[j - 2].pos() in ('NOUN', 'PROPN', 'PRON') and both_dep(T[j]) is not None and j + 1 < n and T[j + 1].isverb():
                 # explicativa: relative clause between commas adding information
@@ -129,6 +148,8 @@ def r_misc(s, T, prev, add, REVIEW, STATS):
             for k in range(j + 1, min(n, j + 5)):
                 if T[k].text in (',', '.', ';', '?', '!'):
                     break
+                if T[k].low in ('lo', 'remedio', 'nada', 'nadie') or T[k].low == 'de' and k > j + 1:
+                    break
                 if T[k].low == 'que' and T[k].sp_pos in ('SCONJ', 'CCONJ') and T[k].st and T[k].st[0]['upos'] in ('SCONJ', 'CCONJ') and T[j + 1].pos() in ('ADJ', 'ADV', 'NOUN', 'DET') and not (j > 0 and T[j - 1].low in ('lo', 'no', 'nada')):
                     add(s, 'comp', f"«{w} … que» = {'more' if w == 'más' else 'less'} … than (más… que, menos… que).", 'cmp_mas')
                     break
@@ -141,6 +162,8 @@ def r_misc(s, T, prev, add, REVIEW, STATS):
             continue
         if w == 'tan' and j + 2 < n:
             for k in range(j + 2, min(n, j + 5)):
+                if T[k].low == 'de':
+                    break
                 if T[k].low == 'como' and T[j + 1].pos() in ('ADJ', 'ADV'):
                     add(s, 'comp', f"«tan … como» = as … as (tan… como).", 'cmp_tan')
                     break
@@ -148,7 +171,7 @@ def r_misc(s, T, prev, add, REVIEW, STATS):
         if w == 'igual' and nx is not None and nx.low == 'de' and j + 2 < n and T[j + 2].pos() == 'ADJ':
             add(s, 'comp', f"{q(span(s, T, j, j + 2))} = just as …, equally … (igual de).", 'cmp_tan')
             continue
-        if w in IRR and t.pos() == 'ADJ' and nx is not None and nx.low == 'que' and not (j > 0 and T[j - 1].low in ('lo', 'el', 'la', 'los', 'las')):
+        if w in IRR and t.pos() in ('ADJ', 'ADV') and nx is not None and nx.low == 'que' and not (j + 2 < n and T[j + 2].isverb()) and not (w.startswith(('mayor', 'menor')) and j > 0 and T[j - 1].pos() == 'NOUN') and not (j > 0 and (T[j - 1].low in ('lo', 'el', 'la', 'los', 'las') or lemma_agreed(T[j - 1]) == 'ser')):
             add(s, 'comp', f"{q(t.text)} = {IRR[w]}: an irregular comparative (mejor, peor, mayor, menor) + que = than.", 'cmp_irr')
             continue
         if w in ('el', 'la', 'los', 'las') and nx is not None and nx.low in ('más', 'menos') and j + 3 < n and T[j + 2].pos() == 'ADJ' and T[j + 3].low in ('de', 'del'):
@@ -164,7 +187,7 @@ def r_misc(s, T, prev, add, REVIEW, STATS):
         if w == 'se' and nx is not None and nx.isverb() and nx.feat('Person') == '3' and nx.feat('VerbForm') == 'Fin':
             v = j + 1
             L = lemma_agreed(nx)
-            if not L or L in ('ir', 'quedar', 'poner', 'sentir', 'llamar', 'dar', 'tratar', 'parecer', 'encontrar', 'volver', 'hacer', 'casar', 'morir', 'acordar', 'preocupar', 'enojar', 'caer', 'romper', 'perder', 'olvidar', 'notar'):
+            if not L or L in CHANGE or L in ('ir', 'quedar', 'poner', 'sentir', 'llamar', 'dar', 'tratar', 'parecer', 'encontrar', 'volver', 'hacer', 'casar', 'morir', 'acordar', 'preocupar', 'enojar', 'caer', 'romper', 'perder', 'olvidar', 'notar'):
                 continue
             subj = [x for x in T if x.sp_head == v and x.sp_dep.startswith('nsubj') and x.st and x.st[0]['dep'].startswith('nsubj') and x.st[0].get('head_tok') == v]
             any_subj = [x for x in T if (x.sp_head == v and x.sp_dep.startswith('nsubj')) or (x.st and x.st[0]['dep'].startswith('nsubj') and x.st[0].get('head_tok') == v)]
@@ -172,7 +195,8 @@ def r_misc(s, T, prev, add, REVIEW, STATS):
                 continue
             # the se must be the impersonal / passive marker in Stanza (expl:pv / expl:impers / expl:pass) and no subject that is a person
             st = t.st[0]['dep'] if t.st else ''
-            if st in ('expl:impers', 'expl:pass') and not [x for x in any_subj if x.pos() in ('PROPN', 'PRON') or x.low in PERSON_N]:
+            modal = L in ('poder', 'deber', 'soler', 'necesitar') and j + 2 < n and T[j + 2].feat('VerbForm') == 'Inf'
+            if (modal or L in SE_V) and st in ('expl:impers', 'expl:pass', 'expl:pv', 'expl') and not [x for x in any_subj if x.pos() in ('PROPN', 'PRON') or x.low in PERSON_N] and not clause_cmd(T, j):
                 add(s, 'se-one', f"{q(span(s, T, j, v))}: «se» + verb with no one named as doing it = people in general / it is done (En este restaurante se come muy bien. Se venden pisos).", 'se_imp')
             continue
         # ---------------- article

@@ -34,3 +34,14 @@ noches», «es para tirarse de los pelos», «es conocida por», «ya no estamos
 with an agent (por …). por / para: «por ciento» = per; agent only after a participle that is not a feeling
 («preocupado por»); «Para mí, …» only when an opinion follows; «para el próximo inquilino» is not a time.
 Notes rewritten from the PCIC; meaning-change adjectives limited to the PCIC's listo, verde.
+
+# personal a, lo, relatives, preposition + infinitive, comparisons, impersonal se, article (tools/gmisc.py)
+
+PCIC items only (REFS in gmisc.py). Fixes after reading samples: «lo único / máximo / mínimo que» are not «how»
+(lo + adj + que); «no me queda más remedio que», «más fácil de lo que» are not «más … que»; «es mejor que + clause»
+and «gente mayor que vive…» are not comparatives; «tan amable de» is not «tan … como»; «de quien lo llenó» has no
+antecedent; impersonal se limited to se + modal + infinitive or a listed transitive verb, not commands («no se
+crea») or change-of-state verbs («se acaba el mundo», «se tuercen»).
+Dropped (no PCIC basis): the verb + se note (cansar / cansarse; meaning-change list) and its chips;
+pets with personal a; «sin + infinitive» kept only under PCIC B2 «sin tú querer»; article chips reduced to the three
+PCIC rules (gustar + article, hay without el / la, body parts).

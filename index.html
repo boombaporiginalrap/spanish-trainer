@@ -226,7 +226,7 @@ input[type=range] { width: 100%; accent-color: var(--accent); min-height: 44px; 
 <script src="content/hwfix.js"></script>
 <script src="content/exact.js"></script>
 <script src="content/usted.js?v=dba33365"></script>
-<script src="content/gtags.js?v=ded0eb19"></script>
+<script src="content/gtags.js?v=441aeade"></script>
 <!-- b2 -->
 <script src="b2/b2-lib.js"></script>
 <!-- B2 -->
@@ -2100,11 +2100,11 @@ function viewPlace(n) {
 
 /* Grammar notes: short rules of thumb for questions learners ask (user notes, Nov 30 2026). */
 const NOTES = [
- { id: "se-one", s: "se = one", h: "«se» with no person = «one»", b: [
-   ["Se habla español.", "One speaks Spanish. (= Spanish is spoken here.)"],
-   ["Se entrega con el tanque lleno.", "One delivers with the tank full. (= It's returned with a full tank.)"],
-   ["¿Se puede pagar con tarjeta?", "Can one pay with card? (= Can I pay by card?)"]],
-   t: "When «se» + verb has no clear person doing the action, read it as «one». The literal English in this app does that; natural English uses «you», «they» or the passive." },
+ { id: "se-one", s: "se = one", h: "«se» with no person: Se venden pisos", b: [
+   ["En este restaurante se come muy bien.", "In this restaurant one eats very well. (= The food here is very good.)"],
+   ["Se venden pisos.", "Flats are sold. (= Flats for sale.)"],
+   ["¿Se puede pagar con tarjeta?", "Can one pay by card? (= Can I pay by card?)"]],
+   t: "«se» + a verb with nobody named as doing it (PCIC: impersonal and passive se) means people in general, or that something is done: En este restaurante se come muy bien. Se venden pisos (the verb agrees with the thing: se vende piso / se venden pisos). The literal English in this app reads it as «one»; natural English uses «you», «they» or the passive." },
  { id: "le-to", s: "le = to / for", h: "«le»: the person who receives or is affected", b: [
    ["Le di el dinero.", "To him/her I gave the money. (= I gave him/her the money.)"],
    ["Le di el dinero a Ana.", "To her I gave the money to Ana. (= I gave Ana the money.)"],
@@ -2128,16 +2128,11 @@ const NOTES = [
    ["Te traje unas flores. · Te las traje.", "To you I brought some flowers. · To you them I brought. (tú)"],
    ["Le traje unas flores. · Se las traje.", "To you/him I brought some flowers. · To you/him them I brought. (usted, or about someone)"]],
    t: "Before lo, la, los or las, «le» and «les» turn into «se»: le doy el libro → se lo doy. The person can be named as well: se lo di a Juan. Once the thing is a pronoun (lo, la…), the person's pronoun has to be there too: «se lo di a Juan», not «lo di a Juan»." },
- { id: "verb-se", s: "verb + se", h: "cansarlo or cansarse? (verb, or verb + se)", b: [
-   ["No lo quiero cansar.", "Not him/you I want to tire. (= I don't want to tire him / tire you out.) A woman: No la quiero cansar."],
-   ["No quiero cansarme.", "I don't want to tire myself. (= I don't want to get tired.)"]],
-   t: "cansar a alguien = to tire someone (lo, la, te). cansarse = to get tired yourself, and the pronoun matches who gets tired: me canso, te cansas, se cansa. After «quiero», the one who would get tired is «I», so it's «cansarme», never «quiero cansarse». Many verbs work this way, and some change meaning with se: ir = to go, irse = to leave; quedar = to arrange to meet / to be left, quedarse = to stay; dormir = to sleep, dormirse = to fall asleep; llamar = to call, llamarse = to be named; acordar = to agree, acordarse = to remember; parecer = to seem, parecerse a = to look like; poner = to put, ponerse = to put on / to become." },
  { id: "article", s: "article", h: "el / la, or no article?", b: [
-   ["Mi tarjeta ya incluye seguro.", "My card already includes insurance. (insurance in general, as a kind)"],
-   ["Mi tarjeta ya incluye el seguro.", "My card already includes the insurance. (a specific insurance, like the one the agent just offered)"],
-   ["Lo entrego con el tanque lleno.", "It I deliver with the tank full. (the tank of this car)"],
-   ["El seguro es caro.", "The insurance is expensive. (= Insurance is expensive.)"]],
-   t: "Use el/la for a specific thing both people know (this car's tank, the insurance just mentioned). Leave it out for an unspecified amount or kind after tener, incluir, hay, necesitar, querer, buscar: tiene seguro, hay agua, necesito ayuda. Both «incluye seguro» and «incluye el seguro» are correct; they just mean slightly different things. For general statements, Spanish uses the article where English doesn't: el seguro es caro, me gusta el café." },
+   ["Me gusta la paella.", "I like paella. (gustar: the thing liked takes el / la)"],
+   ["Hay árboles en la plaza. · No hay leche.", "There are trees in the square. · There's no milk. (hay: no el / la)"],
+   ["Me duele la cabeza.", "My head hurts. (body parts: el / la, not mi)"]],
+   t: "Three rules from the Instituto Cervantes curriculum (PCIC). With gustar, encantar, apetecer, the thing liked takes the article even when it's general: Me gusta la paella (never *Me gusta paella). «Hay» never takes el / la: hay + a noun with no article or with un / una (Hay árboles en la plaza. No hay leche en la nevera); for a specific thing use estar (Ahí está la mesa). Parts of the body take el / la rather than mi / tu: Me duele la cabeza." },
  { id: "imp-pret", s: "imperfect / preterite", h: "Imperfect or preterite? (era / fue, iba / fui)", b: [
    ["Mi madre era alta. Era invierno.", "My mother was tall. It was winter. (description)"],
    ["Iba todos los días al colegio.", "I went to school every day. (a habit)"],
@@ -2231,34 +2226,34 @@ const NOTES = [
    ["Estará listo para el otoño. · Vendrá a casa por Navidad.", "It will be ready by autumn. · He'll come home around Christmas."],
    ["Está hablando por teléfono. · El autobús pasa por el centro.", "He's talking on the phone. · The bus goes through the center."]],
    t: "These are the uses listed by the Instituto Cervantes (PCIC). Para: the purpose, para + infinitive = (in order) to (Estudio español para trabajar); who something is for (Tenemos entradas para todos); whose opinion (Para mí, viajar en tren es más cómodo); a date or deadline (Estará listo para el otoño); what something is used for (La cuchara sirve para comer); «for» = considering (Está muy alto para su edad); and, in Latin America, telling the time (Son veinte para las diez). Por: the reason or cause (Trabajo por dinero. Lo hizo así por no saber otra manera), so also gracias por, perdón por; part of the day or a rough time (por la mañana, por Navidad); a route, through / along (El autobús no pasa por el centro. Había gente por todas partes); a means (por teléfono, por Internet); an exchange (cambiar euros por pesos); per (kilómetros por hora, el veinte por ciento); and who did it in a passive (firmado por el encargado). Fixed phrases: por eso, por suerte, por supuesto, por cierto, por si acaso, por el momento, por último." },
- { id: "pers-a", s: "personal a", h: "Personal «a»: Visité a mi abuela", b: [
-   ["Visité a mi abuela.", "I visited (a) my grandmother."],
-   ["¿Conoces a Ana? · Busco a alguien.", "Do you know (a) Ana? · I'm looking for (a) someone."],
-   ["Busco un taxi.", "I'm looking for a taxi. (a thing: no a)"]],
-   t: "When the direct object is a specific person (or a pet), Spanish puts «a» before it: veo a Juan, llamo a mi mamá, quiero a mis hijos, no conozco a nadie. English has no word there. Things don't take it: veo la casa. With tener it's usually left out (tengo dos hermanos), but it appears for a specific person you have with you (aquí tienes a alguien)." },
+ { id: "pers-a", s: "personal a", h: "Personal «a»: He visto a Almudena", b: [
+   ["Hoy he visto a Almudena en el cine.", "Today I have seen (a) Almudena at the cinema."],
+   ["No conozco a nadie.", "I don't know (a) anyone."],
+   ["Tengo dos hermanos.", "I have two brothers. (tener: no a)"]],
+   t: "When the direct object is a person, Spanish puts «a» before it (PCIC): Hoy he visto a Almudena en el cine; llamo a mi mamá; no conozco a nadie. English has no word there. Things take no «a»: veo la casa. With tener it's left out: Tengo dos hermanos." },
  { id: "lo-neut", s: "lo bueno, lo que", h: "lo + adjective, lo que, lo de", b: [
-   ["Lo bueno es que ya llegó.", "The good (thing) is that he already arrived."],
-   ["No entiendo lo que dices.", "I don't understand what you're saying."],
-   ["No sabes lo difícil que es.", "You don't know how difficult it is."],
+   ["Lo mejor es que ya llegó.", "The best (thing) is that he already arrived."],
+   ["Lo que dices es una tontería.", "What you're saying is nonsense."],
+   ["¡Lo mal que cantó!", "How badly he sang!"],
    ["¿Y lo de ayer?", "And the thing of yesterday? (= And what happened yesterday?)"]],
-   t: "«lo» with no noun turns an adjective into an idea: lo bueno (the good thing), lo mejor (the best thing), lo más importante (the most important thing). «lo que» = what / the thing that, when it's not a question (in a question: qué). «lo + adjective + que» = how: lo rápido que corre (how fast he runs). «lo de» = the matter of / the thing about. «a lo mejor» = maybe." },
+   t: "«lo» with no noun (PCIC): lo + adjective = the … thing or part (lo interesante, lo mejor, lo peor); lo de = the matter of, the thing about (lo de ayer); lo que = what, the thing that, when it's not a question (Lo que dices es una tontería); lo + adjective / adverb + que = how … (Lo mal que cantó)." },
  { id: "periph", s: "verb + verb", h: "Verb + verb: ir a, acabar de, volver a, llevar…", b: [
    ["Voy a llamar. · Acabo de llamar.", "I'm going to call. · I just called."],
    ["Volví a llamar. · Dejé de llamar.", "I called again. · I stopped calling."],
    ["Llevo un año trabajando en esta empresa.", "I've been working at this company for a year."],
    ["Sigo yendo al gimnasio. · Suelo llegar temprano.", "I still go to the gym. · I usually arrive early."]],
    t: "These verb + verb combinations (perífrasis) are the ones in the Instituto Cervantes curriculum (PCIC). + infinitive: ir a = going to; acabar de = just did; empezar / comenzar a, ponerse a = start; echar(se) a, romper a = suddenly start; volver a = again; dejar de = stop; tener que = have to; hay que = it is necessary to (no specific person); deber = must / should; deber de = must (a guess); haber de = have to (formal); soler = usually; llegar a = get to, come to; acabar por = end up; tardar en = take (time) to; venir a = roughly, more or less (Viene a ser…); estar a punto de = about to. + gerund (-ando / -iendo): estar = in progress; seguir / continuar = still, keep; llevar + time = have been …ing for; ir = gradually; venir = have been …ing up to now; andar = going around …ing; terminar / acabar = end up …ing." },
- { id: "rel", s: "el que, quien", h: "Relatives: que, quien, el que, donde, cuyo", b: [
-   ["La persona con la que hablé.", "The person with the that I spoke. (= The person I spoke with.)"],
-   ["El que llegue primero, gana.", "The one who arrives first wins."],
-   ["Es alguien en quien confío.", "It's someone in whom I trust."],
-   ["El pueblo donde nací.", "The town where I was born."]],
-   t: "«que» is the everyday link (the one English often drops: la persona que conocí). After a preposition, Spanish adds the article: con el que, de la que, en los que (or el cual, more formal), or uses quien for people. Spanish never ends a sentence with a preposition: «the person I spoke with» = la persona con la que hablé. «El / la que» with no noun = the one who. «donde» = where; «cuyo» = whose, and it agrees with the thing owned (cuya casa)." },
- { id: "prep-inf", s: "sin + -ar", h: "Preposition + infinitive (sin pensar, al llegar)", b: [
-   ["Se fue sin decir nada.", "He left without saying anything."],
-   ["Antes de salir, llámame.", "Before leaving, call me."],
-   ["Al llegar, vi el problema.", "On arriving, I saw the problem. (= When I arrived…)"]],
-   t: "After a preposition, Spanish uses the infinitive (-ar, -er, -ir) where English uses -ing: sin pensar, antes de comer, después de cenar, en vez de quejarse, además de ser. «al + infinitive» = when / as soon as: al entrar (when I came in)." },
+ { id: "rel", s: "el que, quien", h: "Relatives: que, el que, quien, donde", b: [
+   ["la casa de la que te hablé", "the house of the that I told you (= the house I told you about)"],
+   ["El que asistió ayer a la cena…", "The one who attended the dinner yesterday…"],
+   ["el chico a quien saludaste", "the boy whom you greeted"],
+   ["Esa chica, que es mi vecina, es muy simpática.", "That girl, who is my neighbor, is very nice."]],
+   t: "«que» is the everyday link (El libro que lee es muy interesante); English often drops it, Spanish never does. After a preposition, use el / la / los / las que, agreeing with the noun (la casa de la que te hablé; el lápiz con el que escribo), or quien for a person (el chico a quien saludaste). So Spanish never ends a sentence with a preposition. With no noun before it, el que / la que / quien = the one who (El que asistió ayer a la cena fue el menos indicado). Between commas, a relative clause adds extra information (Esa chica, que es mi vecina, es muy simpática). donde = where (Allí es donde voy)." },
+ { id: "prep-inf", s: "al + -ar", h: "Preposition + infinitive (antes de salir, al llegar)", b: [
+   ["Me lavo los dientes antes de acostarme.", "I brush my teeth before going to bed."],
+   ["A veces doy un paseo después de cenar.", "Sometimes I go for a walk after having dinner."],
+   ["Al llegar, lo vi.", "On arriving, I saw him. (= When I arrived, I saw him.)"]],
+   t: "After a preposition, Spanish uses the infinitive (-ar, -er, -ir) where English uses -ing: antes de acostarme, después de cenar, sin querer. «al + infinitive» = when / on …ing: Al llegar, lo vi (= Cuando llegué, lo vi)." },
  { id: "hace", s: "hace + time", h: "hace, desde hace, hace … que", b: [
    ["Ha llegado hace cinco minutos.", "He arrived five minutes ago."],
    ["Estudio español desde hace dos meses.", "I've been studying Spanish for two months."],
@@ -2268,9 +2263,9 @@ const NOTES = [
  { id: "comp", s: "comparisons", h: "Comparisons: más … que, tan … como, -ísimo", b: [
    ["Es más caro que el otro.", "It's more expensive than the other."],
    ["No es tan difícil como parece.", "It's not as difficult as it seems."],
-   ["Es mejor que nada. · Ganó más de lo que esperaba.", "It's better than nothing. · He earned more than he expected."],
+   ["No cuesta más de 20 euros. · Sabe más de lo que esperaba.", "It doesn't cost more than 20 euros. · He knows more than I expected."],
    ["Cuanto más practico, mejor hablo. · Está buenísimo.", "The more I practice, the better I speak. · It's really good."]],
-   t: "más / menos + adjective, noun or adverb + que = more / less … than. tan + adjective + como = as … as; tanto/a/os/as + noun + como = as much / many … as. Irregular: mejor, peor, mayor (older), menor (younger). Before a number use de: más de diez. Before a whole clause use de lo que: más de lo que pensaba. cuanto más…, más… = the more…, the more…. -ísimo = very: carísimo, buenísimo." }
+   t: "From the PCIC: más / menos … que = more / less … than; tan … como = as … as; igual de = just as. Irregular: mejor, peor, mayor, menor. Before a number use de: No cuesta más de 20 euros; before a whole clause use de lo que: Es más guapo de lo que me dijiste. el más / menos … de = the most / least … in / of. cuanto más / menos …, más / menos … = the more / less …, the more / less …. -ísimo = very: guapísimo, buenísimo." },
 ];
 function viewNotes(open) {
   return `<div class="topbar spread"><a href="#home">‹ Home</a>${open ? `<button class="ghost" data-act="go-back">‹ Back to the phrase</button>` : ""}</div>
