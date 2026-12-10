@@ -35,6 +35,7 @@ SUBJ_VERBS = {
     # (pedir, rogar); Func B1 «¿Me dejas…? + que + pres. subj.», «Intenta que hable tu madre con él»;
     # Func B2 4.6 «Te he dicho que + pres. subj.» (repeating an order)
     'pedir': ('subj-wish', 'B2', 'Gram 15.1.2', 'verbos de influencia (aconsejar, sugerir, pedir...)'),
+    'pretender': ('subj-wish', 'C2', 'Func 1.4', 'No pretenderás que me crea que no has fumado en toda la semana, ¿verdad?'),
     'aconsejar': ('subj-wish', 'B2', 'Gram 15.1.2', 'verbos de influencia (aconsejar, sugerir, pedir...)'),
     'sugerir': ('subj-wish', 'B2', 'Gram 15.1.2', 'verbos de influencia (aconsejar, sugerir, pedir...)'),
     'recomendar': ('subj-wish', 'B2', 'Gram 15.1.2', 'verbos de influencia (category member)'),
@@ -232,6 +233,7 @@ SUBJ_NOUNS = {
     'duda': ('C1', 'Gram 10.2', 'El temor de que te vayas. (category member)'),
     'dudas': ('C1', 'Gram 10.2', 'El temor de que te vayas. (category member)'),
     'idea': ('C1', 'Gram 15.3.5', 'Lo hice con idea de que él lo viese.'),
+    'hecho': ('C1', 'Func 2.7', '¿Ve con buenos ojos el hecho de que se flexibilice la legislación sobre este asunto?'),
 
 }
 SUBJ_JUDGE_NEG = {  # only when negated: Func B1 2.x «No, no es verdad / cierto / claro / evidente que + pres. subj.»
@@ -239,7 +241,7 @@ SUBJ_JUDGE_NEG = {  # only when negated: Func B1 2.x «No, no es verdad / cierto
     'cierto': ('B1', 'Func 2.10', 'No es cierto que me vaya de vacaciones en noviembre.'),
     'claro': ('B1', 'Func 2.10', 'No está claro que sea mejor retrasar la reunión.'),
     'evidente': ('B1', 'Func 2.10', 'No es evidente que esa sea la mejor solución.'),
-    'seguro': ('B1', 'Func 2.14 / Gram 15.1.2', 'Es seguro que vino. / No es seguro que venga.'),
+    'seguro': ('B1', 'Func 2.14 / Gram 15.1.2', 'Es seguro que vino. / No es seguro que venga. / No estoy segura de que venga el domingo.'),
     'obvio': ('B1', 'Func 2.10', 'No es evidente que (category member)'),
 }
 # «dar / hacer / tener + noun» emotion locutions: Func B1 «Me da pena / miedo / vergüenza que»,
@@ -249,7 +251,7 @@ SUBJ_LOCUTIONS = {
     ('dar', 'miedo'), ('dar', 'pena'), ('dar', 'lástima'), ('dar', 'vergüenza'), ('dar', 'igual'),
     ('dar', 'pánico'), ('dar', 'terror'), ('dar', 'rabia'), ('dar', 'lo mismo'),
     ('hacer', 'ilusión'), ('hacer', 'gracia'), ('hacer', 'daño'), ('hacer', 'falta'),
-    ('tener', 'miedo'), ('tener', 'ganas'),
+    ('tener', 'miedo'), ('tener', 'ganas'), ('tener', 'preocupado'), ('tener', 'preocupada'), ('tener', 'preocupados'),
     ('estar', 'harto'), ('estar', 'cansado'), ('estar', 'aburrido'), ('estar', 'contento'),
     ('estar', 'encantado'), ('estar', 'feliz'), ('estar', 'orgulloso'), ('estar', 'satisfecho'),
     ('estar', 'de acuerdo'), ('estar', 'a favor'), ('estar', 'en contra'),
@@ -261,6 +263,9 @@ SUBJ_LOCUTIONS = {
 # PCIC source of each locution: (level, Funciones section, exact PCIC line). Mood selection for
 # «verbos que tienen un sustantivo incorporado (dar pena, hacer falta...)»: Gram C1 15.1.2 (subjuntivo).
 SUBJ_LOCUTION_REF = {
+    ('tener', 'preocupado'): ('C2', 'Func 3.18', 'Me tiene preocupado / angustiado / aterrorizado / en vilo...'),
+    ('tener', 'preocupada'): ('C2', 'Func 3.18', 'Me tiene preocupado / angustiado / aterrorizado / en vilo...'),
+    ('tener', 'preocupados'): ('C2', 'Func 3.18', 'Me tiene preocupado / angustiado / aterrorizado / en vilo...'),
     ('caer', 'bien'): ('B1', 'Func 1.1', 'La (chica) morena que está hablando con Pablo me cae bien.'),
     ('caer', 'mal'): ('B1', 'Func 3.29', 'Los nuevos vecinos me caen fatal: son muy antipáticos. (category member: caer mal)'),
     ('caer', 'fatal'): ('B1', 'Func 3.29', 'Los nuevos vecinos me caen fatal: son muy antipáticos.'),

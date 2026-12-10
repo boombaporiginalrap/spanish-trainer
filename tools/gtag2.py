@@ -105,6 +105,7 @@ EXPL = {
     'judge_adj': '{v}: a judgment about something (ser / parecer + adjective + que) takes the subjunctive, unless the adjective states certainty (es seguro / cierto / evidente que + indicative).',
     'cleft': '{v}: a judgment (lo importante / lo mejor / lo mínimo… es que) takes the subjunctive.',
     'noun': '{v}: a noun of fear, possibility, need or hope + de que takes the subjunctive.',
+    'fact': '{v} = the fact that: when the fact is being commented on or judged, it takes the subjunctive (¿Ve con buenos ojos el hecho de que se flexibilice la legislación?).',
     'cortesía': '«quisiera» (past subjunctive of querer) is a polite way to say «I would like».',
     'hubiera_cond': '«hubiera» + -ado/-ido here means «would have» (= habría + -ado/-ido); it is common in speech.',
     'judge_neg': '{v} + que: denying that something is certain (no es verdad / cierto / seguro que…) takes the subjunctive; stated as certain, it takes the indicative.',
@@ -197,10 +198,14 @@ def gov_before(T, k):
     tail = words[:end]
     neg = any(w in NEG for w in tail)
     # judgment adjective / noun immediately before (es importante que, qué pena que, es una lástima que)
+    if words[-1:] == ['perdón']:
+        return ('apology', 'perdón', 'perdonar')  # PCIC Func B2 6.21 «Perdona que te interrumpa»
     for back in (1, 2, 3):
         if end - back < 0:
             break
         w = tail[end - back]
+        if w not in JUDGE_ALL and w not in JUDGE_NEG and re.sub(r'as?$', 'o', w) in ('seguro', 'claro', 'cierto', 'evidente', 'obvio'):
+            w = re.sub(r'as?$', 'o', w)  # «no estoy segura de que»: the tables list the masculine form
         if w in JUDGE_ALL or w in JUDGE_NEG:
             if any(x.isverb() for x in win[end - back + 1:end]):
                 break  # «es mejor esperar a que»: another verb governs que
@@ -361,6 +366,8 @@ def cleft(T, k):
 def noun_compl(T, k):
     """«el riesgo de que», «tengo mis dudas de que»"""
     if k >= 2 and T[k - 1].low == 'de' and T[k - 2].low in R.SUBJ_NOUNS:
+        if T[k - 2].low == 'hecho':
+            return ('fact', 'el hecho de que', 'hecho')
         return ('noun', T[k - 2].low + ' de que', T[k - 2].low)
     return None
 
@@ -606,7 +613,7 @@ def ref_for(kind, key):
         return ('subj-emo',) + R.SUBJ_JUDGE_ANY_ADJ
     if kind == 'cleft':
         return ('subj-emo',) + R.SUBJ_CLEFT
-    if kind == 'noun':
+    if kind in ('noun', 'fact'):
         return ('subj-emo',) + R.SUBJ_NOUNS[key]
     if kind == 'judge_neg':
         v = R.SUBJ_JUDGE_NEG[key]

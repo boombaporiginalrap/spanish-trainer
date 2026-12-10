@@ -45,3 +45,13 @@ crea») or change-of-state verbs («se acaba el mundo», «se tuercen»).
 Dropped (no PCIC basis): the verb + se note (cansar / cansarse; meaning-change list) and its chips;
 pets with personal a; «sin + infinitive» kept only under PCIC B2 «sin tú querer»; article chips reduced to the three
 PCIC rules (gustar + article, hay without el / la, body parts).
+
+# Subjunctive lines with no chip (review list subj-unresolved / subj-disagree)
+
+Grouped the 1,536 unresolved lines by the words before «que» and checked each frequent group against the PCIC.
+Added only what the PCIC lists: «Perdón / Perdona que te interrumpa» (Func B2 6.21), «Me tiene preocupado que»
+(Func C2 3.18), «el hecho de que» (Func C1 2.7), «No pretenderás que…» (Func C2 1.4), «No estoy segura de que venga»
+(Func B1 2.14; the tables listed only the masculine «seguro»). 1,398 remain without a chip because their trigger
+is not in the PCIC (e.g. «me cuesta creer que», «mi consejo es que», «con que + subj.», «imaginemos que»,
+«no dudo de que» — PCIC B1 gives «No dudo que hace…» with the indicative). The 358 lines where spaCy and Stanza
+disagree on the mood also stay without a chip.
