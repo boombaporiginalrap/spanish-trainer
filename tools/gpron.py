@@ -64,6 +64,8 @@ BODY = set('pie pies mano manos cabeza cara ojo ojos pelo cabello brazo brazos p
 BELONG = set('camisa chaqueta abrigo zapatos zapato bolso cartera celular teléfono móvil carro coche casa maleta '
              'mochila llaves llave ropa vestido gafas lentes reloj bicicleta computadora ordenador pasaporte '
              'documentos billetera'.split())
+# in BODY for finding the owner, but not body parts: the possessive is not ruled out («cambió su vida»)
+NOT_BODY = {'vida', 'presión', 'temperatura', 'voz', 'vista', 'herida'}
 # verbs that act on the thing itself (break, lose, steal, fix, wash…), so «le» is the owner, not a recipient
 DAMAGE = {'romper', 'perder', 'robar', 'quitar', 'rayar', 'manchar', 'arreglar', 'lavar', 'limpiar', 'revisar',
           'abrir', 'cerrar', 'pintar', 'cortar', 'quemar', 'mojar', 'ensuciar', 'destrozar', 'chocar', 'golpear',
@@ -108,6 +110,8 @@ REFS = {
     'telefonear': 'PCIC B2 Gramática 12.2.3 «Le telefoneé. / *Lo telefoneé.»',
     'separ': 'PCIC A2 Gramática 12.2.3 «Dativo de separación: Robaron la cartera a muchas personas»',
     'poses': 'PCIC A2 Gramática 12.2.3 «Dativo posesivo: Le rompieron las gafas a Ana. Me duele la cabeza.»',
+    'poses_body': 'PCIC B1 Gramática 5 Los posesivos «Sustitución obligatoria del posesivo por un pronombre (dativo posesivo) con posesión inalienable en general: Le cortaron el pelo al cero. / *Cortaron su pelo al cero.»',
+    'poses_obj': 'PCIC B1 Gramática 5 Los posesivos «Sustitución del posesivo por un pronombre (dativo posesivo): ¿Te hago la cama? Me han reparado el coche.»; C2 Gramática 7.1.4 «Dativo posesivo: matices enfáticos en la aparición del posesivo: Se hace la cama. / Se hace su cama.»',
     'exper': 'PCIC A2 Gramática 7.1.3 «experimentante semántico, pero no sujeto gramatical, con verbos como interesar, encantar»',
     'exper_loc': 'PCIC B1 Gramática 15.1.1 «locuciones que forman predicados psicológicos con OI: Me da miedo hablar»',
     'emph': 'PCIC B1 Gramática 7.1.3 [México, Centroamérica y Chile] «le … usado únicamente como enfático: ¡Ándale!»',
@@ -450,9 +454,17 @@ def r_le(s, T, i, v, form, att, L, V, before, x, add, REVIEW, STATS):
         REVIEW['le-unresolved'].append([s, tx, L])
         return
     body = definite_body(T, v, L)
-    if body:
-        add(s, 'le-no-to', f"{q(tx)} … «{body}»: «{form}» says whose {body} it is ({EN[form]}). Spanish uses el / la + «{form}» "
-            f"where English says his / her / your (Le rompieron las gafas a Ana; Me duele la cabeza).", 'poses')
+    if body and (not any(T[k].text == body for k in range(v + 1, len(T)))
+                 or (L == 'tener' and any(T[k].low in ('puesto', 'puestos') for k in range(v + 1, len(T))))):
+        body = None   # «La vida… cada quien le encuentra su sentido»; «le tengo el ojo puesto» (an idiom)
+    if body and body.lower() in BODY and body.lower() not in NOT_BODY:
+        add(s, 'le-no-to', f"{q(tx)} … «{body}»: «{form}» says whose {body} it is ({EN[form]}). With the body, Spanish must use "
+            f"el / la + «{form}», not a possessive: Le cortaron el pelo al cero, not *Cortaron su pelo al cero.", 'poses_body')
+        return
+    if body and L not in SEPAR:
+        add(s, 'le-no-to', f"{q(tx)} … «{body}»: «{form}» says whose {body} it is ({EN[form]}), in place of a possessive "
+            f"(his / her / your). With belongings this is a choice, not a must: Me han reparado el coche / Han reparado mi coche. "
+            f"Using the possessive as well adds emphasis (Se hace la cama / Se hace su cama).", 'poses_obj')
         return
     if L in SEPAR:
         add(s, 'le-no-to', f"{q(tx)} with {q(L)}: «{form}» is the person or thing it is taken from ({EN[form]}), as in "
